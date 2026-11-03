@@ -201,12 +201,15 @@ function stateKey(nodeId: string, resources: Resources, axes: Axes, flags: Recor
   for (let i = 0; i < MAX_FLAGS; i++) k = k * 2 + (i < fl.length && flags[fl[i]] ? 1 : 0);
   return k;
 }
-const seenStates = new Set<number>();
+// a JavaScript Set holds at most 2^24 entries, so the visited states are spread over 61 of them (by a prime, since the low bits of a key are mostly zero)
+const seenStates = Array.from({ length: 61 }, () => new Set<number>());
 function dfs(nodeId: string, resources: Resources, axes: Axes, flags: Record<string, boolean>, depth: number, difficulty: Difficulty) {
   const key = stateKey(nodeId, resources, axes, flags, difficulty);
-  if (seenStates.has(key)) return;
-  seenStates.add(key);
+  const shard = seenStates[key % 61];
+  if (shard.has(key)) return;
+  shard.add(key);
   pathsExplored++;
+  if (pathsExplored % 5_000_000 === 0) console.log(`      ... ${pathsExplored / 1_000_000}M states`);
   deepestDepth = Math.max(deepestDepth, depth);
   reachableNodeIds.add(nodeId);
   recordExtremes(nodeId, resources);

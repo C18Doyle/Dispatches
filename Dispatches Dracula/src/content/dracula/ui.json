@@ -447,7 +447,11 @@
       "19C": "sea",
       "2-JOURNAL": "castle",
       "6-SZGANY": "castle",
-      "10-HARBOUR": "whitby"
+      "10-HARBOUR": "whitby",
+      "8-LOG": "sea",
+      "14A-SEASON": "piccadilly",
+      "14B-STORM": "carfax",
+      "14C-HUSH": "eastend"
     },
     "defaultAt": "london",
     "states": [
@@ -535,6 +539,7 @@
       "2": "library",
       "3": "chamber",
       "4": "library",
+      "6": "crypt",
       "8": "hold",
       "2-JOURNAL": "library",
       "11-PLAN": "study",
@@ -559,7 +564,15 @@
       "16A-X": "chapel",
       "16B-X": "chapel",
       "17C": "chapel",
-      "19B": "chapel"
+      "19B": "chapel",
+      "10-QUIET": "train",
+      "12C": "heath",
+      "18B": "quay",
+      "15C-X": "chamber",
+      "8-LOG": "study",
+      "14A-SEASON": "opera",
+      "14B-STORM": "heath",
+      "14C-HUSH": "chapel"
     },
     "defaultAt": "london",
     "title": "castle"

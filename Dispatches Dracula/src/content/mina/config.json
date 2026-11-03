@@ -202,7 +202,13 @@
       "showPreview": false,
       "enforceMoney": false,
       "startingMoney": 0,
-      "adviceEnabled": true
+      "adviceEnabled": true,
+      "strainScale": 1.5,
+      "startBonus": {
+        "nerve": -1,
+        "blood": -1,
+        "fellowship": -1
+      }
     },
     "HARD": {
       "showPreview": false,
@@ -211,9 +217,9 @@
       "adviceEnabled": true,
       "strainScale": 3,
       "startBonus": {
-        "nerve": -4,
-        "blood": -4,
-        "fellowship": -4
+        "nerve": -3,
+        "blood": -3,
+        "fellowship": -3
       }
     }
   },

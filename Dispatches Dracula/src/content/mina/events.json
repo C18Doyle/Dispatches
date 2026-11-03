@@ -12,7 +12,7 @@
           "detail": "She has slept badly all week, and the sea tonight is no place for her.",
           "stamps": {
             "nerve": 1,
-            "fellowship": 1,
+            "fellowship": 0,
             "blood": 1
           },
           "quote": {
@@ -61,7 +61,8 @@
               "outcome": "A young coastguard officer, flattered and half asleep, lets you copy the last pages. Its cargo was fifty boxes of earth, consigned to a London solicitor. One by one the crew went over the side. The mate wrote, near the end, that something walked the ship at night.",
               "stamps": {
                 "nerve": -1,
-                "fellowship": 1
+                "fellowship": 1,
+                "blood": 1
               },
               "setFlags": [
                 "readLog"
@@ -152,7 +153,8 @@
           "detail": "Quicker, and a second pair of eyes may see what yours do not.",
           "stamps": {
             "nerve": -1,
-            "fellowship": 1
+            "fellowship": 1,
+            "blood": -1
           },
           "quote": {
             "speaker": "Watchman's boy",
@@ -283,7 +285,7 @@
           "detail": "He asked you not to read it. You can keep a promise.",
           "stamps": {
             "nerve": 2,
-            "fellowship": 1,
+            "fellowship": 0,
             "blood": 1
           },
           "quote": {
@@ -305,7 +307,8 @@
           "detail": "Whatever it is, it is what broke him. You would rather know it than guess.",
           "stamps": {
             "nerve": -2,
-            "fellowship": -2
+            "fellowship": -2,
+            "blood": 2
           },
           "quote": {
             "speaker": "Jonathan's journal",
@@ -373,7 +376,7 @@
           "detail": "It makes no medical sense, and Dr Seward does it without argument.",
           "stamps": {
             "nerve": 1,
-            "fellowship": 1,
+            "fellowship": -1,
             "blood": 1
           },
           "quote": {
@@ -518,7 +521,8 @@
           "label": "Go to the station with Dr Seward's telegram and meet Arthur's train yourself.",
           "detail": "He loves her. He should hear it from a friend and not from a porter.",
           "stamps": {
-            "fellowship": 2
+            "fellowship": 2,
+            "blood": -1
           },
           "quote": {
             "speaker": "Arthur",
@@ -607,7 +611,7 @@
           "label": "Tell them about the dreams, and ask the Professor to put you under.",
           "detail": "Since Whitby you have dreamed of the sea at night, and of a voice. If the Count can see you, you may be able to see him.",
           "stamps": {
-            "nerve": 1,
+            "nerve": 2,
             "blood": -1,
             "fellowship": 1
           },
@@ -626,7 +630,7 @@
           "detail": "He eats flies and spiders and says that the Master is coming. Seward thinks he knows more than he says.",
           "stamps": {
             "nerve": -1,
-            "fellowship": 1
+            "fellowship": 2
           },
           "quote": {
             "speaker": "Dr Seward",
@@ -679,7 +683,8 @@
           "label": "Stay where you are and watch the window.",
           "detail": "You are not sure he is real. You would like to see what he does.",
           "stamps": {
-            "nerve": -1
+            "nerve": -1,
+            "fellowship": -1
           },
           "quote": {
             "speaker": "Your journal",
@@ -699,7 +704,8 @@
           "detail": "A man below a young woman's window is a matter for the police, and the police are at the pier.",
           "stamps": {
             "nerve": -1,
-            "fellowship": 1
+            "fellowship": 1,
+            "blood": -1
           },
           "quote": {
             "speaker": "Lucy",
@@ -762,7 +768,7 @@
           "detail": "He asked you not to read it. Lucy will be your bridesmaid if she can stand.",
           "stamps": {
             "nerve": 2,
-            "fellowship": 1,
+            "fellowship": 0,
             "blood": 1
           },
           "quote": {
@@ -784,7 +790,8 @@
           "detail": "You have nursed one sick person this month and you will not nurse another in the dark.",
           "stamps": {
             "nerve": -2,
-            "fellowship": -1
+            "fellowship": -1,
+            "blood": 2
           },
           "quote": {
             "speaker": "Jonathan's journal",
@@ -851,7 +858,8 @@
           "label": "Take Arthur aside first, and prepare him for what he is to do.",
           "detail": "He will be asked to put a stake through the woman he married in his heart. He should not be asked in front of strangers.",
           "stamps": {
-            "fellowship": 2
+            "fellowship": 0,
+            "blood": -1
           },
           "quote": {
             "speaker": "Arthur",
@@ -926,7 +934,8 @@
           "label": "Ask him straight out whether he has let the Count in.",
           "detail": "You have not the time for tact and he is the only person who knows.",
           "stamps": {
-            "nerve": -1
+            "nerve": -1,
+            "blood": 1
           },
           "quote": {
             "speaker": "Renfield",
@@ -997,7 +1006,7 @@
           "label": "Tell them about the dreams, and ask the Professor to put you under.",
           "detail": "Since Whitby you have dreamed of the sea at night, and of a voice. If the Count can see you, you may be able to see him.",
           "stamps": {
-            "nerve": 1,
+            "nerve": 2,
             "blood": -1,
             "fellowship": 1
           },
@@ -1032,8 +1041,8 @@
           "detail": "It is the plain rite, and it is quick. It uses most of what the Professor carries.",
           "stamps": {
             "nerve": 2,
-            "fellowship": 1,
-            "blood": 1
+            "fellowship": 0,
+            "blood": -1
           },
           "quote": {
             "speaker": "Van Helsing",
@@ -1208,7 +1217,7 @@
           "label": "Hold out your forehead for the Host, and let the Professor touch it.",
           "detail": "You are not sure what you are. The Professor is, and he is willing to be wrong.",
           "stamps": {
-            "blood": -2,
+            "blood": -3,
             "fellowship": 1
           },
           "quote": {
@@ -1331,7 +1340,8 @@
           "label": "Refuse. Say plainly that you will not be left in the dark again.",
           "detail": "You have typed every page of this. You will not be handed the ending as a parcel.",
           "stamps": {
-            "fellowship": 2
+            "fellowship": 2,
+            "blood": -1
           },
           "quote": {
             "speaker": "Mina",
@@ -1502,7 +1512,7 @@
           "detail": "The Professor's Host is Catholic. The priest is not. A second blessing does no harm and may do good.",
           "stamps": {
             "nerve": 1,
-            "fellowship": 1,
+            "fellowship": -1,
             "blood": 1
           },
           "quote": {
@@ -1644,7 +1654,8 @@
           "label": "Pray aloud for the length of the night, with the Professor and the iron cross.",
           "detail": "You do not know what is listening. You know that the Professor believes someone is.",
           "stamps": {
-            "fellowship": 1
+            "fellowship": 0,
+            "blood": -1
           },
           "quote": {
             "speaker": "Van Helsing",
@@ -1731,7 +1742,7 @@
           "detail": "He has been dead for four hundred years. Somebody should say it aloud.",
           "stamps": {
             "nerve": -1,
-            "fellowship": 1
+            "fellowship": 0
           },
           "quote": {
             "speaker": "Van Helsing",
@@ -1765,7 +1776,7 @@
           "label": "Walk to the box alone and offer him what you can: the one rest he cannot take for himself.",
           "detail": "You have seen his face twice and each time it was tired.",
           "stamps": {
-            "nerve": -1,
+            "nerve": 0,
             "blood": -1
           },
           "quote": {
@@ -1820,7 +1831,7 @@
           "detail": "Sort the deliveries into one table that every man in the room can read at once.",
           "stamps": {
             "nerve": 1,
-            "fellowship": 1,
+            "fellowship": 0,
             "blood": 1
           },
           "quote": {
@@ -1989,7 +2000,7 @@
           "detail": "You do not intend to be asleep when it comes back.",
           "stamps": {
             "nerve": -1,
-            "blood": -1
+            "blood": 1
           },
           "quote": {
             "speaker": "Jonathan",
@@ -2068,7 +2079,8 @@
           "label": "Refuse. Put your timetable on the desk and ask them to tell you what is wrong with it.",
           "detail": "If they will not be told what they are doing wrong, they can be told what you have done right.",
           "stamps": {
-            "fellowship": 2
+            "fellowship": 2,
+            "blood": -1
           },
           "quote": {
             "speaker": "Mina",
@@ -2169,7 +2181,7 @@
           "label": "Keep the whole party together on one train, and trust the Professor's judgment.",
           "detail": "A party that arrives together has a better chance of leaving together.",
           "stamps": {
-            "fellowship": 1,
+            "fellowship": 0,
             "nerve": 2,
             "blood": -1
           },
@@ -2348,7 +2360,8 @@
           "label": "Keep to the barge's pace and follow her at a distance, noting her stops.",
           "detail": "A barge that cannot be caught can be watched, and a barge that is watched can be met at the end.",
           "stamps": {
-            "fellowship": 1
+            "fellowship": 1,
+            "blood": -1
           },
           "quote": {
             "speaker": "Jonathan",
@@ -2367,7 +2380,7 @@
           "label": "Go ashore and ride ahead by road with Quincey, to reach the Pass first.",
           "detail": "The Count must come to the castle by the road. You can be there before him.",
           "stamps": {
-            "blood": -1,
+            "blood": 0,
             "nerve": -1,
             "fellowship": -2
           },
@@ -2635,7 +2648,7 @@
           "label": "Go with Jonathan to Bermondsey and look for the bell.",
           "detail": "A clock that is wrong is a clock someone has complained about, and there will be a record.",
           "stamps": {
-            "fellowship": 1,
+            "fellowship": 0,
             "blood": -1
           },
           "quote": {
@@ -2676,7 +2689,8 @@
           "detail": "It was too easy. It was too much like being invited.",
           "stamps": {
             "nerve": 1,
-            "blood": 1
+            "blood": 1,
+            "fellowship": -1
           },
           "quote": {
             "speaker": "Mina",
@@ -2717,7 +2731,7 @@
           "label": "Call for the Professor and the Host.",
           "detail": "You did call him, in the trance. You will not call him again. You will call someone who can stop him.",
           "stamps": {
-            "blood": -2,
+            "blood": -3,
             "fellowship": 1
           },
           "quote": {
@@ -2825,7 +2839,7 @@
           "detail": "Give up the watch and the thread, and stop feeding what the Count is reading.",
           "stamps": {
             "nerve": 1,
-            "fellowship": 1,
+            "fellowship": 0,
             "blood": 1
           },
           "quote": {
@@ -2866,7 +2880,7 @@
           "label": "Go on in secret, by yourself, in the small hours.",
           "detail": "You alone can do it, and you alone know what it is like. You do not need a witness. You need the dark.",
           "stamps": {
-            "nerve": -1,
+            "nerve": 2,
             "blood": -2,
             "fellowship": -4
           },
@@ -2952,7 +2966,7 @@
           "detail": "Seal the last lairs while he cannot see you. The quiet will not last.",
           "stamps": {
             "nerve": 2,
-            "fellowship": 1,
+            "fellowship": -2,
             "blood": -1
           },
           "quote": {
@@ -3000,7 +3014,8 @@
           "label": "Refuse him aloud, and write it down.",
           "detail": "Say it so that it is said. Write it so that there is a record.",
           "stamps": {
-            "fellowship": 1
+            "fellowship": 1,
+            "blood": -2
           },
           "quote": {
             "speaker": "Mina",
@@ -3020,7 +3035,7 @@
           "label": "Keep what he said to yourself, and tell nobody.",
           "detail": "If you tell them, they will stop you. If you do not, you may learn where he is going.",
           "stamps": {
-            "nerve": -1,
+            "nerve": 1,
             "fellowship": -4,
             "blood": -1
           },
@@ -3227,7 +3242,8 @@
           "label": "Walk the edge of the ring and say the names of the people you love, one by one.",
           "detail": "A name is an anchor. The Count can reach into your head, but not into theirs.",
           "stamps": {
-            "fellowship": 1
+            "fellowship": 1,
+            "blood": -2
           },
           "quote": {
             "speaker": "Jonathan",
@@ -3299,7 +3315,7 @@
           "detail": "You are the compass. You have been the compass the whole way.",
           "stamps": {
             "nerve": -1,
-            "blood": -2,
+            "blood": -4,
             "fellowship": 1
           },
           "quote": {
@@ -3412,7 +3428,8 @@
           "label": "Tell the officer a plain story: an inheritance, a missing coffin, a quarrel with a Hungarian solicitor.",
           "detail": "A dull story with a lawyer in it. It will take an hour, and the barge will not wait.",
           "stamps": {
-            "fellowship": 1
+            "fellowship": 1,
+            "blood": -2
           },
           "quote": {
             "speaker": "Officer",
@@ -3480,7 +3497,7 @@
           "detail": "The Zenobia draws two feet less without her stores. It is a good price for an hour.",
           "stamps": {
             "blood": -1,
-            "fellowship": 1
+            "fellowship": 0
           },
           "quote": {
             "speaker": "Arthur",
@@ -3565,7 +3582,7 @@
           "detail": "A thing that has been said cannot be unsaid. A thing that has not been heard can be put off.",
           "stamps": {
             "nerve": 1,
-            "fellowship": -1,
+            "fellowship": -3,
             "blood": 1
           },
           "quote": {
@@ -3837,21 +3854,57 @@
       "title": "The Padded Room",
       "kind": "failure",
       "headline": "MRS HARKER REMOVED TO THE ASYLUM AT PURFLEET",
-      "text": "It is the small things that go first: the typewriter, the hour, your own signature. You stop answering to your name. Dr Seward looks at you across a table in his own study, with his own cylinder-machine running, and tells the phonograph that it is a case of acute mania following exposure to extreme horror. He puts you in Renfield's old room. It is clean. There is a window, and somebody has left a small box with a spider in it. Jonathan visits on Sundays. He reads aloud from the typescript, which he has bound, and which you can no longer recognise as your own."
+      "text": "It is the small things that go first: the typewriter, the hour, your own signature. You stop answering to your name. Dr Seward looks at you across a table in his own study, with his own cylinder-machine running, and tells the phonograph that it is a case of acute mania following exposure to extreme horror. He puts you in Renfield's old room. It is clean. There is a window, and somebody has left a small box with a spider in it. Jonathan visits on Sundays. He reads aloud from the typescript, which he has bound, and which you can no longer recognise as your own.",
+      "variants": [
+        {
+          "flag": "sawLucyUndead",
+          "headline": "A WITNESS AT KINGSTEAD WHO WILL NOT SPEAK OF IT",
+          "text": "The tomb at Kingstead began it, though you did not know that then. You stood and watched, because you wanted something to put in a report, and for weeks afterwards the report would not write itself. Now the typewriter has stopped, and then the hour, and then your name. Dr Seward turns on his cylinder-machine and says that it is acute mania, and puts you in Renfield's old room. It is clean. Jonathan reads to you on Sundays, and you listen for the sound of a lid."
+        },
+        {
+          "flag": "tieDeep",
+          "headline": "THE WIFE WHO ANSWERED A VOICE",
+          "text": "You listened to him, and then you answered. After that the small things went one by one: the typewriter, the hour, the sound of your own voice saying your own name. Dr Seward tells his phonograph that it is acute mania and puts you in Renfield's old room, which is clean and has a window. At night, a long way off, somebody says your name very gently. Jonathan reads aloud on Sundays, and you wait for him to stop."
+        }
+      ]
     },
     "ENDING_CRISIS_BLOOD": {
       "id": "ENDING_CRISIS_BLOOD",
       "title": "The Last Entry",
       "kind": "failure",
       "headline": "DEATH OF A YOUNG WIFE: NO CAUSE ASSIGNED",
-      "text": "You have given too much and kept too little. At Hillingham, at Purfleet, on the road, and in the dark with a stranger's hand at your neck. The Professor takes your pulse at dawn and says nothing. At noon you sleep, and at four he does not wake you. The coroner's report says anaemia and nervous exhaustion. Jonathan tears it up. In the typescript there is a last entry in your shorthand, made on the morning before: a list of the boxes still at large, with the numbers and the addresses, and, in the margin, the word 'sorry'."
+      "text": "You have given too much and kept too little. At Hillingham, at Purfleet, on the road, and in the dark with a stranger's hand at your neck. The Professor takes your pulse at dawn and says nothing. At noon you sleep, and at four he does not wake you. The coroner's report says anaemia and nervous exhaustion. Jonathan tears it up. In the typescript there is a last entry in your shorthand, made on the morning before: a list of the boxes still at large, with the numbers and the addresses, and, in the margin, the word 'sorry'.",
+      "variants": [
+        {
+          "flag": "refusedHost",
+          "headline": "A WIFE WHO ASKED FOR ONE MORE NIGHT",
+          "text": "You asked the Professor for one night to think, and you were given it, and it was not enough. You had given too much already, at Hillingham and on the road and in the dark, and by morning you had nothing left to think with. The Professor takes your pulse at dawn and says nothing. At four he does not wake you. The coroner writes anaemia, and Jonathan tears it up, and in the typescript a last page lists the boxes still at large, with the word 'sorry' in the margin."
+        },
+        {
+          "flag": "secretTrances",
+          "headline": "THE TRANCES KEPT IN THE SMALL HOURS",
+          "text": "The trances were meant to be yours alone, and they cost what a thing costs when nobody is watching. You have given more than anyone knew, and kept less. At noon you sleep, and at four the Professor does not wake you. The coroner says nervous exhaustion. In your locked drawer there is a notebook of what you saw in the dark, in shorthand, with the boxes still at large on the last page."
+        }
+      ]
     },
     "ENDING_CRISIS_FELLOWSHIP": {
       "id": "ENDING_CRISIS_FELLOWSHIP",
       "title": "Every Hand Alone",
       "kind": "failure",
       "headline": "SOCIETY OF GENTLEMEN DISSOLVES: THE COUNT AT LARGE",
-      "text": "By the end of October the party that met in Dr Seward's study has gone its separate ways. Arthur is at Ring, putting his father's estate in order. Quincey has gone back to Texas. Dr Seward has taken a post in the north, and the Professor is in Amsterdam, writing letters he does not send. Jonathan is in Exeter, at Mr Hawkins's old desk, and you keep the typescript in a locked drawer. Somewhere in the Black Sea a steamer is making good time with a single box. Nobody is at the quay in Varna to meet it. Nobody at all."
+      "text": "By the end of October the party that met in Dr Seward's study has gone its separate ways. Arthur is at Ring, putting his father's estate in order. Quincey has gone back to Texas. Dr Seward has taken a post in the north, and the Professor is in Amsterdam, writing letters he does not send. Jonathan is in Exeter, at Mr Hawkins's old desk, and you keep the typescript in a locked drawer. Somewhere in the Black Sea a steamer is making good time with a single box. Nobody is at the quay in Varna to meet it. Nobody at all.",
+      "variants": [
+        {
+          "flag": "keptSecret",
+          "headline": "A SECRET KEPT FROM THE PARTY",
+          "text": "You kept it to yourself so that they could not stop you, and for a while that worked. By the end of October the others have gone their own ways, Arthur to Ring and Quincey to Texas and Dr Seward to the north, and the Professor writes to Amsterdam letters he does not send. Nobody knows what you know. A steamer is making good time in the Black Sea with a single box, and there is nobody at Varna to meet it, and nobody to tell."
+        },
+        {
+          "flag": "fedHim",
+          "headline": "WHAT SHE TOLD THE COUNT",
+          "text": "You told the Count enough to keep him curious, and he used it. The party that met in Dr Seward's study has gone its separate ways, because each of them has come to wonder what you said and to whom. Jonathan is in Exeter. The typescript is in a locked drawer. Somewhere in the Black Sea a steamer is making good time with a single box, and the one person who knew where it was going is not asked."
+        }
+      ]
     }
   }
 }

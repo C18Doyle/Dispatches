@@ -77,6 +77,9 @@ jobs:
           npx playwright install --with-deps chromium webkit
       - name: Real-browser smoke test (Chromium + WebKit, accessibility)
         run: node tools/smoke-browser.mjs
+      - name: Dracula layout check (both seats, four looks, phone and desktop, 44 pixel controls)
+        working-directory: Dispatches Dracula
+        run: node scripts/check_layout.mjs
       - name: "Firefox smoke test of Dracula (advisory, as the other games have not been looked at in Firefox yet)"
         continue-on-error: true
         run: |

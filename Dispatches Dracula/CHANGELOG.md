@@ -6,6 +6,15 @@ Format: version or date, then Fixed / Changed / Added. A change that moves the U
 listed in tests/baseline/known-diffs.json (see docs/WORKFLOW.md).
 
 ## Unreleased
+### Added
+- **A fourth room in Act I:** the captain's cabin on the Demeter (off scene 8). Read the log, take it, or have the captain write fair weather in it; the choice comes back on the last night at sea and at Whitby.
+- **Three ways to change track in Act II.** From the middle scene of each track there is one more door, to a short bridge scene and into the next track: Quiet to Court ("The Season Takes Notice"), Court to Storm ("The Court Is Too Slow"), Storm to Quiet ("The Storm Burns Out").
+- **Failures that say how you got there.** Each failure ending has three (Mina's: two) versions that name the thing you did: the crew you fed on, the dog at Whitby, the court you sent home, the secret you kept.
+- Six more plates: a luggage van, the Heath, a river, a road, the ring of Host on the pass and a quay. Fifteen more scenes now have a picture of their own.
+### Changed
+- **Medium has a little more edge** (begins one point down, strain half as much again) for both seats. A sensible player who misjudges the numbers still loses only about one run in sixty on Medium for the Count and one in ten for Mina; Hard costs the Count about one in five.
+- **Mina's weak choices are fixed.** All 62 choices that were worse than a neighbour on every reserve now have a gain or a cost (several of her safe options cost more now). Her Hard begins three points down.
+- CI runs the full layout check.
 
 ## 0.4.0 (2026-10-28)
 ### Changed

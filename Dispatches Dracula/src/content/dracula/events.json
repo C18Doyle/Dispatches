@@ -741,6 +741,22 @@
             "about": "strength"
           },
           "tag": "dawn"
+        },
+        {
+          "label": "Go up out of the hold first: the captain's cabin is dark but for one lamp.",
+          "detail": "An hour out of the earth, in a ship that is asleep. The boxes will keep.",
+          "stamps": {},
+          "quote": {
+            "speaker": "Ship's mate",
+            "text": "The captain keeps his log by the lamp, and he keeps the cabin locked. He has begun to count us at night."
+          },
+          "outcome": "You go up the ladder and along the dark passage.",
+          "nextNodeId": "8-LOG",
+          "showWhen": {
+            "not": {
+              "flag": "cabinWalked"
+            }
+          }
         }
       ],
       "echoes": [
@@ -878,6 +894,24 @@
             "flag": "stormRaised"
           },
           "text": "The gale you raised did not stop when you wished it to."
+        },
+        {
+          "when": {
+            "flag": "readLog"
+          },
+          "text": "You know what the log says, down to the names in its margin."
+        },
+        {
+          "when": {
+            "flag": "tookLog"
+          },
+          "text": "The captain's log lies under your head, and the captain has stopped looking for it."
+        },
+        {
+          "when": {
+            "flag": "fairEntry"
+          },
+          "text": "The log says fair weather all the way from Varna, in the captain's own hand."
         }
       ]
     },
@@ -1017,6 +1051,18 @@
             "flag": "readJournal"
           },
           "text": "You know the dark one's name and her hand from his journal: Mina Murray, who writes in shorthand."
+        },
+        {
+          "when": {
+            "flag": "tookLog"
+          },
+          "text": "The coastguard will find a master at the wheel and no book to say why."
+        },
+        {
+          "when": {
+            "flag": "fairEntry"
+          },
+          "text": "The Board of Trade will be shown a log of fair weather, and a ship with no one in her."
         }
       ]
     },
@@ -1675,6 +1721,20 @@
             "manner": -1,
             "longing": 1
           }
+        },
+        {
+          "label": "Stop hiding. The girl's suitors dine in Piccadilly on Thursday, and the Season has an empty chair.",
+          "detail": "Leave the Quiet Colony for the Court. There is no coming back to the cellar as a man nobody has seen.",
+          "stamps": {
+            "dominion": 1,
+            "secrecy": -1
+          },
+          "quote": {
+            "speaker": "House agent",
+            "text": "Piccadilly has been asking after its new neighbour, sir. It would be a kindness to be seen."
+          },
+          "outcome": "You put the cellar behind you and send for a tailor.",
+          "nextNodeId": "14A-SEASON"
         }
       ],
       "echoes": [
@@ -1825,6 +1885,12 @@
             "flag": "lucyOnce"
           },
           "text": "You took a little from the girl at Hampstead, once, and she thinks she was ill."
+        },
+        {
+          "when": {
+            "flag": "crossedToQuiet"
+          },
+          "text": "The storm is over, and Hampstead is pretending that it never began."
         }
       ]
     },
@@ -2736,6 +2802,20 @@
           ],
           "requiresFlag": "knowsDoctors",
           "requiresFlagHint": "NEEDS WHAT MR HARKER TAUGHT YOU OF DOCTORS"
+        },
+        {
+          "label": "Stop being patient. Send for the wolf, and let the Season wonder.",
+          "detail": "Leave the Court for the Storm. A gentleman who sends a wolf is not invited back.",
+          "stamps": {
+            "strength": -1,
+            "dominion": 1
+          },
+          "quote": {
+            "speaker": "Lord Godalming",
+            "text": "I shall be glad when the girl is well, and gladder when that doctor has stopped frightening her mother."
+          },
+          "outcome": "You leave your card on the hall table, and take your hat, and do not go in.",
+          "nextNodeId": "14B-STORM"
         }
       ],
       "echoes": [
@@ -2873,6 +2953,12 @@
             "flag": "doctorFriend"
           },
           "text": "Her doctor thinks well of you, and has told you which nights the house is watched."
+        },
+        {
+          "when": {
+            "flag": "crossedToCourt"
+          },
+          "text": "You came to the Season late, from the cellars, and the Season has noticed."
         }
       ]
     },
@@ -3588,6 +3674,20 @@
           "axisDelta": {
             "manner": 1
           }
+        },
+        {
+          "label": "Stop the noise. Go back to the cellar, and be quiet again.",
+          "detail": "Leave the Storm for the Quiet Colony. Hampstead will remember, and may yet stop looking.",
+          "stamps": {
+            "secrecy": 2,
+            "strength": -1
+          },
+          "quote": {
+            "speaker": "Hampstead cabman",
+            "text": "I do not hold with wolves, sir, or with the gentlemen who keep them."
+          },
+          "outcome": "The fog goes back to the river. The wolf goes back to the Heath.",
+          "nextNodeId": "14C-HUSH"
         }
       ],
       "echoes": [
@@ -3743,6 +3843,12 @@
             "flag": "lucyAbandoned"
           },
           "text": "The girl at Hillingham is eating her supper, and does not know she was spared."
+        },
+        {
+          "when": {
+            "flag": "crossedToStorm"
+          },
+          "text": "You lost patience with the Court, and the Heath has not forgotten it."
         }
       ]
     },
@@ -4633,6 +4739,245 @@
           ]
         }
       ]
+    },
+    "8-LOG": {
+      "id": "8-LOG",
+      "branch": "UNIVERSAL",
+      "title": "The Captain's Cabin",
+      "description": "On the fourth night the captain is on deck, and his cabin is dark but for the lamp over the chart table. The log lies open under it, in a hand that has begun to slope. The mate who was told to keep to the forecastle is asleep against a bulkhead. Above your earth the hatch stands open a hand's breadth, and the whole ship is quiet.",
+      "options": [
+        {
+          "label": "Read the log by the captain's own lamp.",
+          "detail": "You will know what the crew has begun to guess, and how many of them have put it in writing.",
+          "stamps": {
+            "secrecy": 1
+          },
+          "outcome": "The entries are short and getting shorter. A man missing from the watch; a second; the cook, who would not go below. The captain has begun to write the names in the margin, like a man counting something he cannot stop. You put the book back at the page where he left it.",
+          "nextNodeId": "8",
+          "setFlags": [
+            "cabinWalked",
+            "readLog"
+          ],
+          "quote": {
+            "speaker": "Ship's mate",
+            "text": "He writes it all down, sir. He has stopped telling us what."
+          }
+        },
+        {
+          "label": "Take the log and carry it down to your box.",
+          "detail": "A ship with no log gives the Board of Trade nothing to read. It gives the captain a night to wonder where it went.",
+          "stamps": {
+            "secrecy": 2,
+            "strength": -1
+          },
+          "outcome": "It is heavier than it looks, and it goes into the earth with you. By morning the captain will have searched the cabin twice and decided that he mislaid it, because the other explanation is worse. He will not write another line.",
+          "nextNodeId": "8",
+          "setFlags": [
+            "cabinWalked",
+            "tookLog"
+          ],
+          "quote": {
+            "speaker": "Captain of the Demeter",
+            "text": "I had it on the table, and then I had it in my hand. I will not say more than that."
+          }
+        },
+        {
+          "label": "Have the captain write fair weather, and sign it.",
+          "detail": "He will believe he wrote it. A log of fair weather is never doubted, until the ship comes in with no crew.",
+          "stamps": {
+            "dominion": 1,
+            "strength": -1
+          },
+          "outcome": "He comes down from the deck at your word and sits with the pen in his fist, and writes eleven days of fair weather and a following wind. He signs it. He goes back on deck with no memory of the cabin and a faint sense of having been well.",
+          "nextNodeId": "8",
+          "setFlags": [
+            "cabinWalked",
+            "fairEntry"
+          ],
+          "quote": {
+            "speaker": "Captain of the Demeter",
+            "text": "Fair weather and a following wind. I cannot think why I should have thought otherwise."
+          }
+        }
+      ]
+    },
+    "14A-SEASON": {
+      "id": "14A-SEASON",
+      "branch": "COURT",
+      "title": "The Season Takes Notice",
+      "description": "The Quiet Colony has given you a cellar, a purse and, so far, no trouble. It has also given you a long evening to think about the girl at Hillingham, whose three suitors dine in Piccadilly on Thursday with half the Season. A foreign gentleman with a title and a box at the opera would pass at that table. A man in a long coat who keeps to cellars would be remarked at once. You must decide tonight which of them you are.",
+      "options": [
+        {
+          "label": "Go as the foreign gentleman, with a card and a title.",
+          "detail": "The Season is easier to enter than a cellar to leave. It will remember your face.",
+          "stamps": {
+            "dominion": 1,
+            "secrecy": -1
+          },
+          "quote": {
+            "speaker": "Lord Godalming's footman",
+            "text": "Your card, sir. His lordship has not heard the name, though his mother has."
+          },
+          "outcome": "The card goes up on a silver tray, and a quarter of an hour later you are shaking hands in Piccadilly with a man who means to marry Lucy Westenra. He likes you at once. That is the difficulty.",
+          "nextNodeId": "15B",
+          "setFlags": [
+            "crossedToCourt"
+          ]
+        },
+        {
+          "label": "Go in the dark, to the garden door, and come to the Season as a rumour.",
+          "detail": "Keep the cellar and take only what the Season leaves on its doorstep.",
+          "stamps": {
+            "strength": 1,
+            "secrecy": -1
+          },
+          "quote": {
+            "speaker": "Hillingham gardener",
+            "text": "There was a gentleman at the gate last night, sir, and no footprints in the gravel."
+          },
+          "outcome": "By Thursday the Season has you as a story: a foreigner, rich and pale, who is never seen at dinner. Half the ladies of Piccadilly would very much like to be the one who sees you.",
+          "nextNodeId": "15B",
+          "setFlags": [
+            "crossedToCourt"
+          ]
+        },
+        {
+          "label": "Stay in the cellar and send a letter on good paper.",
+          "detail": "A gentleman who cannot attend is a gentleman who will be answered. Someone you have not met will read the answer.",
+          "stamps": {
+            "secrecy": 1,
+            "dominion": -1
+          },
+          "quote": {
+            "speaker": "Lord Godalming",
+            "text": "A most civil note. We must have the gentleman to dine, whoever he is."
+          },
+          "outcome": "The letter is answered by return, three pages long, and signed by a man who has never heard of you. Your invitation is in the post.",
+          "nextNodeId": "15B",
+          "setFlags": [
+            "crossedToCourt"
+          ]
+        }
+      ]
+    },
+    "14B-STORM": {
+      "id": "14B-STORM",
+      "branch": "STORM",
+      "title": "The Court Is Too Slow",
+      "description": "The Court has been courteous and unhurried, and the girl at Hillingham has been getting worse in the meantime. A fortnight of dinners has bought you a good many hands to shake and no way into her room. The Professor has been sent for. You may go on being a gentleman, or you may stop, and send for the wolf.",
+      "options": [
+        {
+          "label": "Send the wolf and the rats tonight, and let the Season wonder.",
+          "detail": "Terror is a key, and it fits every door in Hampstead. It also tells the Professor exactly where you are.",
+          "stamps": {
+            "dominion": 1,
+            "secrecy": -2
+          },
+          "quote": {
+            "speaker": "Hampstead constable",
+            "text": "Every dog on the Heath has been barking since midnight, and one of them is not a dog."
+          },
+          "outcome": "By midnight the wolf is over the garden wall and the rats are in the roof. Lucy's window is open before dawn. The Season will read about it in the morning papers and go on dining.",
+          "nextNodeId": "15C",
+          "setFlags": [
+            "crossedToStorm"
+          ]
+        },
+        {
+          "label": "Call the fog and walk in it yourself.",
+          "detail": "The fog is quieter than the wolf and costs more. Nobody sees a man in it.",
+          "stamps": {
+            "strength": -1,
+            "dominion": 1
+          },
+          "quote": {
+            "speaker": "Milkman",
+            "text": "I could not see my own horse, sir, and it was not yet six."
+          },
+          "outcome": "It rises from the Thames at dusk and reaches Hampstead by ten. You walk in it with your collar up, and the street lamps go out one by one ahead of you.",
+          "nextNodeId": "15C",
+          "setFlags": [
+            "crossedToStorm"
+          ]
+        },
+        {
+          "label": "Wait one more night, and watch the house from the Heath.",
+          "detail": "A man who watches learns the hours. A man who watches is also seen by the one who is watching for him.",
+          "stamps": {
+            "secrecy": 1,
+            "strength": -1
+          },
+          "quote": {
+            "speaker": "Night nurse",
+            "text": "There is a man on the Heath, and he has been there since the lamps were lit."
+          },
+          "outcome": "You stand under a thorn tree until the clock strikes three. Nothing comes out and nothing goes in. Behind a bolted window a light stays on, and a man with a book sits beside it.",
+          "nextNodeId": "15C",
+          "setFlags": [
+            "crossedToStorm"
+          ]
+        }
+      ]
+    },
+    "14C-HUSH": {
+      "id": "14C-HUSH",
+      "branch": "QUIET",
+      "title": "The Storm Burns Out",
+      "description": "The wolf and the fog have frightened the whole of Hampstead and steadied the Professor. The more noise you make, the more garlic there is. At Carfax the cellar is cold and quiet and not yet searched. You could go back to it, and be a thing that does not happen.",
+      "options": [
+        {
+          "label": "Call off the wolf and the rats, and let the fog lift.",
+          "detail": "Hampstead will stop talking in a month. The Professor will not, but he will have nothing to point at.",
+          "stamps": {
+            "secrecy": 2,
+            "dominion": -1
+          },
+          "quote": {
+            "speaker": "Hampstead cabman",
+            "text": "It was a rare fright, sir, but it has gone off. There is nothing on the Heath now."
+          },
+          "outcome": "The wolf is back in its cage by morning, with a clean coat and an air of having been there all along. The fog goes down the river. For a week the papers are almost sorry.",
+          "nextNodeId": "15A",
+          "setFlags": [
+            "crossedToQuiet"
+          ]
+        },
+        {
+          "label": "Move every box to a second house in one night.",
+          "detail": "A lair that has been searched is a lair lost. A lair that has been moved is only a rumour.",
+          "stamps": {
+            "strength": -1,
+            "secrecy": 1
+          },
+          "quote": {
+            "speaker": "Carter, Paterson's foreman",
+            "text": "Nine boxes at three in the morning, and no clerk to sign. I have known stranger, but not lately."
+          },
+          "outcome": "Carter, Paterson's carts go out at three in the morning and come back empty. By dawn there are nine fewer addresses on the Professor's list and one more on yours.",
+          "nextNodeId": "15A",
+          "setFlags": [
+            "crossedToQuiet"
+          ]
+        },
+        {
+          "label": "Go to ground with the boxes in the dark, and wait for the noise to die.",
+          "detail": "Weeks of silence in a cellar, with the lid shut over you. You will wake hungry.",
+          "stamps": {
+            "secrecy": 1,
+            "strength": 1,
+            "dominion": -1
+          },
+          "quote": {
+            "speaker": "Hampstead cabman",
+            "text": "They say he has gone abroad. I say he was never there."
+          },
+          "outcome": "You lie down in the earth and let the weeks go by like a train through a station. When you wake there is frost on the grating, and Hampstead is looking the other way.",
+          "nextNodeId": "15A",
+          "setFlags": [
+            "crossedToQuiet"
+          ]
+        }
+      ]
     }
   },
   "interludes": {
@@ -4909,21 +5254,72 @@
       "title": "The Box Left Closed",
       "kind": "failure",
       "headline": "A CHEST IS OPENED IN A CELLAR AT NOON",
-      "text": "You have taken too little and spent too much. A night comes when you reach for the lid and it does not move. You lie in the earth and hear the street above you, the carts, the footsteps and a church bell striking late. Nobody finds you for a week. On the eighth day somebody does. It is noon, and the lid comes up, and a woman with a typewriter looks down at what is in the box. The Professor says a word in Latin. It is a very short one."
+      "text": "You have taken too little and spent too much. A night comes when you reach for the lid and it does not move. You lie in the earth and hear the street above you, the carts, the footsteps and a church bell striking late. Nobody finds you for a week. On the eighth day somebody does. It is noon, and the lid comes up, and a woman with a typewriter looks down at what is in the box. The Professor says a word in Latin. It is a very short one.",
+      "variants": [
+        {
+          "flag": "crewTaken",
+          "headline": "A MATE WHO WOULD NOT SLEEP BELOW HIS BERTH",
+          "text": "You fed on the Demeter as a man eats on a long march, quickly and without looking at the plate, and you have not fed well since. In the cellar the lid will not lift. A mate in a Whitby tavern tells anyone who will listen about the cold in the hold, and nobody believes him until a woman with a typewriter takes his statement down. She has the dates. When the lid comes up it is noon, and the Professor says a word in Latin. It is a very short one."
+        },
+        {
+          "flag": "lucyTaken",
+          "headline": "A GIRL AT HILLINGHAM, AND A BOX THAT DID NOT OPEN",
+          "text": "Lucy Westenra gave you what a girl can give, and you took it in a night where a patient man would have taken ten. It did not last. Now you lie in the earth at Carfax and reach for a lid that does not move, and in Hampstead the Professor has put garlic at a window. A week goes by. At noon on the eighth day the lid goes up, and he has the courtesy not to look pleased."
+        },
+        {
+          "flag": "stormRaised",
+          "headline": "A GALE THAT COST MORE THAN IT BOUGHT",
+          "text": "The gale you raised did what you asked, and then it asked for the rest, and you never quite got it back. In a cellar at Carfax the lid will not move. Far off the wind is still blowing across the Channel with nobody to call it home. At noon a woman with a typewriter lifts the lid and sees what the weather bought."
+        }
+      ]
     },
     "ENDING_CRISIS_SECRECY": {
       "id": "ENDING_CRISIS_SECRECY",
       "title": "The Hue and Cry",
       "kind": "failure",
       "headline": "A FOREIGN GENTLEMAN HUNTED THROUGH THE EAST END",
-      "text": "Nobody has seen you in a month, and now everybody has. There is a drawing of you in the newspapers, and the police have a description. A constable at Purfleet has seen a man go through a locked gate, and a cabman in Camden Town has seen a man with no reflection in the window of a shop. They come with torches and dogs and handbills. The Professor says that you must be a very great fool, and he does not say it unkindly. At dawn a crowd is waiting at the gate of Carfax."
+      "text": "Nobody has seen you in a month, and now everybody has. There is a drawing of you in the newspapers, and the police have a description. A constable at Purfleet has seen a man go through a locked gate, and a cabman in Camden Town has seen a man with no reflection in the window of a shop. They come with torches and dogs and handbills. The Professor says that you must be a very great fool, and he does not say it unkindly. At dawn a crowd is waiting at the gate of Carfax.",
+      "variants": [
+        {
+          "flag": "cameAsDog",
+          "headline": "A GREY DOG SEEN ON TWO COASTS",
+          "text": "It began at Whitby with a dog on the Abbey steps and ended with a dog on every handbill in the East End. Somebody had kept the first story, and a constable kept the second and put them side by side. They come with torches and a dog of their own, which will not go near the gate of Carfax. The Professor says that you have been very much remembered."
+        },
+        {
+          "flag": "gaffe",
+          "headline": "A DINNER IN BELGRAVE SQUARE REMEMBERED",
+          "text": "A lady in Belgrave Square noticed that you ate nothing, and said so, and has not stopped saying so. Within weeks the Season knows your table manners by heart. They come with torches and a footman who will testify. At dawn the gate of Carfax has a crowd outside it, and several of them have been to dinner."
+        },
+        {
+          "flag": "policeSawCart",
+          "headline": "A CART AT NIGHT, AND A CONSTABLE WITH A NOTEBOOK",
+          "text": "Carter, Paterson's cart came up the drive in the small hours, and a constable wrote it down. He wrote down the second cart, and the third. The notebook was thorough. They come with torches and a warrant, and the warrant names the right house. The Professor reads it over their shoulders and nods."
+        }
+      ]
     },
     "ENDING_CRISIS_DOMINION": {
       "id": "ENDING_CRISIS_DOMINION",
       "title": "Alone at Carfax",
       "kind": "failure",
       "headline": "A HOUSE AT PURFLEET STANDS EMPTY, WITH ALL ITS DOORS OPEN",
-      "text": "One by one they let go. The servants you flattered go back to their own lives. Friends you made at dinner stop returning your letters. Renfield sits at his window and looks the other way, and the wolf will not come when you call. At the end you sit in the chapel at Carfax beside a single box, with a candle and nobody. There is no siege. It has only ever held people who did not agree to be in it. The hunters walk in by the front door."
+      "text": "One by one they let go. The servants you flattered go back to their own lives. Friends you made at dinner stop returning your letters. Renfield sits at his window and looks the other way, and the wolf will not come when you call. At the end you sit in the chapel at Carfax beside a single box, with a candle and nobody. There is no siege. It has only ever held people who did not agree to be in it. The hunters walk in by the front door.",
+      "variants": [
+        {
+          "flag": "renfieldSnubbed",
+          "headline": "A MAN AT AN ASYLUM WINDOW WHO HAS STOPPED WAITING",
+          "text": "You told Renfield that the Master was not coming, and he believed you. That was the first thread. After him the others went, quietly, as things do that were never fastened. At the end you sit in the chapel with a candle and a single box, and through the wall a man says good night to his sparrows. The hunters walk in by the front door."
+        },
+        {
+          "flag": "courtDismissed",
+          "headline": "A COURT SENT HOME BY ITS OWN LORD",
+          "text": "You dismissed the court yourself, and meant it kindly. They went home, and they did not come back when you wanted them. The servants returned to their own lives, and the friends to theirs. In the chapel at Carfax you sit beside a single box with a candle and nobody. The hunters find the front door open, as if somebody had expected them."
+        },
+        {
+          "flag": "harkerFree",
+          "headline": "A SOLICITOR WHO WENT HOME",
+          "text": "You opened the door at the castle and let Harker go, and everything since has held a little less than it should. A house cannot keep what it has let out. At the end you sit at Carfax with a candle and one box, and in Exeter a man is writing a very careful letter. The hunters have read it."
+        }
+      ]
     }
   }
 }

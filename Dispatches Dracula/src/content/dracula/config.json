@@ -218,7 +218,13 @@
       "showPreview": false,
       "enforceMoney": false,
       "startingMoney": 0,
-      "adviceEnabled": true
+      "adviceEnabled": true,
+      "strainScale": 1.5,
+      "startBonus": {
+        "strength": -1,
+        "secrecy": -1,
+        "dominion": -1
+      }
     },
     "HARD": {
       "showPreview": false,

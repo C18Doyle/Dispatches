@@ -52,8 +52,9 @@ All of it is drawn by the game's own artwork code (`src/art.tsx`) in the game's 
 > On the title page, switch to **Mina Harker**. It is the same weeks from the other side: her journal, her typewriter, her choices. Forty scenes of her own and fifteen more endings. She is not a hunter's assistant. She is the one who puts the papers in order, and everyone around her knows it.
 >
 > ### What is in it
-> - **48 scenes** for the Count in three tracks (the Quiet Colony, the Court at Carfax, the Storm), **40 more** for Mina, and **30 endings** between them, each with its own picture.
-> - **Three optional rooms in Act I:** Harker's journal by lamplight, the Szgany in the courtyard and the harbour office at Whitby. Each is an hour you can spend or save, and what you learn comes back later.
+> - **52 scenes** for the Count in three tracks (the Quiet Colony, the Court at Carfax, the Storm), **40 more** for Mina, and **30 endings** between them, each with its own picture.
+> - **Three ways to change track part-way:** the Quiet Colony can turn to the Court, the Court to the Storm and the Storm back to the Quiet.
+> - **Four optional rooms in Act I:** Harker's journal by lamplight, the Szgany in the courtyard, the captain's cabin on the Demeter and the harbour office at Whitby. Each is an hour you can spend or save, and what you learn comes back later.
 > - **Easy and Hard that change the game**, not only what you can see: Easy starts you stronger and eases the strain of a short reserve; Hard starts you badly weakened and triples it.
 > - **Ventures** whose odds you can see before you take them, and a hold on the clock: some choices are a race against the sun.
 > - **Documents the way the novel keeps them**: letters, newspaper clippings, Dr Seward's phonograph, the Demeter's log, a notebook page, Mrs Harker's typescript. Which ones you meet depends on what you did.

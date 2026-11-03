@@ -29,7 +29,7 @@
     },
     {
       "heading": "Difficulty",
-      "body": "The Householder is told the sums before he answers, begins with two points in every reserve, and feels a short reserve half as much. The Nobleman finds out afterwards. The Exile has sixty pieces of gold from the castle chest and no more where they came from, begins four points down in every reserve, and feels a short reserve three times as much; a few options cost gold, or are only offered to a man who can pay. You choose when you begin a run."
+      "body": "The Householder is told the sums before he answers, begins with two points in every reserve, and feels a short reserve half as much. The Nobleman finds out afterwards, begins one point down in every reserve, and feels a short reserve half as much again. The Exile has sixty pieces of gold from the castle chest and no more where they came from, begins four points down in every reserve, and feels a short reserve three times as much; a few options cost gold, or are only offered to a man who can pay. You choose when you begin a run."
     },
     {
       "heading": "Ventures",
@@ -265,7 +265,7 @@
     },
     "MEDIUM": {
       "label": "The Nobleman",
-      "blurb": "How each choice moves your reserves stays hidden until after you commit. The Children of the Night will scout for you three times."
+      "blurb": "How each choice moves your reserves stays hidden until after you commit. The Children of the Night will scout for you three times. You begin one point down in every reserve, and a short reserve costs you half as much again."
     },
     "HARD": {
       "label": "The Exile",
@@ -461,6 +461,13 @@
     "harbourWalked": "You went down to the harbour office at Whitby.",
     "readHarbourBook": "You read the harbour clerk's book over his shoulder.",
     "pageLost": "You had a page of the Whitby harbour book spoiled.",
-    "gaveName": "You gave your name at the Whitby harbour office."
+    "gaveName": "You gave your name at the Whitby harbour office.",
+    "cabinWalked": "You went up into the captain's cabin on the Demeter.",
+    "readLog": "You read the Demeter's log by the captain's lamp.",
+    "tookLog": "You took the Demeter's log down into your box.",
+    "fairEntry": "You had the captain write fair weather in his log.",
+    "crossedToCourt": "You left the Quiet Colony for the Court.",
+    "crossedToStorm": "You lost patience with the Court and turned to the Storm.",
+    "crossedToQuiet": "You put out the Storm and went back to the Quiet Colony."
   }
 }

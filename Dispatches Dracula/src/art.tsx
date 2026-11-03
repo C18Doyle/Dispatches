@@ -754,7 +754,7 @@ function ArchWindow({ x, y, w, h }: { x: number; y: number; w: number; h: number
   );
 }
 
-/** The plates for rooms (a study, a library, a bedchamber, a ward, a hold, a tomb, an opera box, a chapel) and for Mina's fifteen endings. Null for any other place. */
+/** The plates for rooms (a study, a library, a bedchamber, a ward, a hold, a tomb, an opera box, a chapel, a luggage van), for open ground (the heath, a river, a road, the ring on the pass, a quay) and for Mina's fifteen endings. Null for any other place. */
 function plateFor(id: string, place: string): ReactNode {
   switch (place) {
     case "study":
@@ -946,6 +946,158 @@ function plateFor(id: string, place: string): ReactNode {
             <rect x="262" y="92" width="30" height="12" />
           </g>
           <Bats at={[[120, 30, 0.8], [250, 22, 0.7], [320, 50, 0.6]]} />
+        </>
+      );
+    case "train":
+      return (
+        <>
+          <rect className="a-sil" x="0" y="0" width="400" height="120" />
+          <rect className="a-far" x="0" y="0" width="400" height="104" opacity="0.45" />
+          <g className="a-moon" opacity="0.5">
+            <rect x="46" y="22" width="84" height="28" />
+            <rect x="270" y="22" width="84" height="28" />
+          </g>
+          <g className="a-stroke" fill="none" strokeWidth="1.6">
+            {[58, 72, 86, 100, 114].map((x) => (
+              <path key={x} d={`M${x} 22 V50`} />
+            ))}
+            {[282, 296, 310, 324, 338].map((x) => (
+              <path key={x} d={`M${x} 22 V50`} />
+            ))}
+          </g>
+          <g className="a-far">
+            <rect x="70" y="72" width="62" height="32" />
+            <rect x="136" y="82" width="44" height="22" />
+            <rect x="220" y="66" width="70" height="38" />
+            <polygon points="214,66 226,56 296,56 296,66" />
+          </g>
+          <path className="a-wave" fill="none" strokeWidth="1" opacity="0.4" d="M70 72 L132 104 M132 72 L70 104" />
+          <path className="a-stroke" fill="none" strokeWidth="1" d="M200 0 V30" />
+          <Torch id={id} x={200} y={34} />
+          <rect className="a-sil" x="0" y="104" width="400" height="16" />
+          <path className="a-wave" fill="none" strokeWidth="1" opacity="0.5" d="M0 110 H60 M90 110 H180 M210 110 H330 M350 110 H400" />
+        </>
+      );
+    case "heath":
+      return (
+        <>
+          <Moon id={id} cx={300} cy={30} r={11} />
+          <path className="a-far" d="M0 88 Q100 76 200 88 T400 84 V120 H0Z" />
+          <g className="a-win-fill" opacity="0.85">
+            {[16, 30, 44, 60, 76, 92, 110, 128].map((x, i) => (
+              <rect key={x} x={x} y={86 + (i % 3)} width="2" height="2" />
+            ))}
+          </g>
+          <g className="a-sil">
+            <path d="M0 120 V100 Q120 92 220 100 T400 98 V120Z" />
+            <path d="M60 100 V70 M60 84 L48 74 M60 78 L72 66 M60 90 L74 82" fill="none" className="a-stroke" strokeWidth="2.2" />
+            <path d="M330 100 V64 M330 80 L316 68 M330 72 L346 60 M330 88 L344 80" fill="none" className="a-stroke" strokeWidth="2.2" />
+            <Wolf x={170} y={104} s={1.6} />
+          </g>
+          <rect x="0" y="84" width="400" height="36" fill={`url(#${id}-fog)`} />
+          <Bats at={[[120, 30, 0.7], [220, 46, 0.6]]} />
+        </>
+      );
+    case "river":
+      return (
+        <>
+          <Moon id={id} cx={90} cy={28} r={10} />
+          <path className="a-far" d="M0 74 Q100 64 200 72 T400 68 V120 H0Z" />
+          <Waves y={82} rows={5} />
+          <g className="a-sil">
+            <path d="M0 74 Q20 56 14 38 M24 74 Q42 58 36 40 M370 72 Q386 56 380 40 M392 72 Q400 60 398 46" fill="none" className="a-stroke" strokeWidth="1.8" />
+            <path d="M250 92 L336 92 L328 100 L258 100Z" />
+            <rect x="268" y="80" width="40" height="12" />
+            <rect x="272" y="68" width="3" height="12" />
+            <path d="M262 94 L246 106 M322 94 L338 106" fill="none" className="a-stroke" strokeWidth="1.4" />
+            <path d="M100 94 L174 94 L166 103 L108 103Z" />
+            <rect x="124" y="78" width="3" height="16" />
+            <rect x="112" y="84" width="18" height="10" />
+            <Figure x={152} y={94} s={0.8} />
+            <Figure x={162} y={94} s={0.8} />
+          </g>
+          <g className="a-fog-fill" opacity="0.4">
+            <ellipse cx="126" cy="66" rx="14" ry="5" />
+            <ellipse cx="138" cy="56" rx="18" ry="6" />
+          </g>
+        </>
+      );
+    case "road":
+      return (
+        <>
+          <rect x="0" y="0" width="400" height="120" fill={`url(#${id}-dawn)`} opacity="0.4" />
+          <path className="a-far" d="M0 84 L60 66 L130 82 L210 60 L290 80 L400 64 V120 H0Z" />
+          <g className="a-sil">
+            <path d="M0 120 V100 Q120 90 220 98 T400 94 V120Z" />
+            <path d="M0 108 L400 100 L400 106 L0 114Z" opacity="0.6" />
+            <rect x="170" y="78" width="46" height="16" />
+            <rect x="176" y="68" width="30" height="10" />
+            <circle cx="180" cy="98" r="7" />
+            <circle cx="208" cy="98" r="7" />
+            <Figure x={236} y={98} s={1} />
+            <Figure x={252} y={98} s={1} />
+            <Figure x={146} y={100} s={1} />
+            <Pine x={40} y={112} h={50} />
+            <Pine x={66} y={114} h={38} />
+            <Pine x={350} y={110} h={46} />
+            <Pine x={376} y={112} h={36} />
+          </g>
+          <path className="a-stroke" fill="none" strokeWidth="1.2" d="M342 70 L356 64" />
+        </>
+      );
+    case "ring":
+      return (
+        <>
+          <Moon id={id} cx={316} cy={26} r={10} />
+          <path className="a-far" d="M0 88 L60 70 L130 86 L210 66 L290 86 L400 72 V120 H0Z" />
+          <g className="a-sil">
+            <path d="M0 120 V102 Q120 94 220 102 T400 100 V120Z" />
+            <Wolf x={36} y={106} s={1.5} />
+            <Wolf x={90} y={104} s={1.4} />
+            <Wolf x={300} y={106} s={1.5} />
+            <Wolf x={350} y={104} s={1.4} />
+            <Figure x={188} y={104} s={1.3} />
+            <Figure x={206} y={104} s={1.3} />
+            <Figure x={197} y={106} s={1.1} cloak />
+            <rect x="228" y="62" width="30" height="42" />
+            <polygon points="224,62 243,48 262,62" />
+          </g>
+          <ellipse className="a-wave" fill="none" strokeWidth="1.8" cx="198" cy="106" rx="46" ry="9" opacity="0.9" />
+          <g className="a-moon" opacity="0.75">
+            <Figure x={120} y={98} s={1.4} cloak />
+            <Figure x={136} y={96} s={1.4} cloak />
+            <Figure x={152} y={98} s={1.4} cloak />
+          </g>
+          <Torch id={id} x={262} y={90} />
+        </>
+      );
+    case "quay":
+      return (
+        <>
+          <Moon id={id} cx={330} cy={26} r={9} />
+          <path className="a-far" d="M0 84 H400 V120 H0Z" />
+          <Waves y={98} rows={3} />
+          <g className="a-sil">
+            <rect x="0" y="86" width="400" height="6" />
+            <rect x="170" y="62" width="130" height="24" />
+            <path d="M160 86 L310 86 L296 98 L176 98Z" />
+            <rect x="210" y="30" width="9" height="32" />
+            <rect x="260" y="42" width="2.4" height="20" />
+            <rect x="30" y="40" width="3" height="46" />
+            <path d="M30 40 L96 44 L96 52" fill="none" className="a-stroke" strokeWidth="2" />
+            <rect x="330" y="60" width="50" height="26" />
+            <polygon points="326,60 355,44 384,60" />
+            <Figure x={120} y={86} s={1.1} />
+            <Figure x={136} y={86} s={1.1} cloak />
+          </g>
+          <g className="a-win-fill">
+            <rect x="186" y="70" width="5" height="6" />
+            <rect x="206" y="70" width="5" height="6" />
+            <rect x="226" y="70" width="5" height="6" />
+            <rect x="346" y="68" width="5" height="7" />
+          </g>
+          <Torch id={id} x={108} y={72} />
+          <rect x="0" y="62" width="400" height="40" fill={`url(#${id}-fog)`} />
         </>
       );
     case "mina-ENDING_1A":
