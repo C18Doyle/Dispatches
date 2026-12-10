@@ -327,10 +327,14 @@ function evaluateObjectives(ctx) {
   const rolls = (log || []).filter((e) => e.rollP != null);
   const compound = rolls.reduce((a, e) => a * e.rollP, 1);
   const earned = [];
+  // The Western Allies are played as the War Cabinet (british) and the Joint Chiefs (american), whose reports come from the SHAEF and
+  // CINCPAC files (allied, alliedPacific: sourceOnly). Until the round 25 review these tests asked for campaignId "allied", which no
+  // playable command has, so By the Book (SHAEF), The Grand Alliance and Paper Over the Cracks could never be earned.
+  const westernAllies = campaignId === "allied" || campaignId === "british" || campaignId === "american";
   if (comparable.length >= 8 && matched / comparable.length >= 0.9) earned.push("historian");
   if (campaignId === "german" && comparable.length >= 8 && matched / comparable.length >= 0.9) earned.push("germanHistorian");
   if (campaignId === "soviet" && comparable.length >= 6 && matched / comparable.length >= 0.9) earned.push("sovietHistorian");
-  if (campaignId === "allied" && comparable.length >= 6 && matched / comparable.length >= 0.9) earned.push("alliedHistorian");
+  if (westernAllies && comparable.length >= 6 && matched / comparable.length >= 0.9) earned.push("alliedHistorian");
   if (campaignId === "italy" && comparable.length >= 6 && matched / comparable.length >= 0.9) earned.push("italianHistorian");
   if (comparable.length >= 8 && outperformed / comparable.length >= 0.6) earned.push("betterThanOKW");
   if (
@@ -356,7 +360,7 @@ function evaluateObjectives(ctx) {
   // achievement, so it is deliberately excluded rather than quietly rewarded.
   if (
     (campaignId === "soviet" && (flags.berlinFeb45 || flags.berlinEnveloped45)) ||
-    (campaignId === "allied" && flags.westernCollapse45)
+    (westernAllies && flags.westernCollapse45)
   )
     earned.push("aheadOfHistory");
   if (
@@ -368,8 +372,8 @@ function evaluateObjectives(ctx) {
   )
     earned.push("bankedAndSpent");
   if (flags.westernCollapse45 === "unconditional") earned.push("casablancaHeld");
-  if (campaignId === "allied" && mode === "coalition" && (flags.cohesion || 0) >= 3) earned.push("grandAlliance");
-  if (campaignId === "allied" && mode === "coalition" && (flags.cohesion || 0) <= -4 && !flags.relieved) earned.push("papersOverCracks");
+  if (westernAllies && mode === "coalition" && (flags.cohesion || 0) >= 3) earned.push("grandAlliance");
+  if (westernAllies && mode === "coalition" && (flags.cohesion || 0) <= -4 && !flags.relieved) earned.push("papersOverCracks");
   if (campaignId === "italy" && mode === "axis" && !flags.superseded) earned.push("romeActsAlone");
   if (flags.superseded) earned.push("supersededByBerlin");
   if (flags.moscowCaptured) earned.push("moscow");

@@ -6,7 +6,6 @@ function WarRoomDocOKW({ campaign, modeInfo, easy }) {
           <div className="text-[10px] font-bold tracking-[0.18em]" style={{ color: campaign.accent }}>
             OBERKOMMANDO DER WEHRMACHT
           </div>
-          <div className="text-[9px] text-[#555] mt-0.5">{campaign.name}</div>
         </div>
         <div className="briefing-stamp-okw" style={{ border: `2.5px solid ${campaign.accent}`, color: campaign.accent }}>
           GEHEIM
@@ -49,7 +48,6 @@ function WarRoomDocIGHQ({ campaign, modeInfo, easy }) {
           <div className="text-[10px] font-bold tracking-[0.18em]" style={{ color: campaign.accent }}>
             大本營 · IMPERIAL GENERAL HEADQUARTERS
           </div>
-          <div className="text-[9px] text-[#555] mt-0.5">{campaign.name}</div>
         </div>
         <div className="briefing-stamp-okw" style={{ border: `2.5px solid ${campaign.accent}`, color: campaign.accent }}>
           極秘
@@ -88,7 +86,6 @@ function WarRoomDocWarCabinet({ campaign, modeInfo, easy }) {
           <div className="text-[10px] font-bold tracking-[0.18em]" style={{ color: campaign.accent }}>
             WAR CABINET OFFICES · GREAT GEORGE STREET
           </div>
-          <div className="text-[9px] text-[#555] mt-0.5">{campaign.name}</div>
         </div>
         <div className="briefing-stamp-okw" style={{ border: `2.5px solid ${campaign.accent}`, color: campaign.accent }}>
           MOST SECRET
@@ -126,7 +123,6 @@ function WarRoomDocJCS({ campaign, modeInfo, easy }) {
           <div className="text-[10px] font-bold tracking-[0.18em]" style={{ color: campaign.accent }}>
             JOINT CHIEFS OF STAFF · WASHINGTON
           </div>
-          <div className="text-[9px] text-[#555] mt-0.5">{campaign.name}</div>
         </div>
         <div className="briefing-stamp-okw" style={{ border: `2.5px solid ${campaign.accent}`, color: campaign.accent }}>
           SECRET
@@ -164,7 +160,6 @@ function WarRoomDocCINCPAC({ campaign, modeInfo, easy }) {
           <div className="text-[10px] font-bold tracking-[0.18em]" style={{ color: campaign.accent }}>
             COMMANDER IN CHIEF, U.S. PACIFIC FLEET
           </div>
-          <div className="text-[9px] text-[#555] mt-0.5">{campaign.name}</div>
         </div>
         <div className="briefing-stamp-okw" style={{ border: `2.5px solid ${campaign.accent}`, color: campaign.accent }}>
           SECRET
@@ -203,7 +198,6 @@ function WarRoomDocComandoSupremo({ campaign, modeInfo, easy }) {
           <div className="text-[10px] font-bold tracking-[0.18em]" style={{ color: campaign.accent }}>
             COMANDO SUPREMO: STATO MAGGIORE GENERALE
           </div>
-          <div className="text-[9px] text-[#555] mt-0.5">{campaign.name}</div>
         </div>
         <div className="briefing-stamp-okw" style={{ border: `2.5px solid ${campaign.accent}`, color: campaign.accent }}>
           SEGRETO
@@ -573,8 +567,9 @@ function cappedStatusYear(year, resolved) {
 // Round 24 (map accuracy): the checkpoint map's baseline now follows the calendar instead of year-end snapshots.
 // Each region has a list of [date, status] entries, the date being the day the status began. A node's map shows the
 // state on the day its report opens (a date like "APRIL 1940" counts as the first of the month, "LATE MAY 1940" as the
-// 21st, "SEPTEMBER 21-25, 1944" as the 21st, a season as the day it begins), so nothing is shown that the report is
-// about to decide and nothing is left out that had already happened. Run-specific changes still come from
+// 21st, "SEPTEMBER 21-25, 1944" as the 21st, a season as the day it begins). A change dated on that day is shown: it is under
+// way when the report opens (Poland on a report of SEPTEMBER 1939, France on the morning of 6 June 1944); until the round 25
+// review it was held back a day, and those reports showed the country before the war reached it. Run-specific changes still come from
 // mapOverrides. The year-end table (MAP_YEAR_STATUS) stays for the Continental Situation panel; check-map.mjs keeps
 // the two in step.
 const MAP_TIMELINE = {
@@ -688,7 +683,7 @@ function baselineStatuses(dayKey) {
   for (const [id, entries] of Object.entries(MAP_TIMELINE)) {
     let status = entries[0][1];
     for (const [d, s] of entries) {
-      if (Number(d.replace(/-/g, "")) < dayKey) status = s;
+      if (Number(d.replace(/-/g, "")) <= dayKey) status = s;
       else break;
     }
     out[id] = status;
@@ -1337,7 +1332,7 @@ function CheckpointMap({ campaign, year, flags, meters, resolved, seenWireHeadli
             className="mt-2 text-[10px] uppercase tracking-widest font-bold border-2 border-black px-2 py-1 transition-colors duration-150 focus:outline-none focus-visible:ring-4 focus-visible:ring-[#b08d3f]"
             style={{ fontFamily: "'IBM Plex Mono', monospace", backgroundColor: zoomed ? "#16130f" : "transparent", color: zoomed ? "#ffffff" : "#000000" }}
           >
-            {zoomed ? t("Show the whole theatre") : t("Zoom to this report")}
+            {zoomed ? t("Show the whole theater") : t("Zoom to this report")}
           </button>
         )}
         {meanwhile.length > 0 && (

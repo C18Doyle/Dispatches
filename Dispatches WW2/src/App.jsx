@@ -224,7 +224,7 @@ const dataNode = (data, id, meters) => {
   return node;
 };
 // alliedPacific: nodes that are plain data live in src/data/alliedPacific.nodes.json (inlined at assembly). Nodes that read flags or meters stay code in the campaign part.
-const ALLIED_PACIFIC_DATA = {"aStandoffInsteadOfAWar41":{"date":"LATE 1941 – 1943","title":"A War Fought Without the United States","historicalRecord":false,"situation":"Speculative: Pearl Harbor never happens. Without the attack that united American opinion overnight in the real war, Congress stays as divided as before the embargo: isolationists argue that a Pacific war is Britain's and China's problem, and interventionists cannot force a declaration for a country nobody has attacked. Japan's Southern Operation goes ahead anyway, taking Malaya, the Indies and the Philippines, an American territory now under occupation, without American entry into the war. China's war, already four years old, goes on as brutally as before with no American ally committed to ending it.","choices":[{"label":"Press for a declaration of war regardless: the occupation of American territory in the Philippines is provocation enough","advisor":{"name":"Stimson","position":"Congress does not need a second Pearl Harbor to see that the first already happened, and American soil is occupied, which is not something to treat as insufficient."},"setFlags":{"standoffPath":"pressWar"},"impact":{"manpower":1,"fuel":0,"initiative":1},"next":"theSlowerDeclaration42","outcome":"A harder argument than Stimson had to make in the real war, since the emotional unity Pearl Harbor gave overnight is not available. The occupation of the Philippines is a casus belli on paper, American territory under foreign military occupation, but turning it into a declaration against a Congress still having the same argument as in November is a slower and more contested fight."},{"label":"Accept the standoff: focus entirely on the war against Germany, leave the Pacific to Britain, China, and the Dutch","advisor":{"name":"Marshall","position":"Europe First was always the plan even with Pearl Harbor forcing the Pacific, and without that forcing there is no reason to fight a second war the country was never attacked into."},"setFlags":{"standoffPath":"acceptStandoff"},"impact":{"manpower":0,"fuel":1,"initiative":-1},"next":"chinasWarAlone43","outcome":"Speculative. Europe First, which was one front among several in the real war, becomes the whole American war. Every division, ship and dollar of Lend-Lease goes to Britain and the Soviet Union, undiluted by a Pacific commitment. What that leaves China, Britain's Asian colonies and the Dutch East Indies to face alone against an unchecked Japan is the next chapter's question."}]},"theSlowerDeclaration42":{"date":"EARLY 1942","title":"Five Weeks in 1917, and No Guarantee of the Same Now","historicalRecord":false,"situation":"Speculative. The precedent for how quickly outrage turns into a declaration is the Zimmermann Telegram: published on March 1, 1917, confirmed by Zimmermann himself two days later, and still five weeks before Congress declared war, over a threat that reached toward the American mainland. The occupation of the Philippines is real, but it lacks the instant clarity Pearl Harbor supplied and the direct threat to the mainland that the 1917 case had. Congress has to be walked to war, not shocked into it, and walking takes a case built one senator at a time.","choices":[{"label":"Build the case methodically: hearings, documented atrocity reports from the occupied Philippines, a slow accumulation of pressure","advisor":{"name":"Stimson","position":"Zimmermann took five weeks against a threat aimed at Texas, and a threat aimed at an American colony is not going to move Congress faster because the Secretary wants it to."},"setFlags":{"declarationPath":"methodical"},"impact":{"manpower":1,"fuel":1,"initiative":-1},"next":"warBeginsLate42","outcome":"The case builds as the 1917 case did, through hearings and documented reports and not a single galvanizing morning, and it takes longer than five weeks because the provocation is harder to sell than a threat to Texas. When the declaration comes it rests on accumulated pressure and not on shock, a slower fuse but, once lit, as real."},{"label":"Force the vote early: accept a chance of losing it rather than let the case build indefinitely","advisor":{"name":"Marshall","position":"Each week the argument builds is a week the Philippines spends further consolidated under occupation, and it is better to force a vote that might be lost than win a stronger case for a country with nothing left worth declaring war to recover."},"setFlags":{"declarationPath":"forceVote"},"impact":{"manpower":-1,"fuel":-1,"initiative":2},"uncertain":[{"weight":40,"title":"The early vote passes","impact":{"manpower":1,"fuel":0,"initiative":1},"next":"warBeginsLate42","outcome":"Speculative. The vote passes by a narrower margin than the 1917 vote, converting a case still being built into a declaration before isolationist resistance can organize."},{"weight":60,"title":"The early vote fails","impact":{"manpower":-2,"fuel":-1,"initiative":-2},"next":"chinasWarAlone43","outcome":"The likelier outcome. The vote fails, and forcing it early costs the case its momentum. Congress does not return to where it was: a failed declaration is a signal in itself, and isolationists treat it as confirmation and not as a setback."}],"outcome":"A modeled alternative. Forcing an early vote risks losing the argument permanently instead of winning it more slowly, on the theory that Japan's consolidation of the Philippines is a clock this Congress cannot ignore while it deliberates.","rollMeter":"initiative"}]},"warBeginsLate42":{"date":"1942","title":"A War Congress Chose Rather Than Had Chosen For It","historicalRecord":false,"noFlavor":true,"situation":"Speculative. The declaration passes. Unlike the real war, entered in one unified morning, this one comes after months of hearings and atrocity reports, a Congress walked to the vote and not shocked into it. What it authorizes, how quickly American forces mobilize for a Pacific theater nobody planned for in advance, and what Japan's resource area can withstand after however long unopposed, is not yet written.","choices":[{"label":"Close the file here: the declaration itself was the question worth asking","advisor":{"name":"Marshall","position":"The question was whether Congress could be walked to a war it was not shocked into, and it could, and what that war looks like is a different question from the one this file was opened to answer."},"impact":{"manpower":0,"fuel":0,"initiative":0},"next":"END","outcome":"Speculative. A stopping point: the declaration, and how differently it arrives without Pearl Harbor, is the counterfactual this thread set out to test. What the war itself looks like against a Japan that had months or years to consolidate is open."},{"label":"Follow it forward: build the war this declaration actually produces, not just the declaration itself","advisor":{"name":"Stimson","position":"The effort went into proving Congress could be walked to a vote and not shocked into one, and the next question is what kind of war that walk bought, not only that it reached the door."},"setFlags":{"speculativePath":true},"impact":{"manpower":0,"fuel":0,"initiative":0},"next":"theUnopposedConsolidation42","outcome":"Speculative. The thread stays open. What Japan's resource area looks like after a year or more unopposed, and what American force arrives to contest it once the declaration passes, is territory this thread now goes looking for."}]},"japanUnopposed43":{"date":"1943","title":"The Tide's High-Water Mark","historicalRecord":false,"situation":"Speculative. Intelligence reaching Washington, thin and secondhand for want of any American combat presence in the theater, describes an argument inside Imperial General Headquarters over whether to press further, linking a push through Burma toward India with a renewed southern advance, or to consolidate. The debate is real. So are the constraints that limited Japan's reach in the real war: an oil-dependent economy, a merchant fleet already strained supplying the empire, and the cost of partisan resistance in Malaya, the Philippines and China. Whether an unopposed Japan has room to expand or is meeting the same logistics ceiling as in the real war, Washington has almost no way to verify.","choices":[{"label":"Treat the expansionist reports as the more credible reading: an unopposed Japan probably does have room to press further","advisor":{"name":"Marshall","position":"An enemy with no one shooting at it has room its logistics do not obviously deny it yet, and it is better to plan for that room being real than to assume Japan's restraint where no American forces are in place to test it."},"setFlags":{"japanExpansionPath":"credited"},"impact":{"manpower":0,"fuel":0,"initiative":-2},"next":"chinaCivilWarShadow43","outcome":"Speculative. Washington reads Japan's internal debate as evidence of capability and not only ambition, and plans around an empire that may still be expanding. It is an anxious posture, and the intelligence gap cannot resolve it from here."},{"label":"Treat the logistics constraints as the more credible reading: an unopposed Japan is likely finding its own ceiling regardless","advisor":{"name":"King","position":"Nobody's oil reserves grow because nobody is shooting at their tankers, and the absence of an American fleet does not change what Japan can fuel."},"historical":false,"setFlags":{"japanExpansionPath":"doubted"},"impact":{"manpower":1,"fuel":0,"initiative":1},"next":"chinaCivilWarShadow43","outcome":"Speculative. The skeptical reading, and the better grounded: Japan's real economy strained under its conquests even with an American war degrading it, and there is no reason an unopposed empire's oil and shipping arithmetic should work out better. It cannot be tested from here, because the forces that would confirm it are not in the theater."}]},"warWithoutAmerica45":{"date":"1945","title":"Manchuria, Not Hiroshima","historicalRecord":false,"situation":"Speculative. Germany is defeated on about the real calendar, perhaps a little early, given two years of Lend-Lease that never had to share its weight with a Pacific war. Stalin's commitment at Yalta to enter the Pacific war within months of Germany's fall was motivated by Soviet claims on Manchuria, southern Sakhalin and the Kurils and not by any obligation to Washington, so it holds. The Red Army crosses into Manchuria and collapses the Kwantung Army in about a week, as in the real war. No atomic bomb is used: the Manhattan Project went ahead, but a bomb built against Germany has no Japanese city to fall on when America is not at war with Japan. Japan's government, watching its strongest field army collapse in days, must find its own way forward without the shock that ended the argument in its war cabinet in the real war. Washington watches from as far outside as the standoff has kept it from the start.","choices":[{"label":"Maintain the standoff to its logical end: let Britain, the Soviet Union, China, and the Dutch settle Japan's fate and the postwar Pacific without an American voice in the room","advisor":{"name":"Marshall","position":"The position was chosen four years ago, its becoming uncomfortable is no reason to abandon it now, and if the principle was worth holding in 1941 it is worth holding at the finish."},"historical":false,"setFlags":{"warWithoutAmericaFinalPath":"maintainStandoff"},"impact":{"manpower":1,"fuel":0,"initiative":-2},"next":"END","outcome":"Speculative. A position held for four years is held to the end: no declaration, no aid beyond the choices made along this path, and no American voice in the settlement that the Soviet Union, Britain, China and the Dutch reach over a defeated Japan. The cost is a postwar Pacific order shaped entirely by the powers that fought for a say in it, while the country that chose not to fight has little claim to one."},{"label":"Break the standoff at the finish: engage diplomatically now, before a postwar settlement gets decided entirely without American input","advisor":{"name":"Hull","position":"The principle held for four years is worth keeping, but not through the one conversation that decides what the Pacific looks like for the next fifty years, because consistency is different from a country talking itself out of a seat at its own century."},"setFlags":{"warWithoutAmericaFinalPath":"lateEngagement"},"impact":{"manpower":-1,"fuel":-1,"initiative":2},"next":"END","outcome":"Speculative. A late reversal, inconsistent with four years of non-engagement: Washington re-enters the conversation at the moment it stops being free and becomes consequential. Whether four years of absence earned any credibility, or whether a seat at the table has to be won by the fighting this country chose not to do, is a question the postwar settlement answers."}]},"internmentQuestion42":{"date":"FEBRUARY 1942","title":"Executive Order 9066","historicalRecord":true,"situation":"General DeWitt's Western Defense Command is pressing for the forced removal of Japanese Americans from the West Coast, citing a security threat that his own command's later reporting cannot substantiate with actual evidence of sabotage or espionage. Attorney General Biddle and the Justice Department are pushing back hard, warning that mass removal without individualized evidence sets a precedent no wartime necessity requires. Roughly two-thirds of the roughly 120,000 people who would be affected are American citizens by birth. This is not a battlefield decision, but it is one this command's own domestic security posture has to answer for.","choices":[{"label":"Authorize the removal: approve Executive Order 9066 as DeWitt's command has requested","advisor":{"name":"Stimson","position":"General DeWitt has offered conviction that the risk exists and not evidence of it, but the Secretary of War will not overrule the commander on the coast in wartime, and the order should proceed."},"historical":true,"setFlags":{"internmentPath":"authorize"},"impact":{"manpower":0,"fuel":0,"initiative":1},"next":"stilwellInChungking42","outcome":"Roughly 120,000 people of Japanese descent, most of them American citizens, are forcibly removed from the West Coast and held in inland camps for the duration of the war, on the basis of a military necessity claim later government reviews concluded was not supported by the evidence available at the time. No comparable order is issued against German or Italian Americans. The Supreme Court upholds the order in Korematsu v. United States in 1944; the conviction is not formally repudiated until decades later."},{"label":"Reject the removal order: side with the Justice Department's objection, pursue individualized security review instead","advisor":{"name":"Biddle","position":"The position will be called soft on security in a war still being lost on every front that matters, and it is also true that the evidence for this measure does not exist and it should not be authorized on conviction alone."},"setFlags":{"internmentPath":"reject"},"impact":{"manpower":1,"fuel":0,"initiative":-1},"next":"stilwellInChungking42","outcome":"A modeled alternative: the position Justice Department officials held and lost. Individual review of specific, credible suspicions, and not of an entire ethnic population regardless of citizenship, was an option in early 1942, and it is how German and Italian nationals in the United States were mostly handled. It spares the injustice the real order caused. It does not remove the wartime anxiety DeWitt's command was responding to."},{"label":"Restrict the order to Issei non-citizens only, exempting American-born Nisei citizens from removal","advisor":{"name":"Biddle","position":"The government's legal authority under the Alien Enemies Act reaches non-citizens and not citizens by birth, and a narrower order can be defended on that ground but this one cannot."},"setFlags":{"internmentPath":"citizensExempt"},"impact":{"manpower":0,"fuel":0,"initiative":0},"next":"stilwellInChungking42","outcome":"A modeled alternative on the distinction the Alien Enemies Act draws between non-citizens and citizens by birth, which DeWitt's order did not honor. It still removes and detains a large population under wartime enemy-alien authority, on firmer legal ground, and spares the two-thirds who were American citizens. It resolves the order's clearest constitutional problem and not the anxiety behind it."}]},"doolittleRaidAllied42":{"date":"APRIL 1942","title":"Doolittle's Gamble","historicalRecord":true,"situation":"Sixteen Army B-25s under Lieutenant Colonel Doolittle are aboard Hornet, escorted by Enterprise, closing on Japan for the first strike on the home islands of the war, a mission built on a thin margin: the bombers can't land back aboard the carriers, so the plan depends on launching close enough to reach airfields in China after the raid, but not so close that Hornet is spotted first. A Japanese picket boat has just sighted the task force roughly two hundred miles further out than the plan called for, radioing a warning before it's sunk. Doolittle's crews now have fuel for the bombing run itself, but not for the airfields in China the original plan assumed.","choices":[{"label":"Launch immediately despite the shortened range: accept that most crews will have to ditch or bail out over China","advisor":{"name":"Halsey","position":"The task force has been spotted and every hour of waiting brings Japanese carriers closer to finding it first, so the bombers should launch now and the fuel math be left to Doolittle's people."},"historical":true,"setFlags":{"doolittleAlliedPath":"launch"},"impact":{"manpower":-1,"fuel":-1,"initiative":3},"next":"carrierRequest42","outcome":"All sixteen aircraft reach Japan, but none reaches the intended Chinese airfields: most crews bail out or crash-land along the Chinese coast, eight are captured by the Japanese, three are executed and one dies in captivity, and the raid kills few people and destroys little. The effect on morale is out of proportion to the damage: after four months of unbroken defeats the American public has its first good headline, and in Imperial Headquarters the raid silences the Naval General Staff's remaining doubts about Midway. It also triggers a Japanese reprisal campaign through Zhejiang and Jiangxi, the provinces that sheltered the raid's other crews, which kills Chinese civilians in numbers never precisely counted, estimated from tens of thousands to several hundred thousand."},{"label":"Abort the mission: the fuel margin no longer supports it, preserve the aircrews and the carriers","advisor":{"name":"Doolittle","position":"Months went into the mission and its own leader asks to cancel it, preferring to explain a cancelled raid to Washington to explaining sixteen crews lost over open ocean."},"setFlags":{"doolittleAlliedPath":"abort"},"impact":{"manpower":2,"fuel":1,"initiative":-3},"next":"carrierRequest42","outcome":"A modeled alternative: aborting, which Doolittle and Halsey had the authority to choose and did not. Cancelling preserves the aircrews and denies Japan the embarrassment that hardened the case for Midway, but it also denies a tired home front its first good news of the Pacific war. Whether Midway happens on the same schedule without the raid's shock is answered on the Japan side. The choice also avoids the reprisal campaign against the Chinese provinces that sheltered the crews, a civilian death toll never precisely counted."}]},"theBatBombQuestion43":{"date":"MAY 1943","title":"Project X-Ray: A Dentist's Idea, Sixteen Months Later","historicalRecord":true,"situation":"The proposal reached Roosevelt's desk in January 1942: a letter from a Pennsylvania dentist, Lytle Adams, about bats, incendiaries and Japan's wooden cities, forwarded to the War Department with a note in the President's hand, 'this man is not a nut.' Sixteen months of funded Army development later, the idea has data behind it. A standard incendiary load starts an estimated 167 to 400 fires, and the same weight in bat-carried incendiaries, released before dawn so the animals roost in attics and eaves, is projected at 3,600 to 4,700. The program has also burned down part of an Army airfield in New Mexico, when armed bats escaped a test enclosure and roosted under a fuel tank. The program needs a decision: push it toward combat readiness, or put the resources elsewhere.","choices":[{"label":"Push it toward combat manpower: transfer the program to the Navy, fund it at the scale its own fire-efficiency numbers justify","advisor":{"name":"King","position":"On paper the bat bomb is a better weapon than what is being dropped now, and the transfer is authorized on that basis alone and not out of confidence that bats are a serious instrument of war."},"historical":true,"impact":{"manpower":0,"fuel":-1,"initiative":1},"next":"bismarckSea43","outcome":"What happened. The Navy takes the program and passes it to the Marine Corps, and testing continues through 1943 and into 1944 with results that keep supporting the fire-efficiency case. The timeline does not improve. In 1944, with about two million dollars spent and combat readiness projected for mid-1945 at the earliest, the program is cancelled on the orders of Admiral King, the officer who authorized the transfer."},{"label":"Redirect the resources now: the fire-efficiency numbers are real, but this staff has higher-confidence programs competing for the same funding","advisor":{"name":"Nimitz","position":"The numbers are not doubted on paper, but a weapon built from live animals that must be captured, refrigerated and kept cold enough to stay dormant carries a great deal of operational fragility for a fire-efficiency advantage."},"impact":{"manpower":0,"fuel":1,"initiative":-1},"next":"bismarckSea43","outcome":"A modeled alternative. The redirection comes about a year earlier than the real cancellation, on the logic King later used himself: a weapon made of live, hibernating, individually caged animals is harder to schedule than the fire-efficiency numbers suggest. About two million dollars stay unspent on a project that produced impressive test results and no combat use."}]},"bismarckSea43":{"date":"MARCH 1943","title":"The Bismarck Sea","historicalRecord":true,"situation":"A Japanese convoy of eight transports and eight destroyers, carrying roughly 6,900 troops to reinforce New Guinea, is spotted running the Bismarck Sea without air cover adequate to the threat. Fifth Air Force has spent months developing low-altitude skip-bombing tactics specifically against ships like these, and General Kenney is proposing to commit the full weight of that doctrine against a single convoy rather than holding it in reserve for a larger target.","choices":[{"label":"Commit the full weight of skip-bombing doctrine against the convoy, all available bombers in a single, coordinated strike","advisor":{"name":"Kenney","position":"The air force has practiced this attack for months against a target it did not have, it has one now, and the doctrine should not be held in reserve for a convoy that may not be this exposed again."},"historical":true,"setFlags":{"bismarckSeaPath":"fullCommit"},"impact":{"manpower":1,"fuel":0,"initiative":1},"next":"yamamotoIntercept43","outcome":"Every transport and half the destroyer escort are sunk, and roughly 3,000 Japanese soldiers die, most before ever reaching New Guinea, in what becomes one of the most lopsided air-versus-naval engagements of the entire war. Japan effectively stops attempting daylight convoy reinforcement of New Guinea by sea afterward, a doctrine shift as consequential as the battle's own casualty count: the skip-bombing tactics developed against exactly this kind of target close off an entire category of resupply for the rest of the campaign."},{"label":"Hold back part of the strike force in reserve, in case a larger or more critical target appears later","advisor":{"name":"MacArthur","position":"A guaranteed result today has real appeal, but a better target tomorrow is not worth letting a real one finish crossing the water today."},"setFlags":{"bismarckSeaPath":"reserved"},"impact":{"manpower":-1,"fuel":1,"initiative":-2},"next":"yamamotoIntercept43","outcome":"A modeled alternative. Part of the strike force is held back against a target that never appears so clearly again. More of the convoy reaches New Guinea than in the real battle, which gives Japan's defense of the island reinforcements it did not have, and daylight convoys are not shown to be suicidal in the way the full strike showed. Japan's high command draws a less certain lesson from a less total defeat."}]},"yamamotoSurvives43":{"date":"SUMMER 1943","historicalRecord":false,"title":"Yamamoto's Silence","situation":"Speculative. Yamamoto is still alive and commanding Combined Fleet, and by every signal fleet intelligence can read he still holds the position he has held since before Pearl Harbor: Japan's only chance was a war fast enough to end before American production caught up, and the window is closing. Fleet intelligence has just shown that it can identify one officer's flight plan to the minute, and that the source survives a decision not to use it. Nimitz's staff has to decide whether that restraint was the right lesson or only the safe one.","choices":[{"label":"Keep the same discipline: treat the decrypts as too valuable to spend on tactical opportunities, however good","advisor":{"name":"Layton","position":"The source has now been shown to survive restraint, and it may not survive appetite."},"historical":false,"setFlags":{"magicDisciplinePath":"conservative"},"impact":{"manpower":0,"fuel":1,"initiative":-1},"next":"tehransPromise43","outcome":"Speculative. A policy and not a single decision: the decrypts stay reserved for strategic warning, convoy routing and fleet movements, and not for individual officers, for the rest of the war. Whatever tactical chances that discipline leaves behind are never counted, because a target never struck appears in no after-action report. The source itself is never seriously endangered by this fleet's use of it."},{"label":"Loosen the restriction: this fleet just proved the source can survive being used. Use it again when it matters","advisor":{"name":"Nimitz","position":"The restriction held once and the secret survived, and the next two years should not be spent being careful out of habit and not judgment."},"setFlags":{"magicDisciplinePath":"willing"},"impact":{"manpower":1,"fuel":-1,"initiative":2},"uncertain":[{"weight":65,"title":"The looser standard pays off without costing the source","setFlags":{"magicResult":"clean"},"impact":{"manpower":1,"fuel":0,"initiative":1},"outcome":"Speculative. The gamble that held once holds again: intelligence is used more freely against real opportunities through the rest of 1943, and Japan's communications discipline does not improve in response. The fear in the fleet's intelligence staff turns out to have been the more cautious reading of a risk that never materialized."},{"weight":35,"title":"A closer call than the first time","setFlags":{"magicResult":"closeCall"},"impact":{"manpower":-1,"fuel":-1,"initiative":-1},"outcome":"Speculative. The source is not blown, but it is a closer call. A change in Japanese naval codes later in 1943, unrelated in cause, costs weeks of readable traffic, and the intelligence staff spends those weeks unsure whether the change was routine or a response to the pattern of use they had argued against."}],"next":"tehransPromise43","outcome":"Speculative. The fleet treats the source as resilient and not fragile, betting that April's restraint was a caution this war cannot afford twice.","rollMeter":"initiative"}]},"theTarawaQuestion43":{"date":"LATE 1943","title":"The Tarawa Question","historicalRecord":true,"situation":"Word of Tarawa's cost reaches Washington before the smoke has cleared: more than a thousand Marines dead in seventy-six hours on an island smaller than Central Park, with photographs of bodies in the surf released to the press. Congress wants to know whether every atoll between here and Tokyo will cost the same, and the direct-assault doctrine that produced Tarawa is on trial, whether or not anyone in the room says so.","choices":[{"label":"Defend the doctrine publicly: argue that bypassing costs more blood in the long run than paying it up front","advisor":{"name":"Holland Smith","position":"The doctrine's cost will not be apologized for, and each time Congress needs to hear it, the answer is what letting a fortified position sit behind the lines costs instead."},"setFlags":{"tarawaPath":"defend"},"impact":{"manpower":0,"fuel":0,"initiative":1},"next":"philippineSeaAllied44","uncertain":[{"weight":65,"title":"The doctrine survives the hearing","setFlags":{"tarawaResult":"survived"},"impact":{"manpower":0,"fuel":0,"initiative":0},"outcome":"The doctrine holds. Congress keeps asking questions, but no directive changes what the Joint Chiefs may order, and the Central Pacific advance keeps its direct-assault option for whatever comes next."},{"weight":35,"title":"Washington overrules the theater command","setFlags":{"tarawaResult":"overruled"},"impact":{"manpower":-1,"fuel":0,"initiative":-2},"next":"philippineSeaAllied44","outcome":"Speculative, and the rarer outcome. Political pressure over Tarawa's casualties forces a formal review that ties the theater command's hands on future direct assaults, whatever Holland Smith or the Joint Chiefs judge militarily. Every later island campaign is fought under a bombardment requirement imposed by politics and not tactics."}],"outcome":"A defense on the tactical logic Holland Smith and other advocates of direct assault held: a bypassed fortress is a fortress you fight later, on its terms, with less warning. Whether that survives a Congress looking at casualty photographs is open.","rollMeter":"manpower"},{"label":"Adjust doctrine: extend preparatory bombardment before future assaults, even at the cost of tempo","advisor":{"name":"Nimitz","position":"Tarawa's naval gunfire schedule was too short, the after-action report says so, and what it says should be fixed before anyone has to ask."},"setFlags":{"tarawaPath":"adjust"},"impact":{"manpower":1,"fuel":-1,"initiative":-1},"next":"philippineSeaAllied44","outcome":"Longer, heavier preparatory bombardment ahead of future assaults, a tactical lesson from Tarawa's after-action reports and not a concession to public opinion. It costs tempo that the real schedule did not spend."}]},"macArthurTension44":{"date":"1944","title":"MacArthur Goes to the Press","historicalRecord":true,"situation":"MacArthur has again gone around the chain of command through friendly press contacts, presenting the Navy's leapfrogging strategy as an abandonment of loyal Filipinos left under occupation while the fleet bypasses them for faster objectives. It is effective and sympathetic, and it breaches unified command. The Joint Chiefs have tolerated this from him for two years, and whether they keep tolerating it is an open question.","choices":[{"label":"Let it stand: MacArthur's popularity and the Philippines' symbolic weight make this a fight not worth having","advisor":{"name":"Marshall","position":"Officers have been relieved for less than this, but the one man whose removal the newspapers would make the story instead of the war will not be relieved."},"historical":true,"setFlags":{"macArthurTensionPath":"tolerated"},"impact":{"manpower":0,"fuel":0,"initiative":0},"next":"philippineSeaAllied44","outcome":"What happened, more or less, for the rest of the war. MacArthur keeps making the argument publicly, the Joint Chiefs keep working around him privately, and the Philippines campaign proceeds under his command essentially as history recorded it."},{"label":"Relieve him for insubordination: unified command discipline matters more than one theater commander's popularity","advisor":{"name":"King","position":"A public relations campaign against agreed strategy has been tolerated for two years because relieving him seemed more trouble than it was worth, and it was never going to stop being worth it less."},"setFlags":{"macArthurTensionPath":"relieved","speculativePath":true},"impact":{"manpower":-1,"fuel":0,"initiative":-2},"next":"macArthurAftermath44","outcome":"Speculative. The fight nobody in Washington wanted finally happens. MacArthur is relieved, seven years before Truman relieved him in Korea in the real war, and Southwest Pacific Area command needs someone new by the end of the week."}]},"macArthurAftermath44":{"date":"1944","title":"Eichelberger's Command","historicalRecord":false,"situation":"Speculative. Robert Eichelberger, MacArthur's subordinate and the general who took Buna when headquarters was demanding results the front could not deliver, inherits Southwest Pacific Area command. He has none of MacArthur's political weight or instinct for headlines, and the Philippines campaign he inherits was planned around a personality this command no longer has.","choices":[{"label":"Keep the Philippines liberation plan intact: honor the commitment MacArthur made publicly, under new command","advisor":{"name":"Eichelberger","position":"The promise was not his to make alone and is not another man's to break because he is gone, and the liberation plan should be finished as it was begun."},"setFlags":{"eichelbergerPath":"honorPledge"},"impact":{"manpower":1,"fuel":-1,"initiative":-1},"next":"philippineSeaAllied44","outcome":"Speculative. The campaign proceeds on schedule under a competent and much less famous general who never gets a photograph of his own wading ashore on Leyte, because there is no MacArthur left to stage one."},{"label":"Reconsider the Philippines timetable on its military merits alone, without a personal promise to honor","advisor":{"name":"Nimitz","position":"The Philippines timetable should be decided on where the airfields and shipping are, and not on a pledge a relieved commander made to newsreel cameras."},"setFlags":{"eichelbergerPath":"reconsider"},"impact":{"manpower":2,"fuel":1,"initiative":-2},"next":"philippineSeaAllied44","outcome":"Speculative. Freed from the political weight of MacArthur's public promise, Pacific strategy is reassessed on Nimitz's terms: whether Formosa serves the fleet better than Luzon. The debate that MacArthur won in the real war by persistence is settled by staff study instead, and staff studies do not always come out where the persistent man would have pushed them."}]},"stilwellPreserved44":{"date":"OCTOBER 1944","title":"Stilwell's Narrower Command","historicalRecord":false,"situation":"Speculative. Hurley's week produced a document and not a resolution: Chiang will accept Stilwell in command of Chinese forces in Burma and Yunnan only. It is less than Stilwell wanted and more than the real breakdown left him. Command in China's interior, and of the Nationalist divisions facing Ichi-Go, stays with Chiang's generals. Ichi-Go itself is already overrunning airfields on its own timetable, and this negotiation was never in a position to stop it.","choices":[{"label":"Accept the narrower command as the real, achievable outcome, rather than reopen the fight for more","advisor":{"name":"Marshall","position":"Asking for everything cost a great deal last time, and it is better to keep the general than win an argument about how much of China he commands."},"historical":false,"setFlags":{"stilwellFatePath":"preserved"},"impact":{"manpower":1,"fuel":0,"initiative":0},"next":"peleliuDecision44","outcome":"Speculative. Stilwell stays in China, in a role smaller than the ultimatum asked for and larger than the real recall left him, which was none. Whether a general who stays inside China achieves more than he could from Washington is uncertain. Ichi-Go's outcome barely moves, since it was a problem of divisions and supply that no negotiation in Chungking could fix."},{"label":"Push again for the fuller command the original ultimatum demanded, betting the narrower deal is a first step, not a ceiling","advisor":{"name":"Stilwell","position":"Two and a half years in the theater were not spent to command Yunnan, and the ultimatum should be put again for what the war requires."},"setFlags":{"stilwellFatePath":"pushedAgain"},"impact":{"manpower":-1,"fuel":-1,"initiative":-1},"next":"peleliuDecision44","outcome":"Speculative. The second ask lands as the version Hurley's week was meant to prevent. Chiang reads it as Washington going back on a settlement made weeks before, and reaches for the same demand for Stilwell's recall. Stilwell leaves China regardless, on a slightly different date and after a slightly different argument, having spent the extra month proving Hurley's instinct right."}]},"kyotoTargetDebate45":{"date":"JUNE 1945","title":"The City Groves Wanted Most","historicalRecord":true,"situation":"The Target Committee's ranking puts Kyoto first: over a million people, a population and building stock largely untouched by the firebombing that has gutted other candidate cities, which by the committee's logic makes it the clearest test of what the weapon does. Secretary of War Stimson has objected to Groves repeatedly since May. Kyoto was Japan's imperial capital for over a thousand years and remains its religious and cultural center, and Stimson believes that destroying it would poison any postwar relationship the occupation will need. By Stimson's account, it is the only targeting decision in which President Truman personally took part.","choices":[{"label":"Back Stimson: strike Kyoto from the list permanently, over Groves' operational objection","advisor":{"name":"Stimson","position":"The Secretary has told General Arnold there is one city he does not touch without direct permission, meant it before the list existed and means it now."},"historical":true,"setFlags":{"kyotoPath":"spared"},"impact":{"manpower":0,"fuel":0,"initiative":0},"next":"targetSelection45","outcome":"Truman backs Stimson's objection, the only target-list decision in which he takes part. Kyoto is struck from consideration for good. The remaining candidates are cities the firebombing campaign has not leveled. What is left to decide is which of them, and what warning, if any, they get."},{"label":"Overrule Stimson: retain Kyoto as the primary target, on Groves' argument that its intact population is exactly the point","advisor":{"name":"Groves","position":"Kyoto is large enough that there would be no question about what the weapon does, and that is not a reason to look away but the reason to choose it."},"setFlags":{"kyotoPath":"struck","speculativePath":true},"impact":{"manpower":0,"fuel":0,"initiative":2},"next":"kyotoStruck45","outcome":"Speculative. Groves's argument wins on its own logic: a larger, less damaged city makes a clearer demonstration of what the weapon does, and a clearer demonstration is treated as worth more than what Stimson was trying to protect."}]},"kyotoStruck45":{"date":"AUGUST 6, 1945","title":"Stimson's Warning, Ignored","historicalRecord":false,"situation":"Speculative. The weapon that struck Hiroshima in the real war strikes Kyoto instead: a city with a larger population than Hiroshima's, left deliberately untouched by the firebombing, so the toll runs higher than the real first strike by most estimates. Lost with the people are a thousand years of temples, shrines and archives with no second copy anywhere. Stimson's fear that this loss would poison the occupation is no longer a prediction. It is the condition the occupation has to work in.","choices":[{"label":"Make cultural preservation and restoration an explicit occupation priority, as a direct answer to what was destroyed","advisor":{"name":"Stimson","position":"The Secretary said preservation would be the position afterward, did not expect to be the one drafting the policy that has to answer for it, and will not draft it halfheartedly."},"historical":false,"setFlags":{"kyotoAftermathPath":"restoration"},"impact":{"manpower":-1,"fuel":0,"initiative":-1},"next":"kyotoSecondWeapon45","outcome":"Speculative. An attempt to answer a loss that has no answer: occupation policy makes the United States explicitly responsible for protecting the Japanese cultural and religious sites that survive, shaped by what Kyoto's absence leaves behind. Whether such a commitment means anything to a population that saw the alternative is a question the policy can state an intention about and cannot settle."},{"label":"Proceed with standard occupation policy: treat this as a wartime decision like any other, not a special case requiring one","advisor":{"name":"Groves","position":"The weapon did what weapons of war do, and the occupation needs no special policy to answer for a target selection already defended on its own terms."},"setFlags":{"kyotoAftermathPath":"standard"},"impact":{"manpower":1,"fuel":0,"initiative":1},"next":"kyotoSecondWeapon45","outcome":"Speculative. The occupation proceeds on the footing it would have had whichever city was struck first, treating Stimson's fear as one more wartime cost and not as a condition needing its own answer. Whether the occupied country reads that as consistency or as indifference is not something policy documents can decide."}]},"targetSelection45":{"date":"JULY 1945","title":"The Remaining List","historicalRecord":true,"situation":"With Kyoto struck from the target list, the committee's remaining candidates are Hiroshima, Kokura, Niigata and Nagasaki, cities largely untouched by the conventional bombing campaign, chosen partly so that the bomb's effects could be measured against an intact baseline. Leaflets warning of intensified bombing have been dropped over dozens of Japanese cities in general terms. The question now is whether to warn these specific cities by name before a weapon this different arrives.","choices":[{"label":"Decline specific warnings: preserve surprise, rely on the general leaflet campaign already underway","advisor":{"name":"Groves","position":"A named warning gives the target city time to move anti-aircraft assets and disperse what the blast is to be measured against, which costs the mission, and the general knows what it costs the people living there."},"historical":true,"setFlags":{"targetSelectionPath":"noWarning"},"impact":{"manpower":0,"fuel":0,"initiative":1},"next":"indianapolisSinking45","outcome":"What happened, up to this point. No city-specific warning is given beyond the general leaflets already dropped over much of Japan. The remaining question, whether one strike or more than one, isn't decided by this choice."},{"label":"Drop specific warnings naming the candidate target cities, accepting the military cost for the chance to reduce civilian deaths","advisor":{"name":"Stimson","position":"A named warning costs the mission its measurement value, but the Secretary is less certain than General Groves that the measurement is worth what withholding the warning costs the people living in whichever city it turns out to be."},"setFlags":{"targetSelectionPath":"warned"},"impact":{"manpower":-1,"fuel":0,"initiative":-1},"next":"indianapolisSinking45","outcome":"A modeled alternative: a warning some civilian officials privately favored and lost the argument for. Named warnings risk what Groves predicted, dispersed civilians, moved defenses and a target that is no longer a clean baseline. Whether it saves lives depends on how seriously a population numbed by months of firebombing warnings takes one more leaflet."}]},"hiroshima45":{"date":"AUGUST 6, 1945","title":"Hiroshima","historicalRecord":true,"situation":"The Enola Gay drops the first atomic weapon used in war over Hiroshima at 8:15 in the morning. Estimates of the dead vary: about 70,000 to 80,000 killed at once, and between 90,000 and 166,000 by the end of 1945. Under the order of July 25, use of the weapon against the approved target list was authorized as further bombs became available, with no requirement to seek a new decision before each one. Unless someone intervenes, a second strike is already under way by the order already signed.","choices":[{"label":"Let the standing order continue: no new decision required, the second weapon proceeds on schedule","advisor":{"name":"Groves","position":"The standing order already covers this, and no new signature is needed to do what the President has authorized."},"historical":true,"impact":{"manpower":0,"fuel":0,"initiative":1},"next":"nagasaki45","outcome":"No new authorization is sought or given, because none is required. The second bomb goes ahead on the existing order, a decision that in the strictest sense nobody ever makes, and that is only left unmade until it is carried out."},{"label":"Intervene now: pause the order and require the President's own fresh decision before any second strike","advisor":{"name":"McCloy","position":"As written, the order means the next bomb happens because nobody stopped it and not because anybody decided it, and those are not the same thing."},"impact":{"manpower":0,"fuel":-1,"initiative":-2},"next":"nagasakiDelayed45","outcome":"Speculative. In the real war Truman halted further atomic bombing on August 10, one day after Nagasaki. Here the order pauses a few days earlier, and what follows is on a timeline nobody in Washington has mapped."}]},"nagasaki45":{"date":"AUGUST 9, 1945","title":"Nagasaki","historicalRecord":true,"situation":"The primary target, Kokura, is hidden by cloud and industrial haze when Bockscar arrives, and the crew, short of fuel after three passes, goes on to the secondary target. Nagasaki is bombed at 11:02 on a decision made in the air by a flight crew, not at a planning table in Washington. Estimates of the dead run similarly wide to Hiroshima's, roughly 40,000 killed outright and a comparable further toll from injuries and radiation over the following months. The same day, the Soviet Union's declaration of war reaches Tokyo. Japan's Big Six war council meets that night in the Emperor's presence and deadlocks three to three on whether to surrender at all.","choices":[{"label":"Make no public statement beyond confirming the strike: let the military record speak for itself","advisor":{"name":"Truman","position":"Everything that needed saying was said after the first bomb, and there is no second speech that says anything different."},"historical":true,"setFlags":{"nagasakiAnnouncePath":"minimal"},"impact":{"manpower":0,"fuel":0,"initiative":0},"next":"radiationDisclosure45","outcome":"What happened. No separate presidential address follows Nagasaki as one followed Hiroshima. The next decision facing Washington concerns what the government says, and does not say, about what the bombing did to the people under it."},{"label":"Address the public directly again: acknowledge the second strike and its scale honestly","advisor":{"name":"Stimson","position":"Silence after the second bomb reads as something the government is unwilling to own, and it is better to account for it plainly than let the absence of an account do the talking."},"setFlags":{"nagasakiAnnouncePath":"direct"},"impact":{"manpower":0,"fuel":0,"initiative":-1},"next":"radiationDisclosure45","outcome":"A modeled alternative: a more forthcoming public posture than the government took, while the war's ending is still unresolved in Tokyo. Whether candor now makes it easier to handle honestly what happened to the people of both cities in the months afterward is a separate question."}]},"indianapolisSinking45":{"date":"JULY 1945","title":"The Indianapolis","historicalRecord":true,"situation":"Having delivered components of the atomic bomb to Tinian, the cruiser Indianapolis is torpedoed by a Japanese submarine on July 30 and sinks in twelve minutes. About 300 of her crew go down with the ship. Roughly 900 are left in open water, and the ship's failure to arrive at her next port goes unreported for four days: several stations logged that she was overdue and none followed up, a failure spread across enough desks that no single person's negligence explains it. When rescue aircraft find survivors by chance, fewer than 320 are alive. Captain McVay survives, and the Navy has to decide how this is answered.","choices":[{"label":"Court-martial Captain McVay for failing to zigzag his ship in submarine waters","advisor":{"name":"King","position":"A captain lost his ship, and awareness of what else went wrong that night does not by itself answer whether his own decisions were sound."},"historical":true,"setFlags":{"indianapolisPath":"courtMartial"},"impact":{"manpower":0,"fuel":0,"initiative":1},"next":"hiroshima45","outcome":"McVay is court-martialed and convicted, the only U.S. Navy captain court-martialed for losing his ship to enemy action in the entire war, despite the Japanese submarine commander who sank him testifying that zigzagging would have made no difference at that range. The routing failures that left the survivors in the water for four days are never formally answered with anything close to the same scrutiny."},{"label":"Order a full review of the reporting failure instead: the four days in the water are the scandal","advisor":{"name":"Nimitz","position":"The failure is less one captain's zigzag pattern than how a ship of that size goes missing for four days without anyone at any station connecting what each was separately told."},"setFlags":{"indianapolisPath":"systemicReview"},"impact":{"manpower":-1,"fuel":0,"initiative":-1},"next":"indianapolisReview45","outcome":"A modeled alternative: a reckoning aimed at the chain of failures and not at the man left holding the ship. Whether a review this late in the war produces reforms that prevent a four-day gap before the fighting ends is the next question."}]},"kyotoSecondWeapon45":{"date":"AUGUST 9, 1945","title":"After Kyoto, the Second Weapon","historicalRecord":false,"situation":"Speculative. Three days after Kyoto, the order of 25 July still stands: further weapons are to be used against the approved targets as they are made ready, with no new decision required, and the second is ready on Tinian. In Tokyo the loss of the old capital has done what Stimson feared it would do: the army men in the war council call it proof that the Americans mean to destroy Japan whatever Japan does, and the Soviet declaration of war arrives the same day.\n\nGrew argues that this is the moment to tell Japan the Emperor may remain, before a second city is lost. Groves argues that the order already signed is the only message Tokyo will hear.","choices":[{"label":"Let the standing order run: the second weapon proceeds against the next target on the list","advisor":{"name":"Groves","position":"The order of 25 July was written so that nobody would have to decide this twice, and Tokyo will read a pause as doubt."},"setFlags":{"kyotoSecond45":"proceed"},"impact":{"manpower":0,"fuel":0,"initiative":1},"next":"radiationDisclosure45","outcome":"Speculative. The second weapon falls on 9 August as it did in the record, on Kokura or, if the weather turns the crew away as it did, on Nagasaki. The war council deadlocks that night as it did, and the Emperor intervenes in a country that has lost its oldest city as well."},{"label":"Pause the second weapon and send word through Switzerland that the Emperor may remain","advisor":{"name":"Grew","position":"Kyoto has taught Tokyo what the weapon is, and an assurance about the Emperor now could do what a second city cannot."},"setFlags":{"kyotoSecond45":"assurance"},"impact":{"manpower":0,"fuel":-1,"initiative":-1},"next":"radiationDisclosure45","uncertain":[{"weight":40,"title":"The peace faction takes the opening","setFlags":{"kyotoSecond45":"assurance","kyotoSecond45Result":"accepted"},"impact":{"manpower":1,"fuel":0,"initiative":-1},"outcome":"Speculative. The assurance gives the men around the Emperor the argument they lacked, and the decision to accept the Potsdam terms is made without a second city lost. The army does not forgive the old capital, and the occupation inherits that."},{"weight":60,"title":"The army reads the pause as weakness","setFlags":{"kyotoSecond45":"assurance","kyotoSecond45Result":"refused"},"impact":{"manpower":-1,"fuel":-1,"initiative":-1},"outcome":"Speculative. The army men in the war council call the message a sign that the Americans are tiring, the deadlock holds, and the second weapon is used after all, days later than in the record, with nothing gained by the pause."}],"outcome":"Speculative. The second weapon waits while the message goes through Bern, and Tokyo has to answer it."}]}};
+const ALLIED_PACIFIC_DATA = {"aStandoffInsteadOfAWar41":{"date":"LATE 1941 – 1943","title":"A War Fought Without the United States","historicalRecord":false,"situation":"Speculative: Pearl Harbor never happens. Without the attack that united American opinion overnight in the real war, Congress stays as divided as before the embargo: isolationists argue that a Pacific war is Britain's and China's problem, and interventionists cannot force a declaration for a country nobody has attacked. Japan's Southern Operation goes ahead anyway, taking Malaya, the Indies and the Philippines, an American territory now under occupation, without American entry into the war. China's war, already four years old, goes on as brutally as before with no American ally committed to ending it.","choices":[{"label":"Press for a declaration of war regardless: the occupation of American territory in the Philippines is provocation enough","advisor":{"name":"Stimson","position":"Congress does not need a second Pearl Harbor to see that the first already happened, and American soil is occupied, which is not something to treat as insufficient."},"setFlags":{"standoffPath":"pressWar"},"impact":{"manpower":1,"fuel":0,"initiative":1},"next":"theSlowerDeclaration42","outcome":"A harder argument than Stimson had to make in the real war, since the emotional unity Pearl Harbor gave overnight is not available. The occupation of the Philippines is a casus belli on paper, American territory under foreign military occupation, but turning it into a declaration against a Congress still having the same argument as in November is a slower and more contested fight."},{"label":"Accept the standoff: focus entirely on the war against Germany, leave the Pacific to Britain, China, and the Dutch","advisor":{"name":"Marshall","position":"Europe First was always the plan even with Pearl Harbor forcing the Pacific, and without that forcing there is no reason to fight a second war the country was never attacked into."},"setFlags":{"standoffPath":"acceptStandoff"},"impact":{"manpower":0,"fuel":1,"initiative":-1},"next":"chinasWarAlone43","outcome":"Speculative. Europe First, which was one front among several in the real war, becomes the whole American war. Every division, ship and dollar of Lend-Lease goes to Britain and the Soviet Union, undiluted by a Pacific commitment. What that leaves China, Britain's Asian colonies and the Dutch East Indies to face alone against an unchecked Japan is the next chapter's question."}]},"theSlowerDeclaration42":{"date":"EARLY 1942","title":"Five Weeks in 1917, and No Guarantee of the Same Now","historicalRecord":false,"situation":"Speculative. The precedent for how quickly outrage turns into a declaration is the Zimmermann Telegram: published on March 1, 1917, confirmed by Zimmermann himself two days later, and still five weeks before Congress declared war, over a threat that reached toward the American mainland. The occupation of the Philippines is real, but it lacks the instant clarity Pearl Harbor supplied and the direct threat to the mainland that the 1917 case had. Congress has to be walked to war, not shocked into it, and walking takes a case built one senator at a time.","choices":[{"label":"Build the case methodically: hearings, documented atrocity reports from the occupied Philippines, a slow accumulation of pressure","advisor":{"name":"Stimson","position":"Zimmermann took five weeks against a threat aimed at Texas, and a threat aimed at an American colony is not going to move Congress faster because the Secretary wants it to."},"setFlags":{"declarationPath":"methodical"},"impact":{"manpower":1,"fuel":1,"initiative":-1},"next":"warBeginsLate42","outcome":"The case builds as the 1917 case did, through hearings and documented reports and not a single galvanizing morning, and it takes longer than five weeks because the provocation is harder to sell than a threat to Texas. When the declaration comes it rests on accumulated pressure and not on shock, a slower fuse but, once lit, as real."},{"label":"Force the vote early: accept a chance of losing it rather than let the case build indefinitely","advisor":{"name":"Marshall","position":"Each week the argument builds is a week the Philippines spends further consolidated under occupation, and it is better to force a vote that might be lost than win a stronger case for a country with nothing left worth declaring war to recover."},"setFlags":{"declarationPath":"forceVote"},"impact":{"manpower":-1,"fuel":-1,"initiative":2},"uncertain":[{"weight":40,"title":"The early vote passes","impact":{"manpower":1,"fuel":0,"initiative":1},"next":"warBeginsLate42","outcome":"Speculative. The vote passes by a narrower margin than the 1917 vote, converting a case still being built into a declaration before isolationist resistance can organize."},{"weight":60,"title":"The early vote fails","impact":{"manpower":-2,"fuel":-1,"initiative":-2},"next":"chinasWarAlone43","outcome":"The likelier outcome. The vote fails, and forcing it early costs the case its momentum. Congress does not return to where it was: a failed declaration is a signal in itself, and isolationists treat it as confirmation and not as a setback."}],"outcome":"A modeled alternative. Forcing an early vote risks losing the argument permanently instead of winning it more slowly, on the theory that Japan's consolidation of the Philippines is a clock this Congress cannot ignore while it deliberates.","rollMeter":"initiative"}]},"warBeginsLate42":{"date":"1942","title":"A War Congress Chose Rather Than Had Chosen For It","historicalRecord":false,"noFlavor":true,"situation":"Speculative. The declaration passes. Unlike the real war, entered in one unified morning, this one comes after months of hearings and atrocity reports, a Congress walked to the vote and not shocked into it. What it authorizes, how quickly American forces mobilize for a Pacific theater nobody planned for in advance, and what Japan's resource area can withstand after however long unopposed, is not yet written.","choices":[{"label":"Close the file here: the declaration itself was the question worth asking","advisor":{"name":"Marshall","position":"The question was whether Congress could be walked to a war it was not shocked into, and it could, and what that war looks like is a different question from the one this file was opened to answer."},"impact":{"manpower":0,"fuel":0,"initiative":0},"next":"END","outcome":"Speculative. A stopping point: the declaration, and how differently it arrives without Pearl Harbor, is the counterfactual this thread set out to test. What the war itself looks like against a Japan that had months or years to consolidate is open."},{"label":"Follow it forward: build the war this declaration actually produces, not just the declaration itself","advisor":{"name":"Stimson","position":"The effort went into proving Congress could be walked to a vote and not shocked into one, and the next question is what kind of war that walk bought, not only that it reached the door."},"setFlags":{"speculativePath":true},"impact":{"manpower":0,"fuel":0,"initiative":0},"next":"theUnopposedConsolidation42","outcome":"Speculative. The thread stays open. What Japan's resource area looks like after a year or more unopposed, and what American force arrives to contest it once the declaration passes, is territory this thread now goes looking for."}]},"japanUnopposed43":{"date":"1943","title":"The Tide's High-Water Mark","historicalRecord":false,"situation":"Speculative. Intelligence reaching Washington, thin and secondhand for want of any American combat presence in the theater, describes an argument inside Imperial General Headquarters over whether to press further, linking a push through Burma toward India with a renewed southern advance, or to consolidate. The debate is real. So are the constraints that limited Japan's reach in the real war: an oil-dependent economy, a merchant fleet already strained supplying the empire, and the cost of partisan resistance in Malaya, the Philippines and China. Whether an unopposed Japan has room to expand or is meeting the same logistics ceiling as in the real war, Washington has almost no way to verify.","choices":[{"label":"Treat the expansionist reports as the more credible reading: an unopposed Japan probably does have room to press further","advisor":{"name":"Marshall","position":"An enemy with no one shooting at it has room its logistics do not obviously deny it yet, and it is better to plan for that room being real than to assume Japan's restraint where no American forces are in place to test it."},"setFlags":{"japanExpansionPath":"credited"},"impact":{"manpower":0,"fuel":0,"initiative":-2},"next":"chinaCivilWarShadow43","outcome":"Speculative. Washington reads Japan's internal debate as evidence of capability and not only ambition, and plans around an empire that may still be expanding. It is an anxious posture, and the intelligence gap cannot resolve it from here."},{"label":"Treat the logistics constraints as the more credible reading: an unopposed Japan is likely finding its own ceiling regardless","advisor":{"name":"King","position":"Nobody's oil reserves grow because nobody is shooting at their tankers, and the absence of an American fleet does not change what Japan can fuel."},"historical":false,"setFlags":{"japanExpansionPath":"doubted"},"impact":{"manpower":1,"fuel":0,"initiative":1},"next":"chinaCivilWarShadow43","outcome":"Speculative. The skeptical reading, and the better grounded: Japan's real economy strained under its conquests even with an American war degrading it, and there is no reason an unopposed empire's oil and shipping arithmetic should work out better. It cannot be tested from here, because the forces that would confirm it are not in the theater."}]},"warWithoutAmerica45":{"date":"1945","title":"Manchuria, Not Hiroshima","historicalRecord":false,"situation":"Speculative. Germany is defeated on about the real calendar, perhaps a little early, given two years of Lend-Lease that never had to share its weight with a Pacific war. Stalin's commitment at Yalta to enter the Pacific war within months of Germany's fall was motivated by Soviet claims on Manchuria, southern Sakhalin and the Kurils and not by any obligation to Washington, so it holds. The Red Army crosses into Manchuria and collapses the Kwantung Army in about a week, as in the real war. No atomic bomb is used: the Manhattan Project went ahead, but a bomb built against Germany has no Japanese city to fall on when America is not at war with Japan. Japan's government, watching its strongest field army collapse in days, must find its own way forward without the shock that ended the argument in its war cabinet in the real war. Washington watches from as far outside as the standoff has kept it from the start.","choices":[{"label":"Maintain the standoff to its logical end: let Britain, the Soviet Union, China, and the Dutch settle Japan's fate and the postwar Pacific without an American voice in the room","advisor":{"name":"Marshall","position":"The position was chosen four years ago, its becoming uncomfortable is no reason to abandon it now, and if the principle was worth holding in 1941 it is worth holding at the finish."},"historical":false,"setFlags":{"warWithoutAmericaFinalPath":"maintainStandoff"},"impact":{"manpower":1,"fuel":0,"initiative":-2},"next":"END","outcome":"Speculative. A position held for four years is held to the end: no declaration, no aid beyond the choices made along this path, and no American voice in the settlement that the Soviet Union, Britain, China and the Dutch reach over a defeated Japan. The cost is a postwar Pacific order shaped entirely by the powers that fought for a say in it, while the country that chose not to fight has little claim to one."},{"label":"Break the standoff at the finish: engage diplomatically now, before a postwar settlement gets decided entirely without American input","advisor":{"name":"Hull","position":"The principle held for four years is worth keeping, but not through the one conversation that decides what the Pacific looks like for the next fifty years, because consistency is different from a country talking itself out of a seat at its own century."},"setFlags":{"warWithoutAmericaFinalPath":"lateEngagement"},"impact":{"manpower":-1,"fuel":-1,"initiative":2},"next":"END","outcome":"Speculative. A late reversal, inconsistent with four years of non-engagement: Washington re-enters the conversation at the moment it stops being free and becomes consequential. Whether four years of absence earned any credibility, or whether a seat at the table has to be won by the fighting this country chose not to do, is a question the postwar settlement answers."}]},"internmentQuestion42":{"date":"FEBRUARY 1942","title":"Executive Order 9066","historicalRecord":true,"situation":"General DeWitt's Western Defense Command is pressing for the forced removal of Japanese Americans from the West Coast, citing a security threat that his own command's later reporting cannot substantiate with actual evidence of sabotage or espionage. Attorney General Biddle and the Justice Department are pushing back hard, warning that mass removal without individualized evidence sets a precedent no wartime necessity requires. Roughly two-thirds of the roughly 120,000 people who would be affected are American citizens by birth. This is not a battlefield decision, but it is one this command's own domestic security posture has to answer for.","choices":[{"label":"Authorize the removal: approve Executive Order 9066 as DeWitt's command has requested","advisor":{"name":"Stimson","position":"General DeWitt has offered conviction that the risk exists and not evidence of it, but the Secretary of War will not overrule the commander on the coast in wartime, and the order should proceed."},"historical":true,"setFlags":{"internmentPath":"authorize"},"impact":{"manpower":0,"fuel":0,"initiative":1},"next":"stilwellInChungking42","outcome":"Roughly 120,000 people of Japanese descent, most of them American citizens, are forcibly removed from the West Coast and held in inland camps for the duration of the war, on the basis of a military necessity claim later government reviews concluded was not supported by the evidence available at the time. No comparable order is issued against German or Italian Americans. The Supreme Court upholds the order in Korematsu v. United States in 1944; the conviction is not formally repudiated until decades later."},{"label":"Reject the removal order: side with the Justice Department's objection, pursue individualized security review instead","advisor":{"name":"Biddle","position":"The position will be called soft on security in a war still being lost on every front that matters, and it is also true that the evidence for this measure does not exist and it should not be authorized on conviction alone."},"setFlags":{"internmentPath":"reject"},"impact":{"manpower":1,"fuel":0,"initiative":-1},"next":"stilwellInChungking42","outcome":"A modeled alternative: the position Justice Department officials held and lost. Individual review of specific, credible suspicions, and not of an entire ethnic population regardless of citizenship, was an option in early 1942, and it is how German and Italian nationals in the United States were mostly handled. It spares the injustice the real order caused. It does not remove the wartime anxiety DeWitt's command was responding to."},{"label":"Restrict the order to Issei non-citizens only, exempting American-born Nisei citizens from removal","advisor":{"name":"Biddle","position":"The government's legal authority under the Alien Enemies Act reaches non-citizens and not citizens by birth, and a narrower order can be defended on that ground but this one cannot."},"setFlags":{"internmentPath":"citizensExempt"},"impact":{"manpower":0,"fuel":0,"initiative":0},"next":"stilwellInChungking42","outcome":"A modeled alternative on the distinction the Alien Enemies Act draws between non-citizens and citizens by birth, which DeWitt's order did not honor. It still removes and detains a large population under wartime enemy-alien authority, on firmer legal ground, and spares the two-thirds who were American citizens. It resolves the order's clearest constitutional problem and not the anxiety behind it."}]},"doolittleRaidAllied42":{"date":"APRIL 1942","title":"Doolittle's Gamble","historicalRecord":true,"situation":"Sixteen Army B-25s under Lieutenant Colonel Doolittle are aboard Hornet, escorted by Enterprise, closing on Japan for the first strike on the home islands of the war, a mission built on a thin margin: the bombers can't land back aboard the carriers, so the plan depends on launching close enough to reach airfields in China after the raid, but not so close that Hornet is spotted first. A Japanese picket boat has just sighted the task force roughly two hundred miles further out than the plan called for, radioing a warning before it's sunk. Doolittle's crews now have fuel for the bombing run itself, but not for the airfields in China the original plan assumed.","choices":[{"label":"Launch immediately despite the shortened range: accept that most crews will have to ditch or bail out over China","advisor":{"name":"Halsey","position":"The task force has been spotted and every hour of waiting brings Japanese carriers closer to finding it first, so the bombers should launch now and the fuel math be left to Doolittle's people."},"historical":true,"setFlags":{"doolittleAlliedPath":"launch"},"impact":{"manpower":-1,"fuel":-1,"initiative":3},"next":"carrierRequest42","outcome":"All sixteen aircraft reach Japan, but none reaches the intended Chinese airfields: most crews bail out or crash-land along the Chinese coast, eight are captured by the Japanese, three are executed and one dies in captivity, and the raid kills few people and destroys little. The effect on morale is out of proportion to the damage: after four months of unbroken defeats the American public has its first good headline, and in Imperial Headquarters the raid silences the Naval General Staff's remaining doubts about Midway. It also triggers a Japanese reprisal campaign through Zhejiang and Jiangxi, the provinces that sheltered the raid's other crews, which kills Chinese civilians in numbers never precisely counted, estimated from tens of thousands to several hundred thousand."},{"label":"Abort the mission: the fuel margin no longer supports it, preserve the aircrews and the carriers","advisor":{"name":"Doolittle","position":"Months went into the mission and its own leader asks to cancel it, preferring to explain a cancelled raid to Washington to explaining sixteen crews lost over open ocean."},"setFlags":{"doolittleAlliedPath":"abort"},"impact":{"manpower":2,"fuel":1,"initiative":-3},"next":"carrierRequest42","outcome":"A modeled alternative: aborting, which Doolittle and Halsey had the authority to choose and did not. Cancelling preserves the aircrews and denies Japan the embarrassment that hardened the case for Midway, but it also denies a tired home front its first good news of the Pacific war. Whether Midway happens on the same schedule without the raid's shock is answered on the Japan side. The choice also avoids the reprisal campaign against the Chinese provinces that sheltered the crews, a civilian death toll never precisely counted."}]},"theBatBombQuestion43":{"date":"MAY 1943","title":"Project X-Ray: A Dentist's Idea, Sixteen Months Later","historicalRecord":true,"situation":"The proposal reached Roosevelt's desk in January 1942: a letter from a Pennsylvania dentist, Lytle Adams, about bats, incendiaries and Japan's wooden cities, forwarded to the War Department with a note in the President's hand, 'this man is not a nut.' Sixteen months of funded Army development later, the idea has data behind it. A standard incendiary load starts an estimated 167 to 400 fires, and the same weight in bat-carried incendiaries, released before dawn so the animals roost in attics and eaves, is projected at 3,600 to 4,700. The program has also burned down part of an Army airfield in New Mexico, when armed bats escaped a test enclosure and roosted under a fuel tank. The program needs a decision: push it toward combat readiness, or put the resources elsewhere.","choices":[{"label":"Push it toward combat manpower: transfer the program to the Navy, fund it at the scale its own fire-efficiency numbers justify","advisor":{"name":"King","position":"On paper the bat bomb is a better weapon than what is being dropped now, and the transfer is authorized on that basis alone and not out of confidence that bats are a serious instrument of war."},"historical":true,"impact":{"manpower":0,"fuel":-1,"initiative":1},"next":"tehransPromise43","outcome":"What happened. The Navy takes the program and passes it to the Marine Corps, and testing continues through 1943 and into 1944 with results that keep supporting the fire-efficiency case. The timeline does not improve. In 1944, with about two million dollars spent and combat readiness projected for mid-1945 at the earliest, the program is cancelled on the orders of Admiral King, the officer who authorized the transfer."},{"label":"Redirect the resources now: the fire-efficiency numbers are real, but this staff has higher-confidence programs competing for the same funding","advisor":{"name":"Nimitz","position":"The numbers are not doubted on paper, but a weapon built from live animals that must be captured, refrigerated and kept cold enough to stay dormant carries a great deal of operational fragility for a fire-efficiency advantage."},"impact":{"manpower":0,"fuel":1,"initiative":-1},"next":"tehransPromise43","outcome":"A modeled alternative. The redirection comes about a year earlier than the real cancellation, on the logic King later used himself: a weapon made of live, hibernating, individually caged animals is harder to schedule than the fire-efficiency numbers suggest. About two million dollars stay unspent on a project that produced impressive test results and no combat use."}]},"bismarckSea43":{"date":"MARCH 1943","title":"The Bismarck Sea","historicalRecord":true,"situation":"A Japanese convoy of eight transports and eight destroyers, carrying roughly 6,900 troops to reinforce New Guinea, is spotted running the Bismarck Sea without air cover adequate to the threat. Fifth Air Force has spent months developing low-altitude skip-bombing tactics specifically against ships like these, and General Kenney is proposing to commit the full weight of that doctrine against a single convoy rather than holding it in reserve for a larger target.","choices":[{"label":"Commit the full weight of skip-bombing doctrine against the convoy, all available bombers in a single, coordinated strike","advisor":{"name":"Kenney","position":"The air force has practiced this attack for months against a target it did not have, it has one now, and the doctrine should not be held in reserve for a convoy that may not be this exposed again."},"historical":true,"setFlags":{"bismarckSeaPath":"fullCommit"},"impact":{"manpower":1,"fuel":0,"initiative":1},"next":"yamamotoIntercept43","outcome":"Every transport and half the destroyer escort are sunk, and roughly 3,000 Japanese soldiers die, most before ever reaching New Guinea, in what becomes one of the most lopsided air-versus-naval engagements of the entire war. Japan effectively stops attempting daylight convoy reinforcement of New Guinea by sea afterward, a doctrine shift as consequential as the battle's own casualty count: the skip-bombing tactics developed against exactly this kind of target close off an entire category of resupply for the rest of the campaign."},{"label":"Hold back part of the strike force in reserve, in case a larger or more critical target appears later","advisor":{"name":"MacArthur","position":"A guaranteed result today has real appeal, but a better target tomorrow is not worth letting a real one finish crossing the water today."},"setFlags":{"bismarckSeaPath":"reserved"},"impact":{"manpower":-1,"fuel":1,"initiative":-2},"next":"yamamotoIntercept43","outcome":"A modeled alternative. Part of the strike force is held back against a target that never appears so clearly again. More of the convoy reaches New Guinea than in the real battle, which gives Japan's defense of the island reinforcements it did not have, and daylight convoys are not shown to be suicidal in the way the full strike showed. Japan's high command draws a less certain lesson from a less total defeat."}]},"yamamotoSurvives43":{"date":"SUMMER 1943","historicalRecord":false,"title":"Yamamoto's Silence","situation":"Speculative. Yamamoto is still alive and commanding Combined Fleet, and by every signal fleet intelligence can read he still holds the position he has held since before Pearl Harbor: Japan's only chance was a war fast enough to end before American production caught up, and the window is closing. Fleet intelligence has just shown that it can identify one officer's flight plan to the minute, and that the source survives a decision not to use it. Nimitz's staff has to decide whether that restraint was the right lesson or only the safe one.","choices":[{"label":"Keep the same discipline: treat the decrypts as too valuable to spend on tactical opportunities, however good","advisor":{"name":"Layton","position":"The source has now been shown to survive restraint, and it may not survive appetite."},"historical":false,"setFlags":{"magicDisciplinePath":"conservative"},"impact":{"manpower":0,"fuel":1,"initiative":-1},"next":"tehransPromise43","outcome":"Speculative. A policy and not a single decision: the decrypts stay reserved for strategic warning, convoy routing and fleet movements, and not for individual officers, for the rest of the war. Whatever tactical chances that discipline leaves behind are never counted, because a target never struck appears in no after-action report. The source itself is never seriously endangered by this fleet's use of it."},{"label":"Loosen the restriction: this fleet just proved the source can survive being used. Use it again when it matters","advisor":{"name":"Nimitz","position":"The restriction held once and the secret survived, and the next two years should not be spent being careful out of habit and not judgment."},"setFlags":{"magicDisciplinePath":"willing"},"impact":{"manpower":1,"fuel":-1,"initiative":2},"uncertain":[{"weight":65,"title":"The looser standard pays off without costing the source","setFlags":{"magicResult":"clean"},"impact":{"manpower":1,"fuel":0,"initiative":1},"outcome":"Speculative. The gamble that held once holds again: intelligence is used more freely against real opportunities through the rest of 1943, and Japan's communications discipline does not improve in response. The fear in the fleet's intelligence staff turns out to have been the more cautious reading of a risk that never materialized."},{"weight":35,"title":"A closer call than the first time","setFlags":{"magicResult":"closeCall"},"impact":{"manpower":-1,"fuel":-1,"initiative":-1},"outcome":"Speculative. The source is not blown, but it is a closer call. A change in Japanese naval codes later in 1943, unrelated in cause, costs weeks of readable traffic, and the intelligence staff spends those weeks unsure whether the change was routine or a response to the pattern of use they had argued against."}],"next":"tehransPromise43","outcome":"Speculative. The fleet treats the source as resilient and not fragile, betting that April's restraint was a caution this war cannot afford twice.","rollMeter":"initiative"}]},"theTarawaQuestion43":{"date":"LATE 1943","title":"The Tarawa Question","historicalRecord":true,"situation":"Word of Tarawa's cost reaches Washington before the smoke has cleared: more than a thousand Marines dead in seventy-six hours on an island smaller than Central Park, with photographs of bodies in the surf released to the press. Congress wants to know whether every atoll between here and Tokyo will cost the same, and the direct-assault doctrine that produced Tarawa is on trial, whether or not anyone in the room says so.","choices":[{"label":"Defend the doctrine publicly: argue that bypassing costs more blood in the long run than paying it up front","advisor":{"name":"Holland Smith","position":"The doctrine's cost will not be apologized for, and each time Congress needs to hear it, the answer is what letting a fortified position sit behind the lines costs instead."},"setFlags":{"tarawaPath":"defend"},"impact":{"manpower":0,"fuel":0,"initiative":1},"next":"philippineSeaAllied44","uncertain":[{"weight":65,"title":"The doctrine survives the hearing","setFlags":{"tarawaResult":"survived"},"impact":{"manpower":0,"fuel":0,"initiative":0},"outcome":"The doctrine holds. Congress keeps asking questions, but no directive changes what the Joint Chiefs may order, and the Central Pacific advance keeps its direct-assault option for whatever comes next."},{"weight":35,"title":"Washington overrules the theater command","setFlags":{"tarawaResult":"overruled"},"impact":{"manpower":-1,"fuel":0,"initiative":-2},"next":"philippineSeaAllied44","outcome":"Speculative, and the rarer outcome. Political pressure over Tarawa's casualties forces a formal review that ties the theater command's hands on future direct assaults, whatever Holland Smith or the Joint Chiefs judge militarily. Every later island campaign is fought under a bombardment requirement imposed by politics and not tactics."}],"outcome":"A defense on the tactical logic Holland Smith and other advocates of direct assault held: a bypassed fortress is a fortress you fight later, on its terms, with less warning. Whether that survives a Congress looking at casualty photographs is open.","rollMeter":"manpower"},{"label":"Adjust doctrine: extend preparatory bombardment before future assaults, even at the cost of tempo","advisor":{"name":"Nimitz","position":"Tarawa's naval gunfire schedule was too short, the after-action report says so, and what it says should be fixed before anyone has to ask."},"setFlags":{"tarawaPath":"adjust"},"impact":{"manpower":1,"fuel":-1,"initiative":-1},"next":"philippineSeaAllied44","outcome":"Longer, heavier preparatory bombardment ahead of future assaults, a tactical lesson from Tarawa's after-action reports and not a concession to public opinion. It costs tempo that the real schedule did not spend."}]},"macArthurTension44":{"date":"1944","title":"MacArthur Goes to the Press","historicalRecord":true,"situation":"MacArthur has again gone around the chain of command through friendly press contacts, presenting the Navy's leapfrogging strategy as an abandonment of loyal Filipinos left under occupation while the fleet bypasses them for faster objectives. It is effective and sympathetic, and it breaches unified command. The Joint Chiefs have tolerated this from him for two years, and whether they keep tolerating it is an open question.","choices":[{"label":"Let it stand: MacArthur's popularity and the Philippines' symbolic weight make this a fight not worth having","advisor":{"name":"Marshall","position":"Officers have been relieved for less than this, but the one man whose removal the newspapers would make the story instead of the war will not be relieved."},"historical":true,"setFlags":{"macArthurTensionPath":"tolerated"},"impact":{"manpower":0,"fuel":0,"initiative":0},"next":"philippineSeaAllied44","outcome":"What happened, more or less, for the rest of the war. MacArthur keeps making the argument publicly, the Joint Chiefs keep working around him privately, and the Philippines campaign proceeds under his command essentially as history recorded it."},{"label":"Relieve him for insubordination: unified command discipline matters more than one theater commander's popularity","advisor":{"name":"King","position":"A public relations campaign against agreed strategy has been tolerated for two years because relieving him seemed more trouble than it was worth, and it was never going to stop being worth it less."},"setFlags":{"macArthurTensionPath":"relieved","speculativePath":true},"impact":{"manpower":-1,"fuel":0,"initiative":-2},"next":"macArthurAftermath44","outcome":"Speculative. The fight nobody in Washington wanted finally happens. MacArthur is relieved, seven years before Truman relieved him in Korea in the real war, and Southwest Pacific Area command needs someone new by the end of the week."}]},"macArthurAftermath44":{"date":"1944","title":"Eichelberger's Command","historicalRecord":false,"situation":"Speculative. Robert Eichelberger, MacArthur's subordinate and the general who took Buna when headquarters was demanding results the front could not deliver, inherits Southwest Pacific Area command. He has none of MacArthur's political weight or instinct for headlines, and the Philippines campaign he inherits was planned around a personality this command no longer has.","choices":[{"label":"Keep the Philippines liberation plan intact: honor the commitment MacArthur made publicly, under new command","advisor":{"name":"Eichelberger","position":"The promise was not his to make alone and is not another man's to break because he is gone, and the liberation plan should be finished as it was begun."},"setFlags":{"eichelbergerPath":"honorPledge"},"impact":{"manpower":1,"fuel":-1,"initiative":-1},"next":"philippineSeaAllied44","outcome":"Speculative. The campaign proceeds on schedule under a competent and much less famous general who never gets a photograph of his own wading ashore on Leyte, because there is no MacArthur left to stage one."},{"label":"Reconsider the Philippines timetable on its military merits alone, without a personal promise to honor","advisor":{"name":"Nimitz","position":"The Philippines timetable should be decided on where the airfields and shipping are, and not on a pledge a relieved commander made to newsreel cameras."},"setFlags":{"eichelbergerPath":"reconsider"},"impact":{"manpower":2,"fuel":1,"initiative":-2},"next":"philippineSeaAllied44","outcome":"Speculative. Freed from the political weight of MacArthur's public promise, Pacific strategy is reassessed on Nimitz's terms: whether Formosa serves the fleet better than Luzon. The debate that MacArthur won in the real war by persistence is settled by staff study instead, and staff studies do not always come out where the persistent man would have pushed them."}]},"stilwellPreserved44":{"date":"OCTOBER 1944","title":"Stilwell's Narrower Command","historicalRecord":false,"situation":"Speculative. Hurley's week produced a document and not a resolution: Chiang will accept Stilwell in command of Chinese forces in Burma and Yunnan only. It is less than Stilwell wanted and more than the real breakdown left him. Command in China's interior, and of the Nationalist divisions facing Ichi-Go, stays with Chiang's generals. Ichi-Go itself is already overrunning airfields on its own timetable, and this negotiation was never in a position to stop it.","choices":[{"label":"Accept the narrower command as the real, achievable outcome, rather than reopen the fight for more","advisor":{"name":"Marshall","position":"Asking for everything cost a great deal last time, and it is better to keep the general than win an argument about how much of China he commands."},"historical":false,"setFlags":{"stilwellFatePath":"preserved"},"impact":{"manpower":1,"fuel":0,"initiative":0},"next":"peleliuDecision44","outcome":"Speculative. Stilwell stays in China, in a role smaller than the ultimatum asked for and larger than the real recall left him, which was none. Whether a general who stays inside China achieves more than he could from Washington is uncertain. Ichi-Go's outcome barely moves, since it was a problem of divisions and supply that no negotiation in Chungking could fix."},{"label":"Push again for the fuller command the original ultimatum demanded, betting the narrower deal is a first step, not a ceiling","advisor":{"name":"Stilwell","position":"Two and a half years in the theater were not spent to command Yunnan, and the ultimatum should be put again for what the war requires."},"setFlags":{"stilwellFatePath":"pushedAgain"},"impact":{"manpower":-1,"fuel":-1,"initiative":-1},"next":"peleliuDecision44","outcome":"Speculative. The second ask lands as the version Hurley's week was meant to prevent. Chiang reads it as Washington going back on a settlement made weeks before, and reaches for the same demand for Stilwell's recall. Stilwell leaves China regardless, on a slightly different date and after a slightly different argument, having spent the extra month proving Hurley's instinct right."}]},"kyotoTargetDebate45":{"date":"JUNE 1945","title":"The City Groves Wanted Most","historicalRecord":true,"situation":"The Target Committee's ranking puts Kyoto first: over a million people, a population and building stock largely untouched by the firebombing that has gutted other candidate cities, which by the committee's logic makes it the clearest test of what the weapon does. Secretary of War Stimson has objected to Groves repeatedly since May. Kyoto was Japan's imperial capital for over a thousand years and remains its religious and cultural center, and Stimson believes that destroying it would poison any postwar relationship the occupation will need. By Stimson's account, it is the only targeting decision in which President Truman personally took part.","choices":[{"label":"Back Stimson: strike Kyoto from the list permanently, over Groves' operational objection","advisor":{"name":"Stimson","position":"The Secretary has told General Arnold there is one city he does not touch without direct permission, meant it before the list existed and means it now."},"historical":true,"setFlags":{"kyotoPath":"spared"},"impact":{"manpower":0,"fuel":0,"initiative":0},"next":"targetSelection45","outcome":"Truman backs Stimson's objection, the only target-list decision in which he takes part. Kyoto is struck from consideration for good. The remaining candidates are cities the firebombing campaign has not leveled. What is left to decide is which of them, and what warning, if any, they get."},{"label":"Overrule Stimson: retain Kyoto as the primary target, on Groves' argument that its intact population is exactly the point","advisor":{"name":"Groves","position":"Kyoto is large enough that there would be no question about what the weapon does, and that is not a reason to look away but the reason to choose it."},"setFlags":{"kyotoPath":"struck","speculativePath":true},"impact":{"manpower":0,"fuel":0,"initiative":2},"next":"kyotoStruck45","outcome":"Speculative. Groves's argument wins on its own logic: a larger, less damaged city makes a clearer demonstration of what the weapon does, and a clearer demonstration is treated as worth more than what Stimson was trying to protect."}]},"kyotoStruck45":{"date":"AUGUST 6, 1945","title":"Stimson's Warning, Ignored","historicalRecord":false,"situation":"Speculative. The weapon that struck Hiroshima in the real war strikes Kyoto instead: a city with a larger population than Hiroshima's, left deliberately untouched by the firebombing, so the toll runs higher than the real first strike by most estimates. Lost with the people are a thousand years of temples, shrines and archives with no second copy anywhere. Stimson's fear that this loss would poison the occupation is no longer a prediction. It is the condition the occupation has to work in.","choices":[{"label":"Make cultural preservation and restoration an explicit occupation priority, as a direct answer to what was destroyed","advisor":{"name":"Stimson","position":"The Secretary said preservation would be the position afterward, did not expect to be the one drafting the policy that has to answer for it, and will not draft it halfheartedly."},"historical":false,"setFlags":{"kyotoAftermathPath":"restoration"},"impact":{"manpower":-1,"fuel":0,"initiative":-1},"next":"kyotoSecondWeapon45","outcome":"Speculative. An attempt to answer a loss that has no answer: occupation policy makes the United States explicitly responsible for protecting the Japanese cultural and religious sites that survive, shaped by what Kyoto's absence leaves behind. Whether such a commitment means anything to a population that saw the alternative is a question the policy can state an intention about and cannot settle."},{"label":"Proceed with standard occupation policy: treat this as a wartime decision like any other, not a special case requiring one","advisor":{"name":"Groves","position":"The weapon did what weapons of war do, and the occupation needs no special policy to answer for a target selection already defended on its own terms."},"setFlags":{"kyotoAftermathPath":"standard"},"impact":{"manpower":1,"fuel":0,"initiative":1},"next":"kyotoSecondWeapon45","outcome":"Speculative. The occupation proceeds on the footing it would have had whichever city was struck first, treating Stimson's fear as one more wartime cost and not as a condition needing its own answer. Whether the occupied country reads that as consistency or as indifference is not something policy documents can decide."}]},"targetSelection45":{"date":"JULY 1945","title":"The Remaining List","historicalRecord":true,"situation":"With Kyoto struck from the target list, the committee's remaining candidates are Hiroshima, Kokura, Niigata and Nagasaki, cities largely untouched by the conventional bombing campaign, chosen partly so that the bomb's effects could be measured against an intact baseline. Leaflets warning of intensified bombing have been dropped over dozens of Japanese cities in general terms. The question now is whether to warn these specific cities by name before a weapon this different arrives.","choices":[{"label":"Decline specific warnings: preserve surprise, rely on the general leaflet campaign already underway","advisor":{"name":"Groves","position":"A named warning gives the target city time to move anti-aircraft assets and disperse what the blast is to be measured against, which costs the mission, and the general knows what it costs the people living there."},"historical":true,"setFlags":{"targetSelectionPath":"noWarning"},"impact":{"manpower":0,"fuel":0,"initiative":1},"next":"indianapolisSinking45","outcome":"What happened, up to this point. No city-specific warning is given beyond the general leaflets already dropped over much of Japan. The remaining question, whether one strike or more than one, isn't decided by this choice."},{"label":"Drop specific warnings naming the candidate target cities, accepting the military cost for the chance to reduce civilian deaths","advisor":{"name":"Stimson","position":"A named warning costs the mission its measurement value, but the Secretary is less certain than General Groves that the measurement is worth what withholding the warning costs the people living in whichever city it turns out to be."},"setFlags":{"targetSelectionPath":"warned"},"impact":{"manpower":-1,"fuel":0,"initiative":-1},"next":"indianapolisSinking45","outcome":"A modeled alternative: a warning some civilian officials privately favored and lost the argument for. Named warnings risk what Groves predicted, dispersed civilians, moved defenses and a target that is no longer a clean baseline. Whether it saves lives depends on how seriously a population numbed by months of firebombing warnings takes one more leaflet."}]},"hiroshima45":{"date":"AUGUST 6, 1945","title":"Hiroshima","historicalRecord":true,"situation":"The Enola Gay drops the first atomic weapon used in war over Hiroshima at 8:15 in the morning. Estimates of the dead vary: about 70,000 to 80,000 killed at once, and between 90,000 and 166,000 by the end of 1945. Under the order of July 25, use of the weapon against the approved target list was authorized as further bombs became available, with no requirement to seek a new decision before each one. Unless someone intervenes, a second strike is already under way by the order already signed.","choices":[{"label":"Let the standing order continue: no new decision required, the second weapon proceeds on schedule","advisor":{"name":"Groves","position":"The standing order already covers this, and no new signature is needed to do what the President has authorized."},"historical":true,"impact":{"manpower":0,"fuel":0,"initiative":1},"next":"nagasaki45","outcome":"No new authorization is sought or given, because none is required. The second bomb goes ahead on the existing order, a decision that in the strictest sense nobody ever makes, and that is only left unmade until it is carried out."},{"label":"Intervene now: pause the order and require the President's own fresh decision before any second strike","advisor":{"name":"McCloy","position":"As written, the order means the next bomb happens because nobody stopped it and not because anybody decided it, and those are not the same thing."},"impact":{"manpower":0,"fuel":-1,"initiative":-2},"next":"nagasakiDelayed45","outcome":"Speculative. In the real war Truman halted further atomic bombing on August 10, one day after Nagasaki. Here the order pauses a few days earlier, and what follows is on a timeline nobody in Washington has mapped."}]},"nagasaki45":{"date":"AUGUST 9, 1945","title":"Nagasaki","historicalRecord":true,"situation":"The primary target, Kokura, is hidden by cloud and industrial haze when Bockscar arrives, and the crew, short of fuel after three passes, goes on to the secondary target. Nagasaki is bombed at 11:02 on a decision made in the air by a flight crew, not at a planning table in Washington. Estimates of the dead run similarly wide to Hiroshima's, roughly 40,000 killed outright and a comparable further toll from injuries and radiation over the following months. The same day, the Soviet Union's declaration of war reaches Tokyo. Japan's Big Six war council meets that night in the Emperor's presence and deadlocks three to three on whether to surrender at all.","choices":[{"label":"Make no public statement beyond confirming the strike: let the military record speak for itself","advisor":{"name":"Truman","position":"Everything that needed saying was said after the first bomb, and there is no second speech that says anything different."},"historical":true,"setFlags":{"nagasakiAnnouncePath":"minimal"},"impact":{"manpower":0,"fuel":0,"initiative":0},"next":"sovietHokkaido45","outcome":"What happened. No separate presidential address follows Nagasaki as one followed Hiroshima. The next decision facing Washington concerns what the government says, and does not say, about what the bombing did to the people under it."},{"label":"Address the public directly again: acknowledge the second strike and its scale honestly","advisor":{"name":"Stimson","position":"Silence after the second bomb reads as something the government is unwilling to own, and it is better to account for it plainly than let the absence of an account do the talking."},"setFlags":{"nagasakiAnnouncePath":"direct"},"impact":{"manpower":0,"fuel":0,"initiative":-1},"next":"sovietHokkaido45","outcome":"A modeled alternative: a more forthcoming public posture than the government took, while the war's ending is still unresolved in Tokyo. Whether candor now makes it easier to handle honestly what happened to the people of both cities in the months afterward is a separate question."}]},"indianapolisSinking45":{"date":"JULY 1945","title":"The Indianapolis","historicalRecord":true,"situation":"Having delivered components of the atomic bomb to Tinian, the cruiser Indianapolis is torpedoed by a Japanese submarine on July 30 and sinks in twelve minutes. About 300 of her crew go down with the ship. Roughly 900 are left in open water, and the ship's failure to arrive at her next port goes unreported for four days: several stations logged that she was overdue and none followed up, a failure spread across enough desks that no single person's negligence explains it. When rescue aircraft find survivors by chance, fewer than 320 are alive. Captain McVay survives, and the Navy has to decide how this is answered.","choices":[{"label":"Court-martial Captain McVay for failing to zigzag his ship in submarine waters","advisor":{"name":"King","position":"A captain lost his ship, and awareness of what else went wrong that night does not by itself answer whether his own decisions were sound."},"historical":true,"setFlags":{"indianapolisPath":"courtMartial"},"impact":{"manpower":0,"fuel":0,"initiative":1},"next":"hiroshima45","outcome":"McVay is court-martialed and convicted, the only U.S. Navy captain court-martialed for losing his ship to enemy action in the entire war, despite the Japanese submarine commander who sank him testifying that zigzagging would have made no difference at that range. The routing failures that left the survivors in the water for four days are never formally answered with anything close to the same scrutiny."},{"label":"Order a full review of the reporting failure instead: the four days in the water are the scandal","advisor":{"name":"Nimitz","position":"The failure is less one captain's zigzag pattern than how a ship of that size goes missing for four days without anyone at any station connecting what each was separately told."},"setFlags":{"indianapolisPath":"systemicReview"},"impact":{"manpower":-1,"fuel":0,"initiative":-1},"next":"indianapolisReview45","outcome":"A modeled alternative: a reckoning aimed at the chain of failures and not at the man left holding the ship. Whether a review this late in the war produces reforms that prevent a four-day gap before the fighting ends is the next question."}]},"kyotoSecondWeapon45":{"date":"AUGUST 9, 1945","title":"After Kyoto, the Second Weapon","historicalRecord":false,"situation":"Speculative. Three days after Kyoto, the order of 25 July still stands: further weapons are to be used against the approved targets as they are made ready, with no new decision required, and the second is ready on Tinian. In Tokyo the loss of the old capital has done what Stimson feared it would do: the army men in the war council call it proof that the Americans mean to destroy Japan whatever Japan does, and the Soviet declaration of war arrives the same day.\n\nGrew argues that this is the moment to tell Japan the Emperor may remain, before a second city is lost. Groves argues that the order already signed is the only message Tokyo will hear.","choices":[{"label":"Let the standing order run: the second weapon proceeds against the next target on the list","advisor":{"name":"Groves","position":"The order of 25 July was written so that nobody would have to decide this twice, and Tokyo will read a pause as doubt."},"setFlags":{"kyotoSecond45":"proceed"},"impact":{"manpower":0,"fuel":0,"initiative":1},"next":"sovietHokkaido45","outcome":"Speculative. The second weapon falls on 9 August as it did in the record, on Kokura or, if the weather turns the crew away as it did, on Nagasaki. The war council deadlocks that night as it did, and the Emperor intervenes in a country that has lost its oldest city as well."},{"label":"Pause the second weapon and send word through Switzerland that the Emperor may remain","advisor":{"name":"Grew","position":"Kyoto has taught Tokyo what the weapon is, and an assurance about the Emperor now could do what a second city cannot."},"setFlags":{"kyotoSecond45":"assurance"},"impact":{"manpower":0,"fuel":-1,"initiative":-1},"next":"sovietHokkaido45","uncertain":[{"weight":40,"title":"The peace faction takes the opening","setFlags":{"kyotoSecond45":"assurance","kyotoSecond45Result":"accepted"},"impact":{"manpower":1,"fuel":0,"initiative":-1},"outcome":"Speculative. The assurance gives the men around the Emperor the argument they lacked, and the decision to accept the Potsdam terms is made without a second city lost. The army does not forgive the old capital, and the occupation inherits that."},{"weight":60,"title":"The army reads the pause as weakness","setFlags":{"kyotoSecond45":"assurance","kyotoSecond45Result":"refused"},"impact":{"manpower":-1,"fuel":-1,"initiative":-1},"outcome":"Speculative. The army men in the war council call the message a sign that the Americans are tiring, the deadlock holds, and the second weapon is used after all, days later than in the record, with nothing gained by the pause."}],"outcome":"Speculative. The second weapon waits while the message goes through Bern, and Tokyo has to answer it."}]}};
 
 const CAMPAIGNS = {
   german: {
@@ -232,7 +232,7 @@ const CAMPAIGNS = {
     seal: "OKW",
     name: "Wehrmacht High Command",
     dates: "1939–1945",
-    brief: "Direct the German war machine from the last autumn of peace in the west to the Reich's destiny.",
+    brief: "Direct Germany's war from the invasion of Poland to the surrender in May 1945.",
     accent: "#7a2e2e",
     dynamic: true,
     start: "fallWeiss39",
@@ -1076,7 +1076,7 @@ const CAMPAIGNS = {
               impact: { manpower: -1, fuel: 0, initiative: 0 },
               next: "hessFlight41",
               outcome:
-                "Splits the difference, but risks securing neither objective. No serious plan modeled a light-touch version of this campaign: a partial force risks a slower, costlier Balkans result while still absorbing much of the delay in full. The staff estimate is blunt: this buys the risks of both other options and the benefits of neither.",
+                "Splits the difference, but risks securing neither objective. No serious plan modeled a light-touch version of the Balkan campaign: a partial force risks a slower, costlier Balkans result while still absorbing much of the delay in full. The staff estimate is blunt: this buys the risks of both other options and the benefits of neither.",
             },
           ],
         };
@@ -1125,7 +1125,7 @@ const CAMPAIGNS = {
                   title: "London treats it as a genuine signal",
                   impact: { manpower: 0, fuel: 1, initiative: 1 },
                   outcome:
-                    "The near-impossible outcome, and this campaign is honest that it is near-impossible: enough of the British establishment finds the overture worth quietly exploring that back-channel contact continues past the point Berlin expected it to die. It changes nothing about the war's shape yet, but 'yet' is doing real work in that sentence, and it wasn't true an hour ago.",
+                    "The near-impossible outcome: enough of the British establishment finds the overture worth quietly exploring that back-channel contact continues past the point Berlin expected it to die. It changes nothing about the war's shape yet, but 'yet' is doing real work in that sentence, and it wasn't true an hour ago.",
                 },
                 {
                   weight: 92,
@@ -1364,7 +1364,7 @@ const CAMPAIGNS = {
           situation:
             "The newest and most powerful battleship afloat, Bismarck, sits ready in the Baltic with the heavy cruiser Prinz Eugen for Operation Rheinübung: a breakout into the Atlantic to hunt the convoys that keep Britain fed. Naval doctrine says a ship this size operating alone against convoy escorts and the Royal Navy's full weight is exactly the gamble Weserübung's losses were meant to teach caution about" +
             (flags.navyStrength === "gutted"
-              ? ", and this campaign's own fleet is thinner for it: Norway's full commitment spent the destroyer force this operation would want screening it through the Denmark Strait."
+              ? ", and the fleet is thinner for it: Norway's full commitment spent the destroyer force this operation would want screening it through the Denmark Strait."
               : flags.navyStrength === "preserved"
               ? ", though Norway's limited landings left more of that screening force intact than the historical operation actually had."
               : "") +
@@ -1537,7 +1537,7 @@ const CAMPAIGNS = {
               impact: { manpower: 2, fuel: 1, initiative: -2 },
               next: "armedTruce41",
               outcome:
-                "The most radical divergence this campaign contains, and from here forward everything is deep projection: no serious German planning document maps this war, because the regime's entire ideology pointed east. What can be said honestly: the army history spent in Russia stays intact, the fuel history burned there stays banked, and in exchange the Reich accepts permanent strategic dependency on Soviet deliveries, a siege war against an Anglo-American alliance whose industry is beyond reach, and an eastern neighbor whose own army grows every quarter the truce holds. Cancelling the war's central catastrophe does not buy victory. It buys a completely different road to the same destination, and that road is worth walking to see why.",
+                "From here forward everything is projection: no serious German planning document maps this war, because the regime's entire ideology pointed east. What can be said honestly: the army history spent in Russia stays intact, the fuel history burned there stays banked, and in exchange the Reich accepts permanent strategic dependency on Soviet deliveries, a siege war against an Anglo-American alliance whose industry is beyond reach, and an eastern neighbor whose own army grows every quarter the truce holds. Cancelling the war's central catastrophe does not buy victory. It buys a completely different road to the same destination, and that road is worth walking to see why.",
             },
             {
               label: "Delay Barbarossa: resource a full Mediterranean campaign this summer, launch east in autumn",
@@ -1576,7 +1576,7 @@ const CAMPAIGNS = {
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "barbarossaAutumn41",
               outcome:
-                "The hedge: meaningful desert gains without Suez itself, and an autumn invasion launch that is late but not catastrophically so. Splits the difference between the two strategies without fully committing to either: the familiar shape of every allocation choice in this campaign, arriving here in its most consequential form yet.",
+                "The hedge: meaningful desert gains without Suez itself, and an autumn invasion launch that is late but not catastrophically so. Splits the difference between the two strategies without fully committing to either: the familiar shape of every allocation choice since 1939, arriving here in its most consequential form yet.",
             },
           ],
         };
@@ -1596,7 +1596,7 @@ const CAMPAIGNS = {
               impact: { manpower: -2, fuel: -1, initiative: 2 },
               next: "rostov41",
               outcome:
-                "The harshest starting position this campaign can construct: no summer offensive, no encirclement victories, straight into mud and then snow with an invasion force that has not gained a single one of the advantages the historical June launch built before winter arrived. The same December Soviet counteroffensive that stopped the historical Typhoon twenty miles from Moscow now hits a force that has covered a fraction of the historical distance.",
+                "The harshest possible start: no summer offensive, no encirclement victories, straight into mud and then snow with an invasion force that has not gained a single one of the advantages the historical June launch built before winter arrived. The same December Soviet counteroffensive that stopped the historical Typhoon twenty miles from Moscow now hits a force that has covered a fraction of the historical distance.",
             },
             {
               label: "Stand down for this year: hold the Mediterranean gains, revisit next spring",
@@ -1632,7 +1632,7 @@ const CAMPAIGNS = {
                   setFlags: { siberianReserves: "diverted" },
                   impact: { manpower: 2, fuel: 0, initiative: 0 },
                   outcome:
-                    "The rarest roll in this campaign, against a decision that was never seriously Berlin's to make: the Kwantung Army faction wins the argument in Tokyo, and Japan moves against the Soviet Far East. The consequence is enormous and specific: the Siberian divisions that historically detrained west of Moscow in December, saving the city, are fighting Japan in Manchuria instead. Whatever happens at Typhoon this winter, it will not be stopped by reserves that no longer exist to arrive.",
+                    "The least likely outcome of the war, against a decision that was never seriously Berlin's to make: the Kwantung Army faction wins the argument in Tokyo, and Japan moves against the Soviet Far East. The consequence is enormous and specific: the Siberian divisions that historically detrained west of Moscow in December, saving the city, are fighting Japan in Manchuria instead. Whatever happens at Typhoon this winter, it will not be stopped by reserves that no longer exist to arrive.",
                 },
                 {
                   weight: 85,
@@ -1661,9 +1661,9 @@ const CAMPAIGNS = {
           title: "Moscow Falls",
           historicalRecord: false,
           situation:
-            "With the Siberian divisions fighting Japan instead of detraining west of the capital, the historical December counteroffensive that saved Moscow never gathers the strength that made it work. German spearheads that in the real war stalled twenty miles short instead fight into the capital's outskirts, then the city itself, through the last days of the year.\n\nIt is the single most extreme counterfactual this campaign reaches: the answer to the question every armchair strategist eventually asks. And the honest answer arrives with the capture itself: Stalin's government apparatus, industrial base, and command structure were already relocated to Kuibyshev on the Volga in October, as a standing contingency. Moscow's fall was planned for, not feared as fatal. The war continues from a new capital, fed by factories already relocated east of the Urals since summer and by a Lend-Lease pipeline the fall of one city does nothing to close." +
+            "With the Siberian divisions fighting Japan instead of detraining west of the capital, the historical December counteroffensive that saved Moscow never gathers the strength that made it work. German spearheads that in the real war stalled twenty miles short instead fight into the capital's outskirts, then the city itself, through the last days of the year.\n\nIt is the furthest this war departs from the record: the answer to the question every armchair strategist eventually asks. And the honest answer arrives with the capture itself: Stalin's government apparatus, industrial base, and command structure were already relocated to Kuibyshev on the Volga in October, as a standing contingency. Moscow's fall was planned for, not feared as fatal. The war continues from a new capital, fed by factories already relocated east of the Urals since summer and by a Lend-Lease pipeline the fall of one city does nothing to close." +
             (flags.forkMoscowHolds
-              ? " Whatever thinned the reserves behind the city this time, it wasn't imagined: the capture came weeks earlier than this campaign's own historical-record branch ever reaches it."
+              ? " Whatever thinned the reserves behind the city this time, it wasn't imagined: the capture came weeks earlier than even the planners' own timetable."
               : ""),
           choices: [
             {
@@ -1679,7 +1679,7 @@ const CAMPAIGNS = {
                   impact: { manpower: -2, fuel: -1, initiative: 0 },
                   next: "sovietFracture42",
                   outcome:
-                    "Reasoned projection: a pursuit deeper into a country that only gets larger and colder the further east it goes achieves nothing the historical Typhoon's own failed pursuit didn't already demonstrate. The war was never shaped like a snake that dies when its head is cut off: chasing a government that can relocate again only repeats the overextension this campaign has punished at every other node.",
+                    "Reasoned projection: a pursuit deeper into a country that only gets larger and colder the further east it goes achieves nothing the historical Typhoon's own failed pursuit didn't already demonstrate. The war was never shaped like a snake that dies when its head is cut off: chasing a government that can relocate again only repeats the overextension that has failed everywhere else.",
                 },
                 {
                   weight: 100 - modWeight(25, meters.fuel),
@@ -1687,7 +1687,7 @@ const CAMPAIGNS = {
                   impact: { manpower: -3, fuel: -1, initiative: 0 },
                   next: "volgaOverreach42",
                   outcome:
-                    "The overextension this campaign keeps warning about arrives at its worst possible moment: winter, distance, and a supply line already stretched past Moscow combine into a genuine crisis, not merely a fruitless advance. The spearheads that pushed east are the ones now in the most danger of not coming back at all.",
+                    "The overextension the staff kept warning about arrives at its worst possible moment: winter, distance, and a supply line already stretched past Moscow combine into a genuine crisis, not merely a fruitless advance. The spearheads that pushed east are the ones now in the most danger of not coming back at all.",
                 },
               ],
             },
@@ -1698,7 +1698,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "sovietFracture42",
               outcome:
-                "The disciplined choice, and the more honest one about what was actually won: a capital city, not a war. The Soviet state continues to function from the Volga, continues to receive American trucks and British tanks by convoy, and continues to out-produce Germany in tanks and aircraft every quarter from here forward. Moscow's fall becomes this campaign's most dramatic chapter title, and, in every way that mattered to the war's outcome, nothing more than that.",
+                "The disciplined choice, and the more honest one about what was actually won: a capital city, not a war. The Soviet state continues to function from the Volga, continues to receive American trucks and British tanks by convoy, and continues to out-produce Germany in tanks and aircraft every quarter from here forward. Moscow's fall becomes the war's most dramatic headline, and, in every way that mattered to the war's outcome, nothing more than that.",
             },
           ],
         };
@@ -1709,17 +1709,18 @@ const CAMPAIGNS = {
           title: "The Pursuit That Went Too Far",
           historicalRecord: false,
           situation:
-            "The spearheads reaching for Kuibyshev are now the war's most exposed formations: beyond any historical German advance, in weather no army in this theater has been equipped for, at the end of a supply line that was already failing at Moscow. What began as a pursuit has become a question of whether this campaign's most successful campaign is about to produce its worst disaster, in the same winter, for the same reasons the historical Typhoon already demonstrated once.",
+            "The spearheads reaching for Kuibyshev are now the war's most exposed formations: beyond any historical German advance, in weather no army in this theater has been equipped for, at the end of a supply line that was already failing at Moscow. What began as a pursuit has become a question of whether the war's most successful campaign is about to produce its worst disaster, in the same winter, for the same reasons the historical Typhoon already demonstrated once.",
           choices: [
             {
               label: "Order an immediate withdrawal to defensible winter lines: cut losses now",
               advisor: { name: "Guderian", position: "Pursuit was what was asked for, not Napoleon's weather as well. The army should be pulled back before the choice is made for it." },
               historical: false,
               setFlags: { volgaOverreach42: "withdraw" },
-              impact: { manpower: 1, fuel: 0, initiative: 0 },
+              // Pulling back gives up the pursuit's momentum (round 25 review: pressing on was five points worse with nothing to weigh against it).
+              impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "sovietFracture42",
               outcome:
-                "The chastened version of the same lesson every other overextension in this campaign has taught: pulling back costs the pursuit's remaining momentum but saves the formations that made it. Moscow's capture stands; the deeper prize the pursuit reached for is quietly abandoned before it can cost what Napoleon's version of this exact geography once did.",
+                "The chastened version of what every other overextension has shown: pulling back costs the pursuit's remaining momentum but saves the formations that made it. Moscow's capture stands; the deeper prize the pursuit reached for is quietly abandoned before it can cost what Napoleon's version of this exact geography once did.",
             },
             {
               label: "Press on regardless: the government is close enough to be worth the risk",
@@ -1729,19 +1730,19 @@ const CAMPAIGNS = {
               impact: { manpower: -3, fuel: -1, initiative: 0 },
               next: "sovietFracture42",
               outcome:
-                "The historical pattern this campaign has shown at every scale, played out at its largest: the spearheads that pressed on found the same cold, the same distance, and the same absent supply that broke every other overreach in this war, only further from home and with less of an army left to withdraw when the answer finally arrives.",
+                "The historical pattern, played out at its largest: the spearheads that pressed on found the same cold, the same distance, and the same absent supply that broke every other overreach in this war, only further from home and with less of an army left to withdraw when the answer finally arrives.",
             },
           ],
         };
         },
         get sovietFracture42() {
           return {
-          date: "WINTER 1941 – 1942",
+          date: "JANUARY – FEBRUARY 1942",
           title: "The State Behind the Urals",
           historicalRecord: false,
           speculative: true,
           situation:
-            "Moscow has fallen, and every armchair version of this war now has to answer the same question rather than assume it. The honest scholarly answer is stated first, because it governs the odds: the strong consensus is that the Soviet state does not collapse: the government functions from Kuibyshev, the relocated factories are already producing, Lend-Lease flows through Archangel and Persia, and the historical state survived losses in 1941 that no prewar theory said any state could survive.\n\nAgainst that consensus stands a minority argument this campaign will let you test rather than merely read about: that Moscow was not just a city but the hub of every railway, every ministry, and the myth of the regime's invincibility, and that some threshold of catastrophe exists past which even that state fractures. Anything downstream of that argument is marked for what it is: speculation beyond what the evidence supports." +
+            "Moscow has fallen, and every armchair version of this war now has to answer the same question rather than assume it. The honest scholarly answer is stated first, because it governs the odds: the strong consensus is that the Soviet state does not collapse: the government functions from Kuibyshev, the relocated factories are already producing, Lend-Lease flows through Archangel and Persia, and the historical state survived losses in 1941 that no prewar theory said any state could survive.\n\nAgainst that consensus stands a minority argument: that Moscow was not just a city but the hub of every railway, every ministry, and the myth of the regime's invincibility, and that some threshold of catastrophe exists past which even that state fractures. Anything downstream of that argument is marked for what it is: speculation beyond what the evidence supports." +
             (flags.moscowRace41 === "committed"
               ? " The city fell to a command that spent everything reaching it rather than pausing to secure the flank first: whatever this state's actual breaking point turns out to be, the approach that found it was the maximalist one, not the cautious one."
               : "") +
@@ -1761,7 +1762,7 @@ const CAMPAIGNS = {
                   setFlags: { sovietState: "fractured", speculativePath: true },
                   impact: { manpower: 1, fuel: 0, initiative: 0 },
                   outcome:
-                    "The minority argument came to pass, against the longest odds this campaign offers, and it is labelled accordingly. Regional commands begin treating Kuibyshev's orders as advisory; a Far Eastern grouping opens its own channel to Tokyo; and by late winter the state's ability to compel a unified war effort is visibly breaking. What Germany does with a fracturing enemy is now an actual question, and this campaign will not pretend the scholarly record supports any of what follows.",
+                    "The minority argument came to pass, against the longest odds of the war. Regional commands begin treating Kuibyshev's orders as advisory; a Far Eastern grouping opens its own channel to Tokyo; and by late winter the state's ability to compel a unified war effort is visibly breaking. What Germany does with a fracturing enemy is now an actual question, and nothing in the scholarly record supports any of what follows.",
                 },
                 {
                   weight: 100 - modWeight(15, meters.manpower),
@@ -1769,7 +1770,7 @@ const CAMPAIGNS = {
                   setFlags: { sovietState: "holds" },
                   impact: { manpower: 0, fuel: 0, initiative: 0 },
                   outcome:
-                    "The consensus case, arriving on schedule: the Soviet state was never a snake that dies with its head. The government functions from the Volga, the Urals factories accelerate, and the demand for capitulation is answered, in the way your staff privately predicted, with silence, and then with the winter counteroffensive that was building either way. The war continues, now against an enemy that has absorbed the worst single blow this campaign can deliver and remained a state.",
+                    "The consensus case, arriving on schedule: the Soviet state was never a snake that dies with its head. The government functions from the Volga, the Urals factories accelerate, and the demand for capitulation is answered, in the way your staff privately predicted, with silence, and then with the winter counteroffensive that was building either way. The war continues, now against an enemy that has absorbed the worst single blow Germany could deliver and remained a state.",
                 },
               ],
             },
@@ -1805,7 +1806,7 @@ const CAMPAIGNS = {
                     impact: { manpower: 2, fuel: 1, initiative: 0 },
                     next: "volgaAftermath42",
                     outcome:
-                      "The armistice is signed on the speculative page it lives on. What it ends is the shooting war in the east; what it does not end is anything else: the war against Britain and America continues, the occupied East passes under a regime whose plans for it are written down and monstrous, and in a New Mexico desert a program conceived with Germany's name on it runs on its own unbroken clock. What this command actually does with an army suddenly freed from a two-front war is the next, and last, real question this campaign asks.",
+                      "The armistice is signed on the speculative page it lives on. What it ends is the shooting war in the east; what it does not end is anything else: the war against Britain and America continues, the occupied East passes under a regime whose plans for it are written down and monstrous, and in a New Mexico desert a program conceived with Germany's name on it runs on its own unbroken clock. What this command actually does with an army suddenly freed from a two-front war is the last real question left.",
                   },
                   {
                     label: "Reject the terms: press beyond the Volga for total collapse",
@@ -1835,7 +1836,7 @@ const CAMPAIGNS = {
                     impact: { manpower: 1, fuel: 0, initiative: -1 },
                     next: "pearlHarbor",
                     outcome:
-                      "The disciplined and deflating answer: Moscow, taken at such gamble, is yielded back to winter logistics within weeks: the symbolic capture of the war traded away by the same cold arithmetic that made the historical Typhoon stop twenty miles short. The army survives the winter in better order for it, and the entire Moscow episode settles into what the honest projection always said it was: the most dramatic chapter of this campaign, and one of the least decisive.",
+                      "The disciplined and deflating answer: Moscow, taken at such gamble, is yielded back to winter logistics within weeks: the symbolic capture of the war traded away by the same cold arithmetic that made the historical Typhoon stop twenty miles short. The army survives the winter in better order for it, and the entire Moscow episode settles into what the honest projection always said it was: the most dramatic chapter of the war, and one of the least decisive.",
                   },
                 ],
         };
@@ -1847,7 +1848,7 @@ const CAMPAIGNS = {
           historicalRecord: false,
           speculative: true,
           situation:
-            "Marked plainly, up front: this is the last speculative page this campaign turns before the record closes on it. The eastern war has stopped. What that actually means, in practical terms this staff has never had to plan for, is a war Reich has fought on two fronts since 1939 suddenly needing to decide what a one-front war is for. The army east of the Volga line is not disbanding (the armistice holds a front, it doesn't dissolve one) but the divisions that spent a year grinding toward Kuibyshev are, for the first time in this war, actually available for something else. What this command does with an army it has never before had the luxury of redeploying whole is the question history was never in a position to ask, because history never reached this page.",
+            "Speculative: the last page of this projection before the record resumes. The eastern war has stopped. What that actually means, in practical terms this staff has never had to plan for, is a war Reich has fought on two fronts since 1939 suddenly needing to decide what a one-front war is for. The army east of the Volga line is not disbanding (the armistice holds a front, it doesn't dissolve one) but the divisions that spent a year grinding toward Kuibyshev are, for the first time in this war, actually available for something else. What this command does with an army it has never before had the luxury of redeploying whole is the question history was never in a position to ask, because history never reached this page.",
           choices: [
             {
               label: "Turn the freed divisions west: concentrate everything against Britain and the coming American buildup",
@@ -1858,7 +1859,7 @@ const CAMPAIGNS = {
               impact: { manpower: -1, fuel: -1, initiative: 1 },
               next: "END",
               outcome:
-                "The aggressive reading of an unfamiliar position: a concentrated western buildup, using an army no historical Reich ever had free to concentrate, tests the Atlantic Wall's actual strength against an undistracted defender for real rather than only in this campaign's own separate speculative branch on that exact question. It does not stop the clock running in New Mexico, and it does not un-write what this government's own documents say about the East it now administers rather than fights across. It is, at most, a longer intermission: bought with the one asset this armistice actually generated, and spent testing whether a longer intermission is worth anything at all against an enemy with an atomic bomb and the time to finish building it.",
+                "The aggressive reading of an unfamiliar position: a concentrated western buildup, using an army no historical Reich ever had free to concentrate, tests the Atlantic Wall's actual strength against an undistracted defender. It does not stop the clock running in New Mexico, and it does not un-write what this government's own documents say about the East it now administers rather than fights across. It is, at most, a longer intermission: bought with the one asset this armistice actually generated, and spent testing whether a longer intermission is worth anything at all against an enemy with an atomic bomb and the time to finish building it.",
             },
             {
               label: "Hold everything in place: consolidate the diminished war rather than escalate a different one",
@@ -1869,7 +1870,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "END",
               outcome:
-                "The disciplined reading, and the one this campaign's own honest accounting favors: consolidating rather than escalating treats the armistice as what it actually is: a pause purchased at odds this entire branch required stacking three separate unlikely breaks to reach, not a foundation to build a wider war on. It doesn't stop the clock in New Mexico either. Nothing on this page does. What it does is decline to spend the one rare thing this path produced testing a question the clock was always going to answer regardless of what this command chose here.",
+                "The disciplined reading, and the one the numbers favor: consolidating rather than escalating treats the armistice as what it actually is: a pause purchased at odds this entire branch required stacking three separate unlikely breaks to reach, not a foundation to build a wider war on. It doesn't stop the clock in New Mexico either. Nothing on this page does. What it does is decline to spend the one rare thing this path produced testing a question the clock was always going to answer regardless of what this command chose here.",
             },
           ],
         };
@@ -1880,7 +1881,7 @@ const CAMPAIGNS = {
           title: "Barbarossa, One Year Late",
           historicalRecord: false,
           situation:
-            "The postponed invasion stands ready: better-equipped, winter-provisioned, with a year of additional production behind it. Across the demarcation line, the year was not idle: FHO's revised order of battle shows the Red Army markedly deeper than its 1941 estimate, its new tank models arriving in numbers the 1941 files never contained, and its border deployments, burned by the visible German staging of last spring, no longer sitting forward in the vulnerable peacetime pattern that made the historical encirclements possible.\n\nThe staff argument from last May must now be settled by force: did the year favor the prepared attacker, or the recovering defender? Honest projection says the second, but this is an honestly uncertain roll of history's dice, and it is yours to throw or to refuse.",
+            "The postponed invasion stands ready: better-equipped, winter-provisioned, with a year of additional production behind it. Across the demarcation line, the year was not idle: FHO's revised order of battle shows the Red Army markedly deeper than its 1941 estimate, its new tank models arriving in numbers the 1941 files never contained, and its border deployments, burned by the visible German staging of last spring, no longer sitting forward in the vulnerable peacetime pattern that made the historical encirclements possible.\n\nThe staff argument from last May must now be settled by force: did the year favor the prepared attacker, or the recovering defender? Honest projection says the second, but the outcome is uncertain, and the decision is yours.",
           choices: [
             {
               label: "Launch the 1942 invasion",
@@ -1992,7 +1993,7 @@ const CAMPAIGNS = {
               impact: { manpower: -1, fuel: -1, initiative: 1 },
               next: "suezHorizon42",
               outcome:
-                "Projection of the theater at full weight: multiple corps, theater-level air cover that finally suppresses Malta, and a 1942 drive that plausibly does what the historical shoestring version could not: Alexandria, the Canal, the oil route to Basra threatened. It is the most complete regional victory reachable anywhere in this campaign, and its ceiling is stated in the same breath: the Empire reroutes around the Cape, America's buildup continues untouched, and the Reich has conquered a periphery while the war's center (industrial, Atlantic, eventually atomic) remains exactly where it was. What a fully-resourced army actually does with a conquered Middle East is the next question.",
+                "Projection of the theater at full weight: multiple corps, theater-level air cover that finally suppresses Malta, and a 1942 drive that plausibly does what the historical shoestring version could not: Alexandria, the Canal, the oil route to Basra threatened. It is the most complete regional victory Germany wins anywhere, and its ceiling is stated in the same breath: the Empire reroutes around the Cape, America's buildup continues untouched, and the Reich has conquered a periphery while the war's center (industrial, Atlantic, eventually atomic) remains exactly where it was. What a fully-resourced army actually does with a conquered Middle East is the next question.",
             },
             {
               label: "Neither: hold the truce lines everywhere and dare the Allies to come to you",
@@ -2054,7 +2055,7 @@ const CAMPAIGNS = {
               impact: { manpower: -1, fuel: 1, initiative: 0 },
               next: "bomberWar43",
               outcome:
-                "The maximalist read of the diplomatic victory: Franco gets his empire, and Spain becomes a genuine Axis partner rather than a favor-owed neutral: Iberian ports, Iberian resources, and a western Mediterranean that stays closed on more than a siege's momentum. It also means a new colonial administration, a new set of French colonial grievances, and a partner whose loyalty was purchased with territory rather than earned with shared risk: a foundation this campaign does not pretend is the same thing as an alliance.",
+                "The maximalist read of the diplomatic victory: Franco gets his empire, and Spain becomes a genuine Axis partner rather than a favor-owed neutral: Iberian ports, Iberian resources, and a western Mediterranean that stays closed on more than a siege's momentum. It also means a new colonial administration, a new set of French colonial grievances, and a partner whose loyalty was purchased with territory rather than earned with shared risk: a foundation that is not the same thing as an alliance.",
             },
             {
               label: "Pay the minimum: grain and oil as promised, decline the territorial ask",
@@ -2089,14 +2090,14 @@ const CAMPAIGNS = {
                   title: "Abadan is reached, briefly",
                   impact: { manpower: -1, fuel: 2, initiative: 0 },
                   outcome:
-                    "The most contested case, and this campaign's furthest-reaching Mediterranean projection: the drive reaches Abadan before Anglo-Indian reinforcements arrive in force, and for a season the refinery is a German prize rather than a British one. What that prize is actually worth is the honest complication: the tankers to move Persian oil to a Reich still fighting a naval war it cannot win are the same tankers the U-boat arm already can't spare, and the pipeline infrastructure to move it overland doesn't exist and can't be built under the air attacks a position this exposed invites. A real strategic asset, and one this campaign cannot honestly promise gets fed to the war effort that took it.",
+                    "The most contested case, and the furthest-reaching Mediterranean projection: the drive reaches Abadan before Anglo-Indian reinforcements arrive in force, and for a season the refinery is a German prize rather than a British one. What that prize is actually worth is the honest complication: the tankers to move Persian oil to a Reich still fighting a naval war it cannot win are the same tankers the U-boat arm already can't spare, and the pipeline infrastructure to move it overland doesn't exist and can't be built under the air attacks a position this exposed invites. A real strategic asset, and one nobody can promise will feed the war effort that took it.",
                 },
                 {
                   weight: 100 - modWeight(25, meters.fuel),
                   title: "The desert answers the way it usually does",
                   impact: { manpower: -2, fuel: -1, initiative: -1 },
                   outcome:
-                    "The likelier case, and the theater's oldest lesson repeated at greater distance: a thousand kilometers of contested supply line is not meaningfully easier to hold than the historical desert war's shorter version, and Anglo-Indian forces defending their own approaches to Iraq have a shorter line to their reinforcements than this drive has to its own. The push culminates well short of Basra, in country that eats fuel faster than any convoy can replace it: Rommel's own historical complaint, recurring at a scale this campaign warned was coming.",
+                    "The likelier case, and the theater's oldest lesson repeated at greater distance: a thousand kilometers of contested supply line is not meaningfully easier to hold than the historical desert war's shorter version, and Anglo-Indian forces defending their own approaches to Iraq have a shorter line to their reinforcements than this drive has to its own. The push culminates well short of Basra, in country that eats fuel faster than any convoy can replace it: Rommel's own historical complaint, recurring at the scale his staff warned was coming.",
                 },
               ],
             },
@@ -2108,7 +2109,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "bomberWar43",
               outcome:
-                "The disciplined answer to a real temptation to overreach: holding the Canal and the position already won, rather than spending it chasing oil this campaign's own logistics staff can't promise arrives usable. It's a smaller story than Abadan's, a fortified periphery rather than a fuel solution, but it's the version of this victory that survives contact with the Reich's actual capacity to convert distant conquest into anything the war back home can use.",
+                "The disciplined answer to a real temptation to overreach: holding the Canal and the position already won, rather than spending it chasing oil the logistics staff can't promise arrives usable. It's a smaller story than Abadan's, a fortified periphery rather than a fuel solution, but it's the version of this victory that survives contact with the Reich's actual capacity to convert distant conquest into anything the war back home can use.",
             },
           ],
         };
@@ -2205,7 +2206,7 @@ const CAMPAIGNS = {
           title: "The Fortress Tested",
           historicalRecord: false,
           situation:
-            "This is the deepest military question this entire speculative path exists to ask, and this campaign states the honest analysis before the choices rather than after: roughly four out of five German soldiers killed in the historical war died on the eastern front, which also absorbed the large majority of the Wehrmacht's combat divisions for four straight years. None of that happened here. The army defending France on this path isn't the historical Westheer: worn thin, its best formations bled white in Russia, replacements arriving as boys and convalescents. It's close to the full Wehrmacht, rested, at something near peak strength, with every mobile reserve the East would have consumed still sitting in France, Belgium, and the Reich itself.\n\nSHAEF's planners, on the other side of this same fact, are not blind to it: Allied intelligence tracks German order-of-battle as carefully as FHO tracks theirs, and what it shows is a defender roughly two to three times the historical density, with reserves the historical Normandy campaign never had to survive making contact with. Aerial reconnaissance over Britain in the spring of 1944 shows the buildup happening anyway: an invasion fleet is assembling. Whether it is a genuine attempt or an enormous piece of theater aimed at pinning German divisions in the West while the real war stays a bombing campaign is the question this command has to answer before the fleet sails, not after.",
+            "This is the deepest military question of the projection, and the analysis comes before the choices: roughly four out of five German soldiers killed in the historical war died on the eastern front, which also absorbed the large majority of the Wehrmacht's combat divisions for four straight years. None of that happened here. The army defending France on this path isn't the historical Westheer: worn thin, its best formations bled white in Russia, replacements arriving as boys and convalescents. It's close to the full Wehrmacht, rested, at something near peak strength, with every mobile reserve the East would have consumed still sitting in France, Belgium, and the Reich itself.\n\nSHAEF's planners, on the other side of this same fact, are not blind to it: Allied intelligence tracks German order-of-battle as carefully as FHO tracks theirs, and what it shows is a defender roughly two to three times the historical density, with reserves the historical Normandy campaign never had to survive making contact with. Aerial reconnaissance over Britain in the spring of 1944 shows the buildup happening anyway: an invasion fleet is assembling. Whether it is a genuine attempt or an enormous piece of theater aimed at pinning German divisions in the West while the real war stays a bombing campaign is the question this command has to answer before the fleet sails, not after.",
           choices: [
             {
               label: "Meet it at the water: full Atlantic Wall doctrine, the intact army forward on every likely beach",
@@ -2220,7 +2221,7 @@ const CAMPAIGNS = {
                   next: "lodgmentReduction44",
                   impact: { manpower: -2, fuel: -1, initiative: -1 },
                   outcome:
-                    "The single least likely outcome this campaign's entire speculative arm reaches, stated as narrowly as the honest odds demand: naval gunfire and total air supremacy still favor any landing attempt enough that a lodgment is actually established on this path, briefly, at one sector. It does not survive contact with what waits behind it, but what 'does not survive' actually looks like, on the ground, over the days that follow, is the next real question this campaign asks.",
+                    "The least likely outcome of the whole projection, stated narrowly: naval gunfire and total air supremacy still favor any landing attempt enough that a lodgment is established, briefly, at one sector. It does not survive contact with what waits behind it, but what 'does not survive' actually looks like, on the ground, over the days that follow, is the next question.",
                 },
                 {
                   weight: 100 - modWeight(6, meters.manpower),
@@ -2250,7 +2251,7 @@ const CAMPAIGNS = {
           title: "What Reduction Actually Looks Like",
           historicalRecord: false,
           situation:
-            "The lodgment is not going anywhere, and neither is it staying. Reserves the historical Normandy campaign never had to survive making contact with have arrived in force sufficient to end this: the only question left is how, and it is a question with real people still standing inside the answer. Several thousand Allied troops hold a shrinking perimeter with naval gunfire support that can slow the reduction but cannot reverse it. This campaign has written the 'Dunkirk mirror' once already, on a different beach, in a different year. It is worth remembering, rather than pretending this decision has no precedent.",
+            "The lodgment is not going anywhere, and neither is it staying. Reserves the historical Normandy campaign never had to survive making contact with have arrived in force sufficient to end this: the only question left is how, and it is a question with real people still standing inside the answer. Several thousand Allied troops hold a shrinking perimeter with naval gunfire support that can slow the reduction but cannot reverse it. It is worth remembering, rather than pretending this decision has no precedent.",
           choices: [
             {
               label: "Press the reduction to unconditional surrender: no evacuation permitted",
@@ -2270,7 +2271,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "easternQuestion44",
               outcome:
-                "The mirror of the mirror this campaign has already written once: a negotiated pause, a naval evacuation under truce, and a demonstration that ends in a lesson delivered rather than a massacre completed. The strategic fact doesn't change (the fortress held, the attempt failed, the second front in the west is finished for this war) but how the last chapter of that specific failure gets told, on both sides of the Channel, is not a small thing this campaign chooses to treat as a footnote.",
+                "Dunkirk in mirror image: a negotiated pause, a naval evacuation under truce, and a demonstration that ends in a lesson delivered rather than a massacre completed. The strategic fact doesn't change (the fortress held, the attempt failed, the second front in the west is finished for this war) but how the last chapter of that specific failure gets told, on both sides of the Channel, is not a small thing.",
             },
           ],
         };
@@ -2281,7 +2282,7 @@ const CAMPAIGNS = {
           title: "The Question in the East",
           historicalRecord: false,
           situation:
-            "Three years of armed truce, and FHO's annual assessment of the Red Army has become the most alarming document your staff produces: undisrupted by any war, Soviet industry has fielded a force larger and better-equipped than the one Barbarossa was designed to destroy, and it keeps growing. The deliveries continue; so do the price increases, each one a quiet reminder of who needs whom.\n\nAn honest note on what history says here: the overwhelming weight of scholarship holds that Stalin sought no war with Germany in this period: the buildup is what victorious deterrence looks like from the other side of the wire. A minority tradition argues opportunism was only waiting for weakness. This campaign treats the minority case as what it is: possible, unlikely, and unknowable from your side of the border. That uncertainty is now the central fact of German strategy.",
+            "Three years of armed truce, and FHO's annual assessment of the Red Army has become the most alarming document your staff produces: undisrupted by any war, Soviet industry has fielded a force larger and better-equipped than the one Barbarossa was designed to destroy, and it keeps growing. The deliveries continue; so do the price increases, each one a quiet reminder of who needs whom.\n\nAn honest note on what history says here: the overwhelming weight of scholarship holds that Stalin sought no war with Germany in this period: the buildup is what victorious deterrence looks like from the other side of the wire. A minority tradition argues opportunism was only waiting for weakness. The minority case is possible, unlikely, and unknowable from your side of the border. That uncertainty is now the central fact of German strategy.",
           choices: [
             {
               label: "Strike first: launch the eastern war now, before the imbalance grows worse",
@@ -2346,7 +2347,7 @@ const CAMPAIGNS = {
             (flags.bomber43 === "fighters" && (meters.fuel || 0) >= 1
               ? "\n\nOne column of the ledger reads differently on this path. A weapon of this kind is delivered by a single aircraft flying very high, alone, a long way, and the historical delivery problem was solved against a Japan whose fighter defense had effectively ceased to exist by August 1945. The Reich's has not. Galland's arm is intact, jet-equipped at altitude, and sitting under the approach to every target worth using it on."
               : "") +
-            "\n\nIn July, in the New Mexico desert, the stalemate ends as a concept. Intelligence fragments (a silence around certain physicists, a signature in Allied signals your cryptographers cannot parse) suggest something has changed in Washington's tone. The ultimatum, when it comes, will demand what Casablanca always demanded: unconditional surrender. The only question this campaign has left to ask is what Germany does in the shadow it cannot yet see.",
+            "\n\nIn July, in the New Mexico desert, the stalemate ends as a concept. Intelligence fragments (a silence around certain physicists, a signature in Allied signals your cryptographers cannot parse) suggest something has changed in Washington's tone. The ultimatum, when it comes, will demand what Casablanca always demanded: unconditional surrender. The only question left is what Germany does in the shadow it cannot yet see.",
           choices: [
             {
               label: "Seek terms now: end the war before the new weapon speaks",
@@ -2356,7 +2357,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "END",
               outcome:
-                "The least catastrophic ending available, and it is still surrender: the Casablanca policy admits no negotiated peace, and 'terms' means unconditional capitulation with the fortress intact: occupation, dismantlement, the end of the regime, arrived at without the fire. Historians of the real war would note the bitter symmetry: this path preserved more German lives and cities than any other in this campaign, by ending in the same place with less ruin on the way.",
+                "The least catastrophic ending available, and it is still surrender: the Casablanca policy admits no negotiated peace, and 'terms' means unconditional capitulation with the fortress intact: occupation, dismantlement, the end of the regime, arrived at without the fire. The symmetry is bitter: this war preserved more German lives and cities than the real one, by ending in the same place with less ruin on the way.",
             },
             {
               label: "Fight on: the fortress has withstood everything else",
@@ -2395,7 +2396,7 @@ const CAMPAIGNS = {
                     setFlags: { deliveryDelayed45: true },
                     impact: { manpower: -1, fuel: -3, initiative: 3 },
                     outcome:
-                      "CONTESTED: the branch where the projection stops being able to tell you what would have happened, because the people planning it disagreed at the time. Delivering this weapon means one unescorted aircraft at extreme altitude over defended airspace, on a mission with no possibility of a second attempt that week. Against Japan in August 1945 that was close to unopposed. Against a jet-equipped fighter arm held specifically for it, American planners treated the loss of the aircraft, and of the device aboard it, as a real risk rather than a remote one. On this roll the mission is postponed rather than flown: weather, escort arithmetic, and an unwillingness to gamble a weapon there are almost none of. The war does not end in August. It runs on into a season nobody in Washington or Berlin had a plan for, and the Reich buys months it did nothing to deserve and cannot productively use.",
+                      "CONTESTED: the branch where the projection stops being able to tell you what would have happened, because the people planning it disagreed at the time. Delivering this weapon means one unescorted aircraft at extreme altitude over defended airspace, on a mission with no possibility of a second attempt that week. Against Japan in August 1945 that was close to unopposed. Against a jet-equipped fighter arm held specifically for it, American planners treated the loss of the aircraft, and of the device aboard it, as a real risk rather than a remote one. The mission is postponed rather than flown: weather, escort arithmetic, and an unwillingness to gamble a weapon there are almost none of. The war does not end in August. It runs on into a season nobody in Washington or Berlin had a plan for, and the Reich buys months it did nothing to deserve and cannot productively use.",
                   },
                   {
                     weight: 100 - modWeight(35, meters.fuel),
@@ -2685,7 +2686,7 @@ const CAMPAIGNS = {
                 impact: { manpower: -1, fuel: -2, initiative: 0 },
                 next: "doubleEnvelopment",
                 outcome:
-                  "Only reachable by banking time twice over: skipping Sea Lion's buildout in 1940 and the Balkans campaign this spring. Even so, this is speculative: Germany never had the logistics slack for a genuine two-objective offensive at this scale, banked time or not. It's the single most resourced position reachable in this campaign, which is exactly why it's worth seeing where it in fact leads rather than assuming it wins the war.",
+                  "Only reachable by banking time twice over: skipping Sea Lion's buildout in 1940 and the Balkans campaign this spring. Even so, this is speculative: Germany never had the logistics slack for a genuine two-objective offensive at this scale, banked time or not. It's the strongest position Germany ever holds, which is why it is worth seeing where it leads rather than assuming it wins the war.",
               });
             }
             return base;
@@ -2707,7 +2708,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 0, initiative: 1 },
               next: "rostov41",
               outcome:
-                "The single best-case eastern position reachable in this campaign, but it's speculative fiction built from two stacked efficiencies, not a documented near-miss. Rail-gauge conversion and fuel logistics still cap how far any of this force can actually operate, banked time or not. The bonus here is real but modest, and Moscow still isn't reachable this year by any serious accounting: the reserves FHO couldn't count were real, and they were coming.",
+                "The best eastern position Germany ever holds, and speculative: built from two stacked efficiencies, not a documented near-miss. Rail-gauge conversion and fuel logistics still cap how far any of this force can actually operate, banked time or not. The bonus here is real but modest, and Moscow still isn't reachable this year by any serious accounting: the reserves FHO couldn't count were real, and they were coming.",
             },
             {
               label: "Hedge: secure Kiev properly, accept a thinner secondary push",
@@ -2736,7 +2737,7 @@ const CAMPAIGNS = {
               impact: { manpower: -1, fuel: -1, initiative: 0 },
               next: "moscowRace41",
               outcome:
-                "Reasoned projection: whatever divisions you peel off for flank defense aren't advancing on Moscow, so this doesn't preserve momentum: it produces a slower advance and an under-resourced flank at once. Rear-area fuel and ammunition columns become the obvious target for a counterattacking force with nothing else to lose, and German logistics in this campaign had no slack to absorb that on top of existing strain. The race for the capital is on regardless: this campaign's deepest departure from the historical record, next.",
+                "Reasoned projection: whatever divisions you peel off for flank defense aren't advancing on Moscow, so this doesn't preserve momentum: it produces a slower advance and an under-resourced flank at once. Rear-area fuel and ammunition columns become the obvious target for a counterattacking force with nothing else to lose, and German logistics had no slack to absorb that on top of existing strain. The race for the capital is on regardless.",
             },
             {
               label: "Halt the Moscow drive to deal with the flank threat now",
@@ -2765,7 +2766,7 @@ const CAMPAIGNS = {
           title: "The Race, With the Flank Still Open",
           historicalRecord: false,
           situation:
-            "This is the deepest departure from the historical record this campaign reaches on the eastern axis: Germany never actually left the Kiev force intact and pressed Moscow simultaneously, and the logistics warnings from August haven't gone anywhere. But Army Group Center's spearheads are real, forward, and closer to Moscow than they will ever be again before winter closes the question for everyone. Fremde Heere Ost still can't build a coherent picture of Soviet reserves east of the city, which cuts both ways: the ignorance that made this gambit possible is the same ignorance that could end it.\n\nWhat happens next depends on how much you're willing to spend finding out." +
+            "This is the furthest the eastern war departs from the record: Germany never actually left the Kiev force intact and pressed Moscow simultaneously, and the logistics warnings from August haven't gone anywhere. But Army Group Center's spearheads are real, forward, and closer to Moscow than they will ever be again before winter closes the question for everyone. Fremde Heere Ost still can't build a coherent picture of Soviet reserves east of the city, which cuts both ways: the ignorance that made this gambit possible is the same ignorance that could end it.\n\nWhat happens next depends on how much you're willing to spend finding out." +
             (flags.forkMoscowHolds
               ? " Fremde Heere Ost's latest, still-unconfirmed read is that the reserves behind the city are thinner than every earlier estimate assumed, if true, the ignorance this gambit depends on may be working in only one direction this time."
               : ""),
@@ -2788,7 +2789,7 @@ const CAMPAIGNS = {
                   impact: { manpower: -1, fuel: -1, initiative: 1 },
                   next: "moscowFalls41",
                   outcome:
-                    "The rare case, and this campaign says so plainly rather than pretending the odds were ever close: committed early and without the historical Kiev delay, spearheads reach Moscow's outskirts before the Siberian divisions FHO never counted can detrain in strength. It is the same destination the Japan-diplomacy path reaches by a completely different, equally improbable road, which is less a coincidence than a fact about how narrow the actual window for this outcome ever was.",
+                    "The rare case, and the odds were never close: committed early and without the historical Kiev delay, spearheads reach Moscow's outskirts before the Siberian divisions FHO never counted can detrain in strength. It is the same destination the Japan-diplomacy path reaches by a completely different, equally improbable road, which is less a coincidence than a fact about how narrow the actual window for this outcome ever was.",
                 },
                 {
                   weight: 100 - (modWeight(12, meters.fuel) + (flags.forkMoscowHolds ? 20 : 0)),
@@ -2808,7 +2809,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "rostov41",
               outcome:
-                "The disciplined version of the same gambit, and an honest accounting of its cost: securing the flank first is the correct military answer to the problem the flank actually poses, and it spends the one resource this entire departure from history depended on: time. Autumn's mud and winter's cold don't wait for a secured flank any more than they waited for the historical Kiev detour. What the delay buys in safety, it spends in the season, which this campaign has punished at every other node that tried to outrun it.",
+                "The disciplined version of the same gambit, and its cost: securing the flank first is the correct military answer to the problem the flank actually poses, and it spends the one resource this entire departure from history depended on: time. Autumn's mud and winter's cold don't wait for a secured flank any more than they waited for the historical Kiev detour. What the delay buys in safety, it spends in the season, which has beaten every other attempt to outrun it.",
             },
           ],
         };
@@ -2963,7 +2964,7 @@ const CAMPAIGNS = {
               impact: { manpower: 2, fuel: 1, initiative: -1 },
               next: "atlanticWall43",
               outcome:
-                "The strongest preservation path available in this campaign. No eastern offensive means no offensive losses, and two years of undisturbed rebuilding gives the western front, where the war is eventually decided regardless, a materially stronger defending force than history's version had by June 1944. The price is written in the east: when the Soviet offensive finally comes, it comes against a line that never once disrupted its preparation.",
+                "The army is preserved here as it is nowhere else in the war. No eastern offensive means no offensive losses, and two years of undisturbed rebuilding gives the western front, where the war is eventually decided regardless, a materially stronger defending force than history's version had by June 1944. The price is written in the east: when the Soviet offensive finally comes, it comes against a line that never once disrupted its preparation.",
             },
             {
               label: "Use the quiet years to rebuild for a renewed eastern offensive in 1943",
@@ -3105,7 +3106,7 @@ const CAMPAIGNS = {
                   title: "The canal comes into range",
                   impact: { manpower: -1, fuel: 0, initiative: 1 },
                   outcome:
-                    "The most favorable reading a really supplied Panzerarmee could plausibly earn: the drive reaches Egypt's interior in strength history's fuel-starved version never had, and Suez itself becomes a live operational question rather than a wartime what-if. It does not end the war, no branch in this campaign does, but it is the closest this theater ever comes to mattering at the war's actual scale.",
+                    "The most favorable reading a really supplied Panzerarmee could plausibly earn: the drive reaches Egypt's interior in strength history's fuel-starved version never had, and Suez itself becomes a live operational question rather than a wartime what-if. It does not end the war, but it is the closest this theater ever comes to mattering at the war's actual scale.",
                 },
                 {
                   weight: 100 - modWeight(45, meters.fuel),
@@ -3124,7 +3125,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "heydrichReprisals42",
               outcome:
-                "The disciplined answer to an undisciplined theater's oldest problem: Panzerarmee rebuilds to genuine strength rather than spending its first real fuel surplus on an immediate gamble. It is, on the numbers, the more defensible choice, and it is also, this campaign notes without irony, exactly the kind of patience the desert war's actual commanders rarely had the fuel to afford before now.",
+                "The disciplined answer to an undisciplined theater's oldest problem: Panzerarmee rebuilds to genuine strength rather than spending its first real fuel surplus on an immediate gamble. It is, on the numbers, the more defensible choice, and it is also exactly the kind of patience the desert war's actual commanders rarely had the fuel to afford before now.",
             },
           ],
           };
@@ -3182,18 +3183,17 @@ const CAMPAIGNS = {
               ? " For once, FHO's low-end estimate turns out to be the one worth trusting: early prisoner interrogations suggest the Don-bend reserves are thinner than even the cautious planners assumed."
               : ""),
           choices: (() => {
-            const afterCaseBlue = "torch42";
+            const afterCaseBlue = flags.med42 === "egypt" ? "elAlamein" : "torch42"; // round 25 review: Alamein (from July) before Torch (November)
             const twoAxisPossible = meters.fuel > -2;
             const base = [];
             base.push({
-                checkLabel: "Matériel",
-                disabledReason: twoAxisPossible ? undefined : "insufficient fuel to supply two axes simultaneously",
                 label: "Pursue both objectives at once, as directed",
                 advisor: { name: "Hitler", position: "Without the oil of Maikop and Grozny the war must end, so Germany will have the oil and the city that bears Stalin's name." },
               attested: { by: "Hitler", text: "If I do not get the oil of Maikop and Grozny, then I must end this war.", source: "Hitler to Army Group South staff, Poltava, 1 June 1942, per Joel Hayward, Hitler's Quest for Oil (1995)" },
                 historical: true,
                 setFlags: { caseBlue: "both" },
-                impact: flags.eastFront === "moscow" ? { manpower: -1, fuel: -1, initiative: 0 } : { manpower: 0, fuel: 0, initiative: 0 },
+                // Open at any fuel level (round 25 review: the record's order is never gated). Short of fuel, the two drives cost a point more of it.
+                impact: flags.eastFront === "moscow" ? { manpower: -1, fuel: twoAxisPossible ? -1 : -2, initiative: 0 } : { manpower: 0, fuel: twoAxisPossible ? 0 : -1, initiative: 0 },
                 next: afterCaseBlue,
                 outcome:
                   flags.eastFront === "moscow"
@@ -3267,7 +3267,7 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { vichy: "occupied" },
               impact: { manpower: 0, fuel: -1, initiative: 1 },
-              next: flags.med42 === "egypt" ? "elAlamein" : flags.med42 === "malta" ? "maltaAftermath" : "stalingradPocket",
+              next: flags.med42 === "malta" ? "maltaAftermath" : "stalingradPocket",
               outcome:
                 "What happened, November 11, 1942: German and Italian forces moved into the Free Zone within three days of Torch. The move triggered exactly what it was meant to prevent: as German tanks reached Toulon's gates on November 27, French crews scuttled the fleet at anchor rather than surrender it to either side. One of the most decisive self-inflicted losses of the war for the Axis Mediterranean position, and Vichy's occupation gained territory while losing the one asset in it worth having.",
             },
@@ -3276,7 +3276,7 @@ const CAMPAIGNS = {
               advisor: { name: "Rundstedt", position: "Two hundred thousand tons of warships are deciding for themselves whether to exist tomorrow, and every hour of hesitation is their argument for scuttling." },
               setFlags: { vichy: "toulonRace" },
               impact: { manpower: 0, fuel: 1, initiative: 0 },
-              next: flags.med42 === "egypt" ? "elAlamein" : flags.med42 === "malta" ? "maltaAftermath" : "stalingradPocket",
+              next: flags.med42 === "malta" ? "maltaAftermath" : "stalingradPocket",
               uncertain: [
                 {
                   weight: 20,
@@ -3300,7 +3300,7 @@ const CAMPAIGNS = {
               setFlags: { vichy: "restrained" },
               favor: 1,
               impact: { manpower: 1, fuel: -1, initiative: 0 },
-              next: flags.med42 === "egypt" ? "elAlamein" : flags.med42 === "malta" ? "maltaAftermath" : "stalingradPocket",
+              next: flags.med42 === "malta" ? "maltaAftermath" : "stalingradPocket",
               outcome:
                 "Reasoned projection: restraint preserves a diplomatic fiction and avoids directly forcing the scuttling order at Toulon, but an unoccupied 'Free Zone' becomes a security problem in its own right: resource extraction from southern France drops, and Allied-sympathetic administrators and resistance networks organize more freely under a thinner German presence, echoing the partisan war Italy will present a year from now.",
             },
@@ -3322,7 +3322,7 @@ const CAMPAIGNS = {
               impact: { manpower: -1, fuel: -1, initiative: 1 },
               next: flags.dunkirkResult === "shattered" && flags.usWar !== "declared" ? "britishCrisis42" : "stalingradPocket",
               outcome:
-                "Reasoned projection, honestly bounded: a fully fueled Panzerarmee makes the Alam Halfa gambit a genuine battle rather than a fuel-starved lunge, and plausibly cracks the position before Montgomery's superiority peaks: the best desert outcome reachable in this campaign. But the Cape-route buildup means even a lost Alamein doesn't end British power in Egypt; it buys the theater a year, not a verdict, and every division succeeding here is a division the Eastern Front is bleeding without.",
+                "Reasoned projection: a fully fueled Panzerarmee makes the Alam Halfa gambit a genuine battle rather than a fuel-starved lunge, and plausibly cracks the position before Montgomery's superiority peaks: the best desert outcome of the war. But the Cape-route buildup means even a lost Alamein doesn't end British power in Egypt; it buys the theater a year, not a verdict, and every division succeeding here is a division the Eastern Front is bleeding without.",
             },
             {
               label: "Hold at Alamein supplied and fortified: make the desert a fortress, not a racetrack",
@@ -3343,7 +3343,7 @@ const CAMPAIGNS = {
           historicalRecord: false,
           speculative: true,
           situation:
-            "Two of the least likely turns in this campaign have already happened here: Dunkirk's pocket was crushed rather than evacuated, Britain's field army lost rather than saved, and the Mediterranean has been strangled since Malta fell. The scholarly consensus is stated first, because it sets the odds: Churchill's position was, by every serious account, close to unassailable, and the war cabinet crisis of May 1940, the one moment the Halifax faction tested the question of terms, ended with negotiation politically dead. Britain under strangulation in this projection is battered, not broken; the Empire's lifeline runs the Cape route no Mediterranean defeat touches; and America, though not yet a belligerent on this path, arms her more heavily every quarter.\n\nAgainst that consensus, the minority argument this campaign will let you test: that some combination of the lost army, the strangled sea, and a second winter of it revives the faction that asked about terms once before. Everything downstream of that argument is marked as what it is: speculation past the edge of the evidence." +
+            "Two of the least likely turns of the war have already happened: Dunkirk's pocket was crushed rather than evacuated, Britain's field army lost rather than saved, and the Mediterranean has been strangled since Malta fell. The scholarly consensus is stated first, because it sets the odds: Churchill's position was, by every serious account, close to unassailable, and the war cabinet crisis of May 1940, the one moment the Halifax faction tested the question of terms, ended with negotiation politically dead. Britain under strangulation in this projection is battered, not broken; the Empire's lifeline runs the Cape route no Mediterranean defeat touches; and America, though not yet a belligerent, arms her more heavily every quarter.\n\nAgainst that consensus, the minority argument: that some combination of the lost army, the strangled sea, and a second winter of it revives the faction that asked about terms once before. Everything downstream of that argument is marked as what it is: speculation past the edge of the evidence." +
             (flags.hess41 === "embraced"
               ? " There is an uncomfortable precedent already sitting in the file: a deputy Führer's unauthorized peace flight, publicly embraced rather than disowned. Whatever this desk proposes now through Stockholm inherits some of that episode's credibility problem before a single word is sent."
               : ""),
@@ -3420,7 +3420,7 @@ const CAMPAIGNS = {
                     impact: { manpower: 1, fuel: 1, initiative: 0 },
                     next: "westArmisticeAftermath42",
                     outcome:
-                      "Signed, on the speculative page it lives on. The shooting in the west stops; nothing else does. The eastern war, already burning on this path, continues alone; occupied Europe remains occupied by a regime whose intentions are documented and monstrous; and the American program that will end every version of this war that lasts long enough runs on, now against a Germany that has handed it undivided attention. What this command actually does with a war suddenly halved is the next, and last, real question this campaign asks.",
+                      "Signed, on the speculative page it lives on. The shooting in the west stops; nothing else does. The eastern war, already burning on this path, continues alone; occupied Europe remains occupied by a regime whose intentions are documented and monstrous; and the American program that will end every version of this war that lasts long enough runs on, now against a Germany that has handed it undivided attention. What this command actually does with a war suddenly halved is the last real question left.",
                   },
                   {
                     label: "Escalate the terms: demand naval limits and colonial concessions while London is weak",
@@ -3429,7 +3429,7 @@ const CAMPAIGNS = {
                     impact: { manpower: 0, fuel: -1, initiative: 0 },
                     next: "stalingradPocket",
                     outcome:
-                      "The speculative branch teaches this campaign's oldest lesson in its newest setting: the crisis government's entire fragile mandate was 'an honorable pause,' and demands that make the pause look like defeat collapse it overnight. The coalition re-forms around resistance, the armistice window shuts, and the approach's only lasting product is a harder Britain and a faster America. Overreach, this campaign's most reliable engine, works on diplomacy too.",
+                      "The oldest pattern of the war, in a new setting: the crisis government's entire fragile mandate was 'an honorable pause,' and demands that make the pause look like defeat collapse it overnight. The coalition re-forms around resistance, the armistice window shuts, and the approach's only lasting product is a harder Britain and a faster America.",
                   },
                 ]
               : [
@@ -3475,7 +3475,7 @@ const CAMPAIGNS = {
           historicalRecord: false,
           speculative: true,
           situation:
-            "Marked plainly, up front: this is the last speculative page this campaign turns before the record closes on it. Six years of preparing for a two-front war, and this staff has never once had to plan what to do with a one-front one. The Royal Navy no longer needs answering; the Channel no longer needs defending; the divisions that garrisoned an invasion nobody was going to attempt are, for the first time in this war, actually free. The eastern war (the one this armistice didn't touch, the one still consuming men and fuel at the historical rate against a state that has absorbed everything and remained a state) is still there, still burning, still asking for exactly what this freed strength could now provide. What this command does with it is the question history was never in a position to ask, because history never reached this page.",
+            "Speculative: the last page of this projection before the record resumes. Six years of preparing for a two-front war, and this staff has never once had to plan what to do with a one-front one. The Royal Navy no longer needs answering; the Channel no longer needs defending; the divisions that garrisoned an invasion nobody was going to attempt are, for the first time in this war, actually free. The eastern war (the one this armistice didn't touch, the one still consuming men and fuel at the historical rate against a state that has absorbed everything and remained a state) is still there, still burning, still asking for exactly what this freed strength could now provide. What this command does with it is the question history was never in a position to ask, because history never reached this page.",
           choices: [
             {
               label: "Turn the freed divisions east: commit fully to finishing the eastern war outright",
@@ -3486,7 +3486,7 @@ const CAMPAIGNS = {
               impact: { manpower: -2, fuel: 0, initiative: 1 },
               next: "END",
               outcome:
-                "The aggressive reading of an unprecedented position: a fully reinforced eastern front, fed by an army no historical Reich ever had free to send, tests the Kuibyshev government's actual resilience against a concentration of force the historical war's two-front arithmetic never allowed. It doesn't change what the western armistice already conceded to reach this point, and it doesn't stop the clock running in New Mexico: this campaign's honest accounting of the reinforcement's real ceiling: a harder eastern war, not a won one, fought by a Reich that has spent its one western peace testing whether a second front's absence was ever really the problem.",
+                "The aggressive reading of an unprecedented position: a fully reinforced eastern front, fed by an army no historical Reich ever had free to send, tests the Kuibyshev government's actual resilience against a concentration of force the historical war's two-front arithmetic never allowed. It doesn't change what the western armistice already conceded to reach this point, and it doesn't stop the clock running in New Mexico: the reinforcement's real ceiling: a harder eastern war, not a won one, fought by a Reich that has spent its one western peace testing whether a second front's absence was ever really the problem.",
             },
             {
               label: "Hold the freed strength in reserve: consolidate the western peace rather than gamble it on the east",
@@ -3497,7 +3497,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 1, initiative: -1 },
               next: "END",
               outcome:
-                "The disciplined reading, and the one this campaign's own honest accounting favors: keeping the freed strength in reserve treats the western armistice as what it actually is: a pause purchased at odds this entire branch required stacking multiple unlikely breaks to reach, not a war chest to spend escalating the one front it left burning. The eastern war continues on its own historical terms, unreinforced by a peace that was never fought to help it. What consolidation actually preserves is the one uncommon thing this path produced, an intact western peace, rather than spending it finding out whether a harder eastern war was worth the risk to it.",
+                "The disciplined reading, and the one the numbers favor: keeping the freed strength in reserve treats the western armistice as what it actually is: a pause purchased at odds this entire branch required stacking multiple unlikely breaks to reach, not a war chest to spend escalating the one front it left burning. The eastern war continues on its own historical terms, unreinforced by a peace that was never fought to help it. What consolidation actually preserves is the one uncommon thing this path produced, an intact western peace, rather than spending it finding out whether a harder eastern war was worth the risk to it.",
             },
           ],
         };
@@ -3508,10 +3508,7 @@ const CAMPAIGNS = {
           title: "The End of the Tether",
           historicalRecord: true,
           situation:
-            "Rommel's pursuit has reached El Alamein, sixty miles from Alexandria, and stopped. The position ahead is the one bottleneck in the whole desert: sea on one flank, the impassable Qattara Depression on the other, no room for the sweeping maneuvers that won every previous battle.\n\nBehind you, the supply situation is exactly what the Malta decision made it: convoys are losing tonnage at rates your quartermasters describe as 'unsustainable within weeks,' fuel deliveries cover a fraction of consumption, and captured British stocks, the pursuit's actual fuel supply, are running out. British reinforcement convoys are arriving via the Cape route in strength estimated anywhere from 'replacement level' to 'a wholly rebuilt army,' and a new British commander is reportedly refusing to attack until his buildup is overwhelming." +
-            (flags.forkTorchShift
-              ? " Whatever the delay at the Torch beaches was worth, it hasn't reached this theater: the arithmetic here is the same one every other version of this campaign has faced."
-              : ""),
+            "Rommel's pursuit has reached El Alamein, sixty miles from Alexandria, and stopped. The position ahead is the one bottleneck in the whole desert: sea on one flank, the impassable Qattara Depression on the other, no room for the sweeping maneuvers that won every previous battle.\n\nBehind you, the supply situation is exactly what the Malta decision made it: convoys are losing tonnage at rates your quartermasters describe as 'unsustainable within weeks,' fuel deliveries cover a fraction of consumption, and captured British stocks, the pursuit's actual fuel supply, are running out. British reinforcement convoys are arriving via the Cape route in strength estimated anywhere from 'replacement level' to 'a wholly rebuilt army,' and a new British commander is reportedly refusing to attack until his buildup is overwhelming.",
           choices: [
             {
               label: "One more push: break through to Alexandria before the British rebuild",
@@ -3519,7 +3516,7 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { alamein: "push" },
               impact: { manpower: -1, fuel: -1, initiative: 0 },
-              next: "stalingradPocket",
+              next: "torch42",
               outcome:
                 "Essentially what happened, in stages: Alam Halfa in September, then grinding defense until Montgomery's October offensive broke the position. The supply estimates were the accurate ones: Panzerarmee Afrika attacked into prepared defenses on fumes, and the high-end estimates of British reinforcement were correct. The retreat that followed ran two thousand kilometers and never really stopped until Tunisia, where the army was finally lost entirely in May 1943: a quarter-million Axis prisoners, a second Stalingrad that history remembers less.",
               // Key Battle Subgame, battle #4 (round 15). Dev build only, same
@@ -3733,7 +3730,7 @@ const CAMPAIGNS = {
               advisor: { name: "Bayerlein", position: "The position is the best in Africa and the army the worst supplied in Africa, and those two facts should be left to fight each other while the ground can still be chosen." },
               setFlags: { alamein: "hold" },
               impact: { manpower: 1, fuel: 1, initiative: -1 },
-              next: "stalingradPocket",
+              next: "torch42",
               outcome:
                 "Rommel effectively tried a version of this after Alam Halfa, and the position's geography truly favored defense. But holding at the end of a strangled supply line only delays the arithmetic: the British buildup compounds monthly while yours doesn't, and the eventual offensive hits with whatever superiority Montgomery decides to wait for. Defensible in the short term; the theater is still lost on logistics.",
             },
@@ -3743,7 +3740,7 @@ const CAMPAIGNS = {
               setFlags: { alamein: "withdraw" },
               favor: 1,
               impact: { manpower: 1, fuel: 0, initiative: -1 },
-              next: "stalingradPocket",
+              next: "torch42",
               outcome:
                 "Fall back toward the supply ports until the line is actually sustainable, preserving Panzerarmee Afrika as a force in being. Politically explosive, abandoning Egypt after coming sixty miles from Alexandria, but it's the only option here that doesn't end with the army itself in Allied prisoner cages within a year. Sometimes the estimate everyone hates is the correct one.",
             },
@@ -3751,6 +3748,10 @@ const CAMPAIGNS = {
         };
         },
         get stalingradPocket() {
+          // Round 25 review: the early collapse after Stalingrad is the price of a war that has left the record and bled the army doing it
+          // (historicity below 0.75, as for the projected end). A war fought on the record's own orders arrives here as drained as the real
+          // one did (Manpower about -4 in measured play) and goes on as the real one did; before, 63% of record-following files ended here.
+          const bled = meters.manpower <= -4 && CAMPAIGNS.german.historicity(flags).ratio < 0.75;
           return {
           date: "NOVEMBER 1942",
           title: "The Stalingrad Pocket",
@@ -3765,7 +3766,7 @@ const CAMPAIGNS = {
             (flags.med42 === "defensive"
               ? " The divisions saved from the Mediterranean this spring stand in the southern line: one reason the situation, bad as it is, is not worse."
               : "") +
-            (meters.manpower <= -4
+            (bled
               ? " And the southern front's reserves are already so thin going into this that whatever happens to Sixth Army, there may not be enough left to hold the line either way."
               : ""),
           choices: [
@@ -3977,7 +3978,7 @@ const CAMPAIGNS = {
                   }
                 : {}),
             },
-            meters.manpower <= -4
+            bled
               ? {
                   label: "Resupply by air; hold in place",
                   advisor: { name: "Göring", position: "The Luftwaffe will supply the fortress, and the Führer has been given his word." },
@@ -4006,7 +4007,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 1, initiative: -2 },
               next: "reconstituted",
               outcome:
-                "Would mean abandoning Stalingrad before Uranus closes: politically unthinkable to Hitler given the city's name, but militarily the option that best preserved Sixth Army as a fighting force for the rest of the war. Every option in this campaign that requires Hitler to accept a visible retreat carries the same asterisk: correct on the merits, unreachable in the real command structure.",
+                "Would mean abandoning Stalingrad before Uranus closes: politically unthinkable to Hitler given the city's name, but militarily the option that best preserved Sixth Army as a fighting force for the rest of the war. Every option that requires Hitler to accept a visible retreat carries the same asterisk: correct on the merits, unreachable in the real command structure.",
             },
           ],
         };
@@ -4050,7 +4051,7 @@ const CAMPAIGNS = {
               impact: { manpower: -1, fuel: 0, initiative: 0 },
               next: "END",
               outcome:
-                "Consistent with how Hitler actually responded to bad news on this front throughout the war: every real stand-fast order of the historical retreat, applied here to a collapse two years earlier and total in a way the actual 1943–45 withdrawal never was. There is no fighting withdrawal to write an uncertain outcome for, because none was ordered: encircled, immobile formations get destroyed in place rather than fought with, army by army, on a timetable this campaign didn't invent, only moved forward. What ends here isn't a battle. It's the war in the east, roughly two years before Berlin in fact fell.",
+                "Consistent with how Hitler actually responded to bad news on this front throughout the war: every real stand-fast order of the historical retreat, applied here to a collapse two years earlier and total in a way the actual 1943–45 withdrawal never was. There is no fighting withdrawal to write an uncertain outcome for, because none was ordered: encircled, immobile formations get destroyed in place rather than fought with, army by army, on the real timetable, only moved forward. What ends here isn't a battle. It's the war in the east, roughly two years before Berlin in fact fell.",
             },
           ],
         };
@@ -4478,7 +4479,7 @@ const CAMPAIGNS = {
               ? " One quiet difference from the historical ledger: with Malta taken and the convoy war won, fuel for the assault divisions, unusually, is not the limiting worry."
               : "") +
             (meters.fuel <= -3
-              ? " And the largest fact at this conference is the one nobody has written on the map: the fuel for a Citadel-scale armored offensive does not exist. Whatever the merits of striking early or waiting for the Panthers, this year's ledger has already decided the question: the panzer arm can defend, and that is all it can do."
+              ? " And the largest fact at this conference is the one nobody has written on the map: the fuel for a Citadel-scale armored offensive is not there. A spring attack is out of the question, and a July attack would be fought on the stocks the defense will need, with the infantry paying for what the panzers cannot do."
               : "") +
             (flags.vlasovResult === "holds"
               ? " The Vlasov divisions committed this spring are, for whatever it is worth in a battle this size, one formation Soviet political officers can't fully rely on turning."
@@ -4788,13 +4789,12 @@ const CAMPAIGNS = {
               ],
             });
             base.push({
-              checkLabel: "Matériel",
-              disabledReason: offensivePossible ? undefined : "insufficient fuel for a Citadel-scale armored offensive",
               label: "Wait for the Panthers, launch in July as planned",
               advisor: { name: "Hitler", position: "The new weapons will decide it, so the attack must not fail and therefore must not go before the Panthers are ready." },
               historical: true,
               setFlags: { kursk: "attack" },
-              impact: { manpower: -1, fuel: -1, initiative: 0 },
+              // Open at any fuel level (round 25 review: the record's order is never gated). Short of fuel, the attack costs more men.
+              impact: offensivePossible ? { manpower: -1, fuel: -1, initiative: 0 } : { manpower: -2, fuel: -1, initiative: 0 },
               next: "twoFires1943",
               outcome:
                 "The wait let the Red Army deepen the most heavily mined, most heavily fortified defensive system it had ever built: every week of delay made the reconnaissance photos worse. Losses in armor and veteran crews were severe, dozens of the new Panthers were lost to breakdowns and fires before reaching the enemy, and the battle effectively ended German strategic offensive capacity in the east for the rest of the war.",
@@ -4805,11 +4805,12 @@ const CAMPAIGNS = {
               attested: { by: "Guderian", text: "How many people do you think even know where Kursk is?", source: "Guderian, Panzer Leader (1952), his account of the conference with Hitler in early May 1943" },
               setFlags: { kursk: "cancelDefend", preservedReserve: true },
               favor: 1,
-              impact: { manpower: 2, fuel: 1, initiative: -1 },
+              // Short of fuel there is none to save by calling the offensive off (round 25 review: keeps the open July order within four points of this one).
+              impact: offensivePossible ? { manpower: 2, fuel: 1, initiative: -1 } : { manpower: 2, fuel: 0, initiative: -1 },
               next: "twoFires1943",
               outcome: offensivePossible
                 ? "Guderian's actual argument, nearly verbatim. A pure defensive posture preserves the panzer reserve rather than spending it against prepared positions, at the cost of permanently ceding the initiative to the Red Army. Most commanders still argued for some version of the attack, which is worth remembering when weighing how 'obvious' the right answer looks from here."
-                : "Guderian's argument, adopted here by the fuel ledger rather than by persuasion: with stocks this depleted there was never an offensive to cancel, only a defensive posture to organize well or badly. The one mercy of resource exhaustion is that it forecloses the mistakes as thoroughly as the opportunities.",
+                : "Guderian's argument, with the fuel returns behind it: on stocks this low the offensive could only have been fought with what the defense will need, and Citadel is called off before it can spend it. The panzer reserve is kept for the defensive battles to come, and the initiative in the East passes to the Red Army.",
             });
             return base;
           })(),
@@ -4845,14 +4846,14 @@ const CAMPAIGNS = {
                         impact: { manpower: 1, fuel: -1, initiative: 1 },
                         next: "kurskAftermath43",
                         outcome:
-                          "The push pays off beyond the cautious case: the gap widens before Soviet reserves can seal it, and a meaningful slice of the salient's defenders are cut off rather than merely mauled. It is the single best tactical result the eastern war reaches anywhere on this campaign that doesn't require a rare diplomatic roll to unlock: bought entirely by a general willing to spend a fragile advantage before it could evaporate. What OKW does with a genuine eastern success, a rare one, is its own question.",
+                          "The push pays off beyond the cautious case: the gap widens before Soviet reserves can seal it, and a meaningful slice of the salient's defenders are cut off rather than merely mauled. It is the best tactical result the eastern war reaches without a diplomatic windfall: bought entirely by a general willing to spend a fragile advantage before it could evaporate. What OKW does with a genuine eastern success, a rare one, is its own question.",
                       },
                       {
                         weight: 100 - modWeight(35, meters.fuel),
                         title: "The reserves arrive anyway",
                         impact: { manpower: -2, fuel: 0, initiative: 0 },
                         outcome:
-                          "The push runs into exactly what Soviet planning intended it to run into: fresh reserves arriving on schedule to seal a gap their own defense-in-depth doctrine assumed would open somewhere. The exploitation costs more than the early strike's opening advantage was worth: a reminder that this campaign's deepest lesson about overextension applies even to earned advantages, not just reckless ones.",
+                          "The push runs into exactly what Soviet planning intended it to run into: fresh reserves arriving on schedule to seal a gap their own defense-in-depth doctrine assumed would open somewhere. The exploitation costs more than the early strike's opening advantage was worth.",
                       },
                     ],
                   },
@@ -4894,7 +4895,7 @@ const CAMPAIGNS = {
           title: "A Rare Eastern Confidence",
           historicalRecord: false,
           situation:
-            "A genuine tactical win at Kursk: rare enough on this front by 1943 that it briefly changes the tone of the briefing room rather than just the map. The temptation it creates is exactly the one this campaign has punished at every larger scale: does a real, earned local success argue for pressing the advantage further east, or is the correct lesson that one good week doesn't change what three years of arithmetic have already decided?",
+            "A genuine tactical win at Kursk: rare enough on this front by 1943 that it briefly changes the tone of the briefing room rather than just the map. The temptation it creates is the one that has failed at every larger scale: does a real, earned local success argue for pressing the advantage further east, or is the correct lesson that one good week doesn't change what three years of arithmetic have already decided?",
           choices: [
             {
               label: "Press the advantage: commit toward a wider summer offensive while morale actually favors it",
@@ -4905,7 +4906,7 @@ const CAMPAIGNS = {
               impact: { manpower: -1, fuel: -1, initiative: 1 },
               next: "expandedOffensive43",
               outcome:
-                "The tactical win buys one real thing before the pattern reasserts itself: a genuine choice about how far to spend it, rather than the immediate overextension every other version of this temptation has produced. What that choice is actually worth is the next question: this campaign's deepest operational departure from the historical record on the eastern axis after Kursk itself.",
+                "The tactical win buys one real thing before the pattern reasserts itself: a genuine choice about how far to spend it, rather than the immediate overextension every other version of this temptation has produced. What that choice is worth is the next question.",
             },
             {
               label: "Bank it and hold: treat the win as what it is, a good week rather than a turning point",
@@ -4914,7 +4915,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "twoFires1943",
               outcome:
-                "The disciplined reading, and the rarer one: the tactical win is banked without being asked to mean more than it does, the line stabilizes on really improved terms, and the front avoids the overextension that a less careful command would have found almost impossible to resist reaching for. It is, on this campaign's own terms, the correct answer nearly every time this exact temptation appears, which is precisely why it is so rarely the one in truth chosen.",
+                "The disciplined reading, and the rarer one: the tactical win is banked without being asked to mean more than it does, the line stabilizes on really improved terms, and the front avoids the overextension that a less careful command would have found almost impossible to resist reaching for. It is the correct answer nearly every time this temptation appears, and it is rarely the one chosen.",
             },
           ],
           };
@@ -4926,7 +4927,7 @@ const CAMPAIGNS = {
           title: "How Far a Good Week Reaches",
           historicalRecord: false,
           situation:
-            "This is the deepest operational departure from the historical record this campaign reaches after Kursk: Germany never actually had a tactical win here to spend, so nothing about what follows is documented, only reasoned forward from real 1943 order-of-battle. The panzer reserve that survived this timeline's early strike is real and forward. So is everything that made every other eastern offensive since 1941 eventually fail: Soviet reserves the intelligence picture never fully counts, a production gap that widens every quarter, and a supply system that was never built for exploitation this deep. Whether those facts still apply isn't in doubt: they do. What's open is how much ground a hard-earned advantage buys before they catch up.",
+            "This is the furthest the eastern war departs from the record after Kursk: Germany never actually had a tactical win here to spend, so nothing about what follows is documented, only reasoned forward from real 1943 order-of-battle. The panzer reserve that survived this timeline's early strike is real and forward. So is everything that made every other eastern offensive since 1941 eventually fail: Soviet reserves the intelligence picture never fully counts, a production gap that widens every quarter, and a supply system that was never built for exploitation this deep. Whether those facts still apply isn't in doubt: they do. What's open is how much ground a hard-earned advantage buys before they catch up.",
           choices: [
             {
               label: "Drive on Kursk's railhub approaches: turn a tactical win into an operational one",
@@ -4940,14 +4941,14 @@ const CAMPAIGNS = {
                   title: "The rare case: the offensive outruns its own expiration date",
                   impact: { manpower: 1, fuel: -1, initiative: 1 },
                   outcome:
-                    "The narrow case, stated as narrowly as it deserves: fresh Soviet reserves are still assembling rather than already committed, and the drive reaches meaningfully further than any version of this campaign's eastern offensives has gone since 1941: a real operational gain, not just a tactical one. It does not change the war. Production totals and the reserves still forming behind this gap ensure that. What it buys is a better defensive position for the winter this front is always, eventually, fighting toward.",
+                    "The narrow case, stated as narrowly as it deserves: fresh Soviet reserves are still assembling rather than already committed, and the drive reaches meaningfully further than expected: a real operational gain, not just a tactical one. It does not change the war. Production totals and the reserves still forming behind this gap ensure that. What it buys is a better defensive position for the winter this front is always, eventually, fighting toward.",
                 },
                 {
                   weight: 100 - modWeight(20, meters.fuel),
                   title: "The likelier case: the arithmetic arrives on schedule",
                   impact: { manpower: -2, fuel: -1, initiative: 0 },
                   outcome:
-                    "What every serious accounting of this scenario concludes: the same Soviet reserves that stopped every other eastern ambition since Moscow are already moving, whether or not this year's intelligence has found them yet, and a tactical win at Kursk was never going to change the underlying arithmetic of 1943. The drive stalls into the same overextension this campaign has punished at every larger scale: smaller this time, and no less familiar.",
+                    "What every serious accounting of this scenario concludes: the same Soviet reserves that stopped every other eastern ambition since Moscow are already moving, whether or not this year's intelligence has found them yet, and a tactical win at Kursk was never going to change the underlying arithmetic of 1943. The drive stalls into the same overextension as every larger one: smaller this time, and no less familiar.",
                 },
               ],
             },
@@ -4958,7 +4959,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "twoFires1943",
               outcome:
-                "The disciplined answer to an unresolved question: a bounded objective, taken and then held rather than exploited past what the supply lines and the still-forming Soviet reserves would tolerate. It's a smaller story than the drive's best case, and a more repeatable one: this campaign's real lesson about earned advantages, applied once more at the one scale where applying it costs the least.",
+                "The disciplined answer to an unresolved question: a bounded objective, taken and then held rather than exploited past what the supply lines and the still-forming Soviet reserves would tolerate. It's a smaller story than the drive's best case, and a more repeatable one.",
             },
           ],
         };
@@ -5104,7 +5105,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "firmestLine43",
               outcome:
-                "Reasoned projection: this is the single firmest eastern line reachable anywhere in this campaign: a genuine counterfactual improvement over the historical autumn of 1943. It comes at the direct cost of the mobile reserve that would otherwise matter more later, in the west, and a stable eastern front, unfamiliar as that is, raises its own question about what it's in fact for.",
+                "Reasoned projection: this is the firmest eastern line Germany holds anywhere in the war: a genuine counterfactual improvement over the historical autumn of 1943. It comes at the direct cost of the mobile reserve that would otherwise matter more later, in the west, and a stable eastern front, unfamiliar as that is, raises its own question about what it's in fact for.",
             },
             {
               label: "Let the local crossing succeed; preserve the reserve for the west instead",
@@ -5156,7 +5157,7 @@ const CAMPAIGNS = {
           historicalRecord: true,
           contested: true,
           situation:
-            "A report arrives through the Ostministerium that the Foreign Office would prefer not to have in writing.\n\nPeter Kleist, an official with eastern-policy responsibilities, has been meeting Edgar Clauss, a Baltic German businessman in Stockholm with genuine access to the Soviet legation, who says Moscow is willing to discuss terms. Contacts of this kind are real and documented: they run across 1943, they touch Alexandrov of the Soviet foreign ministry's Central European desk, and Ribbentrop tolerated the exploration without ever being permitted to pursue it, because Hitler refused.\n\nWhat is genuinely disputed is what Stalin was doing. One reading has Moscow seriously testing a separate peace in a year when the second front kept not arriving and the Red Army was still absorbing enormous casualties. The other has the feelers as deliberate leverage, conducted loudly enough for London and Washington to hear, to extract commitments from allies Stalin did not trust. Serious historians hold both positions and the archives have not closed the question." +
+            "A report arrives through the Ostministerium that the Foreign Office would prefer not to have in writing.\n\nPeter Kleist, an official with eastern-policy responsibilities, has been meeting Edgar Clauss, a Baltic German businessman in Stockholm with genuine access to the Soviet legation, who says Moscow is willing to discuss terms. Contacts of this kind are real and documented: they run across 1943, they touch Alexandrov of the Soviet foreign ministry's Central European desk, and Ribbentrop tolerated the exploration without ever being permitted to pursue it, because Hitler refused.\n\nWhat is genuinely disputed is what Stalin was doing. One reading has Moscow seriously testing a separate peace in a year when the second front kept not arriving and the Red Army was still absorbing enormous casualties. The other has the feelers as deliberate leverage, conducted loudly enough for London and Washington to hear, to extract commitments from allies Stalin did not trust. Nobody in Berlin can tell which it is." +
             (flags.rommelLine43
               ? " One asymmetry is worth stating: the divisions released from Italy make any eastern line offered here more credible, because there is, this time, something standing behind the offer."
               : ""),
@@ -5167,23 +5168,23 @@ const CAMPAIGNS = {
               setFlags: { stockholm43: "pursued" },
               favor: -2,
               impact: { manpower: 0, fuel: 0, initiative: 1 },
-              next: "firmestLine43",
+              next: "vWeaponsProduction44",
               uncertain: [
                 {
                   weight: modWeight(20, meters.manpower),
                   title: "Moscow was listening",
                   setFlags: { stockholmSerious43: true },
                   impact: { manpower: 2, fuel: 1, initiative: 3 },
-                  next: "firmestLine43",
+                  next: "vWeaponsProduction44",
                   outcome:
-                    "SPECULATIVE: no separate peace happened, and the majority historical reading is that none was ever truly available. On this roll the minority reading is the true one: Moscow was testing rather than performing, and an approach willing to trade eastern territory for an end to the eastern war finds a counterparty prepared to talk. What that produces is not peace in any ordinary sense, and not yet an armistice: it is a channel that is now real, known to be real by the people in it, and carrying terms that will have to be either taken or abandoned while the war goes on around them.",
+                    "SPECULATIVE: no separate peace happened, and the majority historical reading is that none was ever truly available. Here the minority reading is the true one: Moscow was testing rather than performing, and an approach willing to trade eastern territory for an end to the eastern war finds a counterparty prepared to talk. What that produces is not peace in any ordinary sense, and not yet an armistice: it is a channel that is now real, known to be real by the people in it, and carrying terms that will have to be either taken or abandoned while the war goes on around them.",
                 },
                 {
                   weight: 100 - modWeight(20, meters.manpower),
                   title: "Leverage, and the file closes",
                   setFlags: { stockholmLeverage43: true },
                   impact: { manpower: 0, fuel: 0, initiative: 0 },
-                  next: "firmestLine43",
+                  next: "vWeaponsProduction44",
                   outcome:
                     "The majority reading, and what the documented contacts in fact produced: nothing. The channel stays open exactly as long as it is useful to Moscow, as something the Western allies can be permitted to hear about, and then goes quiet without ever having been a negotiation. Hitler's refusal to countenance the approach turns out to have cost nothing real, which is not the same as it having been correct. What the exploration does cost is standing, in a regime where the discovery that terms were discussed at all is not survivable for whoever discussed them.",
                 },
@@ -5196,7 +5197,7 @@ const CAMPAIGNS = {
               setFlags: { stockholm43: "closed" },
               favor: 1,
               impact: { manpower: 0, fuel: 0, initiative: 0 },
-              next: "firmestLine43",
+              next: "vWeaponsProduction44",
               outcome:
                 "What actually happened. The contacts were never authorized as negotiations, Hitler refused every approach on principle, and the file closed with nothing gained and nothing risked. It is worth being exact about what was theoretically declined here: the Allied position since Casablanca in January 1943 was unconditional surrender, declared jointly, and any separate eastern armistice required Stalin to break with it publicly. He did not, and the weight of the evidence is that he was never going to.",
             },
@@ -5219,7 +5220,7 @@ const CAMPAIGNS = {
               impact: { manpower: -1, fuel: -1, initiative: 0 },
               next: "vWeaponsProduction44",
               outcome:
-                "The aggressive read of a rare eastern stability: a local counterstroke is attempted from the newly firm line, on the theory that a genuine defensive success is wasted if it's only ever used defensively. It finds the same production arithmetic every other eastern ambition in this campaign has found: a firm line changes what's possible locally, not what the war's totals already decided.",
+                "The aggressive read of a rare eastern stability: a local counterstroke is attempted from the newly firm line, on the theory that a genuine defensive success is wasted if it's only ever used defensively. It finds the same production arithmetic every other eastern ambition has found: a firm line changes what's possible locally, not what the war's totals already decided.",
             },
             {
               label: "Bank it purely as a defensive asset: the stability itself is the win, don't spend it chasing more",
@@ -5322,7 +5323,7 @@ const CAMPAIGNS = {
                     title: "The historical paralysis, repeated",
                     impact: { manpower: -1, fuel: 0, initiative: -1 },
                     outcome:
-                      "What the record actually shows: nobody on staff is willing to wake him, the authorization arrives hours late regardless of the order given here, and the reserve moves into an Allied air supremacy that has had all morning to prepare for exactly this. Ordering the release doesn't change who's willing to act on the order at 4 a.m.: this campaign's honest accounting of a paralysis that was institutional, not a single man's decision to make differently.",
+                      "What the record actually shows: nobody on staff is willing to wake him, the authorization arrives hours late regardless of the order given here, and the reserve moves into an Allied air supremacy that has had all morning to prepare for exactly this. Ordering the release doesn't change who's willing to act on the order at 4 a.m.: a paralysis that was institutional, not a single man's decision to make differently.",
                   },
                 ],
               },
@@ -5350,7 +5351,7 @@ const CAMPAIGNS = {
                     title: "The strength was at the right beaches",
                     impact: { manpower: 0, fuel: 0, initiative: 2 },
                     outcome:
-                      "The dice break your way: enough of the forward-deployed strength sits behind the actual invasion beaches to make the first day truly murderous. Omaha's near-failure becomes the pattern rather than the exception, two beachheads link days late, and the lodgment that historically consolidated in a week takes a month to become secure. The landing still succeeds, naval gunfire and total air supremacy see to that, but at a cost in time and blood that echoes through the rest of 1944. The best D-Day outcome this campaign can honestly offer, and what happens in the weeks it buys is the next real question.",
+                      "The dice break your way: enough of the forward-deployed strength sits behind the actual invasion beaches to make the first day truly murderous. Omaha's near-failure becomes the pattern rather than the exception, two beachheads link days late, and the lodgment that historically consolidated in a week takes a month to become secure. The landing still succeeds, naval gunfire and total air supremacy see to that, but at a cost in time and blood that echoes through the rest of 1944. The best D-Day outcome on offer; what happens in the weeks it buys is the next question.",
                   },
                   {
                     weight: 100 - modWeight(45, meters.manpower),
@@ -5389,7 +5390,7 @@ const CAMPAIGNS = {
           title: "The Counterattack That Almost Wasn't",
           historicalRecord: false,
           situation: flags.hitlerWoken
-            ? "This is the narrow case this campaign reaches on D-Day itself: a panzer reserve actually moving while the beachhead is still hours old, something the real morning of June 6th never produced. Allied naval gunfire and total air supremacy over every approach road haven't gone anywhere, and neither has the fact that this counterattack is still outnumbered and outgunned in the air by a wide margin. What's real is that it exists at all, moving, before the lodgment has time to consolidate."
+            ? "This is the narrow case on D-Day itself: a panzer reserve actually moving while the beachhead is still hours old, something the real morning of June 6th never produced. Allied naval gunfire and total air supremacy over every approach road haven't gone anywhere, and neither has the fact that this counterattack is still outnumbered and outgunned in the air by a wide margin. What's real is that it exists at all, moving, before the lodgment has time to consolidate."
             : "The reserve is moving now, hours later than it needed to, into a beachhead that has had the entire day to dig in, bring armor ashore, and call in naval gunfire on anything that approaches in daylight. This is close to what the historical afternoon of June 6th actually looked like on the rare occasions a counterattack did reach the coast: arriving to find the moment it needed had already passed.",
           choices: flags.hitlerWoken
             ? [
@@ -5407,14 +5408,14 @@ const CAMPAIGNS = {
                       title: "The narrowest possible case: the spearhead reaches the water",
                       impact: { manpower: -1, fuel: 0, initiative: 1 },
                       outcome:
-                        "The single best result this campaign's D-Day content reaches anywhere, stated as narrowly as the odds that produced it: a panzer spearhead actually reaches the coast between two beach sectors before naval gunfire and air attack can mass against it. It does not undo the invasion, five sectors are ashore and the follow-on echelons keep coming regardless, but it costs the Allied buildup real time and forces a fight to reopen a corridor that historically never closed. The war's largest amphibious operation gets its one bad day.",
+                        "The best result of D-Day anywhere, stated as narrowly as the odds that produced it: a panzer spearhead actually reaches the coast between two beach sectors before naval gunfire and air attack can mass against it. It does not undo the invasion, five sectors are ashore and the follow-on echelons keep coming regardless, but it costs the Allied buildup real time and forces a fight to reopen a corridor that historically never closed. The war's largest amphibious operation gets its one bad day.",
                     },
                     {
                       weight: 100 - modWeight(15, meters.manpower),
                       title: "The likelier case: the drive doesn't survive the daylight",
                       impact: { manpower: -3, fuel: -1, initiative: 0 },
                       outcome:
-                        "What every honest accounting of Allied air supremacy over Normandy concludes: armor moving in daylight against a beachhead with total naval and air support overhead doesn't reach its objective, it reaches a series of burning columns well short of it. The reserve that moved faster than the historical record still arrives at the same conclusion the historical record reached, only at a higher cost, for having tried harder to avoid it.",
+                        "What every account of Allied air supremacy over Normandy concludes: armor moving in daylight against a beachhead with total naval and air support overhead doesn't reach its objective, it reaches a series of burning columns well short of it. The reserve that moved faster than the historical record still arrives at the same conclusion the historical record reached, only at a higher cost, for having tried harder to avoid it.",
                     },
                   ],
                 },
@@ -5472,18 +5473,18 @@ const CAMPAIGNS = {
               impact: { manpower: -2, fuel: -1, initiative: 0 },
               next: "bagration44",
               outcome:
-                "The gambler's read of a fast-closing window: committing every still-mobile formation to a single concentrated counter-stroke is the last version of this battle that could plausibly be called maneuver rather than siege. Allied air interdiction makes daylight movement suicidal and night movement slow, and the honest odds of a concentrated blow actually landing coherently, this late, are worse than the ones a fresher army faced on June 6th itself. It is tried anyway, because the alternative, watching the window close without having tried, is its own kind of answer.",
+                "The gambler's read of a fast-closing window: committing every still-mobile formation to a single concentrated counter-stroke is the last version of this battle that could plausibly be called maneuver rather than siege. Allied air interdiction makes daylight movement suicidal and night movement slow, and the odds of a concentrated blow landing coherently, this late, are worse than the ones a fresher army faced on June 6th itself. It is tried anyway, because the alternative, watching the window close without having tried, is its own kind of answer.",
             },
             {
               label: "Begin the deliberate fighting withdrawal to a shorter, more defensible interior line",
-              advisor: { name: "Rundstedt", position: "There is a version of this campaign in which the army is spent finding out the window has already closed. Better to hold a line chosen than one the beachhead's own growth chose." },
+              advisor: { name: "Rundstedt", position: "The army could be spent finding out the window has already closed. Better to hold a line chosen than one the beachhead's own growth chose." },
               historical: true,
               setFlags: { normandyConsolidation44: "withdraw" },
               favor: 1,
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "bagration44",
               outcome:
-                "The disciplined reading, and closer to what actually happened than the alternative: accepting that the maneuver phase is effectively over, and beginning the deliberate consolidation onto ground this command chooses rather than ground the beachhead's growth dictates. It concedes the week's one real opportunity in exchange for an army that enters the coming containment battle, the fight this campaign has already written in real depth around Caen, with more of itself intact and in better order than the gambler's version leaves behind.",
+                "The disciplined reading, and closer to what actually happened than the alternative: accepting that the maneuver phase is effectively over, and beginning the deliberate consolidation onto ground this command chooses rather than ground the beachhead's growth dictates. It concedes the week's one real opportunity in exchange for an army that enters the coming containment battle, the fight around Caen, with more of itself intact and in better order than the gambler's version leaves behind.",
             },
           ],
         };
@@ -5511,6 +5512,8 @@ const CAMPAIGNS = {
               ? " Army Group Center's line owes its current position to a 1941 campaign that spent its opening momentum in the south, at Kiev, rather than driving on this sector first."
               : ""),
           choices: (() => {
+            // As at Stalingrad (round 25 review): the 1944 collapse follows a war that left the record; on it, the front holds as it did.
+            const collapses = meters.manpower <= -5 && CAMPAIGNS.german.historicity(flags).ratio < 0.75;
             const base = [
             {
               label: "Weight the reserves south, behind Army Group North Ukraine, as FHO assesses",
@@ -5518,7 +5521,7 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { bagration: "south" },
               impact: { manpower: -2, fuel: 0, initiative: 0 },
-              next: meters.manpower <= -5 ? "collapse1944" : "july20Plot44",
+              next: collapses ? "collapse1944" : "july20Plot44",
               outcome:
                 "What happened, and the worst German intelligence failure of the war. Operation Bagration hit Army Group Center on June 22, three years to the day after Barbarossa, and effectively destroyed it: 28 divisions gone, casualties estimated between 300,000 and 450,000, a hole torn in the front that never closed. The 'fortified places' doctrine turned retreating divisions into surrounded ones. By most measures this, not Stalingrad, was the single most destructive defeat the German army ever suffered.",
             },
@@ -5527,7 +5530,7 @@ const CAMPAIGNS = {
               advisor: { name: "Model", position: "When every indicator agrees this perfectly it suggests an author, not an enemy, so split the reserve and insult both possibilities equally." },
               setFlags: { bagration: "hedge" },
               impact: { manpower: -2, fuel: -1, initiative: 0 },
-              next: meters.manpower <= -5 ? "collapse1944" : "july20Plot44",
+              next: collapses ? "collapse1944" : "july20Plot44",
               // Hidden-information choice: the situation text is explicit — "What FHO's confident
               // assessment doesn't know... You are being played by professionals, and the
               // assessment on your desk reads as your most reliable of the war." concealRoll keeps
@@ -5557,9 +5560,9 @@ const CAMPAIGNS = {
               setFlags: { bagration: "center" },
               favor: 1,
               impact: { manpower: -1, fuel: -1, initiative: 2 },
-              next: meters.manpower <= -5 ? "collapse1944" : "eastStand44",
+              next: collapses ? "collapse1944" : "eastStand44",
               outcome:
-                "The counterfactual best case, and an honest accounting of it: correctly weighting Center AND freeing commanders to trade space saves a meaningful fraction of the army group: the encirclements that historically consumed whole corps become fighting retreats instead. But 'saves a fraction' is the ceiling. The force ratios mean Belarus is lost on any version of this timeline; the difference is whether Army Group Center survives as an army or as a list of destroyed divisions. Also worth naming: rejecting your best-sourced intelligence assessment of the war, on a hunch, is not a repeatable decision procedure.",
+                "The counterfactual best case: correctly weighting Center AND freeing commanders to trade space saves a meaningful fraction of the army group: the encirclements that historically consumed whole corps become fighting retreats instead. But 'saves a fraction' is the ceiling. The force ratios mean Belarus is lost on any version of this timeline; the difference is whether Army Group Center survives as an army or as a list of destroyed divisions. Also worth naming: rejecting your best-sourced intelligence assessment of the war, on a hunch, is not a repeatable decision procedure.",
             },
             ];
             if (meters.manpower >= 3 && meters.initiative >= 3) {
@@ -5569,7 +5572,7 @@ const CAMPAIGNS = {
                 setFlags: { bagration: "center", bagrationReinforced: true },
                 favor: 2,
                 impact: { manpower: 1, fuel: -1, initiative: 1 },
-                next: meters.manpower <= -5 ? "collapse1944" : "eastStand44",
+                next: collapses ? "collapse1944" : "eastStand44",
                 outcome:
                   "The option only an unusually well-managed war can put on the table: rejecting FHO's confident-but-wrong assessment is the counterfactual best case on its own, and this path pairs it with real reserves the historical German army of June 1944 never had to allocate: the fruit of years spent not spending everything as it arrived. Army Group Center still gives ground; 2.3 million attackers see to that. But it retreats as a reinforced army rather than a thin one, and the difference shows in every fight this front has left.",
               });
@@ -5667,7 +5670,7 @@ const CAMPAIGNS = {
           title: "What the Preserved Army Is For",
           historicalRecord: false,
           situation:
-            "A really rare asset by this point in the war: an intact eastern field army, where history has only a casualty list. Belarus is still lost and the front has still bent badly, but there is an army to bend it with, rather than a gap. Meanwhile Normandy has broken open in the west, and Berlin's staff maps now show two fronts each capable of using every division this campaign has managed to preserve.",
+            "A really rare asset by this point in the war: an intact eastern field army, where history has only a casualty list. Belarus is still lost and the front has still bent badly, but there is an army to bend it with, rather than a gap. Meanwhile Normandy has broken open in the west, and Berlin's staff maps now show two fronts each capable of using every division the army has managed to preserve.",
           choices: [
             {
               label: "Hold it in the east: the front that just nearly collapsed needs it more than the one that's merely losing",
@@ -5688,7 +5691,7 @@ const CAMPAIGNS = {
               impact: { manpower: -1, fuel: -1, initiative: 1 },
               next: "july20Plot44",
               outcome:
-                "The harder-nosed strategic read: an army preserved in the east is spent reinforcing the west, on the theory that the eastern war's outcome is no longer contestable by any reserve this campaign could produce, while Normandy's is, for a little longer, still a fight rather than a formality. The transfer buys the western front real strength the historical summer never had. What it costs the east is a question this campaign will keep asking for the rest of the war.",
+                "The harder-nosed strategic read: an army preserved in the east is spent reinforcing the west, on the theory that the eastern war's outcome is no longer contestable by any reserve Germany could produce, while Normandy's is, for a little longer, still a fight rather than a formality. The transfer buys the western front real strength the historical summer never had. What it costs the east is a question for the rest of the war.",
             },
           ],
           };
@@ -5798,15 +5801,15 @@ const CAMPAIGNS = {
           title: "The Plot Against Hitler",
           historicalRecord: true,
           situation:
-            "A bomb detonates in the briefing hut at the Wolf's Lair. Hitler survives with minor injuries: a heavy oak table leg, positioned between him and the blast by chance, becomes within hours the subject of furious talk in Berlin about fate and providence. The conspiracy behind it, when it unravels over the following days, reaches deep into the officer corps: men who concluded, watching two more years of the war's arithmetic play out exactly as this campaign's own numbers have, that only removing Hitler could end it before total ruin.\n\nThe plot fails. What follows is not a battle: it is an internal reckoning, and it will cost the Wehrmacht some of its most experienced commanders regardless of how directly involved each one actually was.",
+            "A bomb detonates in the briefing hut at the Wolf's Lair. Hitler survives with minor injuries: a heavy oak table leg, positioned between him and the blast by chance, becomes within hours the subject of furious talk in Berlin about fate and providence. The conspiracy behind it, when it unravels over the following days, reaches deep into the officer corps: men who concluded, watching two more years of the war's arithmetic play out, that only removing Hitler could end it before total ruin.\n\nThe plot fails. What follows is not a battle: it is an internal reckoning, and it will cost the Wehrmacht some of its most experienced commanders regardless of how directly involved each one actually was.",
           choices: [
             {
               label: "Support the purge in full, as ordered: every implicated officer, however senior",
-              advisor: { name: "Keitel", position: "The Führer's order is unambiguous, as after Stalingrad and after every retreat this campaign has recorded, and loyalty is tested precisely when it is inconvenient." },
+              advisor: { name: "Keitel", position: "The Führer's order is unambiguous, as after Stalingrad and after every retreat since, and loyalty is tested precisely when it is inconvenient." },
               historical: true,
               setFlags: { july20: "purge" },
               impact: { manpower: -1, fuel: 0, initiative: 0 },
-              next: "rommelFate44",
+              next: "caenAttrition", // round 25 review: rommelFate44 (October) now follows Arnhem
               outcome:
                 "The People's Court convicted and executed thousands in the following months: a purge that reached deep into the officer corps' most experienced ranks, entirely apart from the moral weight of each individual case. One name on the implicated list belongs to a man whose actual degree of involvement remains debated by historians to this day, and whose public standing makes his case a decision of its own.",
             },
@@ -5816,9 +5819,9 @@ const CAMPAIGNS = {
               setFlags: { july20: "shield" },
               favor: 2,
               impact: { manpower: 1, fuel: 0, initiative: 0 },
-              next: "gestapoInquiry44",
+              next: "caenAttrition", // round 25 review: gestapoInquiry44 (October) now follows Arnhem
               outcome:
-                "An honest account of the narrow mercy that a real war effort under real pressure rarely allowed: a handful of operationally essential officers are quietly reassigned or protected rather than fully purged, at genuine political risk to whoever arranges it. It does nothing to undo the purge's broader human cost, which this campaign does not attempt to minimize, but it keeps a few more experienced commanders in the field for whatever remains of the war. The Gestapo's investigation, in the actual historical record, did not stay closed for long.",
+                "An honest account of the narrow mercy that a real war effort under real pressure rarely allowed: a handful of operationally essential officers are quietly reassigned or protected rather than fully purged, at genuine political risk to whoever arranges it. It does nothing to undo the purge's broader human cost, which nothing here minimizes, but it keeps a few more experienced commanders in the field for whatever remains of the war. The Gestapo's investigation, in the actual historical record, did not stay closed for long.",
             },
           ],
         };
@@ -5829,7 +5832,7 @@ const CAMPAIGNS = {
           title: "The Emissaries to Herrlingen",
           historicalRecord: true,
           situation:
-            "Field Marshal Rommel's name has surfaced in the widening inquiry: his actual degree of involvement in the plot is, and remains to this day, honestly disputed among historians who have studied the same evidence and reached different conclusions. What isn't disputed is his standing: the most publicly celebrated German commander of the war, a name the regime's own propaganda spent years building into a myth of clean, skillful soldiering distinct from the SS's crimes. A public trial and disgrace of that name is not the same political event as trying any other implicated officer. The regime has to decide whether Rommel's case gets the same process as everyone else's, or a different one.",
+            "Field Marshal Rommel's name has surfaced in the widening inquiry: his actual degree of involvement in the plot is unclear, and the evidence against him is what other men have said under Gestapo interrogation. What isn't disputed is his standing: the most publicly celebrated German commander of the war, a name the regime's own propaganda spent years building into a myth of clean, skillful soldiering distinct from the SS's crimes. A public trial and disgrace of that name is not the same political event as trying any other implicated officer. The regime has to decide whether Rommel's case gets the same process as everyone else's, or a different one.",
           choices: [
             {
               label: "Offer Rommel a private arrangement: quiet suicide framed as natural death, his family protected",
@@ -5837,7 +5840,7 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { rommelFate44: "quiet" },
               impact: { manpower: 0, fuel: 0, initiative: 0 },
-              next: "caenAttrition",
+              next: "ardennes",
               outcome:
                 "What actually happened: two generals arrive at Rommel's home in Herrlingen on October 14th with the offer and its unstated alternative: take the cyanide, receive a state funeral and an official death by heart failure, and his family keeps its pension and its safety, or face the People's Court and whatever it decides for all three. Rommel chooses the former. The public is told the Desert Fox died of injuries from an earlier strafing attack, and Hitler sends an official wreath to the funeral of a man his own regime just had killed. The myth survives intact. The man does not.",
             },
@@ -5846,7 +5849,7 @@ const CAMPAIGNS = {
               advisor: { name: "Himmler", position: "Every exception for a famous name teaches every officer watching that reputation is its own kind of immunity, and losing the propaganda value is better than teaching that lesson twice." },
               setFlags: { rommelFate44: "trial" },
               impact: { manpower: 0, fuel: 0, initiative: 0 },
-              next: "caenAttrition",
+              next: "ardennes",
               outcome:
                 "Not the historical choice, and one the regime's own propaganda ministry argues hardest against: subjecting the war's most publicly celebrated commander to the same process as every other implicated officer removes the appearance of favoritism at the direct cost of the myth that name was built to sustain. Whether Rommel was in fact more or less involved than the officers already convicted is a question a public proceeding would have to actually litigate rather than quietly avoid, and Goebbels's ministry spends real effort afterward managing a story it no longer fully controls.",
             },
@@ -5859,7 +5862,7 @@ const CAMPAIGNS = {
           title: "Valkyrie, Actually Live",
           historicalRecord: false,
           situation:
-            "This is the single largest departure from the historical record this entire campaign reaches, on either front. In the real July 20th, Hitler survived, called Berlin personally, and a Guard Battalion commander named Remer (hearing that voice, unmistakably alive) turned against the plotters within the hour and crushed Operation Valkyrie by evening. That phone call is the hinge historians identify as the plot's actual failure point, more than any single tactical mistake the conspirators made. It cannot happen here. Radio traffic from Berlin now carries two contradictory stories at once: Valkyrie's own cover narrative (that the SS has moved against the state, and the Replacement Army is restoring order) and a second, thinner stream of loyalist confusion from officials who don't yet know which story is true. What every serious counterfactual study of this exact moment agrees on: without Hitler's voice on the phone, Valkyrie's actual chances were real, not decisive: the officer corps' loyalty oaths ran deep, but so did four years of watching this war's arithmetic turn against everything those oaths were sworn to.",
+            "This is the largest departure from the historical record on either front. In the real July 20th, Hitler survived, called Berlin personally, and a Guard Battalion commander named Remer (hearing that voice, unmistakably alive) turned against the plotters within the hour and crushed Operation Valkyrie by evening. That phone call, more than any mistake the conspirators made, is where the real plot failed. It cannot happen here. Radio traffic from Berlin now carries two contradictory stories at once: Valkyrie's own cover narrative (that the SS has moved against the state, and the Replacement Army is restoring order) and a second, thinner stream of loyalist confusion from officials who don't yet know which story is true. What every serious counterfactual study of this exact moment agrees on: without Hitler's voice on the phone, Valkyrie's actual chances were real, not decisive: the officer corps' loyalty oaths ran deep, but so did four years of watching this war's arithmetic turn against everything those oaths were sworn to.",
           choices: [
             {
               label: "Recognize the Replacement Army's authority: back the government seeking to end the war",
@@ -5877,7 +5880,7 @@ const CAMPAIGNS = {
                   next: "valkyrieGovernment44",
                   impact: { manpower: 2, fuel: 1, initiative: 1 },
                   outcome:
-                    "The plotters' actual stated aim, achieved on odds this campaign judges real rather than certain: enough of the officer corps recognizes the new government for Valkyrie to hold Berlin and the western military districts, and within weeks a military government opens armistice contact with the Western Allies: Stauffenberg, Beck, and Goerdeler's circle were never unified on postwar terms, but ending the war before total occupation was the one goal every conspirator shared. This is not the earliest exit this campaign reaches (both armistice branches sign two years sooner, on their own separate roads) but it is the only one reached through actual regime change rather than the same government simply choosing differently, and it is reached by the one road no historical planning document ever mapped: a bomb, a table leg, and this campaign's own honest coin landing the other way.",
+                    "The plotters' actual stated aim, achieved on odds that were real rather than certain: enough of the officer corps recognizes the new government for Valkyrie to hold Berlin and the western military districts, and within weeks a military government opens armistice contact with the Western Allies: Stauffenberg, Beck, and Goerdeler's circle were never unified on postwar terms, but ending the war before total occupation was the one goal every conspirator shared. It is not the earliest exit (both armistices are signed two years sooner, on their own separate roads), but it is the only one reached through actual regime change rather than the same government simply choosing differently, and it is reached by the one road no historical planning document ever mapped: a bomb, a table leg, and a coin landing the other way.",
                 },
                 {
                   weight: 100 - modWeight(35, meters.manpower),
@@ -5898,7 +5901,7 @@ const CAMPAIGNS = {
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "caenAttrition",
               outcome:
-                "The reasoning that, on the balance of most serious counterfactual analysis, actually carries the officer corps: four years of oath and habit are a real force even against a bomb this campaign judges fully capable of killing him, and this headquarters' refusal to recognize a proclamation over confirmed succession is echoed widely enough that Valkyrie stalls outside Berlin. The war continues, but it continues under a leadership already visibly fractured, Himmler and the surviving party apparatus improvising an authority Hitler's own decree named but never expected to actually need this soon, on top of everything else this campaign has already cost.",
+                "The reasoning that, on the balance of most serious counterfactual analysis, actually carries the officer corps: four years of oath and habit are a real force even against a bomb fully capable of killing him, and this headquarters' refusal to recognize a proclamation over confirmed succession is echoed widely enough that Valkyrie stalls outside Berlin. The war continues, but it continues under a leadership already visibly fractured, Himmler and the surviving party apparatus improvising an authority Hitler's own decree named but never expected to actually need this soon, on top of everything else the war has already cost.",
             },
           ],
         };
@@ -5910,7 +5913,7 @@ const CAMPAIGNS = {
           historicalRecord: false,
           speculative: true,
           situation:
-            "SPECULATIVE: this node exists entirely downstream of a coin this campaign has already told you landed the conspirators' way; nothing below claims historical grounding beyond the counterfactual literature's own best reasoning about what a Stauffenberg-Beck-Goerdeler military government would have actually done next. Berlin and the western military districts recognize the new government's authority. What that government was never unified on, in life or in this file, is what to do with it: Goerdeler's own circle intended a West-only separate peace, holding the eastern front while negotiating with London and Washington alone. Every serious study of this exact question returns the same hard fact standing in that plan's way: the Casablanca declaration and Roosevelt's own private assurances to Stalin bound the Western Allies against exactly this kind of separate deal, precisely to deny any future German government the stab-in-the-back myth a separate peace would hand it.",
+            "SPECULATIVE: everything here follows from a coup that succeeded only in this projection; nothing below claims historical grounding beyond the counterfactual literature's own best reasoning about what a Stauffenberg-Beck-Goerdeler military government would have actually done next. Berlin and the western military districts recognize the new government's authority. What that government was never unified on, in life or in this file, is what to do with it: Goerdeler's own circle intended a West-only separate peace, holding the eastern front while negotiating with London and Washington alone. Every serious study of this exact question returns the same hard fact standing in that plan's way: the Casablanca declaration and Roosevelt's own private assurances to Stalin bound the Western Allies against exactly this kind of separate deal, precisely to deny any future German government the stab-in-the-back myth a separate peace would hand it.",
           choices: [
             {
               label: "Pursue Goerdeler's actual plan: hold the East, seek terms with the West alone",
@@ -5973,9 +5976,9 @@ const CAMPAIGNS = {
               setFlags: { gestapoInquiry44: "protectAgain" },
               favor: 2,
               impact: { manpower: 0, fuel: 0, initiative: -1 },
-              next: "caenAttrition",
+              next: "ardennes",
               outcome:
-                "The mercy is spent twice, which is rarer and more expensive than spending it once: the inquiry closes again, quietly, at a cost in standing that a headquarters this deep into the war can less afford to lose than it could in July. The officer survives the war in the field rather than in a cell. What the second favor in truth bought, beyond that one fact, is not something this campaign can price.",
+                "The mercy is spent twice, which is rarer and more expensive than spending it once: the inquiry closes again, quietly, at a cost in standing that a headquarters this deep into the war can less afford to lose than it could in July. The officer survives the war in the field rather than in a cell. What the second favor in truth bought, beyond that one fact, is not something anyone can price.",
             },
             {
               label: "Let the inquiry run its course: the risk of protecting them twice is no longer worth it",
@@ -5983,7 +5986,7 @@ const CAMPAIGNS = {
               historical: false,
               setFlags: { gestapoInquiry44: "letRun" },
               impact: { manpower: -1, fuel: 0, initiative: 0 },
-              next: "caenAttrition",
+              next: "ardennes",
               outcome:
                 "The harder, more self-protective choice: the inquiry proceeds without further interference, and an officer this headquarters once judged worth saving is not saved a second time. Whatever the war still needed from him, it does without, and the file records, without further comment, that the mercy shown in July had a limit, and this is where it was found.",
             },
@@ -6115,7 +6118,7 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { arnhem: "corridor" },
               impact: { manpower: 0, fuel: 0, initiative: 1 },
-              next: "ardennes",
+              next: flags.july20 === "purge" && !flags.rommelFate44 ? "rommelFate44" : flags.july20 === "shield" && !flags.gestapoInquiry44 ? "gestapoInquiry44" : "ardennes",
               outcome:
                 "Essentially what happened, and one of the last clear German defensive victories of the war: Model's improvised response cut the corridor repeatedly, and the British 1st Airborne at Arnhem was destroyed as a fighting force: roughly three-quarters of it killed or captured. The Rhine stayed uncrossed here until 1945.",
             },
@@ -6124,7 +6127,7 @@ const CAMPAIGNS = {
               advisor: { name: "Student", position: "The bridge is dramatic, but the estuary is decisive, and an Allied army that cannot be supplied does not need to be defeated." },
               setFlags: { arnhem: "scheldt" },
               impact: { manpower: 0, fuel: 1, initiative: -1 },
-              next: "ardennes",
+              next: flags.july20 === "purge" && !flags.rommelFate44 ? "rommelFate44" : flags.july20 === "shield" && !flags.gestapoInquiry44 ? "gestapoInquiry44" : "ardennes",
               uncertain: [
                 {
                   weight: modWeight(60, meters.fuel),
@@ -6147,7 +6150,7 @@ const CAMPAIGNS = {
               advisor: { name: "Rundstedt", position: "Two vital points and one reserve means both will be defended adequately, which is to say neither sufficiently." },
               setFlags: { arnhem: "split" },
               impact: { manpower: -1, fuel: 0, initiative: 0 },
-              next: "ardennes",
+              next: flags.july20 === "purge" && !flags.rommelFate44 ? "rommelFate44" : flags.july20 === "shield" && !flags.gestapoInquiry44 ? "gestapoInquiry44" : "ardennes",
               outcome:
                 "The allocation trap again, in miniature: two half-answers. The corridor battle grinds on longer without the concentrated counterattacks that historically broke it, and the Scheldt garrisons hold on the historical schedule rather than beyond it. Not a disaster, just the quiet, familiar cost of refusing to choose.",
             },
@@ -6180,14 +6183,12 @@ const CAMPAIGNS = {
               : "") +
             (flags.dunkirk === "push"
               ? " British XXX Corps, which historically helped seal the Meuse crossings against the northern shoulder of this offensive, draws on the same rebuilt formations still thinner in veteran leadership since Dunkirk: four and a half years and every decision since haven't fully closed that gap."
-              : " British XXX Corps, which historically helped seal the Meuse crossings against the northern shoulder of this offensive, is built substantially around units that trace back to the intact 1940 evacuation: one of the longer-running dividends of that first decision in this campaign."),
+              : " British XXX Corps, which historically helped seal the Meuse crossings against the northern shoulder of this offensive, is built substantially around units that trace back to the intact 1940 evacuation: one of the longer-running dividends of that first decision of the war."),
           choices: (() => {
             const fuelExhausted = meters.fuel <= -3;
             const base = [];
             {
               base.push({
-                checkLabel: "Matériel",
-                disabledReason: fuelExhausted ? "insufficient fuel to reach Antwerp or attempt any offensive" : undefined,
                 label: "Launch the Ardennes offensive",
                 advisor: { name: "Hitler", position: "One blow through the Ardennes, as in 1940, will crack the enemy coalition along its seam, because wars are won by will." },
                 historical: true,
@@ -6404,7 +6405,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "hungaryGamble45",
               outcome: fuelExhausted
-                ? "Not really a choice at all by this point: there was never enough fuel banked to attempt an offensive, so holding in place is the only option OKW's own staff would put forward. The fuel shortage that merely stalled the historical offensive short of Antwerp forecloses it outright here."
+                ? "Model's verdict, with the fuel returns to back it: there is not enough fuel banked to carry an offensive to the Meuse, let alone to Antwerp, and what is left is kept for the defense of the Rhine. The shortage that stalled the real offensive short of the Meuse is never put to the test."
                 : "Model's actual verdict on the plan, nearly word for word, and militarily the more defensible choice: it preserves forces to slow the Allied advance into Germany itself rather than gambling them on an offensive whose own planning documents admitted the fuel wasn't there.",
             });
             if (preservedReserve && !fuelExhausted) {
@@ -6424,6 +6425,9 @@ const CAMPAIGNS = {
         };
         },
         get hungaryGamble45() {
+          // Round 25 review: a drained army ends the war here only if the war has left the record; one fought on the record's orders
+          // goes on to the Oder, as the real one did, and to Flensburg.
+          const fightsOn = CAMPAIGNS.german.historicity(flags).ratio >= 0.75;
           return {
           date: "JANUARY – MARCH 1945",
           title: "The Last Reserve",
@@ -6444,7 +6448,7 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { lastReserve: "hungary" },
               impact: { manpower: -1, fuel: -1, initiative: 0 },
-              next: flags.ardennes === "hold" ? "rhineDefense45" : (meters.manpower || 0) >= -1 ? "reichStand45" : "END",
+              next: flags.ardennes === "hold" ? "rhineDefense45" : (meters.manpower || 0) >= -1 ? "reichStand45" : fightsOn ? "oderDefense45" : "END",
               outcome:
                 "Operation Spring Awakening, the last German offensive of the war, attacked at Lake Balaton in March 1945, into terrain the spring thaw had turned to marsh, and failed within two weeks. The oil fields were lost anyway, the last armored reserve was spent hundreds of kilometers from Berlin, and Guderian was dismissed for continuing to object. The war's final major decision repeated the pattern of a dozen before it: the resource argument won, and the resource was lost regardless.",
             },
@@ -6454,7 +6458,7 @@ const CAMPAIGNS = {
               setFlags: { lastReserve: "oder" },
               favor: 2,
               impact: { manpower: 1, fuel: 0, initiative: -1 },
-              next: flags.ardennes === "hold" ? "rhineDefense45" : (meters.manpower || 0) >= -1 ? "reichStand45" : "END",
+              next: flags.ardennes === "hold" ? "rhineDefense45" : (meters.manpower || 0) >= -1 ? "reichStand45" : fightsOn ? "oderDefense45" : "END",
               outcome:
                 "Guderian's position: a full SS panzer army on the Oder makes the Soviet drive on Berlin slower and costlier (weeks, plausibly, not months) and the honest fuel accounting undercuts the counterargument, since Hungarian crude could no longer be refined and distributed at scale under the bombing anyway. Berlin still falls; the question this choice actually decides is how many soldiers die in the time bought, and whether the front holds long enough for more of the army and population to move west before the end.",
             },
@@ -6463,14 +6467,15 @@ const CAMPAIGNS = {
               advisor: { name: "Jodl", position: "A compromise formation sent to Hungary might satisfy the Führer while the mass remains in the east, and it has the virtue of being approvable." },
               setFlags: { lastReserve: "split" },
               impact: { manpower: 0, fuel: -1, initiative: 0 },
-              next: flags.ardennes === "hold" ? "rhineDefense45" : (meters.manpower || 0) >= -1 ? "reichStand45" : "END",
+              next: flags.ardennes === "hold" ? "rhineDefense45" : (meters.manpower || 0) >= -1 ? "reichStand45" : fightsOn ? "oderDefense45" : "END",
               outcome:
-                "The allocation trap one final time, at the smallest scale yet: a single corps can neither hold the Hungarian oil region nor meaningfully change the Oder balance. This war has offered the choice between concentration and dispersion perhaps ten times in this campaign, and dispersion has never once been the right answer. It isn't here either.",
+                "The allocation trap one final time, at the smallest scale yet: a single corps can neither hold the Hungarian oil region nor meaningfully change the Oder balance.",
             },
           ],
         };
         },
         get rhineDefense45() {
+          const fightsOn = CAMPAIGNS.german.historicity(flags).ratio >= 0.75; // as at hungaryGamble45
           return {
           date: "MARCH 1945",
           title: "The Rhine and the Bridge",
@@ -6490,14 +6495,14 @@ const CAMPAIGNS = {
               advisor: { name: "Model", position: "A bridgehead is an infant to be killed in the cradle or raised as an enemy, and perhaps four days of cradle remain." },
               setFlags: { rhine45: "remagen" },
               impact: { manpower: -1, fuel: -1, initiative: 0 },
-              next: (meters.manpower || 0) >= -1 ? "reichStand45" : "END",
+              next: (meters.manpower || 0) >= -1 ? "reichStand45" : fightsOn ? "oderDefense45" : "END",
               uncertain: [
                 {
                   weight: modWeight(40, meters.fuel),
                   title: "The cradle blow lands",
                   impact: { manpower: -1, fuel: -1, initiative: 2 },
                   outcome:
-                    "The dice favor speed: the reserve reaches Remagen before the bridgehead can anchor, and a concentrated armored blow, the kind the historical March could only dream of, crushes the east-bank lodgment against the river. The bridge itself, already bomb-damaged, is finally dropped. It's the last clear German operational victory available anywhere in this campaign, and its honest price tag follows immediately: the Rhine is crossed elsewhere within weeks by deliberate assault, as it always would have been. A month bought, magnificently, and only a month.",
+                    "The dice favor speed: the reserve reaches Remagen before the bridgehead can anchor, and a concentrated armored blow, the kind the historical March could only dream of, crushes the east-bank lodgment against the river. The bridge itself, already bomb-damaged, is finally dropped. It's the last clear German operational victory of the war, and its price follows immediately: the Rhine is crossed elsewhere within weeks by deliberate assault, as it always would have been. A month bought, magnificently, and only a month.",
                 },
                 {
                   weight: 100 - modWeight(40, meters.fuel),
@@ -6514,7 +6519,7 @@ const CAMPAIGNS = {
               setFlags: { rhine45: "depth" },
               favor: 1,
               impact: { manpower: 1, fuel: 0, initiative: -1 },
-              next: (meters.manpower || 0) >= -1 ? "reichStand45" : "END",
+              next: (meters.manpower || 0) >= -1 ? "reichStand45" : fightsOn ? "oderDefense45" : "END",
               outcome:
                 "The conservative answer, and probably the correct one: no counterattack in March 1945 changes whether the Rhine is crossed, only where the reserve dies. A defense in depth east of the river (mobile, elastic, never encircled) slows the Western advance more per division than any riverbank stand, and keeps the reserve existing as a force the enemy must plan around. The Ruhr is still lost; the army defending it, against the pattern, is not lost with it.",
             });
@@ -6523,7 +6528,7 @@ const CAMPAIGNS = {
               advisor: { name: "Keitel", position: "The Führer has declared the Ruhr a fortress. Its industry is the war and its loss is the end, so the army stays with the factories." },
               setFlags: { rhine45: "ruhrPocket" },
               impact: { manpower: -2, fuel: 0, initiative: 0 },
-              next: (meters.manpower || 0) >= -1 ? "reichStand45" : "END",
+              next: (meters.manpower || 0) >= -1 ? "reichStand45" : fightsOn ? "oderDefense45" : "END",
               outcome:
                 "It runs the script the historical war already wrote: the historical Ruhr defense ended in April 1945 as the largest encirclement of the entire western war: over 300,000 men in the pocket, and Model, refusing to surrender an army group or to preside over its death, dissolving it by order and walking into a forest with his pistol. Tying the preserved reserve to fixed industry repeats the fortress mistake one final time, at the largest possible scale, in the war's last month.",
             });
@@ -6582,7 +6587,7 @@ const CAMPAIGNS = {
                     impact: { manpower: -2, fuel: -1, initiative: 1 },
                     next: "oderDefense45",
                     outcome:
-                      "The choice no historical February 1945 could have written down, because the army it required didn't exist by then. This path's did: years of decisions that didn't spend everything the moment they arrived leave a reserve real enough to reinforce the Oder without formally abandoning the Rhine. It doesn't change the war's arithmetic; nothing left in 1945 does. But for the first time this campaign, the choice isn't forced by what's already gone.",
+                      "The choice no historical February 1945 could have written down, because the army it required didn't exist by then. This path's did: years of decisions that didn't spend everything the moment they arrived leave a reserve real enough to reinforce the Oder without formally abandoning the Rhine. It doesn't change the war's arithmetic; nothing left in 1945 does. But for once, the choice isn't forced by what's already gone.",
                   },
                 ]
               : []),
@@ -6605,7 +6610,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "flensburg45",
               outcome:
-                "The most professionally executed version of it: an elastic defense makes the Rhine and every river behind it expensive without ever letting the army be pinned and destroyed: the longest coherent western resistance any path in this campaign can produce. Its consequence arrives on the same schedule: Berlin falls to Soviet assault with the west's best divisions three hundred miles away, facing the wrong enemy, by their own government's choice.",
+                "The most professionally executed version of it: an elastic defense makes the Rhine and every river behind it expensive without ever letting the army be pinned and destroyed: the longest coherent western resistance Germany ever mounts. Its consequence arrives on the same schedule: Berlin falls to Soviet assault with the west's best divisions three hundred miles away, facing the wrong enemy, by their own government's choice.",
             },
             {
               label: "Stand on the Rhine itself: no withdrawal from the river line",
@@ -6634,7 +6639,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "END",
               outcome:
-                "Substantially what the real Festung Norwegen did, extended by this path's deliberate weight behind it: the garrison outlasted the Reich itself, surrendering intact and unbeaten in the field days after the continental capitulation: the largest German force to end the war without ever being defeated. And the projection's honest coda: it changed nothing, because an army that is never engaged decides nothing. The fortress kept its men alive and its powder dry for a verdict that was rendered entirely elsewhere, which is, depending on the day you ask, either the emptiest result in this campaign or the most humane one.",
+                "Substantially what the real Festung Norwegen did, extended by this path's deliberate weight behind it: the garrison outlasted the Reich itself, surrendering intact and unbeaten in the field days after the continental capitulation: the largest German force to end the war without ever being defeated. And the projection's honest coda: it changed nothing, because an army that is never engaged decides nothing. The fortress kept its men alive and its powder dry for a verdict that was rendered entirely elsewhere, which is, depending on the day you ask, either the emptiest result of the war or the most humane one.",
             },
             {
               label: "Open surrender talks early: hand the intact army over cleanly before the continental collapse completes",
@@ -6654,7 +6659,10 @@ const CAMPAIGNS = {
           title: "Seelow Heights",
           historicalRecord: true,
           situation:
-            "Only reachable because the army you've husbanded is still coherent enough to fight a set-piece defensive battle this late: the historical version of this front was far more improvised. Zhukov's offensive across the Oder is coming, and the intelligence, unusually, is precise: a captured Soviet soldier has given the attack's exact hour, and Heinrici, the Wehrmacht's acknowledged master of defense, believes him.\n\nHis proposal is characteristic: quietly pull the infantry off the first trench line hours before the attack, let the largest artillery bombardment of the war fall on empty positions, then meet the assault from the second line while Zhukov's own searchlights, meant to blind the defenders, silhouette his infantry against the night. Hitler's standing doctrine says the opposite: not one step back from the forward line.",
+            ((meters.manpower || 0) >= -1
+              ? "The army you've husbanded is still coherent enough to fight a set-piece defensive battle this late, where the historical front was far more improvised. "
+              : "What holds the Oder is what the real April found there: burnt-out divisions filled out with Volkssturm, Luftwaffe ground crews and boys from the training schools, dug in on the Seelow Heights in front of Berlin. ") +
+            "Zhukov's offensive across the Oder is coming, and the intelligence, unusually, is precise: a captured Soviet soldier has given the attack's exact hour, and Heinrici, the Wehrmacht's acknowledged master of defense, believes him.\n\nHis proposal is characteristic: quietly pull the infantry off the first trench line hours before the attack, let the largest artillery bombardment of the war fall on empty positions, then meet the assault from the second line while Zhukov's own searchlights, meant to blind the defenders, silhouette his infantry against the night. Hitler's standing doctrine says the opposite: not one step back from the forward line.",
           choices: [
             {
               label: "Approve Heinrici's withdrawal trick: let the bombardment hit empty trenches",
@@ -6704,7 +6712,7 @@ const CAMPAIGNS = {
               impact: { manpower: -1, fuel: 0, initiative: 1 },
               next: "finalWeek45",
               outcome:
-                "What happened, and it is among the most somber facts the historical Battle of Berlin contains: boys as young as twelve fought and died defending a perimeter built partly on their conscription, alongside men well past conventional fighting age. It bought the defense real additional days, the ring held longer than its trained-troop strength alone would have managed, at a human cost the extra time does not offset, whatever this campaign's meters record.",
+                "What happened, and it is among the most somber facts the historical Battle of Berlin contains: boys as young as twelve fought and died defending a perimeter built partly on their conscription, alongside men well past conventional fighting age. It bought the defense real additional days, the ring held longer than its trained-troop strength alone would have managed, at a human cost the extra time does not offset.",
             },
             {
               label: "Limit the defense to trained regular forces: stand down the Volkssturm and Hitler Youth units",
@@ -6714,7 +6722,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "finalWeek45",
               outcome:
-                "Not the historical order, but Weidling's own postwar testimony suggests real reservations about the militia's use that he never acted on at the time. Releasing the least-trained conscripts from the line shortens the perimeter's defense by some days, which this campaign's meters record as a 'loss' of time. It is the one choice on this entire timeline that treats extending the war by a single further day as not straightforwardly worth its cost.",
+                "Not the historical order, but Weidling's own postwar testimony suggests real reservations about the militia's use that he never acted on at the time. Releasing the least-trained conscripts from the line shortens the perimeter's defense by some days. It is the one choice of the war that does not treat one more day of fighting as worth its cost.",
             },
           ],
         };
@@ -6725,7 +6733,7 @@ const CAMPAIGNS = {
           title: "The Final Week",
           historicalRecord: true,
           situation:
-            "Berlin is encircled or days from it, and one formation is left with freedom of action: Wenck's Twelfth Army, west of the city, young and improvised but intact. The order from the bunker is to relieve Berlin.\n\nWenck's staff has run the arithmetic and knows relief is impossible, but they've also noticed what IS possible: their front touches the Elbe, where the Americans have halted, and every hour they hold a corridor open, soldiers and civilians stream west across it to surrender to an army that isn't the one they've spent four years fighting. There are no meters left that matter here. This decision moves no lines on any map that will exist in a month. It's the last order, and it's only about people.",
+            "Berlin is encircled or days from it, and one formation is left with freedom of action: Wenck's Twelfth Army, west of the city, young and improvised but intact. The order from the bunker is to relieve Berlin.\n\nWenck's staff has run the arithmetic and knows relief is impossible, but they've also noticed what IS possible: their front touches the Elbe, where the Americans have halted, and every hour they hold a corridor open, soldiers and civilians stream west across it to surrender to an army that isn't the one they've spent four years fighting. This decision moves no lines on any map that will exist in a month. It is about people.",
           choices: [
             {
               label: "Order Twelfth Army to fight into Berlin: the relief attempt, as commanded",
@@ -7056,7 +7064,7 @@ const CAMPAIGNS = {
 
       if (flags.pathVariant === "armisticeWest") {
         return (
-          "SPECULATIVE BRANCH: this ending lies beyond what historical evidence supports, reached only through consecutive low-probability breaks the scholarly consensus argues against at every step. The western armistice of 1942 stops the shooting between Germany and Britain and settles nothing: the eastern war burns on alone, consuming the army at the historical rate against a state that has absorbed everything and remained a state. Occupied Europe stays occupied, and this campaign will not launder what that means: the regime's persecution and industrialized murder of Europe's Jews, and its documented plans for the peoples of the East, continue under the armistice exactly as before it, now unobserved by any western front. America, unattacked and openly hostile, accelerates a weapons program that was conceived with Germany's name on it; every year the 'pause' holds, that clock runs. The armistice is not a victory. It is an intermission purchased at odds this campaign computes below, in a war whose remaining roads still bend toward the same reckoning: later, larger, and by then possibly atomic." +
+          "SPECULATIVE BRANCH: this ending lies beyond what historical evidence supports, reached only through consecutive low-probability breaks the scholarly consensus argues against at every step. The western armistice of 1942 stops the shooting between Germany and Britain and settles nothing: the eastern war burns on alone, consuming the army at the historical rate against a state that has absorbed everything and remained a state. Occupied Europe stays occupied, and there is no laundering what that means: the regime's persecution and industrialized murder of Europe's Jews, and its documented plans for the peoples of the East, continue under the armistice exactly as before it, now unobserved by any western front. America, unattacked and openly hostile, accelerates a weapons program that was conceived with Germany's name on it; every year the 'pause' holds, that clock runs. The armistice is not a victory. It is an intermission purchased at long odds, in a war whose remaining roads still bend toward the same reckoning: later, larger, and by then possibly atomic." +
           (flags.westArmisticeAftermath42 === "east"
             ? " The strength the armistice freed went east, testing what a fully reinforced eastern front could do that the historical two-front war never allowed: a harder war against Kuibyshev, not a won one, fought at the cost of the one western peace this branch had just spent three stacked improbabilities to reach."
             : flags.westArmisticeAftermath42 === "hold"
@@ -7068,9 +7076,9 @@ const CAMPAIGNS = {
       }
       if (flags.pathVariant === "eastArmistice") {
         return (
-          "SPECULATIVE BRANCH: this ending lies beyond what historical evidence supports: it required Japan's improbable northern turn, Moscow's fall, and a state fracture the strong scholarly consensus holds did not await any military outcome. The Volga armistice ends the shooting war in the east and hands the regime the thing history never gave it, and this campaign states plainly what its own planning documents say that thing was for: the occupied East under this government means dispossession, enslavement, and mass death on a continental scale, beginning, not ending, with the armistice's signature. Meanwhile the war does not pause: Britain unbeaten, America arming, and a program in the New Mexico desert running on its own unbroken clock toward the summer of 1945: conceived for Germany, and on this path still aimed there. The eastern armistice is the rarest branch this campaign contains, and its honest summary is the darkest: not a German victory, but the catastrophe changing hands, on a clock." +
+          "SPECULATIVE BRANCH: this ending lies beyond what historical evidence supports: it required Japan's improbable northern turn, Moscow's fall, and a state fracture the strong scholarly consensus holds did not await any military outcome. The Volga armistice ends the shooting war in the east and hands the regime the thing history never gave it, and the regime's own planning documents say plainly what that thing was for: the occupied East under this government means dispossession, enslavement, and mass death on a continental scale, beginning, not ending, with the armistice's signature. Meanwhile the war does not pause: Britain unbeaten, America arming, and a program in the New Mexico desert running on its own unbroken clock toward the summer of 1945: conceived for Germany, and on this path still aimed there. The eastern armistice is the rarest outcome of the war, and the darkest: not a German victory, but the catastrophe changing hands, on a clock." +
           (flags.volgaAftermath42 === "west"
-            ? " The army freed by the armistice turned west, testing an undistracted Atlantic Wall for the first and only time this campaign reaches that exact question: a longer intermission, purchased with the rarest asset this branch produced, against a clock that kept running regardless of the test."
+            ? " The army freed by the armistice turned west, testing an undistracted Atlantic Wall for the first and only time: a longer intermission, purchased with the rarest asset this branch produced, against a clock that kept running regardless of the test."
             : flags.volgaAftermath42 === "hold"
             ? " The army freed by the armistice stayed in place, this branch's own final answer that consolidation was worth more than a wider gamble: the one choice available that didn't spend what three stacked improbabilities had just bought."
             : "") +
@@ -7080,11 +7088,11 @@ const CAMPAIGNS = {
       }
       if (flags.hitlerDead44 === "valkyrieSucceeds" && flags.valkyrieGovernment44Result !== "refused") {
         return (
-          "SPECULATIVE BRANCH: this ending lies beyond what historical evidence supports, and it is reached by a narrower door than either armistice branch: not a strategic choice compounding over years, but a single afternoon's margin, run the other way, on July 20, 1944. Hitler's actual survival came down to a table leg and a decision made hours earlier for unrelated reasons to hold a briefing in a wooden hut rather than the reinforced bunker nearby. Here, that margin didn't hold. What follows plausibly could have happened on the historical timeline (this campaign's own honest reading of the counterfactual literature says Valkyrie's chances without Hitler's phone call to Berlin were real, not decisive) and on this path, the coin landed on the conspirators' side. A military government under Stauffenberg's circle holds Berlin and the western military districts and opens armistice contact with the Western Allies." +
+          "SPECULATIVE BRANCH: this ending lies beyond what historical evidence supports, and it is reached by a narrower door than either armistice branch: not a strategic choice compounding over years, but a single afternoon's margin, run the other way, on July 20, 1944. Hitler's actual survival came down to a table leg and a decision made hours earlier for unrelated reasons to hold a briefing in a wooden hut rather than the reinforced bunker nearby. Here, that margin didn't hold. What follows plausibly could have happened on the historical timeline (the counterfactual literature says Valkyrie's chances without Hitler's phone call to Berlin were real, not decisive) and here the coin landed on the conspirators' side. A military government under Stauffenberg's circle holds Berlin and the western military districts and opens armistice contact with the Western Allies." +
           (flags.valkyrieGovernment44 === "allFronts"
             ? " That contact came the harder way, too: this government asked Moscow for terms alongside London and Washington, got the silence back that Stalin's own well-documented suspicion of exactly this kind of coup made all but certain, and earned Western trust precisely by not trying to game the difference."
             : " That contact came on the second attempt: the West-only separate peace Goerdeler's own circle actually intended was refused once, on the Casablanca policy's own terms, before a working channel finally opened anyway.") +
-          " It is not the earliest exit this campaign reaches (both armistice branches sign two years sooner, on their own separate roads) but it is the only ending reached through the regime itself changing hands rather than the same government simply choosing differently. What it does not undo: the eastern war, the occupied territories, or a New Mexico desert program that was never contingent on who signed a western armistice to keep running. A different door, opened by the narrowest margin this campaign models anywhere, not a better one." +
+          " It is not the earliest exit (both armistices are signed two years sooner, on their own separate roads), but it is the only ending reached through the regime itself changing hands rather than the same government simply choosing differently. What it does not undo: the eastern war, the occupied territories, or a New Mexico desert program that was never contingent on who signed a western armistice to keep running. A different door, opened by the narrowest margin of the war, not a better one." +
           " " +
           meterLine
         );
@@ -7092,7 +7100,7 @@ const CAMPAIGNS = {
       if (flags.pathVariant === "noBarbarossa") {
         const medNote =
           flags.med41 === "suez"
-            ? " The Suez axis delivered the most complete regional victory in this campaign, and demonstrated its own ceiling, since no Mediterranean conquest touched the Atlantic or the arithmetic behind it."
+            ? " The Suez axis delivered the most complete regional victory of the war, and showed its own ceiling, since no Mediterranean conquest touched the Atlantic or the arithmetic behind it."
             : flags.med41 === "gibraltar"
             ? " The Gibraltar gambit staked the Mediterranean strategy on Franco's signature: the campaign's decisive battle was diplomatic, and it was fought in Madrid."
             : flags.med41 === "fortress"
@@ -7116,12 +7124,12 @@ const CAMPAIGNS = {
             : " The retaliation campaign repeated the historical Reich's worst air-war trade, buying headlines with the fighters the defense needed";
         const ending =
           flags.atomic45 === "terms"
-            ? `capitulation came around ${end.prose}, sought before the new weapon spoke: unconditional surrender with the fortress intact: of every path in this campaign, the one that ends with the most German cities standing and the most people alive, and it is still total defeat.`
+            ? `capitulation came around ${end.prose}, sought before the new weapon spoke: unconditional surrender with the fortress intact: of every way the war could end, the one with the most German cities standing and the most people alive, and it is still total defeat.`
             : flags.atomic45 === "fightOn"
             ? `the fortress fought on into the shadow it could not see, and around ${end.prose} the weapon conceived for Germany was used on Germany (one city, the wait, another) until the same unconditional capitulation arrived by the worst of all available roads.`
             : `the atomic race consumed the war's final year and closed nothing, the gap was measured in reactor-years that did not exist, and capitulation arrived around ${end.prose} under conventional and then atomic pressure, with a scientific footnote where a strategy should have been.`;
         return (
-          "This was the war that never went east: the deepest projection this campaign contains, since no German planning document ever seriously mapped it: the regime's entire ideology pointed at the decision you cancelled. What followed was a siege, not a campaign. The army history destroyed in Russia stayed intact and unused; the Soviet Union grew stronger every uncontested quarter; and the Anglo-American war arrived anyway, by air and by blockade, against industry it could reach and imports it could throttle." +
+          "This was the war that never went east: the deepest projection of all, since no German planning document ever seriously mapped it: the regime's entire ideology pointed at the decision you cancelled. What followed was a siege, not a campaign. The army history destroyed in Russia stayed intact and unused; the Soviet Union grew stronger every uncontested quarter; and the Anglo-American war arrived anyway, by air and by blockade, against industry it could reach and imports it could throttle." +
           bomberNote +
           " but the strategic position never changed, because it could not: the fortress had no way to reach the powers besieging it." +
           medNote +
@@ -7165,7 +7173,7 @@ const CAMPAIGNS = {
       let dateClause;
       const dur = this.endurance(flags, meters);
       if (dur >= 4) {
-        dateClause = `Organized resistance on this path continues to around ${end.prose}: months past the historical surrender, one of the longest defenses this campaign can honestly construct.`;
+        dateClause = `Organized resistance on this path continues to around ${end.prose}: months past the historical surrender, one of the longest defenses Germany could have mounted.`;
       } else if (dur >= 2) {
         dateClause = `The end comes around ${end.prose}, behind the historical schedule: time bought at nearly every gate where it was for sale.`;
       } else if (dur <= -2) {
@@ -7272,7 +7280,7 @@ const CAMPAIGNS = {
       if (flags.atomic45 === "contestDelivery" && !flags.deliveryDelayed45)
         add(9, "Everything the fighter arm had was held back to intercept a single aeroplane. It came at a time and on a track the defense could not pre-position against, and the reserve waiting for a warning received none until the flash.");
       if (flags.dispersedReich45)
-        add(10, "The answer to the bomb was to stop being a target: cities evacuated, industry buried, a state deliberately taken apart until there was no centre left whose destruction would end anything. It worked, in the narrow sense that dispersal always worked for Speer, and it bought months measured against a civilian population moved into the countryside ahead of a winter for which nobody had planned rations. This campaign's longest war is also the one where the distance between a strategy succeeding and it being worth doing is widest.");
+        add(10, "The answer to the bomb was to stop being a target: cities evacuated, industry buried, a state deliberately taken apart until there was no centre left whose destruction would end anything. It worked, in the narrow sense that dispersal always worked for Speer, and it bought months measured against a civilian population moved into the countryside ahead of a winter for which nobody had planned rations. The longest war is also the one where the distance between a strategy succeeding and it being worth doing is widest.");
       if (flags.reichStand === "west")
         add(9, "The final defense was weighted west: the one strategic posture no German command of 1945 ever chose on purpose, taken here with open eyes about which occupation map it draws.");
       if (flags.reichStand === "north")
@@ -7280,9 +7288,9 @@ const CAMPAIGNS = {
       if (flags.reichStand === "both")
         add(9, "Both fronts were contested at once in February 1945: a choice no historical German command had the reserve left to make, and this one only had because of what wasn't spent to get here.");
       if (flags.westStand === "elastic")
-        add(6, "Model's elastic Rhine defense was the longest coherent western resistance any path in this campaign produces: professionally immaculate, and pointed at the wrong enemy by its own government's decision.");
+        add(6, "Model's elastic Rhine defense was the longest coherent western resistance Germany ever mounted: professionally immaculate, and pointed at the wrong enemy by its own government's decision.");
       if (flags.caseYellow === "original")
-        add(10, "The Manstein Plan was set aside for the safer Schlieffen-derived original: the single earliest and most consequential divergence this campaign can reach, before the war was six weeks old.");
+        add(10, "The Manstein Plan was set aside for the safer Schlieffen-derived original: the earliest and most consequential divergence of all, before the war was six weeks old.");
       if (flags.caseYellowOriginal40 === "press")
         add(8, "Without the Ardennes encirclement, France was ground down rather than trapped: a costlier, six-weeks-later collapse with no Dunkirk pocket ever forming, and a BEF that walked home rather than being lifted off a beach under fire.");
       if (flags.caseYellowOriginal40 === "consolidate")
@@ -7294,7 +7302,7 @@ const CAMPAIGNS = {
       if (flags.berlinDefense45 === "regulars")
         add(9, "Berlin's Volkssturm and Hitler Youth conscripts were stood down from the final defense rather than committed: the one point in this entire file where extending the war further was treated as not worth what doing so would have cost.");
       if (flags.moscowCaptured)
-        add(10, "Moscow itself fell in the winter of 1941: the rarest divergence reachable in this campaign, requiring Japan to strike north instead of south. It changed nothing that mattered: the government, the factories, and the war continued from the Volga exactly as the historians who dismiss 'Moscow would have ended it' always said it would.");
+        add(10, "Moscow itself fell in the winter of 1941: the rarest divergence of all, requiring Japan to strike north instead of south. It changed nothing that mattered: the government, the factories, and the war continued from the Volga exactly as the historians who dismiss 'Moscow would have ended it' always said it would.");
       if (flags.surrenderPath === "westOnly")
         add(9, "Dönitz's actual attempt at a western-only surrender was made and refused, but the days it bought before the full capitulation at Reims and Karlshorst carried real people west ahead of the Soviet advance who otherwise would not have made it.");
       if (flags.surrenderPath === "redoubt")
@@ -7310,23 +7318,23 @@ const CAMPAIGNS = {
       if (flags.norway === "limited")
         add(5, "The limited Norway landings preserved the surface fleet Weserübung otherwise spent: a quiet naval thread running under the whole Channel Question that followed it.");
       if (flags.japan === "pressNorth" && flags.siberianReserves !== "diverted")
-        add(3, "Tokyo was pressed hard toward Siberia and went south anyway: a reminder that not every diplomatic effort in this campaign was ever going to bend the decision it targeted.");
+        add(3, "Tokyo was pressed hard toward Siberia and went south anyway: not every diplomatic effort was ever going to bend the decision it targeted.");
       if (flags.med42 === "malta")
         add(8, "Taking Malta rewrote the Mediterranean's arithmetic for the rest of the war: the one theater where a single island really was the fulcrum its advocates claimed.");
       if (flags.usWar === "withheld")
-        add(8, "The withheld declaration of December 1941 ran quietly under everything after it: American weight arrived months late: one of the few favorable long-range trades in this campaign, though it delayed, never prevented, the same ending.");
+        add(8, "The withheld declaration of December 1941 ran quietly under everything after it: American weight arrived months late: one of the few favorable long-range trades of the war, though it delayed, never prevented, the same ending.");
       if (flags.bagration === "center")
         add(8, "Rejecting FHO's confident summer 1944 assessment saved a meaningful fraction of Army Group Center: the largest single divergence-for-the-better available, and the least repeatable, since it meant overruling your best-sourced intelligence on instinct.");
       if (flags.rhine45 === "remagen")
         add(8, "The Remagen gamble, spending the preserved western reserve against the bridgehead, was this path's boldest hour, whichever way its dice fell: the one moment the husbanded strength was asked to do more than delay.");
       if (flags.eastFront === "moscow")
-        add(7, "The Kiev refusal in August 1941 was the great divergence of this campaign: every eastern battle after it was fought on a projected map.");
+        add(7, "The Kiev refusal in August 1941 was the great divergence of this war: every eastern battle after it was fought on a projected map.");
       if (flags.eastFront === "doubleEnvelopment")
         add(7, "The double envelopment of 1941, reachable only by banking time twice, was the most resourced gamble any timeline of this war contains.");
       if (flags.stalingrad === "breakout" || flags.stalingrad === "early")
-        add(7, "Sixth Army left the Volga as an army: the single largest body of men any decision in this campaign moves from the dead column to the living.");
+        add(7, "Sixth Army left the Volga as an army: the largest body of men any single decision moved from the dead column to the living.");
       if (flags.dunkirk === "push")
-        add(7, "One thread runs the full length of this campaign back to May 1940: pressing the attack at Dunkirk thinned the veteran leadership Britain historically rebuilt around: a quiet effect, still present in the British sector a dozen decisions later.");
+        add(7, "One thread runs the full length of the war back to May 1940: pressing the attack at Dunkirk thinned the veteran leadership Britain historically rebuilt around: a quiet effect, still present in the British sector a dozen decisions later.");
       if (flags.normandy === "waterline")
         add(7, "Rommel's waterline doctrine met its one morning at Normandy: a whole coastline built for twenty-four hours, and everything staked on WHERE.");
       if (flags.rhine45 === "ruhrPocket")
@@ -7352,7 +7360,7 @@ const CAMPAIGNS = {
       if (flags.caseBlue === "defensive")
         add(6, "Cancelling the 1942 offensive closed the Stalingrad chapter before it opened: the war's most famous pocket never formed on this path.");
       if (flags.maltaPath === "offensive")
-        add(5, "The supplied desert offensive was the best North Africa reachable anywhere in this campaign, and still bought the theater a year, not a verdict.");
+        add(5, "The supplied desert offensive was the best Germany did in North Africa, and still bought the theater a year, not a verdict.");
       if (flags.maltaPath === "fortress")
         add(5, "The supplied fortress at Alamein quietly became the best-value theater of the war: purchased by an island assault most timelines never attempted.");
       if (flags.alamein === "withdraw")
@@ -7384,7 +7392,7 @@ const CAMPAIGNS = {
       if (flags.priority1943 === "eastFirst")
         add(4, "The Dnieper got its divisions before Italy did: the east prioritized at the price of a contested peninsula.");
       if (flags.dnieper === "sealed")
-        add(4, "The Dnieper crossing was sealed with the last mobile reserve: the firmest eastern line this campaign can reach.");
+        add(4, "The Dnieper crossing was sealed with the last mobile reserve: the firmest eastern line of the war.");
       if (flags.dnieper === "conceded")
         add(4, "The Kiev crossing was conceded to bank the reserve for the west: a local defeat purchased on purpose.");
       if (flags.bagration === "hedge")
@@ -7404,9 +7412,9 @@ const CAMPAIGNS = {
       if (flags.italyOutcome === "unstable")
         add(3, "The thin Italian garrison saved divisions in 1943 and paid them back with interest as the partisan war grew.");
       if (flags.dunkirk === "halt")
-        add(1, "And one thread runs back to May 1940: the halt at Dunkirk let Britain's army escape intact: the historical baseline every later British formation in this campaign quietly stands on.");
+        add(1, "And one thread runs back to May 1940: the halt at Dunkirk let Britain's army escape intact: the historical baseline every later British formation stands on.");
       if (flags.bagrationReinforced)
-        add(9, "Center didn't just get the correct call against FHO's assessment: it got real reserves behind that call, years of husbanded strength spent on the single morning this campaign argues was worth more than any other. The retreat that follows is still a retreat. It is not a rout.");
+        add(9, "Center didn't just get the correct call against FHO's assessment: it got real reserves behind that call, years of husbanded strength spent on the single morning that mattered most. The retreat that follows is still a retreat. It is not a rout.");
       if (flags.east42 === "launched")
         add(8, "The postponed invasion was launched anyway, a year late rather than never: settling the staff's argument by force. The extra year of preparation bought a coherent opening. It did not buy back the dividend that only the historical 1941's unprepared defender had to give.");
       if (flags.southernFront1943 === "reinforceKursk")
@@ -7453,8 +7461,8 @@ const CAMPAIGNS = {
           "None of these paths were ever going to end in a German victory or a negotiated peace: the combined industrial, manpower, and material advantage of the Allied and Soviet war effort by 1943 was not something choices at the OKW level could close.";
       } else {
         closing = [
-          "However far this war diverged, its destination never moved: no branch in this campaign reaches a German victory or a negotiated peace, because the industrial arithmetic of the Allied and Soviet war effort was never a variable OKW decisions could touch.",
-          "Every road in this campaign bends the same way in the end: toward defeat, not around it. What changed was never whether, only when and at what cost.",
+          "However far this war diverged, its destination never moved: no version of it reaches a German victory or a negotiated peace, because the industrial arithmetic of the Allied and Soviet war effort was never a variable OKW decisions could touch.",
+          "Every road bends toward defeat, not around it. What changed was never whether, only when and at what cost.",
           "OKW could shape the shape of the loss. It was never in a position to change the fact of it.",
         ][Math.abs((meters.manpower || 0) + (meters.fuel || 0) + (meters.initiative || 0)) % 3];
       }
@@ -7490,9 +7498,9 @@ const CAMPAIGNS = {
       }
       if (flags.pathVariant === "noBarbarossa") {
         return flags.atomic45 === "terms"
-          ? "A year past capitulation, occupied Germany looks closer to the historical postwar photographs than any other branch this campaign reaches: a surrender sought and accepted before the new weapon was used in anger, with more cities standing to be occupied and more of a population left to administer the peace among."
+          ? "A year past capitulation, occupied Germany looks closer to the historical postwar photographs than any other ending: a surrender sought and accepted before the new weapon was used in anger, with more cities standing to be occupied and more of a population left to administer the peace among."
           : flags.atomic45 === "fightOn"
-          ? "A year past the atomic strikes that finally ended the fortress war, the occupied ground is administered around craters history's Germany never had to include in its own accounting: a peace built on the one use of the weapon this campaign's cancelled eastern front never prevented, only postponed."
+          ? "A year past the atomic strikes that finally ended the fortress war, the occupied ground is administered around craters history's Germany never had to include in its own accounting: a peace built on the one use of the weapon the cancelled eastern front never prevented, only postponed."
           : "A year past a capitulation that arrived by conventional exhaustion with an atomic footnote attached, the postwar administration is assembling over a Germany whose final year was a siege rather than a front: a different ledger of damage than the historical one, not a lighter one.";
       }
       if (flags.pathVariant === "collapse44") {
@@ -7508,7 +7516,7 @@ const CAMPAIGNS = {
           : dur <= -2
           ? "The occupation arrives early enough that its first year runs alongside fighting still active elsewhere in Europe: administration and combat overlapping in a way the historical, more sequential ending mostly avoided."
           : "The occupation follows close to the historical sequence: four zones, a shared administration in Berlin already showing the friction that will hardly stay contained to Germany, and a tribunal being assembled at Nuremberg to try the leadership this command answered to.";
-      return `${admin} Within the year, war-crimes proceedings open against the surviving political and military leadership: a process this file's own advisor dossiers already carry forward for the men this command actually dealt with. What doesn't wait a year: the occupation zones agreed at Yalta hardening into the division that will define Europe's next half-century, a fact no branch of this campaign's choices was ever positioned to prevent.`;
+      return `${admin} Within the year, war-crimes proceedings open against the surviving political and military leadership: a process this file's own advisor dossiers already carry forward for the men this command actually dealt with. What doesn't wait a year: the occupation zones agreed at Yalta hardening into the division that will define Europe's next half-century, a fact no German choice was ever positioned to prevent.`;
     },
   },
 
@@ -7814,7 +7822,7 @@ const CAMPAIGNS = {
           title: "The Memorandum",
           historicalRecord: true,
           situation:
-            "Warnings of every kind say that the Germans will attack, and Stalin does not believe that it will happen this summer. On 15 May a draft is put before him, 'Considerations on the plan of strategic deployment of the armed forces of the Soviet Union', in the names of Zhukov and Timoshenko, with Vasilevsky named in most accounts as its drafter. It is read in two ways. Most accounts take it to propose forestalling the German deployment by a first strike. Other historians read its practical core as something plainer: begin to mobilise, bring the armies of the interior districts up to the line of the Dnieper and the Western Dvina, and mass the army in one echelon instead of leaving it in the three thin ones it stands in. The Kiev district shows why: nine rifle divisions in the first echelon, fifteen more in the second, in deep corps, and the third, the 16th and 19th Armies, still unloading at railway stations, against a German group that stands in a single echelon of eighteen infantry divisions with five in reserve. The Red Army could not have struck in May in any case: the new corps have no tanks, the mobilisation plan is not complete and the second-line armies are still in the interior. In May the General Staff has begun to move armies from the interior towards the Dvina and the Dnieper, and about 800,000 reservists have been called to 'training camps'; the movements are said to have slowed as the expected date of the attack passed, and to have been taken up in earnest only in the second week of June." +
+            "Warnings of every kind say that the Germans will attack, and Stalin does not believe that it will happen this summer. On 15 May a draft is put before him, 'Considerations on the plan of strategic deployment of the armed forces of the Soviet Union', in the names of Zhukov and Timoshenko, in Vasilevsky's handwriting. It can be read in two ways. Read one way, it proposes forestalling the German deployment by a first strike. Read the other, its practical core is plainer: begin to mobilise, bring the armies of the interior districts up to the line of the Dnieper and the Western Dvina, and mass the army in one echelon instead of leaving it in the three thin ones it stands in. The Kiev district shows why: nine rifle divisions in the first echelon, fifteen more in the second, in deep corps, and the third, the 16th and 19th Armies, still unloading at railway stations, against a German group that stands in a single echelon of eighteen infantry divisions with five in reserve. The Red Army could not have struck in May in any case: the new corps have no tanks, the mobilisation plan is not complete and the second-line armies are still in the interior. In May the General Staff has begun to move armies from the interior towards the Dvina and the Dnieper, and about 800,000 reservists have been called to 'training camps'; the movements are said to have slowed as the expected date of the attack passed, and to have been taken up in earnest only in the second week of June." +
             (flags.readiness >= 2 ? " The army is better placed than the record's was, and the arguments for waiting and for striking are both a good deal stronger for it." : flags.readiness <= -1 ? " The army is worse placed than the record's was, and what is on the table is a plan for an army that is not there." : ""),
           choices: [
             {
@@ -7938,7 +7946,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "brodyCounterstroke41",
                             outcome:
-                "Not the historical choice: Stalin's early instinct ran the opposite direction, and few commanders survived arguing for it in June 1941. An earlier, more disciplined withdrawal preserves meaningfully more of the pre-war army, at the direct cost of ceding territory and industrial capacity faster than the historical retreat did. The trade this campaign will keep returning to, men against ground, opens here at its most extreme.",
+                "Not the historical choice: Stalin's early instinct ran the opposite direction, and few commanders survived arguing for it in June 1941. An earlier, more disciplined withdrawal preserves meaningfully more of the pre-war army, at the direct cost of ceding territory and industrial capacity faster than the historical retreat did. The trade of men against ground opens here at its most extreme.",
               uncertain: flags.hardMode
                 ? [
                     {
@@ -7947,7 +7955,7 @@ const CAMPAIGNS = {
                       impact: { manpower: 1, fuel: 0, initiative: -1 },
                       next: "brodyCounterstroke41",
                       outcome:
-                        "Not the historical choice: Stalin's early instinct ran the opposite direction, and few commanders survived arguing for it in June 1941. An earlier, more disciplined withdrawal preserves meaningfully more of the pre-war army, at the direct cost of ceding territory and industrial capacity faster than the historical retreat did. The trade this campaign will keep returning to, men against ground, opens here at its most extreme.",
+                        "Not the historical choice: Stalin's early instinct ran the opposite direction, and few commanders survived arguing for it in June 1941. An earlier, more disciplined withdrawal preserves meaningfully more of the pre-war army, at the direct cost of ceding territory and industrial capacity faster than the historical retreat did. The trade of men against ground opens here at its most extreme.",
                     },
                     {
                       weight: 6,
@@ -8404,7 +8412,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "leningrad41",
               outcome:
-                "The equitable answer to a genuine shortage: no single front is left with nothing, but no front gets what the historical, fully-evacuated industrial base would have supplied either. Every unit fights at something under full strength through the winter: survivable, broadly, but a drag on this campaign's numbers that the fuller evacuation never had to carry.",
+                "The equitable answer to a genuine shortage: no single front is left with nothing, but no front gets what the historical, fully-evacuated industrial base would have supplied either. Every unit fights at something under full strength through the winter: survivable, broadly, but a drag on the numbers that the fuller evacuation never had to carry.",
             },
             {
               label: "Concentrate what's available: fully equip fewer divisions rather than under-equip many",
@@ -8413,7 +8421,7 @@ const CAMPAIGNS = {
               impact: { manpower: -1, fuel: 1, initiative: 0 },
               next: "leningrad41",
               outcome:
-                "The harder-nosed answer: a smaller number of divisions get equipped to genuine full strength, capable of real offensive action, while others make do with considerably less. It is a defensible use of a real shortage, better one hammer than several sticks, at the acknowledged cost of leaving whole sectors of the front thinner than this campaign's fuller-evacuation path ever left them.",
+                "The harder-nosed answer: a smaller number of divisions get equipped to genuine full strength, capable of real offensive action, while others make do with considerably less. It is a defensible use of a real shortage, better one hammer than several sticks, at the acknowledged cost of leaving whole sectors of the front thinner than the fuller evacuation would have left them.",
             },
           ],
           };
@@ -8523,7 +8531,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 1, initiative: 0 },
               next: "industrialShortfall42",
               outcome:
-                "Prioritizing front supply eases the immediate crisis (more shells, more fuel, more units moved where they're needed this autumn) at the cost of industrial capacity captured or destroyed that the historical evacuation saved. The bill arrives in 1942 and never stops arriving: every tank not built in the Urals is a gap this campaign's later years will quietly account for.",
+                "Prioritizing front supply eases the immediate crisis (more shells, more fuel, more units moved where they're needed this autumn) at the cost of industrial capacity captured or destroyed that the historical evacuation saved. The bill arrives in 1942 and never stops arriving: every tank not built in the Urals is a gap the later years will feel.",
             },
           ],
         };
@@ -8610,7 +8618,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "moscowDefense41",
               outcome:
-                "The announcement that Stalin remained (capped by the November 7 Revolution Day parade, troops marching through Red Square directly to the front line) is credited by most historians with breaking the panic within days. Whatever else is true of the man, the decision to visibly stay was among the most effective single acts of the Soviet war. The NKVD restored order in the city by methods this campaign does not need to romanticize to acknowledge the result.",
+                "The announcement that Stalin remained (capped by the November 7 Revolution Day parade, troops marching through Red Square directly to the front line) is credited by most historians with breaking the panic within days. Whatever else is true of the man, the decision to visibly stay was among the most effective single acts of the Soviet war. The NKVD restored order in the city under martial law, shooting looters and deserters on the spot.",
             },
             {
               label: "The government evacuates in full, Stalin included: continuity of command over symbolism",
@@ -9284,7 +9292,7 @@ const CAMPAIGNS = {
               impact: { manpower: -1, fuel: 0, initiative: 0 },
               next: flags.centerBroken42 === "pocket" ? "autumnWeight42" : "rzhevSummer42",
                             outcome:
-                "The order was read aloud to every unit in the Red Army; penal battalions and blocking detachments became institutional facts, and hundreds of thousands of men eventually passed through the penal system, used for the war's most lethal tasks. Whether the terror or the honesty did more of the work remains a real dispute, soldiers' memoirs cite both, but the southern front's collapse slowed, and this campaign will not pretend the human cost of the method was incidental to it.",
+                "The order was read aloud to every unit in the Red Army; penal battalions and blocking detachments became institutional facts, and hundreds of thousands of men eventually passed through the penal system, used for the war's most lethal tasks. Whether the terror or the honesty did more of the work remains a real dispute, soldiers' memoirs cite both, but the southern front's collapse slowed, and the human cost of the method was not incidental to it.",
               uncertain: flags.hardMode && (flags.suspicion || 0) >= 2
                 ? [
                     {
@@ -9750,9 +9758,9 @@ const CAMPAIGNS = {
               advisor: { name: "Antonov", position: "Berlin's fall is days away, and it is better for this to cost someone a reprimand now than to cost the army its honesty about itself for the next fifty years." },
               setFlags: { berlinRivalryIncident45: "honest" },
               impact: { manpower: 0, fuel: 0, initiative: -1 },
-              next: "berlinAssault45",
+              next: "prague45",
               outcome:
-                "The rarer choice, and the harder one to make about your own celebrated victory in its final week: the incident is recorded plainly, without the usual smoothing. It changes nothing about Berlin's fall, and it costs this campaign a small piece of the myth the rivalry was already generating for itself.",
+                "The rarer choice, and the harder one to make about your own celebrated victory in its final week: the incident is recorded plainly, without the usual smoothing. It changes nothing about Berlin's fall, and it costs the victory a small piece of the myth the rivalry was already generating for itself.",
             },
             {
               label: "Absorb it quietly: the victory's story doesn't need this chapter",
@@ -9760,7 +9768,7 @@ const CAMPAIGNS = {
               historical: false,
               setFlags: { berlinRivalryIncident45: "quiet" },
               impact: { manpower: 0, fuel: 0, initiative: 1 },
-              next: "berlinAssault45",
+              next: "prague45",
               outcome:
                 "The likelier choice, and the one the war's actual triumphant record tends to make about its own costliest week: the incident is absorbed into the general chaos of the assault, unrecorded as anything distinct, the same way most of what a converging double envelopment costs quietly becomes 'friendly fire, confirmed unavoidable' in the after-action file.",
             },
@@ -9789,7 +9797,7 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { berlinAssault: "seelow" },
               impact: { manpower: -2, fuel: 0, initiative: 0 },
-              next: "prague45",
+              next: flags.berlinRivalryStreets ? "berlinRivalryIncident45" : "prague45",
               // Round 26 (item 1). The Seelow Heights, 16 to 19 April 1945. Facts checked 2026-10-08 (Wikipedia, Battle of
               // the Seelow Heights): Zhukov's 1st Belorussian Front had about a million men, 3,059 tanks and self-propelled
               // guns and 16,934 guns and mortars, with the 8th Guards Army (Chuikov), the 5th Shock, 3rd Shock and 47th
@@ -10001,7 +10009,7 @@ const CAMPAIGNS = {
               advisor: { name: "Chuikov", position: "One city was taken the patient way, house by house, and that is why he is alive to take this one, since the heights will still be there tomorrow and so will more of his men." },
               setFlags: { berlinAssault: "methodical" },
               impact: { manpower: 1, fuel: 0, initiative: 0 },
-              next: "prague45",
+              next: flags.berlinRivalryStreets ? "berlinRivalryIncident45" : "prague45",
               outcome:
                 "A plausible projection of the methodical alternative: a properly suppressed Seelow costs a day (a day Koniev's southern axis uses to strengthen its claim on the city, with everything the Zhukov–Koniev rivalry made of such things) and spares a meaningful fraction of the assault's historical casualties. Berlin's fall moves by days at most; the war's final ledger of Soviet dead moves by more. Which of those mattered more in April 1945 depends entirely on which map table you were standing at.",
             },
@@ -10012,7 +10020,7 @@ const CAMPAIGNS = {
                 advisor: { name: "Chuikov", position: "Heinrici built his line where the maps said the army had to come, and it does not have to. For the first time there is enough army to go around a position instead of through it, and that should be spent on the last week and not saved for one that will not arrive." },
                 setFlags: { berlinAssault: "envelop", berlinEnveloped45: true },
                 impact: { manpower: -1, fuel: -2, initiative: 1 },
-                next: "prague45",
+                next: flags.berlinRivalryStreets ? "berlinRivalryIncident45" : "prague45",
                 outcome:
                   "SPECULATIVE in more than scale here: Koniev's southern axis on Berlin was real, but Rokossovsky's front was historically pointed north, at Stettin and the Baltic coast, in part precisely so it would not become a third claimant on a city Zhukov and Koniev were already racing each other for. Turning it onto Berlin's northern approaches instead is this branch's actual invention, not just a heavier version of what happened. What that invention buys, though, holds up on its own terms: the last prepared defensive line of the war has no answer to an attack that never arrives, while the city behind it is encircled from two directions at once. Berlin falls faster and cheaper than the historical assault managed, and the searchlights stay in their crates. The garrison surrenders to a ring rather than a battle.",
               },
@@ -10301,7 +10309,7 @@ const CAMPAIGNS = {
               next: noSalient ? "westernOffensive42" : "rzhev42",
               outcome: noSalient
                 ? "The reserve goes to the centre, to the army group that was beaten there in the winter and has been rebuilding ever since. The offensive that follows is not the one in the histories: it is the one the spring's pocket made possible, and what it is worth depends on how hard it is hit and how much of the south it is allowed to cost."
-                : "What happened: the reserve fed both Mars and Uranus, and the center's share was about to be spent against Model's prepared defense at Rzhev. The twin-offensive concept was sound arithmetic and, in the center, terrible geology; this campaign's next chapter is the one Soviet histories stayed silent about for fifty years.",
+                : "What happened: the reserve fed both Mars and Uranus, and the center's share was about to be spent against Model's prepared defense at Rzhev. The twin-offensive concept was sound arithmetic and, in the center, terrible geology; the battle at Rzhev became the one Soviet histories stayed silent about for fifty years.",
             },
             {
               label: "Weight the south: everything behind the Volga and the Caucasus line",
@@ -10363,7 +10371,7 @@ const CAMPAIGNS = {
         },
         get rzhev42() {
           return {
-          date: "NOVEMBER – DECEMBER 1942",
+          date: "OCTOBER – DECEMBER 1942",
           title: "The Rzhev Grinder",
           historicalRecord: true,
           situation:
@@ -10632,7 +10640,7 @@ const CAMPAIGNS = {
           title: "The Southern Vacuum",
           historicalRecord: false,
           situation:
-            "An entire German army group is gone, a full year ahead of the historical schedule this campaign otherwise tracks, and the southern theater that army group anchored is, for the moment, essentially empty. Ukraine and the approaches to the Balkans lie open in a way no Soviet offensive has found the German line before. The trouble with a vacuum this size and this early is that filling it faster than the front's own logistics can support is exactly the mistake that produced the historical Kharkov overextension a month later: on a much smaller collapse than this one. The deep envelopment Stalingrad closed in November is the same instinct that just closed this one too: the ring that let nothing out at the Volga is the ring that let nothing out at Rostov, and this vacuum is what a full year of that instinct, run twice, actually looks like on a map." +
+            "An entire German army group is gone, a full year ahead of the historical schedule, and the southern theater that army group anchored is, for the moment, essentially empty. Ukraine and the approaches to the Balkans lie open in a way no Soviet offensive has found the German line before. The trouble with a vacuum this size and this early is that filling it faster than the front's own logistics can support is exactly the mistake that produced the historical Kharkov overextension a month later: on a much smaller collapse than this one. The deep envelopment Stalingrad closed in November is the same instinct that just closed this one too: the ring that let nothing out at the Volga is the ring that let nothing out at Rostov, and this vacuum is what a full year of that instinct, run twice, actually looks like on a map." +
             (meters.fuel <= -3
               ? " The maximalist answer is already off the table before the staff finishes briefing it: there isn't fuel enough left in this theater's tanks to drive deep into a vacuum this size, whatever the map's temptation. Whatever fills the gap, it won't be a fast armored push."
               : ""),
@@ -10690,7 +10698,7 @@ const CAMPAIGNS = {
                   setFlags: { vacuumOverreachResult: "crossings" },
                   impact: { manpower: 0, fuel: -1, initiative: 2 },
                   outcome:
-                    "The gamble clears ground the historical offensive never reached: forward elements seize crossings over the Dnieper a full year ahead of the real 1943 fighting for the same river line, on a salient thinner and more exposed than any staff manual would sign off on. What Manstein's counterstroke meets, when it comes, is a front that has already banked a prize this campaign's own historical version spent another year fighting for: whatever the counterstroke costs to answer, it isn't answering nothing.",
+                    "The gamble clears ground the historical offensive never reached: forward elements seize crossings over the Dnieper a full year ahead of the real 1943 fighting for the same river line, on a salient thinner and more exposed than any staff manual would sign off on. What Manstein's counterstroke meets, when it comes, is a front that has already banked a prize the real Red Army spent another year fighting for: whatever the counterstroke costs to answer, it isn't answering nothing.",
                 },
                 {
                   weight: 100 - modWeight(30, meters.fuel),
@@ -10907,7 +10915,7 @@ const CAMPAIGNS = {
           title: "Who Speaks for Poland Now",
           historicalRecord: true,
           situation:
-            "The London Poles are gone from Moscow's diplomatic table, and the practical question that leaves behind is not sentimental: it is who Stavka coordinates with, recognizes, and arms as Soviet forces approach Polish territory over the next two years. London's government-in-exile still has genuine standing with most Poles and with the Western Allies. It also, after Katyn, has no interest whatsoever in coordinating with Moscow, and won't for the rest of the war. The choice made here is the first real step toward a question this campaign will keep returning to as the front moves west.",
+            "The London Poles are gone from Moscow's diplomatic table, and the practical question that leaves behind is not sentimental: it is who Stavka coordinates with, recognizes, and arms as Soviet forces approach Polish territory over the next two years. London's government-in-exile still has genuine standing with most Poles and with the Western Allies. It also, after Katyn, has no interest whatsoever in coordinating with Moscow, and won't for the rest of the war. The choice made here is the first real step toward a question that returns as the front moves west.",
           choices: [
             {
               label: "Begin cultivating an alternative Polish political body: one that will actually work with Moscow",
@@ -10928,7 +10936,7 @@ const CAMPAIGNS = {
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "partisans43",
               outcome:
-                "The patient reading, and a legitimately plausible one: with the front still deep in Soviet territory, formalizing a rival Polish leadership this early commits to a political fight before the military situation demands one. It costs the two years of preparation the historical alternative body used to build real standing before Soviet forces actually needed a Polish administration to hand territory to: a decision this campaign's later Polish-question nodes will inherit either way.",
+                "The patient reading, and a legitimately plausible one: with the front still deep in Soviet territory, formalizing a rival Polish leadership this early commits to a political fight before the military situation demands one. It costs the two years of preparation the historical alternative body used to build real standing before Soviet forces actually needed a Polish administration to hand territory to: a decision the later Polish question will inherit either way.",
             },
           ],
         };
@@ -11169,7 +11177,7 @@ const CAMPAIGNS = {
               impact: { manpower: -2, fuel: 0, initiative: 0 },
               next: "preemptResult43",
               outcome:
-                "An honest account of the option Stavka seriously debated and rejected: striking first sacrifices the defensive advantage of a prepared, mined position in exchange for surprise against forces still assembling. Most Soviet planners judged the defensive plan superior specifically because it let German armor exhaust itself against prepared ground: attacking first risks meeting that same armor at its freshest, on ground not yet fortified in your favor. Which risk actually paid off is the rare question in this campaign the planners themselves were still arguing when the guns went off.",
+                "An honest account of the option Stavka seriously debated and rejected: striking first sacrifices the defensive advantage of a prepared, mined position in exchange for surprise against forces still assembling. Most Soviet planners judged the defensive plan superior specifically because it let German armor exhaust itself against prepared ground: attacking first risks meeting that same armor at its freshest, on ground not yet fortified in your favor. Which risk paid off is a question the planners themselves were still arguing when the guns went off.",
             },
           ],
         };
@@ -11900,7 +11908,7 @@ const CAMPAIGNS = {
           title: "The Warsaw Uprising",
           historicalRecord: true,
           situation:
-            "As Soviet spearheads reach the Vistula outside Warsaw, the Polish Home Army rises against the German garrison inside the city, expecting the Red Army's advance to complete its link-up within days. What in fact stands between the two is a real point of dispute among historians, and this campaign does not resolve which explanation carries more weight: Soviet forces have just completed an extraordinary 400-mile advance and are, by every logistics assessment, badly overextended, with armor down to a fraction of starting strength and facing a fresh German counterattack, including II SS Panzer Corps, at the city's approaches. At the same time, the Home Army answers to the Polish government-in-exile in London, a rival to the Soviet-backed committee Stalin has installed at Lublin, and some historians argue that political rivalry shaped what Stavka chose to do next as much as the logistics did." +
+            "As Soviet spearheads reach the Vistula outside Warsaw, the Polish Home Army rises against the German garrison inside the city, expecting the Red Army's advance to complete its link-up within days. What stands between the two is not simple: Soviet forces have just completed an extraordinary 400-mile advance and are, by every logistics assessment, badly overextended, with armor down to a fraction of starting strength and facing a fresh German counterattack, including II SS Panzer Corps, at the city's approaches. At the same time, the Home Army answers to the Polish government-in-exile in London, a rival to the Soviet-backed committee Stalin has installed at Lublin, and that rivalry weighs on what Stavka does next as much as the logistics do." +
             (meters.fuel <= -4
               ? " Whatever weight the political argument carries, it isn't being tested this month: there isn't fuel enough left for a relief column to attempt the approach at all, regardless of who wanted to send one."
               : "") +
@@ -11931,8 +11939,8 @@ const CAMPAIGNS = {
                   impact: { manpower: -1, fuel: 0, initiative: 0 },
                   next: "warsawRelief44",
                   outcome: flags.forwardSupply44
-                    ? "With supply forward and armor still fuelled, the push reaches the west bank before II SS Panzer Corps can seal it off: at real cost against fresh armor, but not the forlorn hope the same attempt would have been on the historical logistics. This is not the historical record and this campaign will not pretend it is likely on the real August's supply position. It is what the same decision looks like when the fortnight was spent two months earlier, and it makes the halt that history chose look considerably more like a choice."
-                    : "The favorable case breaks the way the uprising's fighters hoped it would: the push reaches the west bank before II SS Panzer Corps can seal it off, at real cost against fresh armor. This is not the historical record, most assessments still judge it the less likely outcome, but the logistics case for it was never as closed as the halt's defenders liked to claim, and this roll is where that genuine uncertainty lives.",
+                    ? "With supply forward and armor still fuelled, the push reaches the west bank before II SS Panzer Corps can seal it off: at real cost against fresh armor, but not the forlorn hope the same attempt would have been on the historical logistics. Speculative, and unlikely on the real August's supply position. It is what the same decision looks like when the fortnight was spent two months earlier, and it makes the halt that history chose look considerably more like a choice."
+                    : "The favorable case breaks the way the uprising's fighters hoped it would: the push reaches the west bank before II SS Panzer Corps can seal it off, at real cost against fresh armor. This is not the historical record, most assessments still judge it the less likely outcome, but the logistics case for it was never as closed as the halt's defenders liked to claim.",
                 },
                 {
                   weight: flags.forwardSupply44 ? 100 - modWeight(62, meters.fuel) : 100 - modWeight(22, meters.fuel),
@@ -12090,7 +12098,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 1, initiative: 0 },
               next: "finnishArmistice44",
               outcome:
-                "What happened, in substance if not in this exact staged form: Soviet forces never seriously contested Greece, and Stalin honored the still-unsigned percentages logic almost to the letter once it was formalized: famously declining to support EAM/ELAS even during the Greek Civil War's bloodiest years that followed. Whatever else is true of the postwar carve-up, this campaign records that this particular restraint was real, and it was Moscow's own choice to keep it.",
+                "What happened, in substance if not in this exact staged form: Soviet forces never seriously contested Greece, and Stalin honored the still-unsigned percentages logic almost to the letter once it was formalized: famously declining to support EAM/ELAS even during the Greek Civil War's bloodiest years that followed. Whatever else is true of the postwar carve-up, this particular restraint was real, and it was Moscow's own choice to keep it.",
             },
           ],
           };
@@ -12162,7 +12170,7 @@ const CAMPAIGNS = {
               impact: { manpower: -1, fuel: 0, initiative: 0 },
               next: "iasiKishinev44",
               outcome:
-                "The harder, more honest version of what this whole relief was in fact for: a really independent Polish force enters 1945 still answering to London, which means the postwar argument about who governs Poland arrives at the negotiating table already half-fought in the field rather than settled by default before anyone sat down. Whether that changes Poland's actual postwar fate, given everything else already decided by whose army stands where, is the rare question in this campaign with no honest answer yet, only a harder version of the argument still to come.",
+                "The harder, more honest version of what this whole relief was in fact for: a really independent Polish force enters 1945 still answering to London, which means the postwar argument about who governs Poland arrives at the negotiating table already half-fought in the field rather than settled by default before anyone sat down. Whether that changes Poland's actual postwar fate, given everything else already decided by whose army stands where, is a question with no answer yet, only a harder version of the argument still to come.",
             },
           ],
           };
@@ -12235,7 +12243,7 @@ const CAMPAIGNS = {
           title: "Berlin in February?",
           historicalRecord: true,
           situation:
-            "The Vistula–Oder offensive is the fastest, most successful Soviet operation of the entire war: a 300-mile advance in three weeks that leaves forward units on the Oder, less than 50 miles from Berlin, by early February, while German defenses are still reeling. Zhukov's own staff draft plans for an immediate continuation straight to the capital. Chuikov, the general who will personally take Berlin's ruins in April, later claimed in his memoirs the city could have fallen in February had Stavka pressed on immediately; most professional military historians treat that claim with real skepticism, citing the undefeated German forces still threatening the offensive's flanks in Pomerania and East Prussia." +
+            "The Vistula–Oder offensive is the fastest, most successful Soviet operation of the entire war: a 300-mile advance in three weeks that leaves forward units on the Oder, less than 50 miles from Berlin, by early February, while German defenses are still reeling. Zhukov's own staff draft plans for an immediate continuation straight to the capital. Chuikov argues the city could fall in February if Stavka presses on now; against him stand the undefeated German forces still threatening the offensive's flanks in Pomerania and East Prussia." +
             (flags.earlyDnieper43
               ? " This staff has been here before, in a smaller way: the reserve spent skipping Kharkov's recapture back in '43 exists precisely because this command has made a habit of betting the flank is safer than the manual says."
               : "") +
@@ -12265,7 +12273,7 @@ const CAMPAIGNS = {
                   impact: { manpower: -1, fuel: -1, initiative: 3 },
                   next: flags.earlyDnieper43 ? "berlinFeb45" : "eastPrussia45",
                   outcome: flags.earlyDnieper43
-                    ? "The bet this command has been placing since Kharkov pays out at the largest possible stake: the continuation reaches Berlin's outskirts by late February, weeks ahead of the historical April assault, and this time there is a reserve in hand, the one this staff has been quietly husbanding since the Dnieper, to actually hold the ground taken rather than just visit it. The flank exposure Zhukov's own staff worried about doesn't develop into the war-changing counterattack it might have, and for the first time this campaign, that isn't luck."
+                    ? "The bet this command has been placing since Kharkov pays out at the largest possible stake: the continuation reaches Berlin's outskirts by late February, weeks ahead of the historical April assault, and this time there is a reserve in hand, the one this staff has been quietly husbanding since the Dnieper, to actually hold the ground taken rather than just visit it. The flank exposure Zhukov's own staff worried about doesn't develop into the war-changing counterattack it might have, and for once, that isn't luck."
                     : "The minority case, and a real one: the continuation reaches Berlin's outskirts by late February, briefly, weeks ahead of the historical April assault. But this command spent its reserve holding the historical line elsewhere rather than banking it for exactly this moment, and there is nothing in hand to exploit the opening before the German command reorganizes around it. The position gets visited, not held. The campaign settles into the same two-month pause Zhukov ordered anyway, only now having already paid the cost of finding out the gamble could have worked.",
                 },
                 {
@@ -12273,7 +12281,7 @@ const CAMPAIGNS = {
                   title: "The flanks catch up first",
                   impact: { manpower: -2, fuel: 0, initiative: -1 },
                   outcome:
-                    "The outcome most military historians would bet on, and it vindicates the actual Stavka decision: German forces in Pomerania and East Prussia strike the exposed northern flank hard enough to force a costly pause and redeployment before Berlin can be seriously approached. The two-month pause the historical war actually took turns out, on this roll, to have been the cheaper option after all.",
+                    "The outcome most military historians would bet on, and it vindicates the actual Stavka decision: German forces in Pomerania and East Prussia strike the exposed northern flank hard enough to force a costly pause and redeployment before Berlin can be seriously approached. The two-month pause the historical war actually took turns out to have been the cheaper option after all.",
                 },
               ],
             },
@@ -12348,7 +12356,7 @@ const CAMPAIGNS = {
               impact: { manpower: -1, fuel: 0, initiative: 0 },
               next: "balatonVienna45",
               outcome:
-                "The cautious reading of the same decision: a substantial containment force stays behind, insurance against a fortress that, however unlikely to break out, still has artillery and hundreds of thousands of men with nothing left to lose. It costs the Berlin operation real strength the lean version would have kept, spent on a risk that, this campaign admits plainly, was probably always smaller than the insurance premium paid against it.",
+                "The cautious reading of the same decision: a substantial containment force stays behind, insurance against a fortress that, however unlikely to break out, still has artillery and hundreds of thousands of men with nothing left to lose. It costs the Berlin operation real strength the lean version would have kept, spent on a risk that was probably always smaller than the insurance premium paid against it.",
             },
           ],
           };
@@ -12396,9 +12404,11 @@ const CAMPAIGNS = {
                   weight: 30,
                   title: "The rivalry reaches the streets",
                   impact: { manpower: -2, fuel: 0, initiative: 0 },
-                  next: "berlinRivalryIncident45",
+                  // Round 25 review: the incident is filed after the assault that reaches the city (it used to come before Seelow).
+                  setFlags: { berlinRivalryStreets: true },
+                  next: "berlinAssault45",
                   outcome:
-                    "The same ambiguous boundary, the same two marshals, and this time the genuine risk such an arrangement always carried is realized rather than merely run: converging Soviet formations, each racing to be first into the city, exchange fire on each other in the smoke and confusion of the final days. It is not a hypothetical this campaign is inventing: such incidents were a real and recorded hazard of exactly this kind of deliberately ambiguous double envelopment; this path is simply where the dice landed on it happening badly rather than merely being risked.",
+                    "The same ambiguous boundary, the same two marshals, and this time the genuine risk such an arrangement always carried is realized rather than merely run: converging Soviet formations, each racing to be first into the city, exchange fire on each other in the smoke and confusion of the final days. Such incidents were a real and recorded hazard of exactly this kind of deliberately ambiguous double envelopment; here it happens, rather than merely being risked.",
                 },
               ],
             },
@@ -12619,7 +12629,7 @@ const CAMPAIGNS = {
           " The army that reaches Berlin is larger and more intact than the historical one: a war fought with unusual discipline about when territory was worth an army, and when it wasn't.";
       } else if ((meters.manpower || 0) <= -3) {
         costClause =
-          " The army that reaches Berlin has paid for the ground twice over: a war fought closer to the historical pattern of holding rigid lines regardless of the arithmetic, at the cost this campaign keeps returning to.";
+          " The army that reaches Berlin has paid for the ground twice over: a war fought closer to the historical pattern of holding rigid lines regardless of the arithmetic, and at the usual cost.";
       } else {
         costClause =
           " The human cost of this path lands close to the historical one: among the highest of any combatant nation in the war by a wide margin, roughly 27 million dead, military and civilian combined.";
@@ -12628,7 +12638,7 @@ const CAMPAIGNS = {
       const notes = [];
       const add = (w, t) => notes.push({ w, t });
       if (flags.specialSection41 === "protect" && (meters.manpower || 0) >= 2)
-        add(6, "The commander protected in 1941 was never billed for it directly, and stayed in the field long enough that his division's later record reads like the case for having protected him: the itemized bill this campaign promised never quite arrives, though whether that's mercy or simply an apparatus with other priorities by then is not a question with an answer here.");
+        add(6, "The commander protected in 1941 was never billed for it directly, and stayed in the field long enough that his division's later record reads like the case for having protected him: the itemized bill never quite arrives, though whether that's mercy or simply an apparatus with other priorities by then is not a question with an answer here.");
       if (flags.specialSection41 === "protect")
         add(7, "The Special Section's denunciation was refused on the record: the commander whose retreat saved his division kept it, the assessment told the truth, and your own file acquired a page whose bill was never itemized.");
       if (flags.specialSection41 === "comply")
@@ -12638,7 +12648,7 @@ const CAMPAIGNS = {
       if (flags.axis43 === "west")
         add(7, "The post-Kursk pursuit weighted the western axis toward Smolensk and the shortest road to Germany: the school history kept secondary, given the reserves it never had, against the terrain that was always the counter-argument.");
       if (flags.evacIndustry === "partial")
-        add(8, "The industrial evacuation was subordinated to front supply in 1941: easing that autumn's crisis at a cost in Urals production capacity that every later year of this campaign quietly pays for.");
+        add(8, "The industrial evacuation was subordinated to front supply in 1941: easing that autumn's crisis at a cost in Urals production capacity that every later year of the war pays for.");
       if (flags.moscowPanic === "left")
         add(7, "Stalin's train left Moscow in the October panic: the single most effective symbolic act of the historical Soviet war, not performed on this path, with a deeper and longer panic as the price.");
       if (flags.order227 === "discretion")
@@ -12670,11 +12680,11 @@ const CAMPAIGNS = {
       if (flags.berlinEnveloped45)
         add(9, "Seelow was never fought. The last prepared defensive line of the war held its position perfectly while the city behind it was encircled from two directions by an army with enough left in the ranks to go around rather than through.");
       if (flags.berlinFeb45)
-        add(9, "Berlin was reached in February and taken by March: six weeks ahead of the historical fall, on the strength of a reserve this campaign spent two years earlier making sure it would still have.");
+        add(9, "Berlin was reached in February and taken by March: six weeks ahead of the historical fall, on the strength of a reserve kept back two years earlier for this moment.");
       if (flags.warsawRelieved && flags.forwardSupply44)
         add(9, "Warsaw was reached, and the thing that reached it was a fortnight of supply dumping done in June, before Bagration launched, by a command that had banked enough to spend it. The uprising's fighters were relieved rather than commemorated.");
       if (flags.warsawHaltUnexcused)
-        add(9, "The Vistula halt was ordered by a front that had fuel in its tanks and supply forward: the one version of that decision no logistics assessment can account for, and the one this campaign leaves standing on its own.");
+        add(9, "The Vistula halt was ordered by a front that had fuel in its tanks and supply forward: the one version of that decision no logistics assessment can account for, and the one left standing on its own.");
       if (flags.forwardSupply44 && !flags.warsawRelieved && !flags.warsawHaltUnexcused)
         add(7, "Bagration launched a fortnight late with its supply echelons already forward: the offensive that, alone among this war's great advances, stopped where it was told to rather than where its trucks gave out.");
       if (flags.stalingradStreets === "conventional")
@@ -12694,7 +12704,7 @@ const CAMPAIGNS = {
       if (flags.leningrad41 === "evacuate")
         add(7, "An early, aggressive evacuation across Lake Ladoga was prioritized over holding the city rigidly: no version of the siege escapes its catastrophe, but this path distributes it differently.");
       if (flags.kiev41 === "withdraw")
-        add(7, "The Kiev withdrawal, the option Zhukov was fired for proposing in the real war, is this campaign's clearest 'if only,' and it was taken.");
+        add(7, "The Kiev withdrawal, the option Zhukov was fired for proposing in the real war, is the war's clearest 'if only,' and it was taken.");
       if (flags.kharkov43 === "halt")
         add(6, "The pursuit after Stalingrad was deliberately halted before Manstein's backhand blow could land: the lesson Stavka only fully learned from the real Third Kharkov, applied here a season early.");
       if (flags.dnieper43 === "prepared")
@@ -12761,8 +12771,8 @@ const CAMPAIGNS = {
         " " +
         [
           "Germany's defeat was not a variable Soviet command decisions controlled, only its timing and its price.",
-          "No branch of this campaign reaches a different destination, only the timing and the price were ever in Soviet hands.",
-          "Berlin's fall was a certainty from the day the front stopped moving west; everything this campaign tracked was the cost of the miles back.",
+          "No version of this war reaches a different destination; only the timing and the price were ever in Soviet hands.",
+          "Berlin's fall was a certainty from the day the front stopped moving west; everything after it was the cost of the miles back.",
         ][Math.abs((flags.suspicion || 0) + (meters.initiative || 0) + (meters.manpower || 0)) % 3]
       );
     },
@@ -12771,7 +12781,7 @@ const CAMPAIGNS = {
     // ADVISOR_DOSSIERS.fate for the officers this command actually leaned on.
     oneYearLater(flags, meters) {
       if (flags.purged) {
-        return "The war this command was pulled from ends in Berlin regardless, under whoever answered for it after. A year past the recall, the file this campaign opened with (reinstated at the front, or never reinstated at all) has almost certainly already resolved one way or the other; the war itself did not wait to find out which.";
+        return "The war this command was pulled from ends in Berlin regardless, under whoever answered for it after. A year past the recall, the file opened in 1941 (reinstated at the front, or never reinstated at all) has almost certainly already resolved one way or the other; the war itself did not wait to find out which.";
       }
       const end = this.projectedEnd(flags, meters);
       const timing =
@@ -12780,7 +12790,7 @@ const CAMPAIGNS = {
           : this.paceOf(flags, meters) === "late"
           ? "Victory arrived behind the historical May 1945, which means Soviet forces are still consolidating a front the historical record had a year's head start settling by this point."
           : "Victory arrived close to the historical May 8, 1945, and the year that follows tracks the historical one closely: the Red Army's occupation zone, the machinery of a new political order installed behind it, and a wartime alliance already audibly disagreeing about what Europe's map is supposed to mean now that the shooting has stopped.";
-      return `${timing} Within the year, the governments this front's advance put in place across Eastern Europe are consolidating along lines this campaign's own choices shaped only at the margins: the deeper political outcome was set well before any of this command's decisions, by where the armies actually stood when Germany surrendered. What Stavka spent this whole campaign managing was never whether that map got drawn. It was how many of the men who drew it lived to see it.`;
+      return `${timing} Within the year, the governments this front's advance put in place across Eastern Europe are consolidating along lines Stavka's choices shaped only at the margins: the deeper political outcome was set well before any of this command's decisions, by where the armies actually stood when Germany surrendered. What Stavka spent the whole war managing was never whether that map got drawn. It was how many of the men who drew it lived to see it.`;
     },
   },
 
@@ -13130,7 +13140,7 @@ const CAMPAIGNS = {
               impact: { manpower: -1, fuel: 0, initiative: 1 },
               next: "dunkirk40",
               outcome:
-                "Holding Narvik denies Germany the port and the ore route a while longer, at the direct cost of troops and shipping the far larger crisis unfolding in France and the Low Countries will want back within days. The historical evacuation happened for a reason that doesn't go away just because this campaign lets you delay it: the trade only gets worse the longer it's deferred.",
+                "Holding Narvik denies Germany the port and the ore route a while longer, at the direct cost of troops and shipping the far larger crisis unfolding in France and the Low Countries will want back within days. The historical evacuation happened for a reason that doesn't go away when it is delayed: the trade only gets worse the longer it's deferred.",
             },
             {
               label: "Evacuate Narvik immediately: France is the crisis that actually decides this war",
@@ -14073,7 +14083,7 @@ const CAMPAIGNS = {
               impact: { manpower: 0, fuel: 1, initiative: 0 },
               next: "pq17_1942",
               outcome:
-                "A speculative reading of the resourcing fight the Admiralty and Bomber Command actually had, resolved here in the Navy's favor a year earlier than the historical compromise arrived at it. Closing the air gap sooner measurably shortens the worst of 1942's shipping losses: at the direct cost of bombs Harris insists could have been falling on German industry instead, a trade this campaign cannot adjudicate cleanly either way.",
+                "A speculative reading of the resourcing fight the Admiralty and Bomber Command actually had, resolved here in the Navy's favor a year earlier than the historical compromise arrived at it. Closing the air gap sooner measurably shortens the worst of 1942's shipping losses: at the direct cost of bombs Harris insists could have been falling on German industry instead, a trade nobody can settle cleanly either way.",
             },
             {
               label: "Rely on Ultra intelligence and existing escorts: hold the aircraft for the bomber offensive",
@@ -14378,7 +14388,7 @@ const CAMPAIGNS = {
               impact: { manpower: 0, fuel: 1, initiative: 0 },
               next: "secondFront42",
               outcome:
-                "The disciplined answer, and the harder one to in truth live with: shipping losses on the Australia route continue at a rate closer to dangerous than the historical campaign ever let them reach, on the theory that a policy which bends every time it costs something was never really a policy. Europe First holds exactly as declared: at a price this campaign does not pretend was free to pay.",
+                "The disciplined answer, and the harder one to in truth live with: shipping losses on the Australia route continue at a rate closer to dangerous than the historical campaign ever let them reach, on the theory that a policy which bends every time it costs something was never really a policy. Europe First holds exactly as declared: at a price that was not free to pay.",
             },
           ],
           };
@@ -14415,7 +14425,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "dieppe42",
               outcome:
-                "Operation Torch landed in French North Africa in November 1942, giving American troops a lower-stakes combat education against a weaker opponent while the cross-Channel buildup continued in Britain. It also opened the Mediterranean question this campaign will keep returning to: Italy, and how much of the war's remaining timetable it is worth spending there.",
+                "Operation Torch landed in French North Africa in November 1942, giving American troops a lower-stakes combat education against a weaker opponent while the cross-Channel buildup continued in Britain. It also opened the Mediterranean question that keeps returning: Italy, and how much of the war's remaining timetable it is worth spending there.",
             },
           ],
         };
@@ -14446,7 +14456,7 @@ const CAMPAIGNS = {
               impact: { manpower: -1, fuel: 0, initiative: -1 },
               next: "overlordPrep44",
               outcome:
-                "The leaner answer: Overlord proceeds on essentially the historical schedule, built from the same doctrine the historical planners assembled partly from Dieppe and partly from everything else they already knew. Whether the missing data point would have changed anything meaningful is a question this campaign leaves open: the historical invasion succeeded with the lesson included, and nothing here proves the lesson was the reason.",
+                "The leaner answer: Overlord proceeds on essentially the historical schedule, built from the same doctrine the historical planners assembled partly from Dieppe and partly from everything else they already knew. Whether the missing data point would have changed anything meaningful is an open question: the historical invasion succeeded with the lesson included, and nothing here proves the lesson was the reason.",
             },
           ],
           };
@@ -14540,7 +14550,7 @@ const CAMPAIGNS = {
         },
         get resistanceContact44() {
           return {
-          date: "1944",
+          date: "SPRING 1943",
           title: "The Door, Tested",
           historicalRecord: true,
           situation:
@@ -14568,7 +14578,7 @@ const CAMPAIGNS = {
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "bomberDirective43",
               outcome:
-                "The road Eden's own argument at Casablanca imagined, tested rather than merely proposed: quietly exploring terms beneath a public policy that rules them out is a real diplomatic risk, discovery costs coalition trust with a Soviet partner already suspicious of separate Western dealings, for information that, on the historical record of similar contacts, rarely produced anything more concrete than continued conversation. The exploration happens. What it's actually worth remains, honestly, an open question this campaign can't resolve for you.",
+                "The road Eden's own argument at Casablanca imagined, tested rather than merely proposed: quietly exploring terms beneath a public policy that rules them out is a real diplomatic risk, discovery costs coalition trust with a Soviet partner already suspicious of separate Western dealings, for information that, on the historical record of similar contacts, rarely produced anything more concrete than continued conversation. The exploration happens. What it's worth remains an open question.",
             },
           ],
         };
@@ -14747,11 +14757,8 @@ const CAMPAIGNS = {
               ? " Aerial reconnaissance ahead of the drop zones near Arnhem has come back unusually quiet: no sign of the armor historically found refitting in the area, though planners are treating the absence with some suspicion rather than relief."
               : ""),
           choices: (() => {
-            const boldGambitPossible = !(flags.hardMode && (flags.cohesion || 0) <= -3);
             const base = [];
             base.push({
-              checkLabel: "Coalition Trust",
-              disabledReason: boldGambitPossible ? undefined : "the coalition cannot absorb one more unilateral gambit",
               label: "Launch Market Garden as planned: full commitment to the corridor",
               advisor: { name: "Montgomery", position: "The risk is real, but the reward, a Rhine crossing and the Ruhr laid open before winter, is worth it, and caution does not win wars faster than boldness." },
               historical: true,
@@ -14760,7 +14767,7 @@ const CAMPAIGNS = {
               impact: { manpower: -1, fuel: -1, initiative: 1 },
               next: "arnhemPerimeter44",
               outcome:
-                "What happened, September 17th, and only the operation's opening day. The corridor's furthest bridge, at Arnhem, is not secured cleanly: 1st Airborne Division has dropped too far from its objective and landed almost on top of SS Panzer forces refitting nearby that nobody's intelligence picture flagged. Browning's private worry is about to become the operation's epitaph. What the nine days that follow actually cost, and to whom, is the next real question this campaign asks rather than skips past.",
+                "What happened, September 17th, and only the operation's opening day. The corridor's furthest bridge, at Arnhem, is not secured cleanly: 1st Airborne Division has dropped too far from its objective and landed almost on top of SS Panzer forces refitting nearby that nobody's intelligence picture flagged. Browning's private worry is about to become the operation's epitaph. What the nine days that follow actually cost, and to whom, is the next question.",
             });
             base.push({
               label: "Scale the plan back: seize the nearer bridges only, leave Arnhem for a slower, supported advance",
@@ -15011,14 +15018,14 @@ const CAMPAIGNS = {
                   title: "The narrowest possible case: the corridor opens",
                   impact: { manpower: 1, fuel: 0, initiative: 1 },
                   outcome:
-                    "The rare case, and this campaign's furthest reach on this operation: a direct assault, at real cost, forces a crossing before the perimeter collapses entirely, and a meaningful fraction of 1st Airborne is relieved rather than evacuated. It does not retroactively make the wider plan sound (Arnhem's bridge is still lost, the Ruhr is still not laid open before winter) but it changes who's still standing at Oosterbeek to remember how close it came.",
+                    "The rare case: a direct assault, at real cost, forces a crossing before the perimeter collapses entirely, and a meaningful fraction of 1st Airborne is relieved rather than evacuated. It does not retroactively make the wider plan sound (Arnhem's bridge is still lost, the Ruhr is still not laid open before winter) but it changes who's still standing at Oosterbeek to remember how close it came.",
                 },
                 {
                   weight: 100 - modWeight(15, meters.manpower),
                   title: "The likelier case: the ground doesn't yield",
                   impact: { manpower: -2, fuel: -1, initiative: 0 },
                   outcome:
-                    "What every honest accounting of the terrain and the German defense concludes: a single armored corps, on one exposed road, doesn't force a crossing this heavily contested by direct assault. The attempt costs real casualties on top of the perimeter's own losses, without changing what happens to the men still holding Oosterbeek. XXX Corps ends the battle further from relieving the division than the evacuation option would have left it from saving what could still be saved.",
+                    "What every account of the terrain and the German defense concludes: a single armored corps, on one exposed road, doesn't force a crossing this heavily contested by direct assault. The attempt costs real casualties on top of the perimeter's own losses, without changing what happens to the men still holding Oosterbeek. XXX Corps ends the battle further from relieving the division than the evacuation option would have left it from saving what could still be saved.",
                 },
               ],
             },
@@ -15045,7 +15052,7 @@ const CAMPAIGNS = {
           situation:
             "A second Allied landing is ready to launch: southern France, near Marseille, using divisions currently tied down in Italy. Churchill objects strenuously, one final time: redirect this force to the Balkans instead, or to a landing near Trieste, positioning Western Allied forces to reach Vienna and the Danube before Soviet troops do, shaping the postwar political map while there's still time. American planners want the straightforward answer: a landing that gives the Overlord buildup a desperately needed additional port, Marseille, still functioning while Cherbourg and the artificial Mulberry harbors strain under the weight of an entire theater's supply." +
             (flags.normandyDelayFlagged
-              ? " The extra week Omaha cost the timeline hasn't stopped mattering: it's one more reason the supply staff's case for Marseille's capacity is harder to argue against now than it would have been on the schedule this campaign never actually kept."
+              ? " The extra week Omaha cost the timeline hasn't stopped mattering: it's one more reason the supply staff's case for Marseille's capacity is harder to argue against now than it would have been on the schedule that was never kept."
               : "") +
             // Round 15 (battle #8 echo): only on the path where the subgame was actually played —
             // the OTHER choice at arnhemPerimeter44 (the night evacuation) also routes here, and
@@ -15189,7 +15196,7 @@ const CAMPAIGNS = {
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "ardennesResponse44",
               outcome:
-                "The coalition-preserving choice: Vienna's occupation is settled at the conference table on essentially the historical terms, and the alliance banks the goodwill of an ally who noticed the West could have pressed the point and chose not to. Whether that goodwill outlasts the war it was earned in is a question this campaign leaves open, along with everything else about the peace that follows it.",
+                "The coalition-preserving choice: Vienna's occupation is settled at the conference table on essentially the historical terms, and the alliance banks the goodwill of an ally who noticed the West could have pressed the point and chose not to. Whether that goodwill outlasts the war it was earned in is an open question, along with everything else about the peace that follows it.",
             },
           ],
           };
@@ -15551,7 +15558,7 @@ const CAMPAIGNS = {
               impact: { manpower: -2, fuel: -1, initiative: 0 },
               next: "berlinRace45",
               outcome:
-                "A fair projection of the road Patton and others argued for and lost: a Western capture of Berlin is plausible on the military timeline alone, but it captures a city already assigned to Soviet occupation at Yalta: meaning any American or British units that took it would very likely have had to hand it back regardless, at a cost in casualties for a possession that was never going to be kept. Whether the race is even won is the next question: this campaign's deepest departure from the historical record.",
+                "A fair projection of the road Patton and others argued for and lost: a Western capture of Berlin is plausible on the military timeline alone, but it captures a city already assigned to Soviet occupation at Yalta: meaning any American or British units that took it would very likely have had to hand it back regardless, at a cost in casualties for a possession that was never going to be kept. Whether the race is even won is the next question.",
             });
             base.push({
               label: "Halt on the Elbe: let Soviet forces take Berlin, as the occupation agreement anticipates",
@@ -15609,7 +15616,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 0, initiative: 1 },
               next: "END",
               outcome:
-                "The fastest end available to this campaign, and the one that costs something no battlefield ledger records. Taking the surrenders as they come ends organized German resistance in the west within days and saves lives on both sides that a formal process would have spent. It also does, in miniature and in front of witnesses, precisely the thing every Allied communiqué since Casablanca promised would not be done, and Moscow, which has spent the war being told separate terms were unthinkable, draws the conclusion available to it. The war ends earlier. The peace starts colder.",
+                "The fastest end to the war, and the one that costs something no battlefield ledger records. Taking the surrenders as they come ends organized German resistance in the west within days and saves lives on both sides that a formal process would have spent. It also does, in miniature and in front of witnesses, precisely the thing every Allied communiqué since Casablanca promised would not be done, and Moscow, which has spent the war being told separate terms were unthinkable, draws the conclusion available to it. The war ends earlier. The peace starts colder.",
             },
           ],
         };
@@ -15620,7 +15627,7 @@ const CAMPAIGNS = {
           title: "The Race",
           historicalRecord: false,
           situation:
-            "Ninth Army's spearheads are moving on Berlin against a Red Army that has committed roughly 2.5 million men, over six thousand tanks, and its own considerable urgency to reaching the capital first: Zhukov and Konev's forces are already fighting through the Seelow Heights, forty miles out, in numbers no Western formation approaches. This is the deepest departure from the historical record this campaign reaches on the western axis, and the honest odds are stated plainly: the Red Army was closer, in greater force, and racing with the political stakes of a rivalry Stalin actively encouraged between his own two marshals. What's actually open is how the attempt itself plays out, not whether it was likely to work.",
+            "Ninth Army's spearheads are moving on Berlin against a Red Army that has committed roughly 2.5 million men, over six thousand tanks, and its own considerable urgency to reaching the capital first: Zhukov and Konev's forces are already fighting through the Seelow Heights, forty miles out, in numbers no Western formation approaches. This is the furthest the western war departs from the record, and the odds are plain: the Red Army was closer, in greater force, and racing with the political stakes of a rivalry Stalin actively encouraged between his own two marshals. What's actually open is how the attempt itself plays out, not whether it was likely to work.",
           choices: [
             {
               label: "Drive for the city center directly: accept the risk of a Soviet encounter inside Berlin itself",
@@ -15654,7 +15661,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "germanyOccupation45",
               outcome:
-                "The cautious version of the same gambit, and an honest accounting of what it actually buys: close enough to the city to make the political point that Western forces could have pressed further, far enough back to avoid the real risk this scenario always carried: two exhausted, keyed-up armies, still nominally allies, making contact in a burning city with no established procedure for it. Nothing in the documented record suggests Eisenhower's staff considered that risk trivial, and this path doesn't either.",
+                "The cautious version of the same gambit, and what it buys: close enough to the city to make the political point that Western forces could have pressed further, far enough back to avoid the real risk this scenario always carried: two exhausted, keyed-up armies, still nominally allies, making contact in a burning city with no established procedure for it. Nothing in the documented record suggests Eisenhower's staff considered that risk trivial, and this path doesn't either.",
             },
           ],
         };
@@ -16387,7 +16394,7 @@ const CAMPAIGNS = {
                   next: "anzioSiege44",
                   impact: { manpower: -2, fuel: -1, initiative: 0 },
                   outcome:
-                    "The landing achieved total surprise, and then consolidated on the beach while Kesselring, reacting with the speed the Italian campaign had taught everyone to expect, sealed the perimeter within days. Anzio became a four-month siege of the attackers: a beachhead under continuous observation and artillery fire, supplied by sea, that unhinged nothing until the spring offensive finally linked up with it. Churchill's whale line was his own bitter verdict on the result, and the four months the verdict describes are not a footnote this campaign skips past.",
+                    "The landing achieved total surprise, and then consolidated on the beach while Kesselring, reacting with the speed the Italian campaign had taught everyone to expect, sealed the perimeter within days. Anzio became a four-month siege of the attackers: a beachhead under continuous observation and artillery fire, supplied by sea, that unhinged nothing until the spring offensive finally linked up with it. Churchill's whale line was his own bitter verdict on the result, and the four months the verdict describes are not a footnote.",
                 },
               ],
             },
@@ -16595,7 +16602,7 @@ const CAMPAIGNS = {
               impact: { manpower: -1, fuel: 0, initiative: 0 },
               next: "falaise44",
               outcome:
-                "The closest this campaign comes to the actual morning of June 6th: naval gunfire, and the accumulating weight of men who have nowhere else to go, eventually break the deadlock roughly on the historical timeline. It costs what it cost historically, Omaha remains the bloodiest of the five beaches by a wide margin, but the lodgment consolidates without the extended crisis the diverted path produces. History, it turns out, was already the version of this morning where the follow-on waves kept coming.",
+                "The closest to the actual morning of June 6th: naval gunfire, and the accumulating weight of men who have nowhere else to go, eventually break the deadlock roughly on the historical timeline. It costs what it cost historically, Omaha remains the bloodiest of the five beaches by a wide margin, but the lodgment consolidates without the extended crisis the diverted path produces. History, it turns out, was already the version of this morning where the follow-on waves kept coming.",
               // Key Battle Subgame, battle #2 (round 9 — Craig: "6 (D-Day)"). Dev build ONLY: the
               // spread below is empty when KEY_BATTLE_SUBGAME_ENABLED is false, so the shipped
               // game keeps this choice exactly as it was (deterministic, straight to falaise44),
@@ -16842,7 +16849,7 @@ const CAMPAIGNS = {
           title: "The Beach That Didn't Link Up",
           historicalRecord: false,
           situation:
-            "By evening, four of the five invasion beaches have joined into something recognizable as a single Allied lodgment. Omaha hasn't: V Corps holds perhaps a mile and a half of coastline and very little depth, its own follow-on schedule badly behind, with a real gap on the map between it and the nearest British units to the east. Naval gunfire keeps German armor from closing that gap outright, the campaign's own logic on air and naval supremacy holds here as everywhere else, but the gap is real, the survivors on the beach know it, and the question SHAEF has to answer overnight is whether Omaha gets treated as an emergency to be fixed immediately or a problem to be managed while the rest of the invasion proceeds." +
+            "By evening, four of the five invasion beaches have joined into something recognizable as a single Allied lodgment. Omaha hasn't: V Corps holds perhaps a mile and a half of coastline and very little depth, its own follow-on schedule badly behind, with a real gap on the map between it and the nearest British units to the east. Naval gunfire keeps German armor from closing that gap outright, the logic of air and naval supremacy holds here as everywhere else, but the gap is real, the survivors on the beach know it, and the question SHAEF has to answer overnight is whether Omaha gets treated as an emergency to be fixed immediately or a problem to be managed while the rest of the invasion proceeds." +
             // Round 10 (item 8): only on the dev build's stalled-battle path.
             (flags.omahaCrisis44 === "stalled" ? keyBattleEcho("omaha", flags) : ""),
           choices: [
@@ -16900,7 +16907,7 @@ const CAMPAIGNS = {
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "falaise44",
               outcome:
-                "The lodgment that was briefly two lodgments is now unmistakably one, at the price of a week and divisions that would otherwise have gone straight into exploitation. Falaise, when it comes, comes to a campaign running about a week behind the one that never had this crisis: a debt this campaign doesn't erase, only carries forward. Filed as routine, the crisis leaves no mark on how boldly this command is willing to gamble the next time a plan reaches further than its supply line.",
+                "The lodgment that was briefly two lodgments is now unmistakably one, at the price of a week and divisions that would otherwise have gone straight into exploitation. Falaise, when it comes, comes to a campaign running about a week behind the one that never had this crisis: a debt that is not erased, only carried forward. Filed as routine, the crisis leaves no mark on how boldly this command is willing to gamble the next time a plan reaches further than its supply line.",
             },
             {
               label: "Flag it formally: record that a beach nearly failed, and that the margin for the next gamble is thinner",
@@ -16921,7 +16928,7 @@ const CAMPAIGNS = {
           title: "The Toehold",
           historicalRecord: false,
           situation:
-            "Five days on, Omaha is still Omaha: a corps holding what amounts to a fortified beach rather than a proper lodgment, resupplied over open sand under intermittent fire, while the rest of the invasion has moved well past it. This is the nearest this campaign's D-Day content comes to writing the 'Dunkirk mirror' its own German-side text once promised, and it is worth being precise about why it doesn't arrive there: total naval gunfire and total air supremacy over every approach road mean no German force ever seriously threatens to reduce the beach, only to keep it small. What V Corps is fighting isn't defeat. It's five extra days of exactly the fight the historical record gave it in one. The question now is whether to end it with what's on hand or wait for the strength to end it properly.",
+            "Five days on, Omaha is still Omaha: a corps holding what amounts to a fortified beach rather than a proper lodgment, resupplied over open sand under intermittent fire, while the rest of the invasion has moved well past it. It does not become a second Dunkirk, and the reason is precise: total naval gunfire and total air supremacy over every approach road mean no German force ever seriously threatens to reduce the beach, only to keep it small. What V Corps is fighting isn't defeat. It's five extra days of exactly the fight the historical record gave it in one. The question now is whether to end it with what's on hand or wait for the strength to end it properly.",
           choices: [
             {
               label: "Push through now: commit what's on hand rather than wait for a bigger push",
@@ -17083,7 +17090,7 @@ const CAMPAIGNS = {
               impact: { manpower: -1, fuel: -1, initiative: 0 },
               next: "ardennesResponse44",
               outcome:
-                "The Scheldt waited while the autumn's offensives claimed priority, and when the clearing finally came it cost the First Canadian Army nearly 13,000 casualties across flooded polders against a dug-in defense: the first convoy reached Antwerp only at the end of November. The port's three lost months are the quiet arithmetic under every autumn supply crisis this campaign has already made you feel.",
+                "The Scheldt waited while the autumn's offensives claimed priority, and when the clearing finally came it cost the First Canadian Army nearly 13,000 casualties across flooded polders against a dug-in defense: the first convoy reached Antwerp only at the end of November. The port's three lost months are the quiet arithmetic under every autumn supply crisis since.",
             },
           ].concat([
               {
@@ -17095,7 +17102,7 @@ const CAMPAIGNS = {
                 impact: { manpower: -1, fuel: 4, initiative: -2 },
                 next: "ardennesResponse44",
                 outcome:
-                  "SPECULATIVE in the discipline required, not in the reasoning: this is the position Eisenhower's naval staff and his own logisticians argued at the time, and losing that argument is conventionally rated among the campaign's costliest priority errors. What no historical SHAEF had was the accumulated slack to actually impose it: subordinating every autumn offensive to a single port, and defending that choice to army commanders who all had a river they wanted to cross first. The estuary falls in September against a German Fifteenth Army still disorganized from the retreat, and Antwerp is unloading before the weather closes in. Every fuel calculation from here runs on a supply line that is, for the first time in this campaign, not the binding constraint.",
+                  "SPECULATIVE in the discipline required, not in the reasoning: this is the position Eisenhower's naval staff and his own logisticians argued at the time, and losing that argument is conventionally rated among the campaign's costliest priority errors. What no historical SHAEF had was the accumulated slack to actually impose it: subordinating every autumn offensive to a single port, and defending that choice to army commanders who all had a river they wanted to cross first. The estuary falls in September against a German Fifteenth Army still disorganized from the retreat, and Antwerp is unloading before the weather closes in. Every fuel calculation from here runs on a supply line that is, for the first time in the war, not the binding constraint.",
               },
             ]),
         };
@@ -17128,7 +17135,7 @@ const CAMPAIGNS = {
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "strategicBombing45",
               outcome:
-                "The pragmatic reading of what the united front was actually for: it was never going to change Poland's fate against the Red Army's physical presence, so spending it now on a protest that changes nothing concrete is a worse trade than banking it for the negotiations still ahead: the German surrender terms, the occupation zones, everything Yalta didn't finish deciding. Whether that's discipline or the same accommodation the historical conference is criticized for, just deferred by one news cycle, is a question this campaign leaves open.",
+                "The pragmatic reading of what the united front was actually for: it was never going to change Poland's fate against the Red Army's physical presence, so spending it now on a protest that changes nothing concrete is a worse trade than banking it for the negotiations still ahead: the German surrender terms, the occupation zones, everything Yalta didn't finish deciding. Whether that's discipline or the same accommodation the historical conference is criticized for, just deferred by one news cycle, is an open question.",
             },
           ],
           };
@@ -17312,6 +17319,10 @@ const CAMPAIGNS = {
       // 50/50 accept/refuse and battleOfBritain roughly 50/50 park/bigWing, independently of each
       // other — so nesting them recovers all four original titles as genuinely reachable (~25%
       // of runs each) instead of two live and two dead, using the same four strings, no new lore.
+      // Round 25 review: a war fought on the record's orders gets the record's own title. The Darlan and Battle of Britain pairs
+      // below name every other run, and before this line they named the record's too: "The War, Fought Close to Schedule" was
+      // unreachable, and 72% of record-following British files ended on "A Deal the Assassin Made Moot".
+      if (CAMPAIGNS.allied.historicity(flags).ratio >= 0.75) return "The War, Fought Close to Schedule";
       if (flags.darlanDeal42 === "accept") {
         return flags.battleOfBritain40 === "bigWing" ? "The Wing That Formed Too Late" : "A Deal the Assassin Made Moot";
       }
@@ -17341,9 +17352,9 @@ const CAMPAIGNS = {
         dateClause =
           "Germany surrenders unconditionally on May 8, 1945: essentially the historical timeline, and the historical zones of occupation follow it into the postwar map.";
       } else if ((meters.initiative || 0) >= 2) {
-        dateClause = `Victory in Europe arrives around ${end.prose}: faster than the historical May 1945, bought by the boldest options this campaign makes available to Western Allied command.`;
+        dateClause = `Victory in Europe arrives around ${end.prose}: faster than the historical May 1945, bought by the boldest options open to the Western Allied command.`;
       } else if ((meters.initiative || 0) <= -2) {
-        dateClause = `Victory in Europe arrives around ${end.prose}: slower than the historical May 1945, the price of caution at the moments this campaign offered a faster, riskier road instead.`;
+        dateClause = `Victory in Europe arrives around ${end.prose}: slower than the historical May 1945, the price of caution at the moments a faster, riskier road was open.`;
       } else {
         dateClause = `Victory in Europe arrives close to the historical schedule, around ${end.prose}.`;
       }
@@ -17354,7 +17365,7 @@ const CAMPAIGNS = {
           " The campaign reaches its end having spent fewer Western Allied lives than the historical record: a war fought with unusual discipline about which battles were worth the men they cost.";
       } else if ((meters.manpower || 0) <= -3) {
         costClause =
-          " The campaign reaches its end having spent more Western Allied lives than the historical record: the price of the bolder, more aggressive road at several of this campaign's genuine forks.";
+          " The campaign reaches its end having spent more Western Allied lives than the historical record: the price of the bolder, more aggressive road at several real forks in the war.";
       } else {
         costClause = " The campaign's human cost lands close to the historical one on the Western front: lighter, by a wide margin, than the war the Soviet Union fought over the same years.";
       }
@@ -17404,7 +17415,7 @@ const CAMPAIGNS = {
       if (flags.secondFront42 === "sledgehammer")
         add(7, "The earliest possible cross-Channel invasion was attempted rather than deferred to Torch: the boldest and most contested strategic choice available to Western Allied command in the entire war.");
       if (flags.atlanticAir42 === "diverted")
-        add(6, "Bomber Command aircraft were diverted to close the Atlantic air gap a year early, over Harris's objection: easing 1942's shipping crisis at a cost to the bomber offensive this campaign cannot cleanly weigh.");
+        add(6, "Bomber Command aircraft were diverted to close the Atlantic air gap a year early, over Harris's objection: easing 1942's shipping crisis at a cost to the bomber offensive nobody can cleanly weigh.");
       if (flags.normandy44allied === "narrow")
         add(6, "Montgomery's narrow-thrust strategy was backed rather than overruled: the same operational logic that produced the historical Arnhem, given the priority it argued it needed.");
       if (flags.anvil44 === "balkans")
@@ -17459,7 +17470,7 @@ const CAMPAIGNS = {
         " " +
         [
           "Germany's defeat was never a variable Western Allied command decisions controlled, only its timing, its cost, and the shape of the peace that followed it.",
-          "No branch of this campaign reaches a different destination: the war's outcome was decided by arithmetic no single conference or campaign could overturn.",
+          "No version of this war reaches a different destination: the war's outcome was decided by arithmetic no single conference or campaign could overturn.",
           "What was really being decided, choice by choice, was never whether Germany lost, only what the peace on the other side of it would look like.",
         ][Math.abs((flags.cohesion || 0) + (meters.initiative || 0) + (meters.fuel || 0)) % 3]
       );
@@ -17473,11 +17484,11 @@ const CAMPAIGNS = {
       }
       const cohesionNote =
         flags.hardMode && (flags.cohesion || 0) >= 3
-          ? "the Western partnership that held together unusually well through this campaign's hardest disagreements is, a year on, already the working relationship NATO will formalize within a few years"
+          ? "the Western partnership that held together unusually well through the war's hardest disagreements is, a year on, already the working relationship NATO will formalize within a few years"
           : flags.hardMode && (flags.cohesion || 0) <= -4
           ? "the friction Yalta Mode surfaced between London, Washington, and Moscow has not gone away with the shooting: a preview, a year later, of exactly the disagreements the historical alliance mostly managed to postpone past V-E Day"
           : "the Anglo-American partnership moves into the occupation largely as it fought the war: allied, not identical, and already negotiating the next disagreement even as it wins this one";
-      return `A year past victory in Europe, the machinery of occupation is running on the arrangements this campaign's own conferences (Tehran, Yalta, the ones this command actually attended) settled or failed to settle in advance. Four occupation zones, a shared and already strained administration in Berlin, and ${cohesionNote}. Nothing about the peace was inevitable in its details, even though the war's outcome was: what this command actually spent four years shaping was never whether Germany would lose, but what kind of Europe would exist to inherit the win.`;
+      return `A year past victory in Europe, the machinery of occupation is running on the arrangements that the conferences this command attended (Tehran, Yalta) settled or failed to settle in advance. Four occupation zones, a shared and already strained administration in Berlin, and ${cohesionNote}. Nothing about the peace was inevitable in its details, even though the war's outcome was: what this command actually spent four years shaping was never whether Germany would lose, but what kind of Europe would exist to inherit the win.`;
     },
   },
   italy: {
@@ -17972,7 +17983,7 @@ const CAMPAIGNS = {
               impact: { manpower: 0, fuel: 0, initiative: 1 },
               next: "END",
               outcome:
-                "A verdict this command is, in fairness, better positioned to argue than almost any other in this war: the army is intact, the cities are unbombed, and the casualty lists that define every other version of this campaign simply don't exist here. What it costs is harder to put a number on: a seat at the table where the postwar order actually gets decided, forfeited the moment this government chose not to be a belligerent on either side of it.",
+                "A verdict this command is, in fairness, better positioned to argue than almost any other in this war: the army is intact, the cities are unbombed, and the casualty lists of the real war don't exist here. What it costs is harder to put a number on: a seat at the table where the postwar order actually gets decided, forfeited the moment this government chose not to be a belligerent on either side of it.",
             },
             {
               label: "Acknowledge the cost plainly: surviving a catastrophe is not the same as having answered for it",
@@ -18476,8 +18487,6 @@ const CAMPAIGNS = {
               label: "Commit the strategic reserve immediately: stabilize the line at any cost before it collapses further",
               advisor: { name: "Cavallero", position: "He takes personal command in Albania because no one is left in Rome to blame this on, and every division held back now answers for the front lost without it." },
               historical: true,
-              checkLabel: "Manpower",
-              disabledReason: meters.manpower <= -3 ? "no strategic reserve left to commit: it has already been spent shoring up another front" : undefined,
               setFlags: { greeceWinter: "reserve" },
               impact: { manpower: -1, fuel: 0, initiative: 0 },
               next: "compass40",
@@ -18662,7 +18671,7 @@ const CAMPAIGNS = {
                   setFlags: { greeceWinterResult: "worse" },
                   impact: { manpower: -1, fuel: 0, initiative: -1 },
                   outcome:
-                    "The dice on this one land against the historical outcome: reinforcement that should have stabilized the front arrives piecemeal into a collapse already past the point where it helps, and the Greek counteroffensive pushes further into Albanian territory than the real campaign ever allowed. The eventual rescue this campaign is already heading toward will have a deeper hole to climb out of when it comes.",
+                    "The dice on this one land against the historical outcome: reinforcement that should have stabilized the front arrives piecemeal into a collapse already past the point where it helps, and the Greek counteroffensive pushes further into Albanian territory than the real campaign ever allowed. The German rescue that is coming will have a deeper hole to climb out of when it comes.",
                 },
               ],
             },
@@ -19307,8 +19316,6 @@ const CAMPAIGNS = {
               label: "Press on toward Egypt immediately, using Tobruk's captured supplies to fuel the pursuit",
               advisor: { name: "Rommel", position: "The gate to Egypt has never stood this open and will not stand open long, and every day paused to plan is a day the British use to rebuild the line just broken." },
               historical: true,
-              checkLabel: "Matériel",
-              disabledReason: meters.fuel <= -3 ? "insufficient reserve fuel to stretch a pursuit past whatever Tobruk's captured stocks alone can cover" : undefined,
               setFlags: { tobrukAftermath: "pursue" },
               impact: { manpower: 0, fuel: 1, initiative: 1 },
               next: "alamein42",
@@ -19406,8 +19413,6 @@ const CAMPAIGNS = {
               label: "Rush every available reinforcement into Tunisia to build a defensible bridgehead before the Allies close the trap",
               advisor: { name: "Kesselring", position: "Tunisia is the only ground left where terrain favors the Axis, and every division flown or shipped in before the Allies consolidate buys the rest of the front more time." },
               historical: true,
-              checkLabel: "Matériel",
-              disabledReason: meters.fuel <= -3 ? "insufficient shipping and fuel left to run the Sicilian Strait crossing at the scale this buildup needs" : undefined,
               setFlags: { tunisiaBuildup: "reinforce" },
               impact: { manpower: 1, fuel: -1, initiative: 0 },
               next: "tunisiaCollapse43",
@@ -19737,7 +19742,7 @@ const CAMPAIGNS = {
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "END",
               outcome:
-                "The loyalist faction dissolves not through defeat in the field but through the same exhaustion that eventually governs every branch of this campaign: a losing war does not become winnable because the argument over who runs it changes shape. What remains, by the counterfactual autumn this branch closes on, looks less like a restored Fascist state than like the King's government arrived at anyway, six bloodier weeks and several thousand more Italian casualties later, having spent an army the historical transition never had to spend at all.",
+                "The loyalist faction dissolves not through defeat in the field but through the same exhaustion that decides everything else: a losing war does not become winnable because the argument over who runs it changes shape. What remains, by the counterfactual autumn this branch closes on, looks less like a restored Fascist state than like the King's government arrived at anyway, six bloodier weeks and several thousand more Italian casualties later, having spent an army the historical transition never had to spend at all.",
             },
             {
               label: "Formalize the arrangement with Berlin: a client relationship, however this movement chooses to describe it",
@@ -19839,7 +19844,7 @@ const CAMPAIGNS = {
           title: "Two Italies",
           historicalRecord: true,
           situation:
-            "Within weeks of the armistice, Italy is no longer one country fighting one war: it is two, each claiming to be the legitimate Italian state, each commanding a fraction of the officer corps and army that existed a month earlier. German commandos free Mussolini from his mountaintop prison at Gran Sasso on September 12 and install him as head of a new Italian Social Republic, the Republic of Salò, governing the German-occupied north as a client state in every respect but name. In the south, the King and Badoglio's government, protected by Allied lines, declares war on Germany on October 13 and is recognized by the Allies as a 'co-belligerent,' a status short of full alliance but a formal break with the Axis all the same. Every officer, every unit, every remaining piece of what used to be Comando Supremo's single chain of command now has to decide, individually, which of the two Italys it answers to, and this campaign's remaining chapters follow that choice all the way to the war's end. The government in the south exists to be followed at all only because this desk recognized the King's authority over Mussolini's back in July; that choice didn't decide which Italy wins this argument, but it decided which one gets to make the case.",
+            "Within weeks of the armistice, Italy is no longer one country fighting one war: it is two, each claiming to be the legitimate Italian state, each commanding a fraction of the officer corps and army that existed a month earlier. German commandos free Mussolini from his mountaintop prison at Gran Sasso on September 12 and install him as head of a new Italian Social Republic, the Republic of Salò, governing the German-occupied north as a client state in every respect but name. In the south, the King and Badoglio's government, protected by Allied lines, declares war on Germany on October 13 and is recognized by the Allies as a 'co-belligerent,' a status short of full alliance but a formal break with the Axis all the same. Every officer, every unit, every remaining piece of what used to be Comando Supremo's single chain of command now has to decide, individually, which of the two Italys it answers to, and the rest of the war follows that choice to its end. The government in the south exists to be followed at all only because this desk recognized the King's authority over Mussolini's back in July; that choice didn't decide which Italy wins this argument, but it decided which one gets to make the case.",
           choices: [
             {
               label: "Follow the King south: recognize Badoglio's government and fight on as an Allied co-belligerent",
@@ -19858,7 +19863,7 @@ const CAMPAIGNS = {
               impact: { manpower: 0, fuel: -1, initiative: 0 },
               next: "saloRepublic43",
               outcome:
-                "The choice a real minority did make: some 25 divisions' worth of RSI military manpower over the war's remaining nineteen months, drawn from genuine Fascist conviction, from units simply caught in the north when the armistice broke, and from conscription the Republic enforced with a brutality the historical record documents in detail. This path answers to a government that is, by any honest accounting, a German client state fighting the war's final phase on the losing side of it: a fact no amount of the Republic's own propaganda ever successfully obscured from the people living under it.",
+                "The choice a real minority did make: some 25 divisions' worth of RSI military manpower over the war's remaining nineteen months, drawn from genuine Fascist conviction, from units simply caught in the north when the armistice broke, and from conscription the Republic enforced with a brutality the historical record documents in detail. This path answers to a government that is, by any accounting, a German client state fighting the war's final phase on the losing side of it: a fact no amount of the Republic's own propaganda ever successfully obscured from the people living under it.",
             },
           ],
         };
@@ -19958,7 +19963,7 @@ const CAMPAIGNS = {
         },
         get imiOutcome44() {
           return {
-          date: "SPRING 1944",
+          date: "EARLY 1944",
           title: "What Six Hundred Thousand Men Were Actually Offered",
           historicalRecord: true,
           situation:
@@ -20298,8 +20303,6 @@ const CAMPAIGNS = {
               label: "Commit arms shipments and gold to the CLNAI, whatever the front-line resources it costs",
               advisor: { name: "Ambrosio", position: "Every rifle that reaches the mountains north of this line pins down a German soldier who is not facing the Allied advance this week, and that trade is worth making even at real cost to the little matériel that can be spared." },
               historical: true,
-              checkLabel: "Matériel",
-              disabledReason: (meters.fuel || 0) >= 1 && (meters.manpower || 0) >= 0 ? undefined : "insufficient matériel left to arm and supply partisan formations across an active front line",
               setFlags: { clnLiaison44: "arm" },
               impact: { manpower: 0, fuel: -1, initiative: 1 },
               next: "gothicLine44",
@@ -21305,7 +21308,7 @@ const CAMPAIGNS = {
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "END",
               outcome:
-                "The path closer to how Italy's postwar politics actually unfolded, in substance if not always in tone: the peace treaty's harsh terms were accepted rather than fought at length, and national energy went overwhelmingly toward reconstruction and, within a year, the referendum that would abolish the monarchy Victor Emmanuel III abdicated just ahead of. Comando Supremo, in any form resembling what it was in 1940, does not survive this campaign's end: its wartime institutions, and the monarchy some of them served, are replaced rather than restored.",
+                "The path closer to how Italy's postwar politics actually unfolded, in substance if not always in tone: the peace treaty's harsh terms were accepted rather than fought at length, and national energy went overwhelmingly toward reconstruction and, within a year, the referendum that would abolish the monarchy Victor Emmanuel III abdicated just ahead of. Comando Supremo, in any form resembling what it was in 1940, does not survive the war's end: its wartime institutions, and the monarchy some of them served, are replaced rather than restored.",
             },
           ],
         };
@@ -21442,8 +21445,6 @@ const CAMPAIGNS = {
               label: "Commit RSI forces fully to anti-partisan operations, including the reprisal tactics German command favors",
               advisor: { name: "Pavolini", position: "Every village that shelters partisans has chosen a side, and the Black Brigades will treat that choice with the seriousness it deserves." },
               historical: true,
-              checkLabel: "Manpower",
-              disabledReason: meters.manpower <= -4 ? "too few Black Brigade units left standing to run reprisal operations at the scale German command is asking for" : undefined,
               setFlags: { partisanWar44: "reprisal" },
               impact: { manpower: -1, fuel: 0, initiative: 1 },
               next: "gothicLineRSI44",
@@ -21542,7 +21543,7 @@ const CAMPAIGNS = {
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "END",
               outcome:
-                "What happened: Mussolini's convoy, attempting to reach the Swiss border disguised among retreating German troops, is stopped by Communist partisans near the village of Dongo on April 27. Recognized despite the disguise, he is shot the following day along with his mistress Clara Petacci and several other captured RSI officials, Pavolini among them, on partisan orders, without trial. Their bodies are transported to Milan and hung by the feet in the Piazzale Loreto the next morning, on the same square where partisan bodies had been displayed by Fascist authorities the previous August, a circularity the crowd gathering to see it does not need explained to them. The Republic of Salò, twenty months after its founding at Gran Sasso, ends here, and this campaign, whichever of its two governments this chain of command ultimately served, ends with it.",
+                "What happened: Mussolini's convoy, attempting to reach the Swiss border disguised among retreating German troops, is stopped by Communist partisans near the village of Dongo on April 27. Recognized despite the disguise, he is shot the following day along with his mistress Clara Petacci and several other captured RSI officials, Pavolini among them, on partisan orders, without trial. Their bodies are transported to Milan and hung by the feet in the Piazzale Loreto the next morning, on the same square where partisan bodies had been displayed by Fascist authorities the previous August, a circularity the crowd gathering to see it does not need explained to them. The Republic of Salò, twenty months after its founding at Gran Sasso, ends here, and this war, whichever of its two governments this chain of command ultimately served, ends with it.",
             },
           ],
         };
@@ -21680,6 +21681,9 @@ const CAMPAIGNS = {
       if (flags.italyPath === "coBelligerent" && flags.groupsCorps45 && flags.springResult45 === "decisive") return "A Corps With Its Own Flag";
       if (flags.italyPath === "coBelligerent" && flags.combatGroupsExtra44 && flags.springOffensive45 === "lead") return "Eight Groups Where Six Were Offered";
       if (flags.italyPath === "coBelligerent" && flags.partisanWinter44 === "keepFighting" && flags.partisanResult44 === "supplied") return "The Winter Nobody Stood Down";
+      // Round 25 review: a co-belligerent war fought on the record's orders is the historical ending, whatever the spring roll did.
+      // The Gothic Line commitment and the assault roles are both on the record, so the two titles below took every such file.
+      if (flags.italyPath === "coBelligerent" && CAMPAIGNS.italy.historicity(flags).ratio >= 0.75) return "The Co-Belligerent's Uncertain Honor";
       if (flags.italyPath === "coBelligerent" && flags.springOffensive45 === "lead" && flags.springResult45 === "costly") return "The Price of Leading";
       if (flags.italyPath === "coBelligerent" && flags.postwarRecognition === "press") return "A Record Argued For, Not Assumed";
       if (flags.italyPath === "coBelligerent" && flags.gothicLine44 === "commit") return "The Line Held on Its Own Front";
@@ -21700,7 +21704,7 @@ const CAMPAIGNS = {
       if (flags.superseded) {
         return (
           "This campaign ends here, and not on any battlefield. Under Axis Mode, German Trust tracked every choice that read to Berlin as Rome acting on its own judgment rather than deferring to the senior partner's, and it has run out, well before whatever September the historical armistice would have arrived in on this path. There is no dramatic arrest, no summons to the Palazzo Venezia. Case Achse: the real contingency plan the Wehrmacht kept updated for exactly this scenario throughout the war, the one actually executed within hours of the historical armistice announcement in September 1943: is simply triggered early, against a command Berlin has already stopped trusting to be told the date in advance. German formations already stationed on Italian soil for 'joint defense' move on their own authority to disarm the formations nominally still commanding them. Comando Supremo does not resign. It is no longer the office anyone in Berlin, or increasingly in Rome, is bothering to call. " +
-          "What this command spent, choice by choice, wasn't manpower or fuel: it was the one resource this junior partnership was always going to be measured in, and every act of independent judgment this campaign rewarded as the bolder, more Italian answer was also, without exception, a withdrawal against it. The war continues without this file's author in the room where it gets decided. It was never actually Rome's war to run alone, only Rome's war to be seen running."
+          "What this command spent, choice by choice, wasn't manpower or fuel: it was the one resource this junior partnership was always going to be measured in, and every act of independent judgment, the bolder and more Italian answer, was also, without exception, a withdrawal against it. The war continues without this file's author in the room where it gets decided. It was never actually Rome's war to run alone, only Rome's war to be seen running."
         );
       }
       const end = this.projectedEnd(flags, meters);
@@ -21735,10 +21739,10 @@ const CAMPAIGNS = {
           " The human cost of this path is real but not comparable to the documented record's roughly 300,000 Italian dead: a short, localized conflict against a former ally, fought years into a war this command otherwise avoided entirely.";
       } else if (flags.italyEntry === "neutral" && flags.neutralItalyEnd === "submit") {
         costClause =
-          " The human cost of this path is the lowest of any branch this campaign can reach: an occupation absorbed without armed resistance, paid for in sovereignty rather than in the roughly 300,000 dead the documented war actually cost Italy.";
+          " The human cost of this war is the lowest of any: an occupation absorbed without armed resistance, paid for in sovereignty rather than in the roughly 300,000 dead the documented war actually cost Italy.";
       } else if (flags.italyEntry === "neutral") {
         costClause =
-          " The human cost of this path is the lowest of any branch this campaign can reach: a European war that, for this file alone among every other run of this campaign, was never actually fought.";
+          " The human cost of this war is the lowest of any: a European war that, here alone, was never fought.";
       } else if ((meters.manpower || 0) >= 3) {
         costClause =
           " The forces under this command's authority came through both the North African collapse and the armistice split more intact than the historical record: fewer of them spent proving points the war's arithmetic had already settled.";
@@ -21913,7 +21917,7 @@ const CAMPAIGNS = {
         " " +
         [
           "Italy's defeat was never a variable this command's decisions controlled, only which of two governments it answered to when the choice was finally forced, and what that choice cost the men who made it with it.",
-          "No branch of this campaign avoids the armistice fork; the war that follows it was already decided by an arithmetic no single command, on either side of the line, could overturn.",
+          "No version of this war avoids the armistice; the war that follows it was already decided by an arithmetic no single command, on either side of the line, could overturn.",
           "What this file actually records is not whether Italy's war was lost, that was settled well before September 1943, but which of two answers to losing it this command chose to give.",
         ][Math.abs((meters.initiative || 0) + (meters.manpower || 0) + h.matched) % 3]
       );
@@ -21948,7 +21952,7 @@ const CAMPAIGNS = {
           flags.postwarRecognition === "press"
             ? "the harder diplomatic push for recognized co-belligerent standing has, within the year, produced language in the peace negotiations that a purely passive record never would have earned, not equal treatment, but not the flattest possible defeated-power terms either"
             : "the more gradual, Allied-paced path to recognition means the peace negotiations opening within the year still treat Italy substantially as a defeated Axis power, whatever combat record the Co-Belligerent Army actually built";
-        return `A year past Army Group C's surrender in Italy, the same June 1946 referendum that follows the RSI's collapse follows this branch too: the monarchy that declared war in 1940 does not survive a popular vote a year after the fighting stops, whichever branch of this campaign reaches that vote. What differs on this path is the country's negotiating position going in: ${standing}. Either way, the peace conference that opens within the year will cost Italy its colonial empire outright and leave the Trieste border an open dispute: an argument this command's wartime choices never actually reached.`;
+        return `A year past Army Group C's surrender in Italy, the same June 1946 referendum that follows the RSI's collapse follows this branch too: the monarchy that declared war in 1940 does not survive a popular vote a year after the fighting stops, whichever road reaches that vote. What differs on this path is the country's negotiating position going in: ${standing}. Either way, the peace conference that opens within the year will cost Italy its colonial empire outright and leave the Trieste border an open dispute: an argument this command's wartime choices never actually reached.`;
       }
       if (flags.italyEntry === "neutral") {
         if (flags.neutralItalyEnd === "resist") {
@@ -21966,7 +21970,7 @@ const CAMPAIGNS = {
     id: "japan",
     seal: "IGHQ",
     name: "Imperial General Headquarters",
-    dates: "Beginning 1939",
+    dates: "1939–1945",
     brief: "Direct Japan's war from the ceasefire at Nomonhan to the surrender debate.",
     teaser: "A war chosen in confidence, fought in doubt.",
     accent: "#5c1a1a",
@@ -22431,7 +22435,7 @@ const CAMPAIGNS = {
               advisor: { name: "Tojo", position: "Nomonhan showed the cost of fighting Zhukov on ground he chose. This time the army chooses, and the Trans-Siberian Railway, not a fortified line, is the objective." },
               setFlags: { kantokuenPath: "deep" },
               impact: { manpower: -4, fuel: -3, initiative: 2 },
-              disabledReason: meters.fuel <= -3 ? "There isn't rail capacity left to sustain a drive this deep into Siberia. The border gains can be held, but the railway itself is out of reach at this pipeline level." : undefined,
+              disabledReason: meters.fuel <= -3 ? "There isn't rail capacity left to sustain a drive this deep into Siberia. The border gains can be held, but the railway itself is out of reach with Matériel this low." : undefined,
               gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
               next: "siberianReckoning42",
               outcome:
@@ -22482,7 +22486,7 @@ const CAMPAIGNS = {
               advisor: { name: "Tojo", position: "One hard winter is no reason to withdraw from a war Japan chose to start, so the army holds what it has taken." },
               setFlags: { siberianPath: "holdGains" },
               impact: { manpower: -3, fuel: -1, initiative: 0 },
-              disabledReason: meters.fuel <= -3 ? "There isn't the winter supply capacity to hold this ground through an attrition campaign. A dug-in position this exposed needs sustainment this pipeline level can't provide." : undefined,
+              disabledReason: meters.fuel <= -3 ? "There isn't the winter supply capacity to hold this ground through an attrition campaign. A dug-in position this exposed needs sustainment that Matériel this low can't provide." : undefined,
               gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
               next: "twoFrontStrain44",
               outcome:
@@ -22533,7 +22537,7 @@ const CAMPAIGNS = {
               advisor: { name: "Tojo", position: "The deliberate timetable of 1941 is a luxury the army no longer has, and each month of delay brings the fuel crisis the war was meant to solve closer." },
               setFlags: { delayedSouthPath: "rushed", speculativePath: true },
               impact: { manpower: -2, fuel: -1, initiative: 2 },
-              disabledReason: meters.fuel <= -4 ? "There isn't fuel to compress this timetable at all. A rushed operation needs a margin to rush with, and this pipeline level has none left." : undefined,
+              disabledReason: meters.fuel <= -4 ? "There isn't fuel to compress this timetable at all. A rushed operation needs a margin to rush with, and Matériel this low leaves none." : undefined,
               gateCheck: { meter: "fuel", threshold: -4, label: "Matériel" },
               next: "theDelayedStrike44",
               outcome:
@@ -22814,7 +22818,7 @@ const CAMPAIGNS = {
               advisor: { name: "Nagano", position: "The air groups have no equal in skill and no experience against this fleet, and they are worth more kept intact and untested than spent finding out in one afternoon." },
               setFlags: { unbloodiedFleetsPath: "decline" },
               impact: { manpower: 1, fuel: 1, initiative: -3 },
-              disabledReason: meters.fuel <= -5 ? "There isn't fuel to maintain a fleet in being and decline this engagement indefinitely. Declining costs time this pipeline level doesn't have left to spend." : undefined,
+              disabledReason: meters.fuel <= -5 ? "There isn't fuel to maintain a fleet in being and decline this engagement indefinitely. Declining costs time that Matériel this low can't pay for." : undefined,
               gateCheck: { meter: "fuel", threshold: -5, label: "Matériel" },
               next: "kantokuenFinalWord46",
               outcome:
@@ -22961,7 +22965,7 @@ const CAMPAIGNS = {
               advisor: { name: "Nagano", position: "Every ship sent to Hawaii is one not covering the landings in Malaya, so the fleet should take the oil and leave America a war it has not yet decided to fight." },
               setFlags: { openingVector: "southBlitz", usCarriersUntouched: true, speculativePath: true },
               impact: { manpower: 1, fuel: 2, initiative: -1 },
-              disabledReason: meters.fuel <= -3 ? "The Southern Operation can't absorb every carrier at this pipeline level without a Hawaii strike to buy the time the supply chain needs to catch up. There isn't enough slack left for the bet Nagano is proposing." : undefined,
+              disabledReason: meters.fuel <= -3 ? "The Southern Operation can't absorb every carrier with Matériel this low without a Hawaii strike to buy the time the supply chain needs to catch up. There isn't enough slack left for the bet Nagano is proposing." : undefined,
               gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
               next: "unhinderedSouth42",
               outcome:
@@ -23010,7 +23014,7 @@ const CAMPAIGNS = {
             (flags.congressResult === "divided"
               ? " Washington's own Congress, still divided without a Pearl Harbor to unify it, isn't a variable Fifteenth Army's own staff tracks directly, but the wider bet it represents, that this war can be fought and won piece by piece before American opinion catches up, is the same bet this jungle campaign is quietly relying on too."
               : flags.congressResult === "unified"
-              ? " Washington's Congress unified over Manila and Singapore's fall despite never having its Pearl Harbor, a fact Fifteenth Army's own staff has no direct stake in but that quietly changes the shape of the war this campaign is actually fighting toward: a fully mobilized America, not a divided one, waiting at the end of it."
+              ? " Washington's Congress unified over Manila and Singapore's fall despite never having its Pearl Harbor, a fact Fifteenth Army's own staff has no direct stake in but that quietly changes the shape of the war Japan is fighting toward: a fully mobilized America, not a divided one, waiting at the end of it."
               : ""),
           choices: [
             {
@@ -23019,8 +23023,6 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { burmaPath: "speed" },
               impact: { manpower: -1, fuel: 1, initiative: 2 },
-              disabledReason: meters.fuel <= -3 ? "The supply train can't sustain a forced march through this terrain at this pipeline level. A rushed drive here risks stranding the division, not just tiring it." : undefined,
-              gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
               next: "indianOceanRaid42",
               outcome:
                 "Rangoon falls on March 8, 1942, faster than British planning had judged possible, and the port that fed the Burma Road is lost. The road itself closes when Lashio falls at the end of April. China's supply then depends on the Hump, transport aircraft flying over the Himalayas at a fraction of the road's capacity, at a cost in aircrew and airframes that becomes its own long campaign.",
@@ -23080,7 +23082,7 @@ const CAMPAIGNS = {
               advisor: { name: "Iida", position: "The window the plan was built for has already been lost, and a late start is no reason to lose the city as well by moving slowly." },
               setFlags: { burmaPath: "speedDelayed" },
               impact: { manpower: -2, fuel: 0, initiative: 1 },
-              disabledReason: meters.fuel <= -3 ? "The supply train can't sustain a forced march through this terrain at this pipeline level, and this division has less margin for that risk than the historical timetable's version ever did." : undefined,
+              disabledReason: meters.fuel <= -3 ? "The supply train can't sustain a forced march through this terrain with Matériel this low, and this division has less margin for that risk than the historical timetable's version ever did." : undefined,
               gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
               next: flags.openingVector === "southBlitz" ? "washingtonDecides42" : "bataanPOWQuestion42",
               outcome:
@@ -23176,7 +23178,7 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { doolittlePath: "accelerate" },
               impact: { manpower: 0, fuel: 0, initiative: 2 },
-              next: "doolittleAirmen42",
+              next: "coralSea42",
               outcome:
                 "What happened, more or less. The raid did not create the case for Midway, which Yamamoto had been arguing already, but it left the plan's remaining skeptics in the Naval General Staff with little to say, and the operation is approved within days on a timetable that leaves little room to absorb the lessons of Coral Sea.",
             },
@@ -23185,9 +23187,9 @@ const CAMPAIGNS = {
               advisor: { name: "Nagano", position: "Sixteen bombers that could not find their landing fields show no strategic gap, and the problem is better fixed with better picket coverage than with an operation rushed to prove a point." },
               setFlags: { doolittlePath: "measured" },
               impact: { manpower: 1, fuel: 0, initiative: -1 },
-              disabledReason: meters.fuel <= -3 ? "There isn't the picket-boat and reconnaissance capacity left to fix this gap properly. The measured response Nagano wants requires resources this pipeline level doesn't have." : undefined,
+              disabledReason: meters.fuel <= -3 ? "There isn't the picket-boat and reconnaissance capacity left to fix this gap properly. The measured response Nagano wants requires resources that Matériel this low can't supply." : undefined,
               gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
-              next: "doolittleAirmen42",
+              next: "coralSea42",
               outcome:
                 "A modeled alternative, built on the skeptical view that existed in the Naval General Staff before the raid. The raid killed few people and destroyed little, and a slower, better prepared answer to the gap it exposed is a fair reading of the military stakes. It gives up the urgency that pushed the Midway operation through in the real war, and Midway's planning gets the extra weeks its critics wanted.",
             },
@@ -23195,7 +23197,7 @@ const CAMPAIGNS = {
               label: "Extend the picket line to a thousand miles out and ask the Army to move fighters to the home islands",
               advisor: { name: "Yamamoto", position: "The raid came from beyond the patrol line, and a longer line and fighters on the home islands cost far less than moving the fleet to guard Tokyo." },
               impact: { manpower: 1, fuel: -1, initiative: 0 },
-              next: "doolittleAirmen42",
+              next: "coralSea42",
               outcome:
                 "A modeled alternative. Patrol boats are sent out beyond the old line and an Army fighter group is moved to the home islands. It takes boats and aircraft from other tasks, and it does not stop the next raid from coming in from a different direction.",
             },
@@ -23226,7 +23228,7 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { doolittleAirmenPath: "executed" },
               impact: { manpower: 0, fuel: 0, initiative: 0 },
-              next: "coralSea42",
+              next: "guadalcanal42",
               outcome:
                 "Three of the eight are shot on October 15. The Emperor commutes the other five sentences to life imprisonment, and one of the five dies of malnutrition and dysentery in captivity before the war ends. The charge of strafing civilians was never supported by evidence beyond the tribunal's own finding. Zhejiang and Jiangxi are devastated regardless of this decision, as a punishment of villagers who had no connection to the eight men the tribunal reached.",
             },
@@ -23235,7 +23237,7 @@ const CAMPAIGNS = {
               advisor: { name: "Nagano", position: "There is no evidence for the charge beyond the tribunal's own say-so, and it is wrong to execute men on a finding that thin, whatever it costs the command to say so in public." },
               setFlags: { doolittleAirmenPath: "pow", suspicion: (flags.suspicion || 0) + 1 },
               impact: { manpower: 0, fuel: 0, initiative: -1 },
-              next: "coralSea42",
+              next: "guadalcanal42",
               outcome:
                 "A modeled alternative. Treating the airmen as ordinary prisoners of war costs the command nothing strategically and denies the war ministry's hardliners an execution to use at home as proof of resolve. It does not restore the credibility of Tokyo's air defense, and it does not touch Zhejiang and Jiangxi, where Hata's campaign proceeds on its own orders.",
             },
@@ -23367,7 +23369,8 @@ const CAMPAIGNS = {
               label: "Redirect at sea: abandon the Midway plan, commit the carrier force to the Fiji-Samoa supply line operation instead",
               advisor: { name: "Ugaki", position: "Cutting the sea road between America and Australia forces every reinforcement promised to MacArthur onto a longer route. It is a slower way to win, and it does not stake the carriers on a fleet battle." },
               setFlags: { midwayPath: "diverted", suspicion: (flags.suspicion || 0) + 1, speculativePath: true },
-              impact: { manpower: 1, fuel: 1, initiative: -2 },
+              // The carriers still sail, to the South Pacific (round 25 review: this order gained fuel and beat the plan as built by five points).
+              impact: { manpower: 1, fuel: 0, initiative: -2 },
               next: "severSupplyLine42",
               outcome:
                 "A modeled alternative: the operation the Naval General Staff favored before Yamamoto's insistence on a decisive battle won out. The carriers sail against lightly defended islands in the South Pacific and degrade the Australia supply line without risking a fleet carrier against an enemy that was waiting at Midway, which the command cannot know. At the time it looks like caution.",
@@ -23429,7 +23432,7 @@ const CAMPAIGNS = {
               advisor: { name: "Ugaki", position: "Hawaii cannot be held, but raids can make the Americans spend six months learning that, which is worth nearly as much." },
               setFlags: { ascendantPath: "pressHawaii" },
               impact: { manpower: -2, fuel: -3, initiative: 3 },
-              disabledReason: meters.fuel <= -3 ? "There isn't fuel for a sustained raiding campaign this far from any friendly base. Whatever this advantage is worth, it isn't worth spending on a reach this long at this pipeline level." : undefined,
+              disabledReason: meters.fuel <= -3 ? "There isn't fuel for a sustained raiding campaign this far from any friendly base. Whatever this advantage is worth, it isn't worth spending on a reach this long with Matériel this low." : undefined,
               gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
               next: "aPacificWonTwice43",
               outcome:
@@ -23460,7 +23463,7 @@ const CAMPAIGNS = {
               advisor: { name: "Ugaki", position: "Japan has the ocean to itself for the first time in the war, and the time is better spent helping a war it is fighting alongside than on a defensive perimeter." },
               setFlags: { pacificWonPath: "indianOcean" },
               impact: { manpower: -2, fuel: -1, initiative: 2 },
-              disabledReason: meters.fuel <= -2 ? "The Indian Ocean is too far to sustain a fleet operation at this pipeline level. Whatever this free hand is worth, it isn't worth spending on a voyage this force can't fuel both ways." : undefined,
+              disabledReason: meters.fuel <= -2 ? "The Indian Ocean is too far to sustain a fleet operation with Matériel this low. Whatever this free hand is worth, it isn't worth spending on a voyage this force can't fuel both ways." : undefined,
               gateCheck: { meter: "fuel", threshold: -2, label: "Matériel" },
               next: "theRommelQuestion43",
               outcome:
@@ -23470,12 +23473,13 @@ const CAMPAIGNS = {
               label: "Turn the free hand entirely inward: use the time to harden the resource area against the war everyone still expects eventually",
               advisor: { name: "Yamamoto", position: "A year with nobody shooting at the fleet is worth more spent making the perimeter hard to break than spent on a coordination with Berlin that has never worked." },
               setFlags: { pacificWonPath: "harden" },
-              impact: { manpower: 2, fuel: 1, initiative: -1 },
-              disabledReason: meters.manpower <= -4 ? "There isn't the organizational capacity left to execute a full perimeter-hardening program at this readiness level. The resource area holds what it already has, nothing more." : undefined,
-              gateCheck: { meter: "manpower", threshold: -4, label: "Manpower" },
+              // Always open (round 25 review): with the Indian Ocean closed by fuel and this closed by manpower, the report had no order left. Short of men, the program does less.
+              impact: meters.manpower <= -4 ? { manpower: 1, fuel: 1, initiative: -1 } : { manpower: 2, fuel: 1, initiative: -1 },
               next: "theMainlandCrisis44",
               outcome:
-                "Speculative. The year goes into making the existing resource empire harder to break, instead of reaching for a coordination that the alliance never supported. The Pacific war reaches its later years from a stronger defensive position and still faces the same American production.",
+                meters.manpower <= -4
+                  ? "Speculative. The year goes into the resource area's defenses instead of a coordination the alliance never supported, but the men and the staff for a full hardening program are not there: the perimeter is held where it stands and strengthened in a few places. The Pacific war reaches its later years still facing the same American production."
+                  : "Speculative. The year goes into making the existing resource empire harder to break, instead of reaching for a coordination that the alliance never supported. The Pacific war reaches its later years from a stronger defensive position and still faces the same American production.",
             },
           ],
         };
@@ -23502,7 +23506,7 @@ const CAMPAIGNS = {
               advisor: { name: "Yamamoto", position: "The coordination did not look workable when it was proposed and a losing partner does not change that, so the fleet should come home before more is spent on it." },
               setFlags: { rommelPath: "recall" },
               impact: { manpower: 1, fuel: 1, initiative: -1 },
-              disabledReason: meters.fuel <= -5 ? "There isn't fuel for a clean withdrawal from this distance at this pipeline level. Whatever this squadron does next, an orderly recall isn't an option anymore." : undefined,
+              disabledReason: meters.fuel <= -5 ? "There isn't fuel for a clean withdrawal from this distance with Matériel this low. Whatever this squadron does next, an orderly recall isn't an option anymore." : undefined,
               gateCheck: { meter: "fuel", threshold: -5, label: "Matériel" },
               next: "theMainlandCrisis44",
               outcome:
@@ -23700,7 +23704,7 @@ const CAMPAIGNS = {
         },
         get earlyPeaceOutcome42() {
           return {
-          date: "1942 – 1945",
+          date: "AUTUMN 1942 – 1945",
           title: "Three Years Early",
           historicalRecord: false,
           situation:
@@ -23727,7 +23731,7 @@ const CAMPAIGNS = {
               impact: { manpower: -1, fuel: -1, initiative: 1 },
               next: "END",
               outcome:
-                "The war resumes on its historical footing, and the 1942 channel is never tried again. The summer spent on a question this government was not built to ask has cost readiness and initiative.",
+                "The war resumes on its historical footing, and the 1942 channel is never tried again. The summer spent on a question this government was not built to ask has cost the fleet time it did not have.",
             },
           ],
         };
@@ -23746,9 +23750,7 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { kokodaPath: "press" },
               impact: { manpower: -3, fuel: -3, initiative: 1 },
-              disabledReason: meters.fuel <= -2 ? "There's no tonnage left to carry further up a track porters are already failing to supply. The push cannot be sustained, only ordered." : undefined,
-              gateCheck: { meter: "fuel", threshold: -2, label: "Matériel" },
-              next: "guadalcanal42",
+              next: flags.doolittlePath ? "doolittleAirmen42" : "guadalcanal42", // round 25 review: the airmen's trial (August) after Coral Sea and Midway
               outcome:
                 "IGHQ orders the advance halted in September, because of the supply situation as much as the Australian resistance, and the withdrawal back across the same mountains becomes its own disaster: starvation, disease and a fighting retreat that costs nearly as many men as the advance. Horii drowns crossing the Kumusi River during the retreat. Most of the detachment is lost before the campaign ends.",
             },
@@ -23757,7 +23759,7 @@ const CAMPAIGNS = {
               advisor: { name: "Imamura", position: "Thirty miles from an objective that cannot be supplied is not thirty miles closer to winning it, and a detachment that survives the year is worth more than one that dies short of Port Moresby proving a point." },
               setFlags: { kokodaPath: "earlyWithdraw" },
               impact: { manpower: 1, fuel: 0, initiative: -2 },
-              next: "guadalcanal42",
+              next: flags.doolittlePath ? "doolittleAirmen42" : "guadalcanal42", // round 25 review: the airmen's trial (August) after Coral Sea and Midway
               outcome:
                 "A modeled alternative, on the supply arithmetic that forced IGHQ's hand in the real war. Withdrawing before the advance exhausts itself keeps more of the detachment for the later fighting in New Guinea, at the price of never testing whether the last thirty miles could have been crossed. Most historians of the campaign judge Port Moresby out of reach given what the track could carry, so an early withdrawal spends fewer lives to reach the same limit.",
             },
@@ -23765,7 +23767,7 @@ const CAMPAIGNS = {
               label: "Halt at Ioribaiwa and hold the high ground until the supply line is rebuilt",
               advisor: { name: "Horii", position: "The detachment is at the end of a line it cannot feed, and every day of advance spends men it will not replace. The ridge can be held with what is on it." },
               impact: { manpower: 0, fuel: -1, initiative: -1 },
-              next: "guadalcanal42",
+              next: flags.doolittlePath ? "doolittleAirmen42" : "guadalcanal42", // round 25 review: the airmen's trial (August) after Coral Sea and Midway
               outcome:
                 "A modeled alternative. The South Seas Detachment digs in on the Ioribaiwa ridge, about thirty miles from Port Moresby, and lives on what carriers can bring up the track. It is not driven back by the Australians, and it does not go forward.",
             },
@@ -23796,8 +23798,6 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { guadalcanalPath: "commit" },
               impact: { manpower: -3, fuel: -2, initiative: 0 },
-              disabledReason: meters.fuel <= -2 ? "Destroyer squadron fuel stocks can't sustain nightly Tokyo Express runs at this tonnage. There's nothing left to commit." : undefined,
-              gateCheck: { meter: "fuel", threshold: -2, label: "Matériel" },
               next: "keGoWithdrawal43",
               keyBattleSubgame: KEY_BATTLE_CONFIGS.guadalcanalNaval42,
               uncertain: [
@@ -24044,8 +24044,6 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { mainlandPath: "both" },
               impact: { manpower: -3, fuel: -2, initiative: 1 },
-              disabledReason: meters.manpower <= -3 ? "Combat effectiveness has degraded too far to sustain two simultaneous offensives. The divisions available can support one front, not two." : undefined,
-              gateCheck: { meter: "manpower", threshold: -3, label: "Manpower" },
               next: fleetPreserved ? "theLongWarFooting45" : "philippineSea44",
               outcome:
                 "What happened: both offensives were launched within weeks of each other, U-Go in March and Ichi-Go in April. Ichi-Go becomes the largest Japanese ground offensive of the war, overrunning Chennault's forward airfields and opening a corridor through southern China. U-Go is a disaster: three divisions go forward on twenty days of rations into a campaign that the monsoon and Fourteenth Army's defense stretch past three months, and the retreat is one of the worst defeats the Imperial Army suffers anywhere, with some 55,000 casualties. Japan wins the battle it needed less and loses the one it needed more.",
@@ -24064,7 +24062,7 @@ const CAMPAIGNS = {
               advisor: { name: "Kawabe", position: "Mutaguchi's ration plan was never expected to survive the monsoon, and there are now divisions that can be held back to keep U-Go supplied." },
               setFlags: { mainlandPath: "bothResourced" },
               impact: { manpower: -3, fuel: -3, initiative: 2 },
-              disabledReason: meters.manpower < 5 ? "This army doesn't have reserve strength to spare. Resupplying U-Go past its historical failure point needs a readiness margin this command doesn't currently have." : undefined,
+              disabledReason: meters.manpower < 5 ? "This army doesn't have reserve strength to spare. Resupplying U-Go past its historical failure point needs a margin of Manpower this command doesn't currently have." : undefined,
               gateCheck: { meter: "manpower", threshold: 5, label: "Manpower" },
               next: fleetPreserved ? "theLongWarFooting45" : "philippineSea44",
               outcome:
@@ -24171,8 +24169,6 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { philippineSeaPath: "commit" },
               impact: { manpower: -3, fuel: -1, initiative: 0 },
-              disabledReason: meters.manpower <= -3 ? "There aren't enough trained aircrew left to man Ozawa's air groups at all, let alone commit them to a fleet action. The training pipeline is the casualty here, not just this battle's outcome." : undefined,
-              gateCheck: { meter: "manpower", threshold: -3, label: "Manpower" },
               next: "onishiKamikaze44",
               outcome:
                 "American pilots call it the Marianas Turkey Shoot. About 600 Japanese aircraft are lost over the two days against about 120 American, and it is the worst defeat Japanese naval aviation suffers in the war. Two fleet carriers, Taiho and Shokaku, are also sunk by submarines. The loss that matters most is the last pilots trained to a real standard, and the training system has neither the fuel nor the time to produce more.",
@@ -24413,8 +24409,6 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { iwoJimaPath: "hold" },
               impact: { manpower: -3, fuel: -1, initiative: 1 },
-              disabledReason: meters.fuel <= -3 ? "There's no shipping left to run reinforcements to an island already effectively cut off by American naval and air superiority. Nothing more can physically reach the garrison." : undefined,
-              gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
               next: "okinawa45",
               keyBattleSubgame: KEY_BATTLE_CONFIGS.iwoJimaJapan45,
               uncertain: [
@@ -24470,8 +24464,6 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { okinawaPath: "commitAll", suspicion: (flags.suspicion || 0) - 1 },
               impact: { manpower: -4, fuel: -2, initiative: 2 },
-              disabledReason: meters.fuel <= -6 ? "There isn't fuel left for a one-way Yamato sortie, let alone the sustained kamikaze sortie rate Kikusui requires. Whatever's left can defend or it can sail. It can't do both at this pipeline level." : undefined,
-              gateCheck: { meter: "fuel", threshold: -6, label: "Matériel" },
               next: "theSubmarineCarriersQuestion45",
               keyBattleSubgame: KEY_BATTLE_CONFIGS.okinawaJapan45,
               uncertain: [
@@ -24866,7 +24858,7 @@ const CAMPAIGNS = {
               advisor: { name: "Sugiyama", position: "The Army's planners say there is not the shipping to invade Australia and no version of the war ends with Japan finding it, and the chief of staff recommends against the invasion and does not propose it." },
               setFlags: { southPath: "australiaGamble" },
               impact: { manpower: -3, fuel: -2, initiative: 2 },
-              disabledReason: meters.fuel <= -1 ? "The Army's own transport-tonnage study already says no at this pipeline level, let alone a lower one. There is no honest path to greenlighting this." : undefined,
+              disabledReason: meters.fuel <= -1 ? "The Army's own transport-tonnage study already says no with Matériel at this level, let alone lower. There is no honest path to greenlighting this." : undefined,
               gateCheck: { meter: "fuel", threshold: -1, label: "Matériel" },
               next: "australiaLanding42",
               outcome:
@@ -24948,7 +24940,7 @@ const CAMPAIGNS = {
               advisor: { name: "Sugiyama", position: "Being wrong about a war that never comes costs less than being right about one for which Japan was not ready, so the resource arc should be fortified while the ambiguity holds, which will not be forever." },
               setFlags: { washingtonPath: "fortify" },
               impact: { manpower: 2, fuel: -1, initiative: 1 },
-              disabledReason: meters.fuel <= -3 ? "There isn't the construction material and shipping capacity left to fortify an arc this size. Hardening it further isn't available at this pipeline level." : undefined,
+              disabledReason: meters.fuel <= -3 ? "There isn't the construction material and shipping capacity left to fortify an arc this size. Hardening it further isn't available with Matériel this low." : undefined,
               gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
               next: "americaDecides44",
               outcome:
@@ -24979,7 +24971,7 @@ const CAMPAIGNS = {
               advisor: { name: "Yonai", position: "Every year the standoff holds is a year the minister did not have to be wrong about how it ends, and a war avoided for two years should not be assumed to be coming." },
               setFlags: { americaPath: "isolatedEmpire" },
               impact: { manpower: 2, fuel: 1, initiative: -2 },
-              disabledReason: meters.manpower <= -5 ? "There isn't the institutional confidence left to bet on Congress staying divided at this readiness level. This staff can't sell optimism it doesn't have." : undefined,
+              disabledReason: meters.manpower <= -5 ? "There isn't the institutional confidence left to bet on Congress staying divided with Manpower this low. This staff can't sell optimism it doesn't have." : undefined,
               gateCheck: { meter: "manpower", threshold: -5, label: "Manpower" },
               next: "aQuietEmpire45",
               outcome:
@@ -25269,7 +25261,7 @@ const CAMPAIGNS = {
               impact: { manpower: 1, fuel: 1, initiative: -1 },
               next: "yamamotoDeath43",
               outcome: meters.fuel <= -4
-                ? "Not even an orderly stop, at this pipeline level, so much as the campaign simply stopping under its own exhaustion: the raiding effort halts because there's no longer the shipping to sustain it further, not by a controlled choice to hold what's already won. The Australia route degraded but not severed, the fleet preserved mostly by having nothing left to spend rather than by careful restraint."
+                ? "Not even an orderly stop, with Matériel this low, so much as the campaign simply stopping under its own exhaustion: the raiding effort halts because there's no longer the shipping to sustain it further, not by a controlled choice to hold what's already won. The Australia route degraded but not severed, the fleet preserved mostly by having nothing left to spend rather than by careful restraint."
                 : "Speculative. The raiding stops at what it has won: the Australia route degraded and not severed, the fleet intact, and the overextension that killed Operation FS in the real war avoided by choice. Whether Australia's supply recovers once the pressure eases is not for this fleet to settle, because Imperial Headquarters has a mainland front demanding the same shrinking reserve of divisions.",
             },
           ],
@@ -25277,7 +25269,7 @@ const CAMPAIGNS = {
         },
         get earlyPerimeter43() {
           return {
-          date: "1943",
+          date: "EARLY 1943",
           title: "The Line Held at Bougainville",
           historicalRecord: false,
           situation:
@@ -25441,7 +25433,7 @@ const CAMPAIGNS = {
               disabledReason: flags.fleetFate45 === "laidUp"
                 ? "The heavy ships are moored as batteries and their crews are ashore: there is no fleet left to sail."
                 : meters.fuel <= -4
-                ? "There isn't fuel left for even a single final sortie. Whatever this fleet was preserved for, it can't reach the fight at this pipeline level."
+                ? "There isn't fuel left for even a single final sortie. Whatever this fleet was preserved for, it can't reach the fight with Matériel this low."
                 : undefined,
               gateCheck: { meter: "fuel", threshold: -4, label: "Matériel" },
               next: "END",
@@ -25546,7 +25538,7 @@ const CAMPAIGNS = {
             : flags.beachheadResult === "limited"
             ? " The damage is real but doesn't fully compound before Taffy 3's resistance and returning air power force the withdrawal, a beachhead badly bruised rather than broken."
             : "") +
-          " MacArthur's liberation of the Philippines survives, wounded in a way the historical campaign never had to absorb, forced to rebuild its own logistics before resuming an advance the real timetable never had to interrupt. The most speculative naval counterfactual here, honestly labeled as one: serious historians remain divided on how much damage was actually achievable here.";
+          " MacArthur's liberation of the Philippines survives, wounded in a way the historical campaign never had to absorb, forced to rebuild its own logistics before resuming an advance the real timetable never had to interrupt. The most speculative naval counterfactual here: nobody can say with confidence how much damage was actually achievable here.";
       }
       if (flags.beachheadPath === "limitedStrike") {
         return "A compressed strike, then a withdrawal before American air power could fully organize against the battle line. Less dramatic than either the historical full retreat or an all-in bombardment, and arguably the most tactically defensible version of pressing the attack at all: real cost imposed on Leyte's landing, the fleet preserved to fight another day it may or may not get.";
@@ -25830,7 +25822,7 @@ const CAMPAIGNS = {
               advisor: { name: "Sugiyama", position: "Every extra mile of perimeter taken now uncontested is a mile the eventual American advance must cross later under fire, so the year should be spent taking ground and not sitting on what is held." },
               setFlags: { consolidationPath: "expand" },
               impact: { manpower: -1, fuel: -2, initiative: 2 },
-              disabledReason: meters.fuel <= -4 ? "There isn't fuel to garrison a wider perimeter on top of what's already held. Expansion needs a margin this pipeline level doesn't have." : undefined,
+              disabledReason: meters.fuel <= -4 ? "There isn't fuel to garrison a wider perimeter on top of what's already held. Expansion needs a margin that Matériel this low doesn't have." : undefined,
               gateCheck: { meter: "fuel", threshold: -4, label: "Matériel" },
               next: "twoForcesNeitherTested43",
               outcome:
@@ -26797,7 +26789,7 @@ const CAMPAIGNS = {
                 : { name: "MacArthur", position: "The general did not come to this theater to preside over a retreat, and he wants a line held now and not further back down a track he is told has no room for the divisions needed to hold it." },
               setFlags: { kokodaAlliedPath: "standFast" },
               impact: { manpower: -3, fuel: -1, initiative: 1 },
-              disabledReason: meters.fuel <= -4 ? "There's no supply capacity left to hold a fixed line on this track at all. The militia battalions can execute a fighting withdrawal or they can be encircled, but they can't be resupplied in place at this pipeline level." : undefined,
+              disabledReason: meters.fuel <= -4 ? "There's no supply capacity left to hold a fixed line on this track at all. The militia battalions can execute a fighting withdrawal or they can be encircled, but they can't be resupplied in place with Matériel this low." : undefined,
               gateCheck: { meter: "fuel", threshold: -4, label: "Matériel" },
               next: "guadalcanalAllied42",
               outcome:
@@ -26847,8 +26839,6 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { guadalcanalAlliedPath: "immediate" },
               impact: { manpower: -3, fuel: -1, initiative: 2 },
-              disabledReason: meters.manpower <= -3 ? "The Marine divisions available can't absorb an underprepared landing at this readiness level on top of everything already committed. There isn't a force left to land immediately with." : undefined,
-              gateCheck: { meter: "manpower", threshold: -3, label: "Manpower" },
               next: "savoIslandReckoning42",
               keyBattleSubgame: KEY_BATTLE_CONFIGS.watchtowerAllied42,
               uncertain: [
@@ -26962,7 +26952,7 @@ const CAMPAIGNS = {
           title: "The Casablanca Declaration",
           historicalRecord: true,
           situation:
-            "Roosevelt and Churchill are meeting at Casablanca to set Allied war aims for the years ahead, and Roosevelt is preparing to announce a policy that will define exactly how this war ends: unconditional surrender, for Germany, Italy, and Japan alike, with no negotiated terms available to any Axis government at any point. Some of his own advisers have raised a concern that historians still argue about: that removing any negotiated way out might harden a Japanese war ministry already inclined to fight, and prolong a war that a more flexible policy could have shortened." +
+            "Roosevelt and Churchill are meeting at Casablanca to set Allied war aims for the years ahead, and Roosevelt is preparing to announce a policy that will define exactly how this war ends: unconditional surrender, for Germany, Italy, and Japan alike, with no negotiated terms available to any Axis government at any point. Some of his own advisers have raised a concern: that removing any negotiated way out might harden a Japanese war ministry already inclined to fight, and prolong a war that a more flexible policy could have shortened." +
             (flags.savoInquiryResult === "actedOn"
               ? " The Navy's own recent reckoning with Savo Island, acted on before it cost a second disaster, is the kind of institutional self-correction that makes Roosevelt's own case, that this war is best fought by an alliance willing to look honestly at its own failures, considerably easier to make in this room."
               : flags.savoInquiryResult === "tooSlow"
@@ -27028,7 +27018,7 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { torpedoCrisisPath: "backLockwood" },
               impact: { manpower: 1, fuel: 0, initiative: 1 },
-              next: "theBatBombQuestion43",
+              next: "bismarckSea43",
               outcome:
                 "What happened. Lockwood's tests, run without the Bureau's cooperation and at first dismissed by it, are confirmed when the Bureau is pressed into running its own tests in August 1942, eight months into the war. The depth fix helps at once. Two more defects remain, a magnetic exploder that fires early or not at all and a contact firing pin that crumples on a square hit, and it is not until September 1943 that the Mark 14 works as intended.",
             },
@@ -27037,7 +27027,7 @@ const CAMPAIGNS = {
               advisor: { name: "Nimitz", position: "The patrol reports show more than bad approach work, the Bureau of Ordnance is not being overruled from here, and it is being asked again to look." },
               setFlags: { torpedoCrisisPath: "deferBuOrd" },
               impact: { manpower: -1, fuel: -1, initiative: 0 },
-              next: "theBatBombQuestion43",
+              next: "bismarckSea43",
               outcome:
                 "The institutionally cautious path, and the one that costs the most in ships not sunk. Without a theater commander's tests forcing the issue, the depth defect goes uncorrected for longer, and the submarine force goes on firing spreads that run under their targets or fail to detonate, against a Bureau that still blames everything but the torpedo.",
             },
@@ -27045,7 +27035,7 @@ const CAMPAIGNS = {
               label: "Order a joint firing test of the Mark 14 at Pearl Harbor, with the Bureau's own officers present",
               advisor: { name: "King", position: "The Navy needs the truth about its torpedo in a form the Bureau cannot dispute, and it can get it by firing the weapon in front of the people who built it." },
               impact: { manpower: 0, fuel: -1, initiative: 1 },
-              next: "theBatBombQuestion43",
+              next: "bismarckSea43",
               outcome:
                 "A modeled alternative. The test is run before the Bureau's officers, and the result is not left to argument. It costs weeks, and the fleet goes on firing torpedoes that miss while the test is arranged.",
             },
@@ -27077,7 +27067,7 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { yamamotoInterceptPath: "authorize" },
               impact: { manpower: 0, fuel: 0, initiative: 3 },
-              next: "tehransPromise43",
+              next: "theBatBombQuestion43",
               outcome:
                 "P-38 fighters meet Yamamoto's flight on schedule near Bougainville on April 18. Japan's inquiry concludes that the interception was coincidence, a patrol in the wrong place at the worst time for Yamamoto, and not proof that the code was broken. The secret holds, and JN-25 stays readable for the rest of the war.",
             },
@@ -27135,7 +27125,7 @@ const CAMPAIGNS = {
               advisor: { name: "King", position: "Every month sooner the Soviet Union opens a second front against Japan is a month sooner the fleet is not fighting the Kwantung Army alone, and it is better to ask for more than expected than not to ask." },
               setFlags: { tehranPath: "pressed" },
               impact: { manpower: 1, fuel: -1, initiative: 1 },
-              disabledReason: meters.fuel <= -6 ? "There isn't the diplomatic capital left to press an ally already fighting the war's largest land campaign for a concession this costly. The relationship can't absorb the request at this pipeline level." : undefined,
+              disabledReason: meters.fuel <= -6 ? "There isn't the diplomatic capital left to press an ally already fighting the war's largest land campaign for a concession this costly. The relationship can't absorb the request with Matériel this low." : undefined,
               gateCheck: { meter: "fuel", threshold: -6, label: "Matériel" },
               next: "centralPacificDrive43",
               outcome:
@@ -27154,7 +27144,7 @@ const CAMPAIGNS = {
         },
         get centralPacificDrive43() {
           return {
-          date: "1943 – 1944",
+          date: "NOVEMBER – DECEMBER 1943",
           title: "Leapfrogging the Strong Points",
           historicalRecord: true,
           situation:
@@ -27177,7 +27167,7 @@ const CAMPAIGNS = {
               advisor: { name: "Holland Smith", position: "Bypassing a fortified position does not stop it being fortified, only makes it someone else's problem later, when there is less time to solve it." },
               setFlags: { centralPacificPath: "assault" },
               impact: { manpower: -2, fuel: 0, initiative: 3 },
-              disabledReason: meters.manpower <= -3 ? "Marine and Army divisions can't absorb Tarawa-scale casualties again at this readiness level. The fleet doesn't have the replacements to sustain repeated direct assaults." : undefined,
+              disabledReason: meters.manpower <= -3 ? "Marine and Army divisions can't absorb Tarawa-scale casualties again with Manpower this low. The fleet doesn't have the replacements to sustain repeated direct assaults." : undefined,
               gateCheck: { meter: "manpower", threshold: -3, label: "Manpower" },
               next: "theTarawaQuestion43",
               outcome:
@@ -27263,7 +27253,7 @@ const CAMPAIGNS = {
                   historical: false,
                   setFlags: { philippineSeaAlliedPath: "aggressiveTrust", carrierEstimateTrust: "assumedSmaller" },
                   impact: { manpower: -2, fuel: 0, initiative: 2 },
-                  disabledReason: meters.manpower <= -4 ? "The carrier air groups don't have the strength left to leave the landing force uncovered and still win a pursuit whose fleet strength is unknown. The fleet can protect the beach or gamble, not both, at this readiness level." : undefined,
+                  disabledReason: meters.manpower <= -4 ? "The carrier air groups don't have the strength left to leave the landing force uncovered and still win a pursuit whose fleet strength is unknown. The fleet can protect the beach or gamble, not both, with Manpower this low." : undefined,
                   gateCheck: { meter: "manpower", threshold: -4, label: "Manpower" },
                   next: "chinaCrisisAllied44",
                   uncertain: [
@@ -27335,7 +27325,7 @@ const CAMPAIGNS = {
               advisor: { name: "Mitscher", position: "The fleet is in a position no American commander has had it in this war, and the carriers should not be held back to let it find its way home." },
               setFlags: { philippineSeaAlliedPath: "pursue" },
               impact: { manpower: -1, fuel: 0, initiative: 3 },
-              disabledReason: meters.manpower <= -4 ? "The carrier air groups don't have the strength left to leave the landing force uncovered and still win a pursuit. The fleet can protect the beach or gamble, not both, at this readiness level." : undefined,
+              disabledReason: meters.manpower <= -4 ? "The carrier air groups don't have the strength left to leave the landing force uncovered and still win a pursuit. The fleet can protect the beach or gamble, not both, with Manpower this low." : undefined,
               gateCheck: { meter: "manpower", threshold: -4, label: "Manpower" },
               next: "chinaCrisisAllied44",
               keyBattleSubgame: KEY_BATTLE_CONFIGS.philippineSea44,
@@ -27654,8 +27644,6 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { philippinesPath: "liberate", cohesion: (flags.cohesion || 0) + 1 },
               impact: { manpower: -2, fuel: 1, initiative: 1 },
-              disabledReason: meters.manpower <= -4 ? "Too few combat-ready divisions remain for a full Leyte-to-Luzon campaign. A smaller, faster objective is what this force can sustain." : undefined,
-              gateCheck: { meter: "manpower", threshold: -4, label: "Manpower" },
               next: "quezonsSuccessor44",
               outcome:
                 "The Leyte landing draws the Imperial Navy's remaining surface strength into the largest naval battle of the war, which the Americans win even after Kurita's battleships break through to the invasion beaches and then withdraw. Luzon's liberation runs through the month-long battle for Manila, the most destructive urban fighting of the Pacific War. Yamashita ordered the city abandoned. Rear Admiral Sanji Iwabuchi, commanding the naval garrison, refused and fought on. The civilian dead are estimated at no fewer than 100,000, some of them killed by American artillery once fire restrictions were lifted and many by systematic killing by Japanese forces as the city fell. Manila gives the final approach to Japan its forward air bases, and the postwar tribunals later weigh how much responsibility a general bears for atrocities committed by a subordinate who disobeyed his order to withdraw.",
@@ -27933,7 +27921,7 @@ const CAMPAIGNS = {
         },
         get halseyAftermath44() {
           return {
-          date: "1945",
+          date: "JANUARY 1945",
           title: "One Command, Not Two",
           historicalRecord: false,
           situation:
@@ -27953,7 +27941,7 @@ const CAMPAIGNS = {
               advisor: { name: "Mitscher", position: "The alternating command was about giving the fleet's staff time to plan without having to fight, not about the two men in the two chairs, and that should be kept whoever sits in the second chair." },
               setFlags: { halseyAftermathPath: "restoredAlternation" },
               impact: { manpower: -1, fuel: 0, initiative: 2 },
-              disabledReason: meters.manpower <= -4 ? "There isn't the depth of trained staff to stand up a second full command structure at this readiness level. One doctrine has to do for the rest of the war." : undefined,
+              disabledReason: meters.manpower <= -4 ? "There isn't the depth of trained staff to stand up a second full command structure with Manpower this low. One doctrine has to do for the rest of the war." : undefined,
               gateCheck: { meter: "manpower", threshold: -4, label: "Manpower" },
               next: flags.philippinesPath === "liberate" ? "cabanatuanRaid45" : "iwoJimaAllied45",
               outcome:
@@ -27979,8 +27967,6 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { overlandPath: "ledoRoad", cohesion: (flags.cohesion || 0) + 1 },
               impact: { manpower: -2, fuel: 4, initiative: 1 },
-              disabledReason: meters.manpower <= -6 ? "There's no engineering corps capacity to spare for a road project at this readiness level. Every combat engineer available is already committed to the Pacific advance." : undefined,
-              gateCheck: { meter: "manpower", threshold: -6, label: "Manpower" },
               next: flags.philippinesPath === "liberate" ? "cabanatuanRaid45" : "iwoJimaAllied45",
               outcome:
                 "The Ledo Road is completed and the first convoy reaches China in early 1945, a genuine engineering achievement through some of the war's worst terrain, and one that arrives so late in the conflict its actual strategic contribution is modest at best; the Hump airlift, by this point, is already moving more tonnage than the road ever will. The road's real legacy is the demonstration that it could be built at all, not what it changed about the war's final months.",
@@ -28097,7 +28083,7 @@ const CAMPAIGNS = {
               advisor: { name: "Holland Smith", position: "Ten days of bombardment saves Marine lives on the beach, the Navy wants those ships for other things, and Nimitz is asked to decide which cost he would rather explain." },
               setFlags: { iwoJimaAlliedPath: "extended" },
               impact: { manpower: 2, fuel: -2, initiative: -3 },
-              disabledReason: meters.fuel <= -5 ? "There isn't fuel to keep this bombardment force on station for ten days without pulling ships from Okinawa's own preparation. The extended schedule isn't available at this pipeline level." : undefined,
+              disabledReason: meters.fuel <= -5 ? "There isn't fuel to keep this bombardment force on station for ten days without pulling ships from Okinawa's own preparation. The extended schedule isn't available with Matériel this low." : undefined,
               gateCheck: { meter: "fuel", threshold: -5, label: "Matériel" },
               next: "okinawaAllied45",
               outcome:
@@ -28350,7 +28336,7 @@ const CAMPAIGNS = {
           title: "A Very Pleasant Way to Die",
           historicalRecord: true,
           situation:
-            "Reports are reaching Washington from Japanese doctors, and from the first American personnel on the ground, that people who survived both blasts uninjured are sickening and dying in the weeks afterward. The cause is radiation sickness, which the weapon's designers understood from secret memoranda and which has not been said plainly to the public. General Groves has already told a reporter that the Japanese reports are almost certainly exaggerated. What he says next, to Congress and in public, is his to decide." +
+            "Reports are reaching Washington from Japanese doctors, and from the first American personnel on the ground, that people who survived the bombing uninjured are sickening and dying in the weeks afterward. The cause is radiation sickness, which the weapon's designers understood from secret memoranda and which has not been said plainly to the public. General Groves has already told a reporter that the Japanese reports are almost certainly exaggerated. What he says next, to Congress and in public, is his to decide." +
             (flags.nagasakiAnnouncePath === "minimal"
               ? " Truman's own decision to say nothing further after Nagasaki set the tone this administration has kept ever since: minimal statement, minimal follow-up, and a public posture that leaves Groves plenty of room to characterize what comes next however he judges best."
               : flags.nagasakiAnnouncePath === "direct"
@@ -28364,7 +28350,7 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { radiationDisclosurePath: "denied" },
               impact: { manpower: 0, fuel: 0, initiative: 1 },
-              next: "downfallOrBlockade45",
+              next: "occupationAuthority45",
               outcome:
                 "Groves tells Congress in November that there was no radioactive residue of consequence and that radiation caused no undue suffering, a claim contradicted by secret memoranda his own project had produced by September. The gap between the classified record and the public one is not closed for years, and then by outside reporting and not by an official account correcting itself.",
             },
@@ -28373,7 +28359,7 @@ const CAMPAIGNS = {
               advisor: { name: "Kistiakowsky", position: "Memoranda inside the project already answer the question General Groves tells reporters is unanswered, and nothing is served by pretending otherwise." },
               setFlags: { radiationDisclosurePath: "honest" },
               impact: { manpower: -1, fuel: 0, initiative: -1 },
-              next: "downfallOrBlockade45",
+              next: "occupationAuthority45",
               outcome:
                 "A path that costs the program some of the clean narrative Groves spent the historical record protecting, and buys an honest public record years earlier than the one that actually emerged. It doesn't change what happened at either city. It changes how soon the country deciding whether to build more of these weapons has to reckon with what the first ones actually did.",
             },
@@ -28497,7 +28483,7 @@ const CAMPAIGNS = {
         },
         get downfallOrBlockade45() {
           return {
-          date: "1945",
+          date: "SUMMER 1945",
           title: "Downfall or Starvation",
           historicalRecord: true,
           situation:
@@ -28543,8 +28529,6 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { endgameAlliedPath: "downfall" },
               impact: { manpower: -5, fuel: -1, initiative: 3 },
-              disabledReason: meters.fuel <= -5 ? "The landing craft and shipping tonnage a Kyushu-scale invasion fleet requires haven't been rebuilt at this pipeline level. Blockade is the only option this force can resource." : undefined,
-              gateCheck: { meter: "fuel", threshold: -5, label: "Matériel" },
               next: "gasWarfareQuestion45",
               outcome:
                 "What happened. Downfall was prepared in full: the invasion of Kyushu planned for November 1945 and of Honshu for the following spring, at casualty estimates that bore on the decision to use the atomic bombs. Two bombs in August and the Soviet declaration of war brought a surrender before a soldier of the invasion left a landing craft.",
@@ -28611,7 +28595,7 @@ const CAMPAIGNS = {
           // afterward rather than sovietHokkaido45, same as it did before this node existed.
           const nextTarget = flags.endgameAlliedPath === "both" ? "combinedPressureCollapse45" : "sovietHokkaido45";
           return {
-          date: "MAY–JUNE 1945",
+          date: "SUMMER 1945",
           title: "The Argument for Gas",
           historicalRecord: true,
           situation:
@@ -28794,8 +28778,6 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { hokkaidoPath: "refused" },
               impact: { manpower: 1, fuel: 0, initiative: -1 },
-              disabledReason: meters.manpower <= -4 ? "There isn't the readiness to actually secure Hokkaido before a Soviet landing at this level. Refusing the request on paper means nothing if the fleet can't back the refusal with troops on the ground first." : undefined,
-              gateCheck: { meter: "manpower", threshold: -4, label: "Manpower" },
               next: "theEmperorQuestion45",
               outcome:
                 "Truman declines Stalin's request outright, and the Soviet landing planned for Hokkaido is abandoned, helped by the limits on Soviet sealift, which Manchuria and the Kurils had already stretched. Japan is occupied as a single unit under MacArthur, a decision with large consequences for its postwar reconstruction, political stability and alignment.",
@@ -28826,7 +28808,7 @@ const CAMPAIGNS = {
               historical: true,
               setFlags: { emperorPath: "preserve" },
               impact: { manpower: 0, fuel: 0, initiative: 1 },
-              next: "occupationAuthority45",
+              next: flags.nagasakiAnnouncePath || flags.kyotoSecond45 ? "radiationDisclosure45" : "occupationAuthority45",
               outcome:
                 "Hirohito keeps the throne, stripped of the doctrine of divinity, while Tojo and the war cabinet are tried and, in several cases, executed. The occupation proceeds with the order MacArthur predicted, and a constitutional monarchy under American oversight becomes the postwar settlement of the real war.",
             },
@@ -28835,7 +28817,7 @@ const CAMPAIGNS = {
               advisor: { name: "Webb", position: "Testimony implicates the government at every level below the throne, and it is not comfortable to pretend that the throne itself bears no responsibility for what was done in its name." },
               setFlags: { emperorPath: "prosecute", cohesion: (flags.cohesion || 0) - 2 },
               impact: { manpower: -2, fuel: 0, initiative: -1 },
-              next: "occupationAuthority45",
+              next: flags.nagasakiAnnouncePath || flags.kyotoSecond45 ? "radiationDisclosure45" : "occupationAuthority45",
               outcome:
                 "A modeled alternative that some Allied governments and some of MacArthur's critics at home argued for. Whether it would have produced the resistance MacArthur predicted, or a harder but survivable transition, is disputed among historians of the occupation. The smoother settlement of the real war was bought by not testing the question.",
             },
@@ -30039,7 +30021,7 @@ const CONTEXT_NOTES = {
     { term: "Operation Barbarossa, 1941", note: "The invasion of the USSR: the largest military operation in history, on a front over 1,800 miles wide. It opened five weeks later than originally planned, a delay some historians tie to the Balkans campaign and argue cost Germany the dry season it needed to take Moscow before winter." },
     { term: "Stalingrad", note: "A city on the Volga that mattered as much for its name as its position: Hitler and Stalin each treated its fate as a personal test of will. Its loss, with an entire German army encircled and destroyed, was the war's clearest turning point in the east." },
     { term: "Kursk, 1943", note: "The last major German strategic offensive in the east, and history's largest tank battle. Soviet intelligence knew the attack was coming and prepared defenses in depth; after Kursk failed, Germany never again held the initiative on the eastern front." },
-    { term: "The July 20 Plot, 1944", note: "Stauffenberg's bomb failed to kill Hitler by a matter of feet and a heavy table leg. The reprisals that followed reached deep into the same officer corps this campaign puts you in command of." },
+    { term: "The July 20 Plot, 1944", note: "Stauffenberg's bomb failed to kill Hitler by a matter of feet and a heavy table leg. The reprisals that followed reached deep into the same officer corps you command." },
   ],
   soviet: [
     { term: "The Border Collapse, June 1941", note: "Barbarossa caught the Red Army in the middle of a reorganization, with Stalin having ignored repeated intelligence warnings. Entire armies were encircled in the war's first weeks: a catastrophe the Soviet state came startlingly close to not surviving." },
@@ -37070,7 +37052,6 @@ function WarRoomDocOKW({ campaign, modeInfo, easy }) {
           <div className="text-[10px] font-bold tracking-[0.18em]" style={{ color: campaign.accent }}>
             OBERKOMMANDO DER WEHRMACHT
           </div>
-          <div className="text-[9px] text-[#555] mt-0.5">{campaign.name}</div>
         </div>
         <div className="briefing-stamp-okw" style={{ border: `2.5px solid ${campaign.accent}`, color: campaign.accent }}>
           GEHEIM
@@ -37113,7 +37094,6 @@ function WarRoomDocIGHQ({ campaign, modeInfo, easy }) {
           <div className="text-[10px] font-bold tracking-[0.18em]" style={{ color: campaign.accent }}>
             大本營 · IMPERIAL GENERAL HEADQUARTERS
           </div>
-          <div className="text-[9px] text-[#555] mt-0.5">{campaign.name}</div>
         </div>
         <div className="briefing-stamp-okw" style={{ border: `2.5px solid ${campaign.accent}`, color: campaign.accent }}>
           極秘
@@ -37152,7 +37132,6 @@ function WarRoomDocWarCabinet({ campaign, modeInfo, easy }) {
           <div className="text-[10px] font-bold tracking-[0.18em]" style={{ color: campaign.accent }}>
             WAR CABINET OFFICES · GREAT GEORGE STREET
           </div>
-          <div className="text-[9px] text-[#555] mt-0.5">{campaign.name}</div>
         </div>
         <div className="briefing-stamp-okw" style={{ border: `2.5px solid ${campaign.accent}`, color: campaign.accent }}>
           MOST SECRET
@@ -37190,7 +37169,6 @@ function WarRoomDocJCS({ campaign, modeInfo, easy }) {
           <div className="text-[10px] font-bold tracking-[0.18em]" style={{ color: campaign.accent }}>
             JOINT CHIEFS OF STAFF · WASHINGTON
           </div>
-          <div className="text-[9px] text-[#555] mt-0.5">{campaign.name}</div>
         </div>
         <div className="briefing-stamp-okw" style={{ border: `2.5px solid ${campaign.accent}`, color: campaign.accent }}>
           SECRET
@@ -37228,7 +37206,6 @@ function WarRoomDocCINCPAC({ campaign, modeInfo, easy }) {
           <div className="text-[10px] font-bold tracking-[0.18em]" style={{ color: campaign.accent }}>
             COMMANDER IN CHIEF, U.S. PACIFIC FLEET
           </div>
-          <div className="text-[9px] text-[#555] mt-0.5">{campaign.name}</div>
         </div>
         <div className="briefing-stamp-okw" style={{ border: `2.5px solid ${campaign.accent}`, color: campaign.accent }}>
           SECRET
@@ -37267,7 +37244,6 @@ function WarRoomDocComandoSupremo({ campaign, modeInfo, easy }) {
           <div className="text-[10px] font-bold tracking-[0.18em]" style={{ color: campaign.accent }}>
             COMANDO SUPREMO: STATO MAGGIORE GENERALE
           </div>
-          <div className="text-[9px] text-[#555] mt-0.5">{campaign.name}</div>
         </div>
         <div className="briefing-stamp-okw" style={{ border: `2.5px solid ${campaign.accent}`, color: campaign.accent }}>
           SEGRETO
@@ -37637,8 +37613,9 @@ function cappedStatusYear(year, resolved) {
 // Round 24 (map accuracy): the checkpoint map's baseline now follows the calendar instead of year-end snapshots.
 // Each region has a list of [date, status] entries, the date being the day the status began. A node's map shows the
 // state on the day its report opens (a date like "APRIL 1940" counts as the first of the month, "LATE MAY 1940" as the
-// 21st, "SEPTEMBER 21-25, 1944" as the 21st, a season as the day it begins), so nothing is shown that the report is
-// about to decide and nothing is left out that had already happened. Run-specific changes still come from
+// 21st, "SEPTEMBER 21-25, 1944" as the 21st, a season as the day it begins). A change dated on that day is shown: it is under
+// way when the report opens (Poland on a report of SEPTEMBER 1939, France on the morning of 6 June 1944); until the round 25
+// review it was held back a day, and those reports showed the country before the war reached it. Run-specific changes still come from
 // mapOverrides. The year-end table (MAP_YEAR_STATUS) stays for the Continental Situation panel; check-map.mjs keeps
 // the two in step.
 const MAP_TIMELINE = {
@@ -37752,7 +37729,7 @@ function baselineStatuses(dayKey) {
   for (const [id, entries] of Object.entries(MAP_TIMELINE)) {
     let status = entries[0][1];
     for (const [d, s] of entries) {
-      if (Number(d.replace(/-/g, "")) < dayKey) status = s;
+      if (Number(d.replace(/-/g, "")) <= dayKey) status = s;
       else break;
     }
     out[id] = status;
@@ -38401,7 +38378,7 @@ function CheckpointMap({ campaign, year, flags, meters, resolved, seenWireHeadli
             className="mt-2 text-[10px] uppercase tracking-widest font-bold border-2 border-black px-2 py-1 transition-colors duration-150 focus:outline-none focus-visible:ring-4 focus-visible:ring-[#b08d3f]"
             style={{ fontFamily: "'IBM Plex Mono', monospace", backgroundColor: zoomed ? "#16130f" : "transparent", color: zoomed ? "#ffffff" : "#000000" }}
           >
-            {zoomed ? t("Show the whole theatre") : t("Zoom to this report")}
+            {zoomed ? t("Show the whole theater") : t("Zoom to this report")}
           </button>
         )}
         {meanwhile.length > 0 && (
@@ -38784,42 +38761,42 @@ const THEATERS = [
 // every region used to be, just now positioned by real verified lat/long instead of a
 // schematic guess — see PIN_SOURCES in that same build script for the coordinates.
 const MAP_REGIONS = [
-  { id: "japan", name: "Japan", kind: "polygon" },
-  { id: "formosa", name: "Formosa", kind: "polygon" },
-  { id: "okinawa", name: "Okinawa", kind: "pin" },
-  { id: "manchuria", name: "Manchukuo", kind: "polygon" },
-  { id: "northChina", name: "North China", kind: "polygon" },
-  { id: "eastChina", name: "East China", kind: "polygon" },
-  { id: "southChina", name: "Guangdong", kind: "polygon" },
-  { id: "hunanGuangxi", name: "Hunan-Guangxi", kind: "polygon" },
-  { id: "freeChina", name: "Free China", kind: "polygon" },
-  { id: "yanan", name: "Yan'an", kind: "polygon" },
-  { id: "farWest", name: "Tibet & Xinjiang", kind: "polygon" },
-  { id: "indochina", name: "Indochina", kind: "polygon" },
-  { id: "thailand", name: "Thailand", kind: "polygon" },
-  { id: "burma", name: "Burma", kind: "polygon" },
-  { id: "india", name: "India", kind: "polygon" },
-  { id: "malaya", name: "Malaya", kind: "polygon" },
-  { id: "sumatra", name: "Sumatra", kind: "polygon" },
-  { id: "java", name: "Java", kind: "polygon" },
-  { id: "borneo", name: "Borneo", kind: "polygon" },
-  { id: "celebes", name: "Celebes", kind: "polygon" },
-  { id: "eastIndies", name: "Moluccas & Timor", kind: "polygon" },
-  { id: "luzon", name: "Luzon", kind: "polygon" },
-  { id: "visayas", name: "Visayas", kind: "polygon" },
-  { id: "mindanao", name: "Mindanao", kind: "polygon" },
-  { id: "newGuinea", name: "New Guinea", kind: "polygon" },
-  { id: "solomons", name: "Solomons", kind: "polygon" },
-  { id: "australia", name: "Australia", kind: "polygon" },
-  { id: "gilberts", name: "Gilberts", kind: "polygon" },
-  { id: "marshalls", name: "Marshalls", kind: "polygon" },
-  { id: "marianas", name: "Marianas", kind: "polygon" },
-  { id: "iwoJima", name: "Iwo Jima", kind: "pin" },
-  { id: "pearlHarbor", name: "Pearl Harbor", kind: "pin" },
-  { id: "midway", name: "Midway", kind: "pin" },
-  { id: "attu", name: "Attu / Aleutians", kind: "pin" },
-  { id: "sovietFarEast", name: "Vladivostok", kind: "pin" },
-  { id: "palau", name: "Palau", kind: "polygon" },
+  { id: "japan", name: T("Japan"), kind: "polygon" },
+  { id: "formosa", name: T("Formosa"), kind: "polygon" },
+  { id: "okinawa", name: T("Okinawa"), kind: "pin" },
+  { id: "manchuria", name: T("Manchukuo"), kind: "polygon" },
+  { id: "northChina", name: T("North China"), kind: "polygon" },
+  { id: "eastChina", name: T("East China"), kind: "polygon" },
+  { id: "southChina", name: T("Guangdong"), kind: "polygon" },
+  { id: "hunanGuangxi", name: T("Hunan-Guangxi"), kind: "polygon" },
+  { id: "freeChina", name: T("Free China"), kind: "polygon" },
+  { id: "yanan", name: T("Yan'an"), kind: "polygon" },
+  { id: "farWest", name: T("Tibet & Xinjiang"), kind: "polygon" },
+  { id: "indochina", name: T("Indochina"), kind: "polygon" },
+  { id: "thailand", name: T("Thailand"), kind: "polygon" },
+  { id: "burma", name: T("Burma"), kind: "polygon" },
+  { id: "india", name: T("India"), kind: "polygon" },
+  { id: "malaya", name: T("Malaya"), kind: "polygon" },
+  { id: "sumatra", name: T("Sumatra"), kind: "polygon" },
+  { id: "java", name: T("Java"), kind: "polygon" },
+  { id: "borneo", name: T("Borneo"), kind: "polygon" },
+  { id: "celebes", name: T("Celebes"), kind: "polygon" },
+  { id: "eastIndies", name: T("Moluccas & Timor"), kind: "polygon" },
+  { id: "luzon", name: T("Luzon"), kind: "polygon" },
+  { id: "visayas", name: T("Visayas"), kind: "polygon" },
+  { id: "mindanao", name: T("Mindanao"), kind: "polygon" },
+  { id: "newGuinea", name: T("New Guinea"), kind: "polygon" },
+  { id: "solomons", name: T("Solomons"), kind: "polygon" },
+  { id: "australia", name: T("Australia"), kind: "polygon" },
+  { id: "gilberts", name: T("Gilberts"), kind: "polygon" },
+  { id: "marshalls", name: T("Marshalls"), kind: "polygon" },
+  { id: "marianas", name: T("Marianas"), kind: "polygon" },
+  { id: "iwoJima", name: T("Iwo Jima"), kind: "pin" },
+  { id: "pearlHarbor", name: T("Pearl Harbor"), kind: "pin" },
+  { id: "midway", name: T("Midway"), kind: "pin" },
+  { id: "attu", name: T("Attu / Aleutians"), kind: "pin" },
+  { id: "sovietFarEast", name: T("Vladivostok"), kind: "pin" },
+  { id: "palau", name: T("Palau"), kind: "polygon" },
 ];
 
 // Circa-1940 population, driving node size. Two figures verified by search this
@@ -38897,16 +38874,16 @@ const STATUS_COLORS = {
 };
 
 const STATUS_LABELS = {
-  axis: "Japanese-controlled",
-  axisAllied: "Japanese puppet / occupied ally",
-  allied: "Allied-controlled / liberated",
-  neutral: "Neutral / not yet contested",
-  contested: "Contested",
+  axis: T("Japanese-controlled"),
+  axisAllied: T("Japanese puppet / occupied ally"),
+  allied: T("Allied-controlled / liberated"),
+  neutral: T("Neutral / not yet contested"),
+  contested: T("Contested"),
 };
 
 // The baseline map follows the calendar. Each region has a list of [date, status] entries, the date being the day the status began; a report's
-// map shows the state on the day the report opens (see nodeDayKey), so nothing is shown that the report is about to decide and nothing is left out
-// that had already happened. Run-specific changes come from mapOverrides. Sources and what is still unchecked: claims/map-dates-round1.json.
+// map shows the state on the day the report opens (see nodeDayKey), a change dated on that day included (the Soviet entry into Manchuria on the
+// Nagasaki report of 9 August 1945). Run-specific changes come from mapOverrides. Sources and what is still unchecked: claims/map-dates-round1.json.
 // The year-end table below (MAP_YEAR_STATUS) is derived from this one. 'axisAllied' is a Japanese puppet or an occupied ally, 'contested' a front
 // running through the region. China is eight zones, and the dates are those of the standard accounts:
 //  - Manchukuo is a Japanese puppet throughout; the Soviet offensive opens on 9 August 1945.
@@ -39009,7 +38986,7 @@ function baselineStatuses(dayKey) {
   for (const [id, entries] of Object.entries(MAP_TIMELINE)) {
     let status = entries[0][1];
     for (const [d, s] of entries) {
-      if (Number(d.replace(/-/g, "")) < dayKey) status = s;
+      if (Number(d.replace(/-/g, "")) <= dayKey) status = s;
       else break;
     }
     out[id] = status;
@@ -39018,7 +38995,7 @@ function baselineStatuses(dayKey) {
 }
 
 // Year-end snapshots, derived from the timeline.
-const MAP_YEAR_STATUS = Object.fromEntries([1940, 1941, 1942, 1943, 1944, 1945].map((y) => [y, baselineStatuses((y + 1) * 10000 + 101)]));
+const MAP_YEAR_STATUS = Object.fromEntries([1940, 1941, 1942, 1943, 1944, 1945].map((y) => [y, baselineStatuses(y * 10000 + 1232)]));
 
 // Tier 2 — the map reads the run's own divergences. First-slice coverage: the major
 // named forks this build currently has content for. Extend as more nodes are added.
@@ -39326,16 +39303,18 @@ function ringsPathD(rings) {
 }
 
 // `date` is the report's own date (the map shows the state on the day it opens); `atEnd` shows the war as it ended; `year` is the fallback for a
-// caller with only a year. The slider steps back month by month to January 1940.
+// caller with only a year. The slider steps back month by month to August 1939, the month of IGHQ's first report (Nomonhan); before the round
+// 25 review it stopped at January 1940, so a report of 1939 showed a map of 1940. The timeline's first entries stand for the months before 1940.
 function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }) {
-  const MIN_MONTH = 1940 * 12;
-  const maxKey = atEnd ? 19451231 : nodeDayKey(date) || (year ? Math.max(1940, Math.min(1945, year)) * 10000 + 101 : 19450101);
+  const MIN_MONTH = 1939 * 12 + 7;
+  const maxKey = atEnd ? 19451231 : nodeDayKey(date) || (year ? Math.max(1939, Math.min(1945, year)) * 10000 + 101 : 19450101);
   const monthOf = (key) => Math.floor(key / 10000) * 12 + (Math.floor(key / 100) % 100) - 1;
   const maxMonth = Math.max(MIN_MONTH, monthOf(maxKey));
   const [scrubMonth, setScrubMonth] = useState(maxMonth);
   const month = Math.max(MIN_MONTH, Math.min(maxMonth, scrubMonth));
   const dayKey = month === maxMonth ? maxKey : Math.floor(month / 12) * 10000 + ((month % 12) + 1) * 100 + 1;
-  const monthLabel = atEnd && month === maxMonth ? "The war as it ended" : `${MAP_MONTH_NAMES[month % 12]} ${Math.floor(month / 12)}`;
+  const monthName = (mm) => `${localiseDate(MAP_MONTH_NAMES[mm % 12].toUpperCase())} ${Math.floor(mm / 12)}`;
+  const monthLabel = atEnd && month === maxMonth ? t("The war as it ended") : monthName(month);
   const clampedYear = Math.floor(dayKey / 10000);
   const [selectedRegion, setSelectedRegion] = useState(null);
   const uid = useId().replace(/:/g, "");
@@ -39352,7 +39331,11 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
   const { o, notes, regionNotes } = mapOverrides(clampedYear, flags, meters);
   const statuses = { ...base, ...o };
   const usedStatuses = [...new Set(Object.values(statuses))];
-  const nameOf = (id) => (MAP_REGIONS.find((r) => r.id === id) || {}).name || id;
+  const nameOf = (id) => t((MAP_REGIONS.find((r) => r.id === id) || {}).name || id);
+  const regionSays = (id, status, hasNote) => {
+    const p = { region: nameOf(id), status: t(STATUS_LABELS[status]) };
+    return hasNote ? t("{region}: {status}. Tap for why.", p) : t("{region}: {status}", p);
+  };
   const highlightRegions = (nodeId && NODE_REGION_HINTS[nodeId]) || [];
   // Labels flagged to render below the region instead of above, to keep the crowded
   // Japan/Formosa/Okinawa/Iwo Jima/Attu cluster legible — checked by actual pixel
@@ -39366,13 +39349,15 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
   const view = report && report.frame ? report.frame : { x: 0, y: 0, w: VBW, h: VBH };
   const markScale = Math.max(0.55, Math.min(1, (view.w / VBW) * 1.5));
   const fronts = frontsOn(dayKey, statuses);
+  // Where the report is set, when its mark is drawn (on the report's own month): see the region names below.
+  const herePt = report && report.marks && report.marks.here && month === maxMonth ? pacificXY(report.marks.here[0], report.marks.here[1]) : null;
 
   const header = (
     <div
       className="text-[11px] uppercase tracking-widest text-[#000000] font-semibold mb-1 flex items-center justify-between flex-wrap gap-2"
       style={{ fontFamily: "'IBM Plex Mono', monospace" }}
     >
-      <span>Pacific Situation · {monthLabel} · Theater Map</span>
+      <span>{t("Pacific situation · {month} · Theater map", { month: monthLabel })}</span>
       {maxMonth > MIN_MONTH && (
         <span className="flex items-center gap-2 normal-case tracking-normal font-normal">
           <input
@@ -39381,7 +39366,7 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
             max={maxMonth}
             value={month}
             onChange={(e) => { setScrubMonth(Number(e.target.value)); setSelectedRegion(null); }}
-            aria-label={`View month: ${monthLabel}`}
+            aria-label={t("View month: {month}", { month: monthLabel })}
             aria-valuetext={monthLabel}
             className="w-28 sm:w-40 accent-current"
             style={{ accentColor: accent }}
@@ -39392,7 +39377,7 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
               className="text-[10px] uppercase tracking-widest border px-2 py-[2px]"
               style={{ borderColor: accent, color: accent, fontFamily: "'IBM Plex Mono', monospace" }}
             >
-              Back to {atEnd ? "the end" : `${MAP_MONTH_NAMES[maxMonth % 12]} ${Math.floor(maxMonth / 12)}`}
+              {atEnd ? t("Back to the end") : t("Back to {month}", { month: monthName(maxMonth) })}
             </button>
           )}
         </span>
@@ -39414,7 +39399,7 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
           style={{ background: "#a6bbb5", borderColor: "#3a2a18", aspectRatio: `${VBW} / ${VBH}` }}
         >
           <p className="text-[12px] text-[#3a2a18]" style={{ fontFamily: "'Courier Prime', monospace" }}>
-            {geometryFailed ? "Theater map unavailable this session." : "Loading theater map…"}
+            {geometryFailed ? t("Theater map unavailable this session.") : t("Loading theater map…")}
           </p>
         </div>
       </div>
@@ -39433,7 +39418,7 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
       {/* dg-reportmap / dg-reportmap-inner: Night reading draws this map as it draws the European one (NIGHT_CSS in 38-conditions). */}
       <div className="dg-reportmap">
         <div className="dg-reportmap-inner">
-      <svg viewBox={`${view.x} ${view.y} ${view.w} ${view.h}`} role="group" aria-label={`Pacific theater map, ${monthLabel}`} className="w-full border-[3px]" style={{ background: "#a6bbb5", borderColor: "#3a2a18" }}>
+      <svg viewBox={`${view.x} ${view.y} ${view.w} ${view.h}`} role="group" aria-label={t("Pacific theater map, {month}", { month: monthLabel })} className="w-full border-[3px]" style={{ background: "#a6bbb5", borderColor: "#3a2a18" }}>
         <defs>
           {/* The European map's hatch for contested ground (checkpointContestedHatch in 30-warroom-and-maps.jsx). */}
           <pattern id={`pacContestedHatch${uid}`} width="4.5" height="4.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
@@ -39532,9 +39517,9 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
               style={{ cursor: hasNote ? "pointer" : "default" }}
               role={hasNote ? "button" : undefined}
               tabIndex={hasNote ? 0 : undefined}
-              aria-label={hasNote ? `${nameOf(id)}: ${STATUS_LABELS[status]}. Tap for why.` : `${nameOf(id)}: ${STATUS_LABELS[status]}`}
+              aria-label={regionSays(id, status, hasNote)}
             >
-              <title>{`${nameOf(id)}: ${STATUS_LABELS[status]}${hasNote ? " (tap for why)" : ""}`}</title>
+              <title>{regionSays(id, status, hasNote)}</title>
               <path d={d} fill={status === "contested" ? `url(#pacContestedHatch${uid})` : STATUS_COLORS[status]} fillOpacity="0.5" stroke="#241a10" strokeWidth="1" />
               {isHighlighted && <path d={d} fill="none" stroke={accent} strokeWidth="3" strokeDasharray="6 3" />}
               {hasNote && <circle cx={lx + 12} cy={ly - 10} r="4" fill="#241a10" opacity="0.85" />}
@@ -39546,11 +39531,16 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
         <g aria-hidden="true" pointerEvents="none">
           {MAP_REGIONS.filter((r) => r.kind === "polygon" && regionById[r.id]).map((region) => {
             const [lx, ly] = regionById[region.id].label;
+            const baseY = LABEL_BELOW[region.id] ? ly + 16 : ly - 10;
+            // The report's own place can fall on a region's name (Nomonhan, on the M of Manchukuo): the name then goes below the mark,
+            // whose outer ring is about 15 units at full scale (PacificMarks: r 12·s, stroke 6·s); a letter of the 9-unit italic is about 6.4 units wide. Round 25 review.
+            const ring = 15 * markScale;
+            const onName = herePt && Math.abs(herePt[0] - lx) < nameOf(region.id).length * 3.2 + ring && herePt[1] > baseY - 9 - ring && herePt[1] < baseY + ring;
             return (
               <text
                 key={region.id}
                 x={lx}
-                y={LABEL_BELOW[region.id] ? ly + 16 : ly - 10}
+                y={onName ? herePt[1] + ring + 9 : baseY}
                 textAnchor="middle"
                 fontSize="9"
                 fontWeight="700"
@@ -39597,9 +39587,9 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
               style={{ cursor: hasNote ? "pointer" : "default" }}
               role={hasNote ? "button" : undefined}
               tabIndex={hasNote ? 0 : undefined}
-              aria-label={hasNote ? `${nameOf(id)}: ${STATUS_LABELS[status]}. Tap for why.` : `${nameOf(id)}: ${STATUS_LABELS[status]}`}
+              aria-label={regionSays(id, status, hasNote)}
             >
-              <title>{`${nameOf(id)}: ${STATUS_LABELS[status]}${hasNote ? " (tap for why)" : ""}`}</title>
+              <title>{regionSays(id, status, hasNote)}</title>
               {isHighlighted && (
                 <circle cx={x} cy={y} r={r + 5} fill="none" stroke={accent} strokeWidth="3" strokeDasharray="6 3" />
               )}
@@ -39630,10 +39620,10 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
           <g>
             <rect x={VBW - 230} y={VBH - 56} width="216" height="42" fill="#f2ead9" stroke="#3a2a18" strokeWidth="2" />
             <text x={VBW - 220} y={VBH - 40} fontSize="9" fontWeight="700" fill="#3a2a18" style={{ fontFamily: "'IBM Plex Mono', monospace" }}>
-              THEATER MAP
+              {t("Theater map").toUpperCase()}
             </text>
             <text x={VBW - 220} y={VBH - 27} fontSize="8" fill="#3a2a18" style={{ fontFamily: "'IBM Plex Mono', monospace" }}>
-              REAL COASTLINES · SMALLER POINTS SIZED BY POPULATION
+              {t("Real coastlines · smaller points sized by population").toUpperCase()}
             </text>
           </g>
         )}
@@ -39641,16 +39631,16 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
         </div>
       </div>
       <p className="sr-only">
-        {`The map on ${monthLabel}. `}
-        {report && report.marks && report.marks.name ? `This report is set at ${report.marks.name}. ` : ""}
+        {t("The map on {date}.", { date: monthLabel }) + " "}
+        {report && report.marks && report.marks.name ? t("This report is set at {place}.", { place: report.marks.name }) + " " : ""}
         {Object.entries(
           MAP_REGIONS.reduce((acc, r) => {
             const st = statuses[r.id] || "neutral";
-            (acc[st] = acc[st] || []).push(r.name);
+            (acc[st] = acc[st] || []).push(t(r.name));
             return acc;
           }, {})
         )
-          .map(([st, names]) => `${STATUS_LABELS[st]}: ${names.join(", ")}.`)
+          .map(([st, names]) => t("{status}: {regions}.", { status: t(STATUS_LABELS[st]), regions: names.join(", ") }))
           .join(" ")}
       </p>
       {selectedRegion && regionNotes[selectedRegion] && (
@@ -39668,7 +39658,7 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
               className="inline-block w-3 h-3 border border-black"
               style={{ background: STATUS_COLORS[s] }}
             />
-            {STATUS_LABELS[s]}
+            {t(STATUS_LABELS[s])}
           </div>
         ))}
       </div>
@@ -40151,7 +40141,7 @@ function ReportMap({ campaign, stage, nodeId, flags, meters, history, log }) {
   const button = (on) => `border-2 border-black px-2 py-1 text-[10px] uppercase tracking-widest font-bold hover:bg-[#000000] hover:text-[#ffffff] transition-colors duration-150 focus:outline-none focus-visible:ring-4 focus-visible:ring-[#b08d3f] ${on ? "bg-[#000000] text-[#ffffff]" : "text-[#000000]"}`;
   const marks = { here, trail, name: place ? place[2] : null, offLabel };
   return (
-    <div className="mb-4" role="group" aria-label="The map on the day of this report">
+    <div className="mb-4" role="group" aria-label={t("The map of the front on the day of this report")}>
       <PacificMap
         date={stage.date}
         year={yearFrom(stage.date, 1941)}
@@ -40164,17 +40154,17 @@ function ReportMap({ campaign, stage, nodeId, flags, meters, history, log }) {
       <div className="flex flex-wrap items-center gap-2 mt-2">
         {(frame || whole) && (
           <button onClick={() => setWhole(!whole)} aria-pressed={whole} className={button(whole)} style={mono}>
-            {whole ? "Show this report's place" : "Show the whole theater"}
+            {whole ? t("Frame this report") : t("Show the whole theater")}
           </button>
         )}
       </div>
       {orders.length > 0 && (
-        <div className="mt-2" role="group" aria-label="Orders drawn on the map">
-          <div className="text-[10px] uppercase tracking-widest font-bold text-[#000000] mb-1" style={mono}>Show an order on the map</div>
+        <div className="mt-2" role="group" aria-label={t("Orders drawn on the map")}>
+          <div className="text-[10px] uppercase tracking-widest font-bold text-[#000000] mb-1" style={mono}>{t("Show an order on the map")}</div>
           <div className="flex flex-wrap gap-2">
             {orders.map((o) => (
               <button key={o.index} onClick={() => setFocus(focus === o.index ? null : o.index)} aria-pressed={focus === o.index} className={button(focus === o.index)} style={mono}>
-                {`Show order ${o.index + 1}`}
+                {t("Show order {n}", { n: o.index + 1 })}
               </button>
             ))}
           </div>
@@ -40186,7 +40176,7 @@ function ReportMap({ campaign, stage, nodeId, flags, meters, history, log }) {
         </div>
       )}
       <p className="text-[11px] leading-snug mt-2 opacity-80" style={{ fontFamily: "'Courier Prime', monospace" }}>
-        Front lines and arrows are drawn from the course of the fighting. They are not surveyed.
+        {t("Front lines and arrows are drawn from the course of the fighting. They are not surveyed.")}
       </p>
     </div>
   );
@@ -42021,7 +42011,7 @@ function ReportMap({ campaign, stage, nodeId, flags, meters, history, onOpen }) 
       <div className="flex flex-wrap items-center gap-2 mt-2">
         <button onClick={onOpen} className={button} style={mono}>{t("Show Theater Map")}</button>
         {here && bbox && (frame || whole) && (
-          <button onClick={() => setWhole(!whole)} aria-pressed={whole} className={button} style={mono}>{whole ? t("Frame this report") : t("Show the whole theatre")}</button>
+          <button onClick={() => setWhole(!whole)} aria-pressed={whole} className={button} style={mono}>{whole ? t("Frame this report") : t("Show the whole theater")}</button>
         )}
       </div>
       {keyItems.length > 0 && (
@@ -42403,7 +42393,7 @@ function SelectScreen({ onChooseCampaign, onResume, onStartGrand, confirmOrders,
           className="text-[#ffffff] max-w-md mx-auto text-[15px]"
           style={{ fontFamily: "'Courier Prime', monospace" }}
         >
-          {t("Choose a high command and endeavor to lead your armies to victory.")}
+          {t("Six high commands, 1939 to 1945. Choose one and give its orders.")}
         </p>
       </div>
 
@@ -42485,7 +42475,8 @@ function SelectScreen({ onChooseCampaign, onResume, onStartGrand, confirmOrders,
                   {c.brief}
                 </p>
                 <div className="text-[11px] uppercase tracking-widest border-t-2 pt-2 mt-3 text-[#000000] font-semibold" style={{ borderColor: c.accent, fontFamily: "'IBM Plex Mono', monospace" }}>
-                  {{ german: t("20–35+ decisions"), soviet: t("25–30+ decisions"), allied: t("25–30+ decisions"), italy: t("~30 decisions") }[c.id] || "decisions"}
+                  {/* Measured: the 10th to the 90th percentile of reports in 2,000 random files a command (round 25 review). */}
+                  {t("{range} decisions", { range: { german: "20–40", soviet: "45–55", italy: "10–45", japan: "15–30", british: "30–35", american: "25–60" }[c.id] || "20–40" })}
                   {unlocked ? "" : t(" · included in the full version")}
                 </div>
               </>
@@ -42698,7 +42689,7 @@ function SelectScreen({ onChooseCampaign, onResume, onStartGrand, confirmOrders,
                       </div>
                       {r.last && (
                         <div className="opacity-80">
-                          {t("Last time: {p}{p2}{p3}.", { p: r.last.won ? t("won") : t("lost"), p2: commander ? `, under ${commander.name}` : "", p3: r.last.decisions && r.last.decisions.length > 0 ? `. Field decision: ${r.last.decisions.join("; ")}` : "" })}
+                          {t("Last time: {p}{p2}{p3}.", { p: r.last.won ? t("won") : t("lost"), p2: commander ? t(", under {name}", { name: commander.name }) : "", p3: r.last.decisions && r.last.decisions.length > 0 ? t(". Field decision: {list}", { list: r.last.decisions.join("; ") }) : "" })}
                         </div>
                       )}
                     </div>
@@ -43329,7 +43320,8 @@ function Timeline({ date, accent }) {
       break;
     }
   }
-  const pos = Math.min(100, Math.max(0, (((year - 1940) * 12 + (month - 1)) / 71) * 100));
+  // The track runs from January 1939 to December 1945 (83 months): the files open in 1939 (round 25 review; it used to begin at 1940).
+  const pos = Math.min(100, Math.max(0, (((year - 1939) * 12 + (month - 1)) / 83) * 100));
   return (
     <div className="mb-4 select-none">
       <div className="relative h-[3px] bg-black w-full">
@@ -43344,7 +43336,7 @@ function Timeline({ date, accent }) {
         className="flex justify-between text-[10px] mt-1 text-[#000000] font-semibold"
         style={{ fontFamily: "'IBM Plex Mono', monospace" }}
       >
-        {[1940, 1941, 1942, 1943, 1944, 1945].map((y) => (
+        {[1939, 1940, 1941, 1942, 1943, 1944, 1945].map((y) => (
           <span key={y}>{y}</span>
         ))}
       </div>
@@ -44016,7 +44008,7 @@ function mapOverrides(year, flags, meters, dayKey) {
   }
   if (flags.dnieper === "sealed" && year === 1943) {
     o.ussrUkraine = "axisAllied";
-    note("The last mobile reserve sealed the Dnieper crossing near Kiev: the firmest eastern line this campaign reaches, at the cost of what that reserve could have done in the west instead (projection).", ["ussrUkraine"]);
+    note("The last mobile reserve sealed the Dnieper crossing near Kiev: the firmest line the Ostheer has held since Stalingrad, at the cost of what that reserve could have done in the west instead (projection).", ["ussrUkraine"]);
   }
   // dnieper === "conceded" gets no status change: its own outcome text frames it as a real but
   // local setback, not a country-level shift — the Ukraine zone is already "contested" by default from August 1943,
@@ -48644,10 +48636,14 @@ function evaluateObjectives(ctx) {
   const rolls = (log || []).filter((e) => e.rollP != null);
   const compound = rolls.reduce((a, e) => a * e.rollP, 1);
   const earned = [];
+  // The Western Allies are played as the War Cabinet (british) and the Joint Chiefs (american), whose reports come from the SHAEF and
+  // CINCPAC files (allied, alliedPacific: sourceOnly). Until the round 25 review these tests asked for campaignId "allied", which no
+  // playable command has, so By the Book (SHAEF), The Grand Alliance and Paper Over the Cracks could never be earned.
+  const westernAllies = campaignId === "allied" || campaignId === "british" || campaignId === "american";
   if (comparable.length >= 8 && matched / comparable.length >= 0.9) earned.push("historian");
   if (campaignId === "german" && comparable.length >= 8 && matched / comparable.length >= 0.9) earned.push("germanHistorian");
   if (campaignId === "soviet" && comparable.length >= 6 && matched / comparable.length >= 0.9) earned.push("sovietHistorian");
-  if (campaignId === "allied" && comparable.length >= 6 && matched / comparable.length >= 0.9) earned.push("alliedHistorian");
+  if (westernAllies && comparable.length >= 6 && matched / comparable.length >= 0.9) earned.push("alliedHistorian");
   if (campaignId === "italy" && comparable.length >= 6 && matched / comparable.length >= 0.9) earned.push("italianHistorian");
   if (comparable.length >= 8 && outperformed / comparable.length >= 0.6) earned.push("betterThanOKW");
   if (
@@ -48673,7 +48669,7 @@ function evaluateObjectives(ctx) {
   // achievement, so it is deliberately excluded rather than quietly rewarded.
   if (
     (campaignId === "soviet" && (flags.berlinFeb45 || flags.berlinEnveloped45)) ||
-    (campaignId === "allied" && flags.westernCollapse45)
+    (westernAllies && flags.westernCollapse45)
   )
     earned.push("aheadOfHistory");
   if (
@@ -48685,8 +48681,8 @@ function evaluateObjectives(ctx) {
   )
     earned.push("bankedAndSpent");
   if (flags.westernCollapse45 === "unconditional") earned.push("casablancaHeld");
-  if (campaignId === "allied" && mode === "coalition" && (flags.cohesion || 0) >= 3) earned.push("grandAlliance");
-  if (campaignId === "allied" && mode === "coalition" && (flags.cohesion || 0) <= -4 && !flags.relieved) earned.push("papersOverCracks");
+  if (westernAllies && mode === "coalition" && (flags.cohesion || 0) >= 3) earned.push("grandAlliance");
+  if (westernAllies && mode === "coalition" && (flags.cohesion || 0) <= -4 && !flags.relieved) earned.push("papersOverCracks");
   if (campaignId === "italy" && mode === "axis" && !flags.superseded) earned.push("romeActsAlone");
   if (flags.superseded) earned.push("supersededByBerlin");
   if (flags.moscowCaptured) earned.push("moscow");
@@ -50706,6 +50702,25 @@ function useAmbience(on, kind) {
   useEffect(() => () => ambienceStop(), []);
 }
 
+// The page on a large screen (round 25 review). The layout is a 600px column built for a phone; on a 1920x1080 window, which is how the
+// Steam build is usually played, it sat small in the middle. From 1440px wide the page is scaled up with the text size (a CSS zoom on <main>,
+// as the text size setting already is), by the lesser of width/1280 and height/760, in steps of 0.05 and at most 1.5: about 1.4 at 1920x1080.
+// Below 1440px nothing changes, so phones, laptops, the Steam Deck (1280x800) and the visual baselines (1280x800) are as they were.
+function screenScaleFor(w, h) {
+  if (!(w >= 1440)) return 1;
+  return Math.max(1, Math.min(1.5, Math.round(Math.min(w / 1280, h / 760) * 20) / 20));
+}
+function useScreenScale() {
+  const read = () => (typeof window === "undefined" ? 1 : screenScaleFor(window.innerWidth, window.innerHeight));
+  const [scale, setScale] = useState(read);
+  useEffect(() => {
+    const onResize = () => setScale(read());
+    window.addEventListener("resize", onResize);
+    return () => window.removeEventListener("resize", onResize);
+  }, []);
+  return scale;
+}
+
 function WW2CommandInner() {
   // Re-renders the whole tree when the language is changed (every text is read with t() while rendering).
   const language = useLanguage();
@@ -50749,6 +50764,7 @@ function WW2CommandInner() {
   const [instantText, setInstantText] = useKeptSetting("dispatchesWW2_instant_text", false);
   const [soundOn, setSoundOn] = useState(false);
   const [fontScale, setFontScale] = useKeptSetting("dispatchesWW2_text_size", 1);
+  const screenScale = useScreenScale();
   const [reducedMotion, setReducedMotion] = useKeptSetting("dispatchesWW2_reduced_motion", false);
   // Motion is off when the player turns it off here or the system asks for less of it (both, everywhere motion is decided in code).
   const systemReducedMotion = usePrefersReducedMotion();
@@ -51561,7 +51577,7 @@ function WW2CommandInner() {
   };
 
   return (
-    <main style={{ zoom: fontScale }}>
+    <main style={{ zoom: fontScale * screenScale }}>
       <style>{INPUT_CSS}</style>
       <style>{ARBITRARY_CSS}</style>
       <style>{`

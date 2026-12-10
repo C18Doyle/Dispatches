@@ -587,7 +587,7 @@ const CONTEXT_NOTES = {
     { term: "Operation Barbarossa, 1941", note: "The invasion of the USSR: the largest military operation in history, on a front over 1,800 miles wide. It opened five weeks later than originally planned, a delay some historians tie to the Balkans campaign and argue cost Germany the dry season it needed to take Moscow before winter." },
     { term: "Stalingrad", note: "A city on the Volga that mattered as much for its name as its position: Hitler and Stalin each treated its fate as a personal test of will. Its loss, with an entire German army encircled and destroyed, was the war's clearest turning point in the east." },
     { term: "Kursk, 1943", note: "The last major German strategic offensive in the east, and history's largest tank battle. Soviet intelligence knew the attack was coming and prepared defenses in depth; after Kursk failed, Germany never again held the initiative on the eastern front." },
-    { term: "The July 20 Plot, 1944", note: "Stauffenberg's bomb failed to kill Hitler by a matter of feet and a heavy table leg. The reprisals that followed reached deep into the same officer corps this campaign puts you in command of." },
+    { term: "The July 20 Plot, 1944", note: "Stauffenberg's bomb failed to kill Hitler by a matter of feet and a heavy table leg. The reprisals that followed reached deep into the same officer corps you command." },
   ],
   soviet: [
     { term: "The Border Collapse, June 1941", note: "Barbarossa caught the Red Army in the middle of a reorganization, with Stalin having ignored repeated intelligence warnings. Entire armies were encircled in the war's first weeks: a catastrophe the Soviet state came startlingly close to not surviving." },

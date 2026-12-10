@@ -292,7 +292,8 @@ export interface Strain {
 }
 const STRAIN_MAX = 12;
 const METER_LABELS: Record<keyof Meters, string> = { manpower: "Manpower", fuel: "Matériel", initiative: "Initiative" };
-const CHECK_LABEL_METER: Record<string, keyof Meters> = { Readiness: "manpower", Pipeline: "fuel", Initiative: "initiative" };
+// The gate labels were renamed to the European meter names (Manpower, Matériel) in round 24; the old Pacific names are kept for saves.
+const CHECK_LABEL_METER: Record<string, keyof Meters> = { Manpower: "manpower", Matériel: "fuel", Initiative: "initiative", Readiness: "manpower", Pipeline: "fuel" };
 const METER_KEYS: (keyof Meters)[] = ["manpower", "fuel", "initiative"];
 
 /** The meter a contested choice puts at stake: the one its check names, else the one its outcomes move most. */

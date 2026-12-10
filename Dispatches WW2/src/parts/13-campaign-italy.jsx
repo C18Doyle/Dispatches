@@ -490,7 +490,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 1 },
               next: "END",
               outcome:
-                "A verdict this command is, in fairness, better positioned to argue than almost any other in this war: the army is intact, the cities are unbombed, and the casualty lists that define every other version of this campaign simply don't exist here. What it costs is harder to put a number on: a seat at the table where the postwar order actually gets decided, forfeited the moment this government chose not to be a belligerent on either side of it.",
+                "A verdict this command is, in fairness, better positioned to argue than almost any other in this war: the army is intact, the cities are unbombed, and the casualty lists of the real war don't exist here. What it costs is harder to put a number on: a seat at the table where the postwar order actually gets decided, forfeited the moment this government chose not to be a belligerent on either side of it.",
             },
             {
               label: "Acknowledge the cost plainly: surviving a catastrophe is not the same as having answered for it",
@@ -994,8 +994,6 @@
               label: "Commit the strategic reserve immediately: stabilize the line at any cost before it collapses further",
               advisor: { name: "Cavallero", position: "He takes personal command in Albania because no one is left in Rome to blame this on, and every division held back now answers for the front lost without it." },
               historical: true,
-              checkLabel: "Manpower",
-              disabledReason: meters.manpower <= -3 ? "no strategic reserve left to commit: it has already been spent shoring up another front" : undefined,
               setFlags: { greeceWinter: "reserve" },
               impact: { manpower: -1, fuel: 0, initiative: 0 },
               next: "compass40",
@@ -1180,7 +1178,7 @@
                   setFlags: { greeceWinterResult: "worse" },
                   impact: { manpower: -1, fuel: 0, initiative: -1 },
                   outcome:
-                    "The dice on this one land against the historical outcome: reinforcement that should have stabilized the front arrives piecemeal into a collapse already past the point where it helps, and the Greek counteroffensive pushes further into Albanian territory than the real campaign ever allowed. The eventual rescue this campaign is already heading toward will have a deeper hole to climb out of when it comes.",
+                    "The dice on this one land against the historical outcome: reinforcement that should have stabilized the front arrives piecemeal into a collapse already past the point where it helps, and the Greek counteroffensive pushes further into Albanian territory than the real campaign ever allowed. The German rescue that is coming will have a deeper hole to climb out of when it comes.",
                 },
               ],
             },
@@ -1825,8 +1823,6 @@
               label: "Press on toward Egypt immediately, using Tobruk's captured supplies to fuel the pursuit",
               advisor: { name: "Rommel", position: "The gate to Egypt has never stood this open and will not stand open long, and every day paused to plan is a day the British use to rebuild the line just broken." },
               historical: true,
-              checkLabel: "Matériel",
-              disabledReason: meters.fuel <= -3 ? "insufficient reserve fuel to stretch a pursuit past whatever Tobruk's captured stocks alone can cover" : undefined,
               setFlags: { tobrukAftermath: "pursue" },
               impact: { manpower: 0, fuel: 1, initiative: 1 },
               next: "alamein42",
@@ -1924,8 +1920,6 @@
               label: "Rush every available reinforcement into Tunisia to build a defensible bridgehead before the Allies close the trap",
               advisor: { name: "Kesselring", position: "Tunisia is the only ground left where terrain favors the Axis, and every division flown or shipped in before the Allies consolidate buys the rest of the front more time." },
               historical: true,
-              checkLabel: "Matériel",
-              disabledReason: meters.fuel <= -3 ? "insufficient shipping and fuel left to run the Sicilian Strait crossing at the scale this buildup needs" : undefined,
               setFlags: { tunisiaBuildup: "reinforce" },
               impact: { manpower: 1, fuel: -1, initiative: 0 },
               next: "tunisiaCollapse43",
@@ -2255,7 +2249,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "END",
               outcome:
-                "The loyalist faction dissolves not through defeat in the field but through the same exhaustion that eventually governs every branch of this campaign: a losing war does not become winnable because the argument over who runs it changes shape. What remains, by the counterfactual autumn this branch closes on, looks less like a restored Fascist state than like the King's government arrived at anyway, six bloodier weeks and several thousand more Italian casualties later, having spent an army the historical transition never had to spend at all.",
+                "The loyalist faction dissolves not through defeat in the field but through the same exhaustion that decides everything else: a losing war does not become winnable because the argument over who runs it changes shape. What remains, by the counterfactual autumn this branch closes on, looks less like a restored Fascist state than like the King's government arrived at anyway, six bloodier weeks and several thousand more Italian casualties later, having spent an army the historical transition never had to spend at all.",
             },
             {
               label: "Formalize the arrangement with Berlin: a client relationship, however this movement chooses to describe it",
@@ -2357,7 +2351,7 @@
           title: "Two Italies",
           historicalRecord: true,
           situation:
-            "Within weeks of the armistice, Italy is no longer one country fighting one war: it is two, each claiming to be the legitimate Italian state, each commanding a fraction of the officer corps and army that existed a month earlier. German commandos free Mussolini from his mountaintop prison at Gran Sasso on September 12 and install him as head of a new Italian Social Republic, the Republic of Salò, governing the German-occupied north as a client state in every respect but name. In the south, the King and Badoglio's government, protected by Allied lines, declares war on Germany on October 13 and is recognized by the Allies as a 'co-belligerent,' a status short of full alliance but a formal break with the Axis all the same. Every officer, every unit, every remaining piece of what used to be Comando Supremo's single chain of command now has to decide, individually, which of the two Italys it answers to, and this campaign's remaining chapters follow that choice all the way to the war's end. The government in the south exists to be followed at all only because this desk recognized the King's authority over Mussolini's back in July; that choice didn't decide which Italy wins this argument, but it decided which one gets to make the case.",
+            "Within weeks of the armistice, Italy is no longer one country fighting one war: it is two, each claiming to be the legitimate Italian state, each commanding a fraction of the officer corps and army that existed a month earlier. German commandos free Mussolini from his mountaintop prison at Gran Sasso on September 12 and install him as head of a new Italian Social Republic, the Republic of Salò, governing the German-occupied north as a client state in every respect but name. In the south, the King and Badoglio's government, protected by Allied lines, declares war on Germany on October 13 and is recognized by the Allies as a 'co-belligerent,' a status short of full alliance but a formal break with the Axis all the same. Every officer, every unit, every remaining piece of what used to be Comando Supremo's single chain of command now has to decide, individually, which of the two Italys it answers to, and the rest of the war follows that choice to its end. The government in the south exists to be followed at all only because this desk recognized the King's authority over Mussolini's back in July; that choice didn't decide which Italy wins this argument, but it decided which one gets to make the case.",
           choices: [
             {
               label: "Follow the King south: recognize Badoglio's government and fight on as an Allied co-belligerent",
@@ -2376,7 +2370,7 @@
               impact: { manpower: 0, fuel: -1, initiative: 0 },
               next: "saloRepublic43",
               outcome:
-                "The choice a real minority did make: some 25 divisions' worth of RSI military manpower over the war's remaining nineteen months, drawn from genuine Fascist conviction, from units simply caught in the north when the armistice broke, and from conscription the Republic enforced with a brutality the historical record documents in detail. This path answers to a government that is, by any honest accounting, a German client state fighting the war's final phase on the losing side of it: a fact no amount of the Republic's own propaganda ever successfully obscured from the people living under it.",
+                "The choice a real minority did make: some 25 divisions' worth of RSI military manpower over the war's remaining nineteen months, drawn from genuine Fascist conviction, from units simply caught in the north when the armistice broke, and from conscription the Republic enforced with a brutality the historical record documents in detail. This path answers to a government that is, by any accounting, a German client state fighting the war's final phase on the losing side of it: a fact no amount of the Republic's own propaganda ever successfully obscured from the people living under it.",
             },
           ],
         };
@@ -2476,7 +2470,7 @@
         },
         get imiOutcome44() {
           return {
-          date: "SPRING 1944",
+          date: "EARLY 1944",
           title: "What Six Hundred Thousand Men Were Actually Offered",
           historicalRecord: true,
           situation:
@@ -2816,8 +2810,6 @@
               label: "Commit arms shipments and gold to the CLNAI, whatever the front-line resources it costs",
               advisor: { name: "Ambrosio", position: "Every rifle that reaches the mountains north of this line pins down a German soldier who is not facing the Allied advance this week, and that trade is worth making even at real cost to the little matériel that can be spared." },
               historical: true,
-              checkLabel: "Matériel",
-              disabledReason: (meters.fuel || 0) >= 1 && (meters.manpower || 0) >= 0 ? undefined : "insufficient matériel left to arm and supply partisan formations across an active front line",
               setFlags: { clnLiaison44: "arm" },
               impact: { manpower: 0, fuel: -1, initiative: 1 },
               next: "gothicLine44",
@@ -3823,7 +3815,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "END",
               outcome:
-                "The path closer to how Italy's postwar politics actually unfolded, in substance if not always in tone: the peace treaty's harsh terms were accepted rather than fought at length, and national energy went overwhelmingly toward reconstruction and, within a year, the referendum that would abolish the monarchy Victor Emmanuel III abdicated just ahead of. Comando Supremo, in any form resembling what it was in 1940, does not survive this campaign's end: its wartime institutions, and the monarchy some of them served, are replaced rather than restored.",
+                "The path closer to how Italy's postwar politics actually unfolded, in substance if not always in tone: the peace treaty's harsh terms were accepted rather than fought at length, and national energy went overwhelmingly toward reconstruction and, within a year, the referendum that would abolish the monarchy Victor Emmanuel III abdicated just ahead of. Comando Supremo, in any form resembling what it was in 1940, does not survive the war's end: its wartime institutions, and the monarchy some of them served, are replaced rather than restored.",
             },
           ],
         };
@@ -3960,8 +3952,6 @@
               label: "Commit RSI forces fully to anti-partisan operations, including the reprisal tactics German command favors",
               advisor: { name: "Pavolini", position: "Every village that shelters partisans has chosen a side, and the Black Brigades will treat that choice with the seriousness it deserves." },
               historical: true,
-              checkLabel: "Manpower",
-              disabledReason: meters.manpower <= -4 ? "too few Black Brigade units left standing to run reprisal operations at the scale German command is asking for" : undefined,
               setFlags: { partisanWar44: "reprisal" },
               impact: { manpower: -1, fuel: 0, initiative: 1 },
               next: "gothicLineRSI44",
@@ -4060,7 +4050,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "END",
               outcome:
-                "What happened: Mussolini's convoy, attempting to reach the Swiss border disguised among retreating German troops, is stopped by Communist partisans near the village of Dongo on April 27. Recognized despite the disguise, he is shot the following day along with his mistress Clara Petacci and several other captured RSI officials, Pavolini among them, on partisan orders, without trial. Their bodies are transported to Milan and hung by the feet in the Piazzale Loreto the next morning, on the same square where partisan bodies had been displayed by Fascist authorities the previous August, a circularity the crowd gathering to see it does not need explained to them. The Republic of Salò, twenty months after its founding at Gran Sasso, ends here, and this campaign, whichever of its two governments this chain of command ultimately served, ends with it.",
+                "What happened: Mussolini's convoy, attempting to reach the Swiss border disguised among retreating German troops, is stopped by Communist partisans near the village of Dongo on April 27. Recognized despite the disguise, he is shot the following day along with his mistress Clara Petacci and several other captured RSI officials, Pavolini among them, on partisan orders, without trial. Their bodies are transported to Milan and hung by the feet in the Piazzale Loreto the next morning, on the same square where partisan bodies had been displayed by Fascist authorities the previous August, a circularity the crowd gathering to see it does not need explained to them. The Republic of Salò, twenty months after its founding at Gran Sasso, ends here, and this war, whichever of its two governments this chain of command ultimately served, ends with it.",
             },
           ],
         };
@@ -4198,6 +4188,9 @@
       if (flags.italyPath === "coBelligerent" && flags.groupsCorps45 && flags.springResult45 === "decisive") return "A Corps With Its Own Flag";
       if (flags.italyPath === "coBelligerent" && flags.combatGroupsExtra44 && flags.springOffensive45 === "lead") return "Eight Groups Where Six Were Offered";
       if (flags.italyPath === "coBelligerent" && flags.partisanWinter44 === "keepFighting" && flags.partisanResult44 === "supplied") return "The Winter Nobody Stood Down";
+      // Round 25 review: a co-belligerent war fought on the record's orders is the historical ending, whatever the spring roll did.
+      // The Gothic Line commitment and the assault roles are both on the record, so the two titles below took every such file.
+      if (flags.italyPath === "coBelligerent" && CAMPAIGNS.italy.historicity(flags).ratio >= 0.75) return "The Co-Belligerent's Uncertain Honor";
       if (flags.italyPath === "coBelligerent" && flags.springOffensive45 === "lead" && flags.springResult45 === "costly") return "The Price of Leading";
       if (flags.italyPath === "coBelligerent" && flags.postwarRecognition === "press") return "A Record Argued For, Not Assumed";
       if (flags.italyPath === "coBelligerent" && flags.gothicLine44 === "commit") return "The Line Held on Its Own Front";
@@ -4218,7 +4211,7 @@
       if (flags.superseded) {
         return (
           "This campaign ends here, and not on any battlefield. Under Axis Mode, German Trust tracked every choice that read to Berlin as Rome acting on its own judgment rather than deferring to the senior partner's, and it has run out, well before whatever September the historical armistice would have arrived in on this path. There is no dramatic arrest, no summons to the Palazzo Venezia. Case Achse: the real contingency plan the Wehrmacht kept updated for exactly this scenario throughout the war, the one actually executed within hours of the historical armistice announcement in September 1943: is simply triggered early, against a command Berlin has already stopped trusting to be told the date in advance. German formations already stationed on Italian soil for 'joint defense' move on their own authority to disarm the formations nominally still commanding them. Comando Supremo does not resign. It is no longer the office anyone in Berlin, or increasingly in Rome, is bothering to call. " +
-          "What this command spent, choice by choice, wasn't manpower or fuel: it was the one resource this junior partnership was always going to be measured in, and every act of independent judgment this campaign rewarded as the bolder, more Italian answer was also, without exception, a withdrawal against it. The war continues without this file's author in the room where it gets decided. It was never actually Rome's war to run alone, only Rome's war to be seen running."
+          "What this command spent, choice by choice, wasn't manpower or fuel: it was the one resource this junior partnership was always going to be measured in, and every act of independent judgment, the bolder and more Italian answer, was also, without exception, a withdrawal against it. The war continues without this file's author in the room where it gets decided. It was never actually Rome's war to run alone, only Rome's war to be seen running."
         );
       }
       const end = this.projectedEnd(flags, meters);
@@ -4253,10 +4246,10 @@
           " The human cost of this path is real but not comparable to the documented record's roughly 300,000 Italian dead: a short, localized conflict against a former ally, fought years into a war this command otherwise avoided entirely.";
       } else if (flags.italyEntry === "neutral" && flags.neutralItalyEnd === "submit") {
         costClause =
-          " The human cost of this path is the lowest of any branch this campaign can reach: an occupation absorbed without armed resistance, paid for in sovereignty rather than in the roughly 300,000 dead the documented war actually cost Italy.";
+          " The human cost of this war is the lowest of any: an occupation absorbed without armed resistance, paid for in sovereignty rather than in the roughly 300,000 dead the documented war actually cost Italy.";
       } else if (flags.italyEntry === "neutral") {
         costClause =
-          " The human cost of this path is the lowest of any branch this campaign can reach: a European war that, for this file alone among every other run of this campaign, was never actually fought.";
+          " The human cost of this war is the lowest of any: a European war that, here alone, was never fought.";
       } else if ((meters.manpower || 0) >= 3) {
         costClause =
           " The forces under this command's authority came through both the North African collapse and the armistice split more intact than the historical record: fewer of them spent proving points the war's arithmetic had already settled.";
@@ -4431,7 +4424,7 @@
         " " +
         [
           "Italy's defeat was never a variable this command's decisions controlled, only which of two governments it answered to when the choice was finally forced, and what that choice cost the men who made it with it.",
-          "No branch of this campaign avoids the armistice fork; the war that follows it was already decided by an arithmetic no single command, on either side of the line, could overturn.",
+          "No version of this war avoids the armistice; the war that follows it was already decided by an arithmetic no single command, on either side of the line, could overturn.",
           "What this file actually records is not whether Italy's war was lost, that was settled well before September 1943, but which of two answers to losing it this command chose to give.",
         ][Math.abs((meters.initiative || 0) + (meters.manpower || 0) + h.matched) % 3]
       );
@@ -4466,7 +4459,7 @@
           flags.postwarRecognition === "press"
             ? "the harder diplomatic push for recognized co-belligerent standing has, within the year, produced language in the peace negotiations that a purely passive record never would have earned, not equal treatment, but not the flattest possible defeated-power terms either"
             : "the more gradual, Allied-paced path to recognition means the peace negotiations opening within the year still treat Italy substantially as a defeated Axis power, whatever combat record the Co-Belligerent Army actually built";
-        return `A year past Army Group C's surrender in Italy, the same June 1946 referendum that follows the RSI's collapse follows this branch too: the monarchy that declared war in 1940 does not survive a popular vote a year after the fighting stops, whichever branch of this campaign reaches that vote. What differs on this path is the country's negotiating position going in: ${standing}. Either way, the peace conference that opens within the year will cost Italy its colonial empire outright and leave the Trieste border an open dispute: an argument this command's wartime choices never actually reached.`;
+        return `A year past Army Group C's surrender in Italy, the same June 1946 referendum that follows the RSI's collapse follows this branch too: the monarchy that declared war in 1940 does not survive a popular vote a year after the fighting stops, whichever road reaches that vote. What differs on this path is the country's negotiating position going in: ${standing}. Either way, the peace conference that opens within the year will cost Italy its colonial empire outright and leave the Trieste border an open dispute: an argument this command's wartime choices never actually reached.`;
       }
       if (flags.italyEntry === "neutral") {
         if (flags.neutralItalyEnd === "resist") {

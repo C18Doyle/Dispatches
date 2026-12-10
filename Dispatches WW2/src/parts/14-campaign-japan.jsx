@@ -2,7 +2,7 @@
     id: "japan",
     seal: "IGHQ",
     name: "Imperial General Headquarters",
-    dates: "Beginning 1939",
+    dates: "1939–1945",
     brief: "Direct Japan's war from the ceasefire at Nomonhan to the surrender debate.",
     teaser: "A war chosen in confidence, fought in doubt.",
     accent: "#5c1a1a",
@@ -467,7 +467,7 @@
               advisor: { name: "Tojo", position: "Nomonhan showed the cost of fighting Zhukov on ground he chose. This time the army chooses, and the Trans-Siberian Railway, not a fortified line, is the objective." },
               setFlags: { kantokuenPath: "deep" },
               impact: { manpower: -4, fuel: -3, initiative: 2 },
-              disabledReason: meters.fuel <= -3 ? "There isn't rail capacity left to sustain a drive this deep into Siberia. The border gains can be held, but the railway itself is out of reach at this pipeline level." : undefined,
+              disabledReason: meters.fuel <= -3 ? "There isn't rail capacity left to sustain a drive this deep into Siberia. The border gains can be held, but the railway itself is out of reach with Matériel this low." : undefined,
               gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
               next: "siberianReckoning42",
               outcome:
@@ -518,7 +518,7 @@
               advisor: { name: "Tojo", position: "One hard winter is no reason to withdraw from a war Japan chose to start, so the army holds what it has taken." },
               setFlags: { siberianPath: "holdGains" },
               impact: { manpower: -3, fuel: -1, initiative: 0 },
-              disabledReason: meters.fuel <= -3 ? "There isn't the winter supply capacity to hold this ground through an attrition campaign. A dug-in position this exposed needs sustainment this pipeline level can't provide." : undefined,
+              disabledReason: meters.fuel <= -3 ? "There isn't the winter supply capacity to hold this ground through an attrition campaign. A dug-in position this exposed needs sustainment that Matériel this low can't provide." : undefined,
               gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
               next: "twoFrontStrain44",
               outcome:
@@ -569,7 +569,7 @@
               advisor: { name: "Tojo", position: "The deliberate timetable of 1941 is a luxury the army no longer has, and each month of delay brings the fuel crisis the war was meant to solve closer." },
               setFlags: { delayedSouthPath: "rushed", speculativePath: true },
               impact: { manpower: -2, fuel: -1, initiative: 2 },
-              disabledReason: meters.fuel <= -4 ? "There isn't fuel to compress this timetable at all. A rushed operation needs a margin to rush with, and this pipeline level has none left." : undefined,
+              disabledReason: meters.fuel <= -4 ? "There isn't fuel to compress this timetable at all. A rushed operation needs a margin to rush with, and Matériel this low leaves none." : undefined,
               gateCheck: { meter: "fuel", threshold: -4, label: "Matériel" },
               next: "theDelayedStrike44",
               outcome:
@@ -850,7 +850,7 @@
               advisor: { name: "Nagano", position: "The air groups have no equal in skill and no experience against this fleet, and they are worth more kept intact and untested than spent finding out in one afternoon." },
               setFlags: { unbloodiedFleetsPath: "decline" },
               impact: { manpower: 1, fuel: 1, initiative: -3 },
-              disabledReason: meters.fuel <= -5 ? "There isn't fuel to maintain a fleet in being and decline this engagement indefinitely. Declining costs time this pipeline level doesn't have left to spend." : undefined,
+              disabledReason: meters.fuel <= -5 ? "There isn't fuel to maintain a fleet in being and decline this engagement indefinitely. Declining costs time that Matériel this low can't pay for." : undefined,
               gateCheck: { meter: "fuel", threshold: -5, label: "Matériel" },
               next: "kantokuenFinalWord46",
               outcome:
@@ -997,7 +997,7 @@
               advisor: { name: "Nagano", position: "Every ship sent to Hawaii is one not covering the landings in Malaya, so the fleet should take the oil and leave America a war it has not yet decided to fight." },
               setFlags: { openingVector: "southBlitz", usCarriersUntouched: true, speculativePath: true },
               impact: { manpower: 1, fuel: 2, initiative: -1 },
-              disabledReason: meters.fuel <= -3 ? "The Southern Operation can't absorb every carrier at this pipeline level without a Hawaii strike to buy the time the supply chain needs to catch up. There isn't enough slack left for the bet Nagano is proposing." : undefined,
+              disabledReason: meters.fuel <= -3 ? "The Southern Operation can't absorb every carrier with Matériel this low without a Hawaii strike to buy the time the supply chain needs to catch up. There isn't enough slack left for the bet Nagano is proposing." : undefined,
               gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
               next: "unhinderedSouth42",
               outcome:
@@ -1046,7 +1046,7 @@
             (flags.congressResult === "divided"
               ? " Washington's own Congress, still divided without a Pearl Harbor to unify it, isn't a variable Fifteenth Army's own staff tracks directly, but the wider bet it represents, that this war can be fought and won piece by piece before American opinion catches up, is the same bet this jungle campaign is quietly relying on too."
               : flags.congressResult === "unified"
-              ? " Washington's Congress unified over Manila and Singapore's fall despite never having its Pearl Harbor, a fact Fifteenth Army's own staff has no direct stake in but that quietly changes the shape of the war this campaign is actually fighting toward: a fully mobilized America, not a divided one, waiting at the end of it."
+              ? " Washington's Congress unified over Manila and Singapore's fall despite never having its Pearl Harbor, a fact Fifteenth Army's own staff has no direct stake in but that quietly changes the shape of the war Japan is fighting toward: a fully mobilized America, not a divided one, waiting at the end of it."
               : ""),
           choices: [
             {
@@ -1055,8 +1055,6 @@
               historical: true,
               setFlags: { burmaPath: "speed" },
               impact: { manpower: -1, fuel: 1, initiative: 2 },
-              disabledReason: meters.fuel <= -3 ? "The supply train can't sustain a forced march through this terrain at this pipeline level. A rushed drive here risks stranding the division, not just tiring it." : undefined,
-              gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
               next: "indianOceanRaid42",
               outcome:
                 "Rangoon falls on March 8, 1942, faster than British planning had judged possible, and the port that fed the Burma Road is lost. The road itself closes when Lashio falls at the end of April. China's supply then depends on the Hump, transport aircraft flying over the Himalayas at a fraction of the road's capacity, at a cost in aircrew and airframes that becomes its own long campaign.",
@@ -1116,7 +1114,7 @@
               advisor: { name: "Iida", position: "The window the plan was built for has already been lost, and a late start is no reason to lose the city as well by moving slowly." },
               setFlags: { burmaPath: "speedDelayed" },
               impact: { manpower: -2, fuel: 0, initiative: 1 },
-              disabledReason: meters.fuel <= -3 ? "The supply train can't sustain a forced march through this terrain at this pipeline level, and this division has less margin for that risk than the historical timetable's version ever did." : undefined,
+              disabledReason: meters.fuel <= -3 ? "The supply train can't sustain a forced march through this terrain with Matériel this low, and this division has less margin for that risk than the historical timetable's version ever did." : undefined,
               gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
               next: flags.openingVector === "southBlitz" ? "washingtonDecides42" : "bataanPOWQuestion42",
               outcome:
@@ -1212,7 +1210,7 @@
               historical: true,
               setFlags: { doolittlePath: "accelerate" },
               impact: { manpower: 0, fuel: 0, initiative: 2 },
-              next: "doolittleAirmen42",
+              next: "coralSea42",
               outcome:
                 "What happened, more or less. The raid did not create the case for Midway, which Yamamoto had been arguing already, but it left the plan's remaining skeptics in the Naval General Staff with little to say, and the operation is approved within days on a timetable that leaves little room to absorb the lessons of Coral Sea.",
             },
@@ -1221,9 +1219,9 @@
               advisor: { name: "Nagano", position: "Sixteen bombers that could not find their landing fields show no strategic gap, and the problem is better fixed with better picket coverage than with an operation rushed to prove a point." },
               setFlags: { doolittlePath: "measured" },
               impact: { manpower: 1, fuel: 0, initiative: -1 },
-              disabledReason: meters.fuel <= -3 ? "There isn't the picket-boat and reconnaissance capacity left to fix this gap properly. The measured response Nagano wants requires resources this pipeline level doesn't have." : undefined,
+              disabledReason: meters.fuel <= -3 ? "There isn't the picket-boat and reconnaissance capacity left to fix this gap properly. The measured response Nagano wants requires resources that Matériel this low can't supply." : undefined,
               gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
-              next: "doolittleAirmen42",
+              next: "coralSea42",
               outcome:
                 "A modeled alternative, built on the skeptical view that existed in the Naval General Staff before the raid. The raid killed few people and destroyed little, and a slower, better prepared answer to the gap it exposed is a fair reading of the military stakes. It gives up the urgency that pushed the Midway operation through in the real war, and Midway's planning gets the extra weeks its critics wanted.",
             },
@@ -1231,7 +1229,7 @@
               label: "Extend the picket line to a thousand miles out and ask the Army to move fighters to the home islands",
               advisor: { name: "Yamamoto", position: "The raid came from beyond the patrol line, and a longer line and fighters on the home islands cost far less than moving the fleet to guard Tokyo." },
               impact: { manpower: 1, fuel: -1, initiative: 0 },
-              next: "doolittleAirmen42",
+              next: "coralSea42",
               outcome:
                 "A modeled alternative. Patrol boats are sent out beyond the old line and an Army fighter group is moved to the home islands. It takes boats and aircraft from other tasks, and it does not stop the next raid from coming in from a different direction.",
             },
@@ -1262,7 +1260,7 @@
               historical: true,
               setFlags: { doolittleAirmenPath: "executed" },
               impact: { manpower: 0, fuel: 0, initiative: 0 },
-              next: "coralSea42",
+              next: "guadalcanal42",
               outcome:
                 "Three of the eight are shot on October 15. The Emperor commutes the other five sentences to life imprisonment, and one of the five dies of malnutrition and dysentery in captivity before the war ends. The charge of strafing civilians was never supported by evidence beyond the tribunal's own finding. Zhejiang and Jiangxi are devastated regardless of this decision, as a punishment of villagers who had no connection to the eight men the tribunal reached.",
             },
@@ -1271,7 +1269,7 @@
               advisor: { name: "Nagano", position: "There is no evidence for the charge beyond the tribunal's own say-so, and it is wrong to execute men on a finding that thin, whatever it costs the command to say so in public." },
               setFlags: { doolittleAirmenPath: "pow", suspicion: (flags.suspicion || 0) + 1 },
               impact: { manpower: 0, fuel: 0, initiative: -1 },
-              next: "coralSea42",
+              next: "guadalcanal42",
               outcome:
                 "A modeled alternative. Treating the airmen as ordinary prisoners of war costs the command nothing strategically and denies the war ministry's hardliners an execution to use at home as proof of resolve. It does not restore the credibility of Tokyo's air defense, and it does not touch Zhejiang and Jiangxi, where Hata's campaign proceeds on its own orders.",
             },
@@ -1403,7 +1401,8 @@
               label: "Redirect at sea: abandon the Midway plan, commit the carrier force to the Fiji-Samoa supply line operation instead",
               advisor: { name: "Ugaki", position: "Cutting the sea road between America and Australia forces every reinforcement promised to MacArthur onto a longer route. It is a slower way to win, and it does not stake the carriers on a fleet battle." },
               setFlags: { midwayPath: "diverted", suspicion: (flags.suspicion || 0) + 1, speculativePath: true },
-              impact: { manpower: 1, fuel: 1, initiative: -2 },
+              // The carriers still sail, to the South Pacific (round 25 review: this order gained fuel and beat the plan as built by five points).
+              impact: { manpower: 1, fuel: 0, initiative: -2 },
               next: "severSupplyLine42",
               outcome:
                 "A modeled alternative: the operation the Naval General Staff favored before Yamamoto's insistence on a decisive battle won out. The carriers sail against lightly defended islands in the South Pacific and degrade the Australia supply line without risking a fleet carrier against an enemy that was waiting at Midway, which the command cannot know. At the time it looks like caution.",
@@ -1465,7 +1464,7 @@
               advisor: { name: "Ugaki", position: "Hawaii cannot be held, but raids can make the Americans spend six months learning that, which is worth nearly as much." },
               setFlags: { ascendantPath: "pressHawaii" },
               impact: { manpower: -2, fuel: -3, initiative: 3 },
-              disabledReason: meters.fuel <= -3 ? "There isn't fuel for a sustained raiding campaign this far from any friendly base. Whatever this advantage is worth, it isn't worth spending on a reach this long at this pipeline level." : undefined,
+              disabledReason: meters.fuel <= -3 ? "There isn't fuel for a sustained raiding campaign this far from any friendly base. Whatever this advantage is worth, it isn't worth spending on a reach this long with Matériel this low." : undefined,
               gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
               next: "aPacificWonTwice43",
               outcome:
@@ -1496,7 +1495,7 @@
               advisor: { name: "Ugaki", position: "Japan has the ocean to itself for the first time in the war, and the time is better spent helping a war it is fighting alongside than on a defensive perimeter." },
               setFlags: { pacificWonPath: "indianOcean" },
               impact: { manpower: -2, fuel: -1, initiative: 2 },
-              disabledReason: meters.fuel <= -2 ? "The Indian Ocean is too far to sustain a fleet operation at this pipeline level. Whatever this free hand is worth, it isn't worth spending on a voyage this force can't fuel both ways." : undefined,
+              disabledReason: meters.fuel <= -2 ? "The Indian Ocean is too far to sustain a fleet operation with Matériel this low. Whatever this free hand is worth, it isn't worth spending on a voyage this force can't fuel both ways." : undefined,
               gateCheck: { meter: "fuel", threshold: -2, label: "Matériel" },
               next: "theRommelQuestion43",
               outcome:
@@ -1506,12 +1505,13 @@
               label: "Turn the free hand entirely inward: use the time to harden the resource area against the war everyone still expects eventually",
               advisor: { name: "Yamamoto", position: "A year with nobody shooting at the fleet is worth more spent making the perimeter hard to break than spent on a coordination with Berlin that has never worked." },
               setFlags: { pacificWonPath: "harden" },
-              impact: { manpower: 2, fuel: 1, initiative: -1 },
-              disabledReason: meters.manpower <= -4 ? "There isn't the organizational capacity left to execute a full perimeter-hardening program at this readiness level. The resource area holds what it already has, nothing more." : undefined,
-              gateCheck: { meter: "manpower", threshold: -4, label: "Manpower" },
+              // Always open (round 25 review): with the Indian Ocean closed by fuel and this closed by manpower, the report had no order left. Short of men, the program does less.
+              impact: meters.manpower <= -4 ? { manpower: 1, fuel: 1, initiative: -1 } : { manpower: 2, fuel: 1, initiative: -1 },
               next: "theMainlandCrisis44",
               outcome:
-                "Speculative. The year goes into making the existing resource empire harder to break, instead of reaching for a coordination that the alliance never supported. The Pacific war reaches its later years from a stronger defensive position and still faces the same American production.",
+                meters.manpower <= -4
+                  ? "Speculative. The year goes into the resource area's defenses instead of a coordination the alliance never supported, but the men and the staff for a full hardening program are not there: the perimeter is held where it stands and strengthened in a few places. The Pacific war reaches its later years still facing the same American production."
+                  : "Speculative. The year goes into making the existing resource empire harder to break, instead of reaching for a coordination that the alliance never supported. The Pacific war reaches its later years from a stronger defensive position and still faces the same American production.",
             },
           ],
         };
@@ -1538,7 +1538,7 @@
               advisor: { name: "Yamamoto", position: "The coordination did not look workable when it was proposed and a losing partner does not change that, so the fleet should come home before more is spent on it." },
               setFlags: { rommelPath: "recall" },
               impact: { manpower: 1, fuel: 1, initiative: -1 },
-              disabledReason: meters.fuel <= -5 ? "There isn't fuel for a clean withdrawal from this distance at this pipeline level. Whatever this squadron does next, an orderly recall isn't an option anymore." : undefined,
+              disabledReason: meters.fuel <= -5 ? "There isn't fuel for a clean withdrawal from this distance with Matériel this low. Whatever this squadron does next, an orderly recall isn't an option anymore." : undefined,
               gateCheck: { meter: "fuel", threshold: -5, label: "Matériel" },
               next: "theMainlandCrisis44",
               outcome:
@@ -1736,7 +1736,7 @@
         },
         get earlyPeaceOutcome42() {
           return {
-          date: "1942 – 1945",
+          date: "AUTUMN 1942 – 1945",
           title: "Three Years Early",
           historicalRecord: false,
           situation:
@@ -1763,7 +1763,7 @@
               impact: { manpower: -1, fuel: -1, initiative: 1 },
               next: "END",
               outcome:
-                "The war resumes on its historical footing, and the 1942 channel is never tried again. The summer spent on a question this government was not built to ask has cost readiness and initiative.",
+                "The war resumes on its historical footing, and the 1942 channel is never tried again. The summer spent on a question this government was not built to ask has cost the fleet time it did not have.",
             },
           ],
         };
@@ -1782,9 +1782,7 @@
               historical: true,
               setFlags: { kokodaPath: "press" },
               impact: { manpower: -3, fuel: -3, initiative: 1 },
-              disabledReason: meters.fuel <= -2 ? "There's no tonnage left to carry further up a track porters are already failing to supply. The push cannot be sustained, only ordered." : undefined,
-              gateCheck: { meter: "fuel", threshold: -2, label: "Matériel" },
-              next: "guadalcanal42",
+              next: flags.doolittlePath ? "doolittleAirmen42" : "guadalcanal42", // round 25 review: the airmen's trial (August) after Coral Sea and Midway
               outcome:
                 "IGHQ orders the advance halted in September, because of the supply situation as much as the Australian resistance, and the withdrawal back across the same mountains becomes its own disaster: starvation, disease and a fighting retreat that costs nearly as many men as the advance. Horii drowns crossing the Kumusi River during the retreat. Most of the detachment is lost before the campaign ends.",
             },
@@ -1793,7 +1791,7 @@
               advisor: { name: "Imamura", position: "Thirty miles from an objective that cannot be supplied is not thirty miles closer to winning it, and a detachment that survives the year is worth more than one that dies short of Port Moresby proving a point." },
               setFlags: { kokodaPath: "earlyWithdraw" },
               impact: { manpower: 1, fuel: 0, initiative: -2 },
-              next: "guadalcanal42",
+              next: flags.doolittlePath ? "doolittleAirmen42" : "guadalcanal42", // round 25 review: the airmen's trial (August) after Coral Sea and Midway
               outcome:
                 "A modeled alternative, on the supply arithmetic that forced IGHQ's hand in the real war. Withdrawing before the advance exhausts itself keeps more of the detachment for the later fighting in New Guinea, at the price of never testing whether the last thirty miles could have been crossed. Most historians of the campaign judge Port Moresby out of reach given what the track could carry, so an early withdrawal spends fewer lives to reach the same limit.",
             },
@@ -1801,7 +1799,7 @@
               label: "Halt at Ioribaiwa and hold the high ground until the supply line is rebuilt",
               advisor: { name: "Horii", position: "The detachment is at the end of a line it cannot feed, and every day of advance spends men it will not replace. The ridge can be held with what is on it." },
               impact: { manpower: 0, fuel: -1, initiative: -1 },
-              next: "guadalcanal42",
+              next: flags.doolittlePath ? "doolittleAirmen42" : "guadalcanal42", // round 25 review: the airmen's trial (August) after Coral Sea and Midway
               outcome:
                 "A modeled alternative. The South Seas Detachment digs in on the Ioribaiwa ridge, about thirty miles from Port Moresby, and lives on what carriers can bring up the track. It is not driven back by the Australians, and it does not go forward.",
             },
@@ -1832,8 +1830,6 @@
               historical: true,
               setFlags: { guadalcanalPath: "commit" },
               impact: { manpower: -3, fuel: -2, initiative: 0 },
-              disabledReason: meters.fuel <= -2 ? "Destroyer squadron fuel stocks can't sustain nightly Tokyo Express runs at this tonnage. There's nothing left to commit." : undefined,
-              gateCheck: { meter: "fuel", threshold: -2, label: "Matériel" },
               next: "keGoWithdrawal43",
               keyBattleSubgame: KEY_BATTLE_CONFIGS.guadalcanalNaval42,
               uncertain: [
@@ -2080,8 +2076,6 @@
               historical: true,
               setFlags: { mainlandPath: "both" },
               impact: { manpower: -3, fuel: -2, initiative: 1 },
-              disabledReason: meters.manpower <= -3 ? "Combat effectiveness has degraded too far to sustain two simultaneous offensives. The divisions available can support one front, not two." : undefined,
-              gateCheck: { meter: "manpower", threshold: -3, label: "Manpower" },
               next: fleetPreserved ? "theLongWarFooting45" : "philippineSea44",
               outcome:
                 "What happened: both offensives were launched within weeks of each other, U-Go in March and Ichi-Go in April. Ichi-Go becomes the largest Japanese ground offensive of the war, overrunning Chennault's forward airfields and opening a corridor through southern China. U-Go is a disaster: three divisions go forward on twenty days of rations into a campaign that the monsoon and Fourteenth Army's defense stretch past three months, and the retreat is one of the worst defeats the Imperial Army suffers anywhere, with some 55,000 casualties. Japan wins the battle it needed less and loses the one it needed more.",
@@ -2100,7 +2094,7 @@
               advisor: { name: "Kawabe", position: "Mutaguchi's ration plan was never expected to survive the monsoon, and there are now divisions that can be held back to keep U-Go supplied." },
               setFlags: { mainlandPath: "bothResourced" },
               impact: { manpower: -3, fuel: -3, initiative: 2 },
-              disabledReason: meters.manpower < 5 ? "This army doesn't have reserve strength to spare. Resupplying U-Go past its historical failure point needs a readiness margin this command doesn't currently have." : undefined,
+              disabledReason: meters.manpower < 5 ? "This army doesn't have reserve strength to spare. Resupplying U-Go past its historical failure point needs a margin of Manpower this command doesn't currently have." : undefined,
               gateCheck: { meter: "manpower", threshold: 5, label: "Manpower" },
               next: fleetPreserved ? "theLongWarFooting45" : "philippineSea44",
               outcome:
@@ -2207,8 +2201,6 @@
               historical: true,
               setFlags: { philippineSeaPath: "commit" },
               impact: { manpower: -3, fuel: -1, initiative: 0 },
-              disabledReason: meters.manpower <= -3 ? "There aren't enough trained aircrew left to man Ozawa's air groups at all, let alone commit them to a fleet action. The training pipeline is the casualty here, not just this battle's outcome." : undefined,
-              gateCheck: { meter: "manpower", threshold: -3, label: "Manpower" },
               next: "onishiKamikaze44",
               outcome:
                 "American pilots call it the Marianas Turkey Shoot. About 600 Japanese aircraft are lost over the two days against about 120 American, and it is the worst defeat Japanese naval aviation suffers in the war. Two fleet carriers, Taiho and Shokaku, are also sunk by submarines. The loss that matters most is the last pilots trained to a real standard, and the training system has neither the fuel nor the time to produce more.",
@@ -2449,8 +2441,6 @@
               historical: true,
               setFlags: { iwoJimaPath: "hold" },
               impact: { manpower: -3, fuel: -1, initiative: 1 },
-              disabledReason: meters.fuel <= -3 ? "There's no shipping left to run reinforcements to an island already effectively cut off by American naval and air superiority. Nothing more can physically reach the garrison." : undefined,
-              gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
               next: "okinawa45",
               keyBattleSubgame: KEY_BATTLE_CONFIGS.iwoJimaJapan45,
               uncertain: [
@@ -2506,8 +2496,6 @@
               historical: true,
               setFlags: { okinawaPath: "commitAll", suspicion: (flags.suspicion || 0) - 1 },
               impact: { manpower: -4, fuel: -2, initiative: 2 },
-              disabledReason: meters.fuel <= -6 ? "There isn't fuel left for a one-way Yamato sortie, let alone the sustained kamikaze sortie rate Kikusui requires. Whatever's left can defend or it can sail. It can't do both at this pipeline level." : undefined,
-              gateCheck: { meter: "fuel", threshold: -6, label: "Matériel" },
               next: "theSubmarineCarriersQuestion45",
               keyBattleSubgame: KEY_BATTLE_CONFIGS.okinawaJapan45,
               uncertain: [
@@ -2902,7 +2890,7 @@
               advisor: { name: "Sugiyama", position: "The Army's planners say there is not the shipping to invade Australia and no version of the war ends with Japan finding it, and the chief of staff recommends against the invasion and does not propose it." },
               setFlags: { southPath: "australiaGamble" },
               impact: { manpower: -3, fuel: -2, initiative: 2 },
-              disabledReason: meters.fuel <= -1 ? "The Army's own transport-tonnage study already says no at this pipeline level, let alone a lower one. There is no honest path to greenlighting this." : undefined,
+              disabledReason: meters.fuel <= -1 ? "The Army's own transport-tonnage study already says no with Matériel at this level, let alone lower. There is no honest path to greenlighting this." : undefined,
               gateCheck: { meter: "fuel", threshold: -1, label: "Matériel" },
               next: "australiaLanding42",
               outcome:
@@ -2984,7 +2972,7 @@
               advisor: { name: "Sugiyama", position: "Being wrong about a war that never comes costs less than being right about one for which Japan was not ready, so the resource arc should be fortified while the ambiguity holds, which will not be forever." },
               setFlags: { washingtonPath: "fortify" },
               impact: { manpower: 2, fuel: -1, initiative: 1 },
-              disabledReason: meters.fuel <= -3 ? "There isn't the construction material and shipping capacity left to fortify an arc this size. Hardening it further isn't available at this pipeline level." : undefined,
+              disabledReason: meters.fuel <= -3 ? "There isn't the construction material and shipping capacity left to fortify an arc this size. Hardening it further isn't available with Matériel this low." : undefined,
               gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
               next: "americaDecides44",
               outcome:
@@ -3015,7 +3003,7 @@
               advisor: { name: "Yonai", position: "Every year the standoff holds is a year the minister did not have to be wrong about how it ends, and a war avoided for two years should not be assumed to be coming." },
               setFlags: { americaPath: "isolatedEmpire" },
               impact: { manpower: 2, fuel: 1, initiative: -2 },
-              disabledReason: meters.manpower <= -5 ? "There isn't the institutional confidence left to bet on Congress staying divided at this readiness level. This staff can't sell optimism it doesn't have." : undefined,
+              disabledReason: meters.manpower <= -5 ? "There isn't the institutional confidence left to bet on Congress staying divided with Manpower this low. This staff can't sell optimism it doesn't have." : undefined,
               gateCheck: { meter: "manpower", threshold: -5, label: "Manpower" },
               next: "aQuietEmpire45",
               outcome:
@@ -3305,7 +3293,7 @@
               impact: { manpower: 1, fuel: 1, initiative: -1 },
               next: "yamamotoDeath43",
               outcome: meters.fuel <= -4
-                ? "Not even an orderly stop, at this pipeline level, so much as the campaign simply stopping under its own exhaustion: the raiding effort halts because there's no longer the shipping to sustain it further, not by a controlled choice to hold what's already won. The Australia route degraded but not severed, the fleet preserved mostly by having nothing left to spend rather than by careful restraint."
+                ? "Not even an orderly stop, with Matériel this low, so much as the campaign simply stopping under its own exhaustion: the raiding effort halts because there's no longer the shipping to sustain it further, not by a controlled choice to hold what's already won. The Australia route degraded but not severed, the fleet preserved mostly by having nothing left to spend rather than by careful restraint."
                 : "Speculative. The raiding stops at what it has won: the Australia route degraded and not severed, the fleet intact, and the overextension that killed Operation FS in the real war avoided by choice. Whether Australia's supply recovers once the pressure eases is not for this fleet to settle, because Imperial Headquarters has a mainland front demanding the same shrinking reserve of divisions.",
             },
           ],
@@ -3313,7 +3301,7 @@
         },
         get earlyPerimeter43() {
           return {
-          date: "1943",
+          date: "EARLY 1943",
           title: "The Line Held at Bougainville",
           historicalRecord: false,
           situation:
@@ -3477,7 +3465,7 @@
               disabledReason: flags.fleetFate45 === "laidUp"
                 ? "The heavy ships are moored as batteries and their crews are ashore: there is no fleet left to sail."
                 : meters.fuel <= -4
-                ? "There isn't fuel left for even a single final sortie. Whatever this fleet was preserved for, it can't reach the fight at this pipeline level."
+                ? "There isn't fuel left for even a single final sortie. Whatever this fleet was preserved for, it can't reach the fight with Matériel this low."
                 : undefined,
               gateCheck: { meter: "fuel", threshold: -4, label: "Matériel" },
               next: "END",
@@ -3582,7 +3570,7 @@
             : flags.beachheadResult === "limited"
             ? " The damage is real but doesn't fully compound before Taffy 3's resistance and returning air power force the withdrawal, a beachhead badly bruised rather than broken."
             : "") +
-          " MacArthur's liberation of the Philippines survives, wounded in a way the historical campaign never had to absorb, forced to rebuild its own logistics before resuming an advance the real timetable never had to interrupt. The most speculative naval counterfactual here, honestly labeled as one: serious historians remain divided on how much damage was actually achievable here.";
+          " MacArthur's liberation of the Philippines survives, wounded in a way the historical campaign never had to absorb, forced to rebuild its own logistics before resuming an advance the real timetable never had to interrupt. The most speculative naval counterfactual here: nobody can say with confidence how much damage was actually achievable here.";
       }
       if (flags.beachheadPath === "limitedStrike") {
         return "A compressed strike, then a withdrawal before American air power could fully organize against the battle line. Less dramatic than either the historical full retreat or an all-in bombardment, and arguably the most tactically defensible version of pressing the attack at all: real cost imposed on Leyte's landing, the fleet preserved to fight another day it may or may not get.";

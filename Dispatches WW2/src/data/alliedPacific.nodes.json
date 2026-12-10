@@ -354,7 +354,7 @@
           "fuel": -1,
           "initiative": 1
         },
-        "next": "bismarckSea43",
+        "next": "tehransPromise43",
         "outcome": "What happened. The Navy takes the program and passes it to the Marine Corps, and testing continues through 1943 and into 1944 with results that keep supporting the fire-efficiency case. The timeline does not improve. In 1944, with about two million dollars spent and combat readiness projected for mid-1945 at the earliest, the program is cancelled on the orders of Admiral King, the officer who authorized the transfer."
       },
       {
@@ -368,7 +368,7 @@
           "fuel": 1,
           "initiative": -1
         },
-        "next": "bismarckSea43",
+        "next": "tehransPromise43",
         "outcome": "A modeled alternative. The redirection comes about a year earlier than the real cancellation, on the logic King later used himself: a weapon made of live, hibernating, individually caged animals is harder to schedule than the fire-efficiency numbers suggest. About two million dollars stay unspent on a project that produced impressive test results and no combat use."
       }
     ]
@@ -877,7 +877,7 @@
           "fuel": 0,
           "initiative": 0
         },
-        "next": "radiationDisclosure45",
+        "next": "sovietHokkaido45",
         "outcome": "What happened. No separate presidential address follows Nagasaki as one followed Hiroshima. The next decision facing Washington concerns what the government says, and does not say, about what the bombing did to the people under it."
       },
       {
@@ -894,7 +894,7 @@
           "fuel": 0,
           "initiative": -1
         },
-        "next": "radiationDisclosure45",
+        "next": "sovietHokkaido45",
         "outcome": "A modeled alternative: a more forthcoming public posture than the government took, while the war's ending is still unresolved in Tokyo. Whether candor now makes it easier to handle honestly what happened to the people of both cities in the months afterward is a separate question."
       }
     ]
@@ -962,7 +962,7 @@
           "fuel": 0,
           "initiative": 1
         },
-        "next": "radiationDisclosure45",
+        "next": "sovietHokkaido45",
         "outcome": "Speculative. The second weapon falls on 9 August as it did in the record, on Kokura or, if the weather turns the crew away as it did, on Nagasaki. The war council deadlocks that night as it did, and the Emperor intervenes in a country that has lost its oldest city as well."
       },
       {
@@ -979,7 +979,7 @@
           "fuel": -1,
           "initiative": -1
         },
-        "next": "radiationDisclosure45",
+        "next": "sovietHokkaido45",
         "uncertain": [
           {
             "weight": 40,

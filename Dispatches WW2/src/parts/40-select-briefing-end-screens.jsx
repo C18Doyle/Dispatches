@@ -65,7 +65,7 @@ function SelectScreen({ onChooseCampaign, onResume, onStartGrand, confirmOrders,
           className="text-[#ffffff] max-w-md mx-auto text-[15px]"
           style={{ fontFamily: "'Courier Prime', monospace" }}
         >
-          {t("Choose a high command and endeavor to lead your armies to victory.")}
+          {t("Six high commands, 1939 to 1945. Choose one and give its orders.")}
         </p>
       </div>
 
@@ -147,7 +147,8 @@ function SelectScreen({ onChooseCampaign, onResume, onStartGrand, confirmOrders,
                   {c.brief}
                 </p>
                 <div className="text-[11px] uppercase tracking-widest border-t-2 pt-2 mt-3 text-[#000000] font-semibold" style={{ borderColor: c.accent, fontFamily: "'IBM Plex Mono', monospace" }}>
-                  {{ german: t("20–35+ decisions"), soviet: t("25–30+ decisions"), allied: t("25–30+ decisions"), italy: t("~30 decisions") }[c.id] || "decisions"}
+                  {/* Measured: the 10th to the 90th percentile of reports in 2,000 random files a command (round 25 review). */}
+                  {t("{range} decisions", { range: { german: "20–40", soviet: "45–55", italy: "10–45", japan: "15–30", british: "30–35", american: "25–60" }[c.id] || "20–40" })}
                   {unlocked ? "" : t(" · included in the full version")}
                 </div>
               </>
@@ -360,7 +361,7 @@ function SelectScreen({ onChooseCampaign, onResume, onStartGrand, confirmOrders,
                       </div>
                       {r.last && (
                         <div className="opacity-80">
-                          {t("Last time: {p}{p2}{p3}.", { p: r.last.won ? t("won") : t("lost"), p2: commander ? `, under ${commander.name}` : "", p3: r.last.decisions && r.last.decisions.length > 0 ? `. Field decision: ${r.last.decisions.join("; ")}` : "" })}
+                          {t("Last time: {p}{p2}{p3}.", { p: r.last.won ? t("won") : t("lost"), p2: commander ? t(", under {name}", { name: commander.name }) : "", p3: r.last.decisions && r.last.decisions.length > 0 ? t(". Field decision: {list}", { list: r.last.decisions.join("; ") }) : "" })}
                         </div>
                       )}
                     </div>
@@ -991,7 +992,8 @@ function Timeline({ date, accent }) {
       break;
     }
   }
-  const pos = Math.min(100, Math.max(0, (((year - 1940) * 12 + (month - 1)) / 71) * 100));
+  // The track runs from January 1939 to December 1945 (83 months): the files open in 1939 (round 25 review; it used to begin at 1940).
+  const pos = Math.min(100, Math.max(0, (((year - 1939) * 12 + (month - 1)) / 83) * 100));
   return (
     <div className="mb-4 select-none">
       <div className="relative h-[3px] bg-black w-full">
@@ -1006,7 +1008,7 @@ function Timeline({ date, accent }) {
         className="flex justify-between text-[10px] mt-1 text-[#000000] font-semibold"
         style={{ fontFamily: "'IBM Plex Mono', monospace" }}
       >
-        {[1940, 1941, 1942, 1943, 1944, 1945].map((y) => (
+        {[1939, 1940, 1941, 1942, 1943, 1944, 1945].map((y) => (
           <span key={y}>{y}</span>
         ))}
       </div>
@@ -1678,7 +1680,7 @@ function mapOverrides(year, flags, meters, dayKey) {
   }
   if (flags.dnieper === "sealed" && year === 1943) {
     o.ussrUkraine = "axisAllied";
-    note("The last mobile reserve sealed the Dnieper crossing near Kiev: the firmest eastern line this campaign reaches, at the cost of what that reserve could have done in the west instead (projection).", ["ussrUkraine"]);
+    note("The last mobile reserve sealed the Dnieper crossing near Kiev: the firmest line the Ostheer has held since Stalingrad, at the cost of what that reserve could have done in the west instead (projection).", ["ussrUkraine"]);
   }
   // dnieper === "conceded" gets no status change: its own outcome text frames it as a real but
   // local setback, not a country-level shift — the Ukraine zone is already "contested" by default from August 1943,

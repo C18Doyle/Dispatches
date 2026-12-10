@@ -103,7 +103,7 @@
               advisor: { name: "Sugiyama", position: "Every extra mile of perimeter taken now uncontested is a mile the eventual American advance must cross later under fire, so the year should be spent taking ground and not sitting on what is held." },
               setFlags: { consolidationPath: "expand" },
               impact: { manpower: -1, fuel: -2, initiative: 2 },
-              disabledReason: meters.fuel <= -4 ? "There isn't fuel to garrison a wider perimeter on top of what's already held. Expansion needs a margin this pipeline level doesn't have." : undefined,
+              disabledReason: meters.fuel <= -4 ? "There isn't fuel to garrison a wider perimeter on top of what's already held. Expansion needs a margin that Matériel this low doesn't have." : undefined,
               gateCheck: { meter: "fuel", threshold: -4, label: "Matériel" },
               next: "twoForcesNeitherTested43",
               outcome:
@@ -1070,7 +1070,7 @@
                 : { name: "MacArthur", position: "The general did not come to this theater to preside over a retreat, and he wants a line held now and not further back down a track he is told has no room for the divisions needed to hold it." },
               setFlags: { kokodaAlliedPath: "standFast" },
               impact: { manpower: -3, fuel: -1, initiative: 1 },
-              disabledReason: meters.fuel <= -4 ? "There's no supply capacity left to hold a fixed line on this track at all. The militia battalions can execute a fighting withdrawal or they can be encircled, but they can't be resupplied in place at this pipeline level." : undefined,
+              disabledReason: meters.fuel <= -4 ? "There's no supply capacity left to hold a fixed line on this track at all. The militia battalions can execute a fighting withdrawal or they can be encircled, but they can't be resupplied in place with Matériel this low." : undefined,
               gateCheck: { meter: "fuel", threshold: -4, label: "Matériel" },
               next: "guadalcanalAllied42",
               outcome:
@@ -1120,8 +1120,6 @@
               historical: true,
               setFlags: { guadalcanalAlliedPath: "immediate" },
               impact: { manpower: -3, fuel: -1, initiative: 2 },
-              disabledReason: meters.manpower <= -3 ? "The Marine divisions available can't absorb an underprepared landing at this readiness level on top of everything already committed. There isn't a force left to land immediately with." : undefined,
-              gateCheck: { meter: "manpower", threshold: -3, label: "Manpower" },
               next: "savoIslandReckoning42",
               keyBattleSubgame: KEY_BATTLE_CONFIGS.watchtowerAllied42,
               uncertain: [
@@ -1235,7 +1233,7 @@
           title: "The Casablanca Declaration",
           historicalRecord: true,
           situation:
-            "Roosevelt and Churchill are meeting at Casablanca to set Allied war aims for the years ahead, and Roosevelt is preparing to announce a policy that will define exactly how this war ends: unconditional surrender, for Germany, Italy, and Japan alike, with no negotiated terms available to any Axis government at any point. Some of his own advisers have raised a concern that historians still argue about: that removing any negotiated way out might harden a Japanese war ministry already inclined to fight, and prolong a war that a more flexible policy could have shortened." +
+            "Roosevelt and Churchill are meeting at Casablanca to set Allied war aims for the years ahead, and Roosevelt is preparing to announce a policy that will define exactly how this war ends: unconditional surrender, for Germany, Italy, and Japan alike, with no negotiated terms available to any Axis government at any point. Some of his own advisers have raised a concern: that removing any negotiated way out might harden a Japanese war ministry already inclined to fight, and prolong a war that a more flexible policy could have shortened." +
             (flags.savoInquiryResult === "actedOn"
               ? " The Navy's own recent reckoning with Savo Island, acted on before it cost a second disaster, is the kind of institutional self-correction that makes Roosevelt's own case, that this war is best fought by an alliance willing to look honestly at its own failures, considerably easier to make in this room."
               : flags.savoInquiryResult === "tooSlow"
@@ -1301,7 +1299,7 @@
               historical: true,
               setFlags: { torpedoCrisisPath: "backLockwood" },
               impact: { manpower: 1, fuel: 0, initiative: 1 },
-              next: "theBatBombQuestion43",
+              next: "bismarckSea43",
               outcome:
                 "What happened. Lockwood's tests, run without the Bureau's cooperation and at first dismissed by it, are confirmed when the Bureau is pressed into running its own tests in August 1942, eight months into the war. The depth fix helps at once. Two more defects remain, a magnetic exploder that fires early or not at all and a contact firing pin that crumples on a square hit, and it is not until September 1943 that the Mark 14 works as intended.",
             },
@@ -1310,7 +1308,7 @@
               advisor: { name: "Nimitz", position: "The patrol reports show more than bad approach work, the Bureau of Ordnance is not being overruled from here, and it is being asked again to look." },
               setFlags: { torpedoCrisisPath: "deferBuOrd" },
               impact: { manpower: -1, fuel: -1, initiative: 0 },
-              next: "theBatBombQuestion43",
+              next: "bismarckSea43",
               outcome:
                 "The institutionally cautious path, and the one that costs the most in ships not sunk. Without a theater commander's tests forcing the issue, the depth defect goes uncorrected for longer, and the submarine force goes on firing spreads that run under their targets or fail to detonate, against a Bureau that still blames everything but the torpedo.",
             },
@@ -1318,7 +1316,7 @@
               label: "Order a joint firing test of the Mark 14 at Pearl Harbor, with the Bureau's own officers present",
               advisor: { name: "King", position: "The Navy needs the truth about its torpedo in a form the Bureau cannot dispute, and it can get it by firing the weapon in front of the people who built it." },
               impact: { manpower: 0, fuel: -1, initiative: 1 },
-              next: "theBatBombQuestion43",
+              next: "bismarckSea43",
               outcome:
                 "A modeled alternative. The test is run before the Bureau's officers, and the result is not left to argument. It costs weeks, and the fleet goes on firing torpedoes that miss while the test is arranged.",
             },
@@ -1350,7 +1348,7 @@
               historical: true,
               setFlags: { yamamotoInterceptPath: "authorize" },
               impact: { manpower: 0, fuel: 0, initiative: 3 },
-              next: "tehransPromise43",
+              next: "theBatBombQuestion43",
               outcome:
                 "P-38 fighters meet Yamamoto's flight on schedule near Bougainville on April 18. Japan's inquiry concludes that the interception was coincidence, a patrol in the wrong place at the worst time for Yamamoto, and not proof that the code was broken. The secret holds, and JN-25 stays readable for the rest of the war.",
             },
@@ -1408,7 +1406,7 @@
               advisor: { name: "King", position: "Every month sooner the Soviet Union opens a second front against Japan is a month sooner the fleet is not fighting the Kwantung Army alone, and it is better to ask for more than expected than not to ask." },
               setFlags: { tehranPath: "pressed" },
               impact: { manpower: 1, fuel: -1, initiative: 1 },
-              disabledReason: meters.fuel <= -6 ? "There isn't the diplomatic capital left to press an ally already fighting the war's largest land campaign for a concession this costly. The relationship can't absorb the request at this pipeline level." : undefined,
+              disabledReason: meters.fuel <= -6 ? "There isn't the diplomatic capital left to press an ally already fighting the war's largest land campaign for a concession this costly. The relationship can't absorb the request with Matériel this low." : undefined,
               gateCheck: { meter: "fuel", threshold: -6, label: "Matériel" },
               next: "centralPacificDrive43",
               outcome:
@@ -1427,7 +1425,7 @@
         },
         get centralPacificDrive43() {
           return {
-          date: "1943 – 1944",
+          date: "NOVEMBER – DECEMBER 1943",
           title: "Leapfrogging the Strong Points",
           historicalRecord: true,
           situation:
@@ -1450,7 +1448,7 @@
               advisor: { name: "Holland Smith", position: "Bypassing a fortified position does not stop it being fortified, only makes it someone else's problem later, when there is less time to solve it." },
               setFlags: { centralPacificPath: "assault" },
               impact: { manpower: -2, fuel: 0, initiative: 3 },
-              disabledReason: meters.manpower <= -3 ? "Marine and Army divisions can't absorb Tarawa-scale casualties again at this readiness level. The fleet doesn't have the replacements to sustain repeated direct assaults." : undefined,
+              disabledReason: meters.manpower <= -3 ? "Marine and Army divisions can't absorb Tarawa-scale casualties again with Manpower this low. The fleet doesn't have the replacements to sustain repeated direct assaults." : undefined,
               gateCheck: { meter: "manpower", threshold: -3, label: "Manpower" },
               next: "theTarawaQuestion43",
               outcome:
@@ -1536,7 +1534,7 @@
                   historical: false,
                   setFlags: { philippineSeaAlliedPath: "aggressiveTrust", carrierEstimateTrust: "assumedSmaller" },
                   impact: { manpower: -2, fuel: 0, initiative: 2 },
-                  disabledReason: meters.manpower <= -4 ? "The carrier air groups don't have the strength left to leave the landing force uncovered and still win a pursuit whose fleet strength is unknown. The fleet can protect the beach or gamble, not both, at this readiness level." : undefined,
+                  disabledReason: meters.manpower <= -4 ? "The carrier air groups don't have the strength left to leave the landing force uncovered and still win a pursuit whose fleet strength is unknown. The fleet can protect the beach or gamble, not both, with Manpower this low." : undefined,
                   gateCheck: { meter: "manpower", threshold: -4, label: "Manpower" },
                   next: "chinaCrisisAllied44",
                   uncertain: [
@@ -1608,7 +1606,7 @@
               advisor: { name: "Mitscher", position: "The fleet is in a position no American commander has had it in this war, and the carriers should not be held back to let it find its way home." },
               setFlags: { philippineSeaAlliedPath: "pursue" },
               impact: { manpower: -1, fuel: 0, initiative: 3 },
-              disabledReason: meters.manpower <= -4 ? "The carrier air groups don't have the strength left to leave the landing force uncovered and still win a pursuit. The fleet can protect the beach or gamble, not both, at this readiness level." : undefined,
+              disabledReason: meters.manpower <= -4 ? "The carrier air groups don't have the strength left to leave the landing force uncovered and still win a pursuit. The fleet can protect the beach or gamble, not both, with Manpower this low." : undefined,
               gateCheck: { meter: "manpower", threshold: -4, label: "Manpower" },
               next: "chinaCrisisAllied44",
               keyBattleSubgame: KEY_BATTLE_CONFIGS.philippineSea44,
@@ -1927,8 +1925,6 @@
               historical: true,
               setFlags: { philippinesPath: "liberate", cohesion: (flags.cohesion || 0) + 1 },
               impact: { manpower: -2, fuel: 1, initiative: 1 },
-              disabledReason: meters.manpower <= -4 ? "Too few combat-ready divisions remain for a full Leyte-to-Luzon campaign. A smaller, faster objective is what this force can sustain." : undefined,
-              gateCheck: { meter: "manpower", threshold: -4, label: "Manpower" },
               next: "quezonsSuccessor44",
               outcome:
                 "The Leyte landing draws the Imperial Navy's remaining surface strength into the largest naval battle of the war, which the Americans win even after Kurita's battleships break through to the invasion beaches and then withdraw. Luzon's liberation runs through the month-long battle for Manila, the most destructive urban fighting of the Pacific War. Yamashita ordered the city abandoned. Rear Admiral Sanji Iwabuchi, commanding the naval garrison, refused and fought on. The civilian dead are estimated at no fewer than 100,000, some of them killed by American artillery once fire restrictions were lifted and many by systematic killing by Japanese forces as the city fell. Manila gives the final approach to Japan its forward air bases, and the postwar tribunals later weigh how much responsibility a general bears for atrocities committed by a subordinate who disobeyed his order to withdraw.",
@@ -2206,7 +2202,7 @@
         },
         get halseyAftermath44() {
           return {
-          date: "1945",
+          date: "JANUARY 1945",
           title: "One Command, Not Two",
           historicalRecord: false,
           situation:
@@ -2226,7 +2222,7 @@
               advisor: { name: "Mitscher", position: "The alternating command was about giving the fleet's staff time to plan without having to fight, not about the two men in the two chairs, and that should be kept whoever sits in the second chair." },
               setFlags: { halseyAftermathPath: "restoredAlternation" },
               impact: { manpower: -1, fuel: 0, initiative: 2 },
-              disabledReason: meters.manpower <= -4 ? "There isn't the depth of trained staff to stand up a second full command structure at this readiness level. One doctrine has to do for the rest of the war." : undefined,
+              disabledReason: meters.manpower <= -4 ? "There isn't the depth of trained staff to stand up a second full command structure with Manpower this low. One doctrine has to do for the rest of the war." : undefined,
               gateCheck: { meter: "manpower", threshold: -4, label: "Manpower" },
               next: flags.philippinesPath === "liberate" ? "cabanatuanRaid45" : "iwoJimaAllied45",
               outcome:
@@ -2252,8 +2248,6 @@
               historical: true,
               setFlags: { overlandPath: "ledoRoad", cohesion: (flags.cohesion || 0) + 1 },
               impact: { manpower: -2, fuel: 4, initiative: 1 },
-              disabledReason: meters.manpower <= -6 ? "There's no engineering corps capacity to spare for a road project at this readiness level. Every combat engineer available is already committed to the Pacific advance." : undefined,
-              gateCheck: { meter: "manpower", threshold: -6, label: "Manpower" },
               next: flags.philippinesPath === "liberate" ? "cabanatuanRaid45" : "iwoJimaAllied45",
               outcome:
                 "The Ledo Road is completed and the first convoy reaches China in early 1945, a genuine engineering achievement through some of the war's worst terrain, and one that arrives so late in the conflict its actual strategic contribution is modest at best; the Hump airlift, by this point, is already moving more tonnage than the road ever will. The road's real legacy is the demonstration that it could be built at all, not what it changed about the war's final months.",
@@ -2370,7 +2364,7 @@
               advisor: { name: "Holland Smith", position: "Ten days of bombardment saves Marine lives on the beach, the Navy wants those ships for other things, and Nimitz is asked to decide which cost he would rather explain." },
               setFlags: { iwoJimaAlliedPath: "extended" },
               impact: { manpower: 2, fuel: -2, initiative: -3 },
-              disabledReason: meters.fuel <= -5 ? "There isn't fuel to keep this bombardment force on station for ten days without pulling ships from Okinawa's own preparation. The extended schedule isn't available at this pipeline level." : undefined,
+              disabledReason: meters.fuel <= -5 ? "There isn't fuel to keep this bombardment force on station for ten days without pulling ships from Okinawa's own preparation. The extended schedule isn't available with Matériel this low." : undefined,
               gateCheck: { meter: "fuel", threshold: -5, label: "Matériel" },
               next: "okinawaAllied45",
               outcome:
@@ -2623,7 +2617,7 @@
           title: "A Very Pleasant Way to Die",
           historicalRecord: true,
           situation:
-            "Reports are reaching Washington from Japanese doctors, and from the first American personnel on the ground, that people who survived both blasts uninjured are sickening and dying in the weeks afterward. The cause is radiation sickness, which the weapon's designers understood from secret memoranda and which has not been said plainly to the public. General Groves has already told a reporter that the Japanese reports are almost certainly exaggerated. What he says next, to Congress and in public, is his to decide." +
+            "Reports are reaching Washington from Japanese doctors, and from the first American personnel on the ground, that people who survived the bombing uninjured are sickening and dying in the weeks afterward. The cause is radiation sickness, which the weapon's designers understood from secret memoranda and which has not been said plainly to the public. General Groves has already told a reporter that the Japanese reports are almost certainly exaggerated. What he says next, to Congress and in public, is his to decide." +
             (flags.nagasakiAnnouncePath === "minimal"
               ? " Truman's own decision to say nothing further after Nagasaki set the tone this administration has kept ever since: minimal statement, minimal follow-up, and a public posture that leaves Groves plenty of room to characterize what comes next however he judges best."
               : flags.nagasakiAnnouncePath === "direct"
@@ -2637,7 +2631,7 @@
               historical: true,
               setFlags: { radiationDisclosurePath: "denied" },
               impact: { manpower: 0, fuel: 0, initiative: 1 },
-              next: "downfallOrBlockade45",
+              next: "occupationAuthority45",
               outcome:
                 "Groves tells Congress in November that there was no radioactive residue of consequence and that radiation caused no undue suffering, a claim contradicted by secret memoranda his own project had produced by September. The gap between the classified record and the public one is not closed for years, and then by outside reporting and not by an official account correcting itself.",
             },
@@ -2646,7 +2640,7 @@
               advisor: { name: "Kistiakowsky", position: "Memoranda inside the project already answer the question General Groves tells reporters is unanswered, and nothing is served by pretending otherwise." },
               setFlags: { radiationDisclosurePath: "honest" },
               impact: { manpower: -1, fuel: 0, initiative: -1 },
-              next: "downfallOrBlockade45",
+              next: "occupationAuthority45",
               outcome:
                 "A path that costs the program some of the clean narrative Groves spent the historical record protecting, and buys an honest public record years earlier than the one that actually emerged. It doesn't change what happened at either city. It changes how soon the country deciding whether to build more of these weapons has to reckon with what the first ones actually did.",
             },
@@ -2770,7 +2764,7 @@
         },
         get downfallOrBlockade45() {
           return {
-          date: "1945",
+          date: "SUMMER 1945",
           title: "Downfall or Starvation",
           historicalRecord: true,
           situation:
@@ -2816,8 +2810,6 @@
               historical: true,
               setFlags: { endgameAlliedPath: "downfall" },
               impact: { manpower: -5, fuel: -1, initiative: 3 },
-              disabledReason: meters.fuel <= -5 ? "The landing craft and shipping tonnage a Kyushu-scale invasion fleet requires haven't been rebuilt at this pipeline level. Blockade is the only option this force can resource." : undefined,
-              gateCheck: { meter: "fuel", threshold: -5, label: "Matériel" },
               next: "gasWarfareQuestion45",
               outcome:
                 "What happened. Downfall was prepared in full: the invasion of Kyushu planned for November 1945 and of Honshu for the following spring, at casualty estimates that bore on the decision to use the atomic bombs. Two bombs in August and the Soviet declaration of war brought a surrender before a soldier of the invasion left a landing craft.",
@@ -2884,7 +2876,7 @@
           // afterward rather than sovietHokkaido45, same as it did before this node existed.
           const nextTarget = flags.endgameAlliedPath === "both" ? "combinedPressureCollapse45" : "sovietHokkaido45";
           return {
-          date: "MAY–JUNE 1945",
+          date: "SUMMER 1945",
           title: "The Argument for Gas",
           historicalRecord: true,
           situation:
@@ -3067,8 +3059,6 @@
               historical: true,
               setFlags: { hokkaidoPath: "refused" },
               impact: { manpower: 1, fuel: 0, initiative: -1 },
-              disabledReason: meters.manpower <= -4 ? "There isn't the readiness to actually secure Hokkaido before a Soviet landing at this level. Refusing the request on paper means nothing if the fleet can't back the refusal with troops on the ground first." : undefined,
-              gateCheck: { meter: "manpower", threshold: -4, label: "Manpower" },
               next: "theEmperorQuestion45",
               outcome:
                 "Truman declines Stalin's request outright, and the Soviet landing planned for Hokkaido is abandoned, helped by the limits on Soviet sealift, which Manchuria and the Kurils had already stretched. Japan is occupied as a single unit under MacArthur, a decision with large consequences for its postwar reconstruction, political stability and alignment.",
@@ -3099,7 +3089,7 @@
               historical: true,
               setFlags: { emperorPath: "preserve" },
               impact: { manpower: 0, fuel: 0, initiative: 1 },
-              next: "occupationAuthority45",
+              next: flags.nagasakiAnnouncePath || flags.kyotoSecond45 ? "radiationDisclosure45" : "occupationAuthority45",
               outcome:
                 "Hirohito keeps the throne, stripped of the doctrine of divinity, while Tojo and the war cabinet are tried and, in several cases, executed. The occupation proceeds with the order MacArthur predicted, and a constitutional monarchy under American oversight becomes the postwar settlement of the real war.",
             },
@@ -3108,7 +3098,7 @@
               advisor: { name: "Webb", position: "Testimony implicates the government at every level below the throne, and it is not comfortable to pretend that the throne itself bears no responsibility for what was done in its name." },
               setFlags: { emperorPath: "prosecute", cohesion: (flags.cohesion || 0) - 2 },
               impact: { manpower: -2, fuel: 0, initiative: -1 },
-              next: "occupationAuthority45",
+              next: flags.nagasakiAnnouncePath || flags.kyotoSecond45 ? "radiationDisclosure45" : "occupationAuthority45",
               outcome:
                 "A modeled alternative that some Allied governments and some of MacArthur's critics at home argued for. Whether it would have produced the resistance MacArthur predicted, or a harder but survivable transition, is disputed among historians of the occupation. The smoother settlement of the real war was bought by not testing the question.",
             },
