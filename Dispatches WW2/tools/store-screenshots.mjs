@@ -18,7 +18,7 @@ const NIGHT = args.includes("--night");
 // resolve, not join: an absolute --out is used as given (join put it under ROOT).
 const OUT = resolve(ROOT, (args.find((a) => a.startsWith("--out=")) || "--out=store-shots").slice(6));
 const VIEW = PHONE ? { width: 1080, height: 1920 } : { width: 1920, height: 1080 };
-const MIME = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".png": "image/png", ".jpg": "image/jpeg", ".ogg": "audio/ogg", ".opus": "audio/ogg", ".mp3": "audio/mpeg", ".svg": "image/svg+xml" };
+const MIME = { ".woff2": "font/woff2", ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".png": "image/png", ".jpg": "image/jpeg", ".ogg": "audio/ogg", ".opus": "audio/ogg", ".mp3": "audio/mpeg", ".svg": "image/svg+xml" };
 
 if (!existsSync(join(DIST, "index.html"))) {
   console.error("No build in dist/full: run npm run build:nozip first.");

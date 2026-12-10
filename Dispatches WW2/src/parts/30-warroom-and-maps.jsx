@@ -1201,7 +1201,7 @@ function CheckpointMap({ campaign, year, flags, meters, resolved, seenWireHeadli
             className="text-xs uppercase tracking-widest font-bold outline-none"
             style={{ fontFamily: "'IBM Plex Mono', monospace", color: campaign.accent }}
           >
-            {embedded ? t("The map at the end of {clampedYear}", { clampedYear }) : t("Theater Map: {clampedYear}", { clampedYear })}
+            {embedded ? t("The map at the end of {clampedYear}", { clampedYear }) : t("Theatre Map: {clampedYear}", { clampedYear })}
           </div>
           {!embedded && (
             <button
@@ -1332,7 +1332,7 @@ function CheckpointMap({ campaign, year, flags, meters, resolved, seenWireHeadli
             className="mt-2 text-[10px] uppercase tracking-widest font-bold border-2 border-black px-2 py-1 transition-colors duration-150 focus:outline-none focus-visible:ring-4 focus-visible:ring-[#b08d3f]"
             style={{ fontFamily: "'IBM Plex Mono', monospace", backgroundColor: zoomed ? "#16130f" : "transparent", color: zoomed ? "#ffffff" : "#000000" }}
           >
-            {zoomed ? t("Show the whole theater") : t("Zoom to this report")}
+            {zoomed ? t("Show the whole theatre") : t("Zoom to this report")}
           </button>
         )}
         {meanwhile.length > 0 && (

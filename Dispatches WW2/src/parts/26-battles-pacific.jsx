@@ -94,7 +94,7 @@ const KEY_BATTLE_CONFIGS = {
             note: "A shorter flight and a better chance of striking together, and an hour in which the Japanese may find the carriers first.",
             bonus: 0,
             bonusByPosture: { fightersAloft: 3, hiddenUnderCloud: 2, caughtRearming: -3 },
-            reportLine: "The carriers turn toward the enemy and hold their aircraft on deck while the range closes.",
+            reportLine: "The carriers turn towards the enemy and hold their aircraft on deck while the range closes.",
           },
           {
             id: "holdReserve",
@@ -142,7 +142,7 @@ const KEY_BATTLE_CONFIGS = {
         "A Dauntless pulls out of its dive at the water's edge and turns for home.",
       ],
       torpedo: [
-        "The Devastators skim the sea toward the carriers with no fighters above them.",
+        "The Devastators skim the sea towards the carriers with no fighters above them.",
         "A torpedo squadron leader reports the carriers in sight and turns in alone.",
         "Zeros dive from every direction on a squadron of slow torpedo planes.",
         "A torpedo plane drops its torpedo and the weapon runs on out of sight.",
@@ -205,7 +205,7 @@ KEY_BATTLE_COMMANDERS.midwayAllied42 = [
   { id: "spruance", name: "Rear Admiral Raymond Spruance", role: "Commanding Task Force 16 (Enterprise and Hornet)", category: "dive", note: "He launched the full deck load at extreme range. Effort in Carrier Dive Bombers carries further under him.", reportLine: "Spruance orders the dive bombers launched and keeps the carriers closed up behind them." },
   { id: "rochefort", name: "Commander Joseph Rochefort", role: "Chief of Station HYPO, Pearl Harbor", category: "search", note: "His codebreakers read the plan and the date. Effort in Search and Codebreaking carries further under him.", reportLine: "Rochefort's team has the Japanese plan on the table and gives the carriers their time and place." },
   { id: "simard", name: "Captain Cyril Simard", role: "Commanding Naval Air Station Midway", category: "island", note: "Every aircraft on the atoll is his to fly. Effort in Midway's Own Aircraft carries further under him.", reportLine: "Simard sends everything on the atoll into the air, and keeps the airstrip ready for the survivors." },
-  { id: "massey", name: "Lieutenant Commander Lance Massey", role: "Commanding Torpedo Three, Yorktown", category: "torpedo", note: "His squadron goes in with no escort. Effort in Carrier Torpedo Squadrons carries further under him.", reportLine: "Massey leads Torpedo Three in low over the water toward the carriers." },
+  { id: "massey", name: "Lieutenant Commander Lance Massey", role: "Commanding Torpedo Three, Yorktown", category: "torpedo", note: "His squadron goes in with no escort. Effort in Carrier Torpedo Squadrons carries further under him.", reportLine: "Massey leads Torpedo Three in low over the water towards the carriers." },
 ];
 
 // Approaches: what the carriers do with the strike. Modeled tradeoffs, not two named historical plans (the documented fact is the tension).
@@ -394,7 +394,7 @@ KEY_BATTLE_CONFIGS.guadalcanalNaval42 = {
       2: "Wave after wave of dive bombers and torpedo planes are attacking the transports in daylight.",
     },
     results: {
-      repulsed: "The air attacks are beaten off, and the transports go on toward Guadalcanal with few losses.",
+      repulsed: "The air attacks are beaten off, and the transports go on towards Guadalcanal with few losses.",
       heldAtCost: "The convoy goes on, but several transports are lost to the air attacks.",
       broke: "The transports are caught in the open and most of them are sunk.",
       gaveGround: "The convoy turns back to the Shortlands, and the landing is put off.",
@@ -429,7 +429,7 @@ KEY_BATTLE_CONFIGS.guadalcanalNaval42 = {
       "The transports steam down the Slot in line with the destroyers around them.",
       "Tanaka signals the convoy to hold its speed and its formation.",
       "A transport is set on fire, and her troops take to the boats.",
-      "The four surviving transports turn in toward the beach at Tassafaronga.",
+      "The four surviving transports turn in towards the beach at Tassafaronga.",
       "Men and boxes of supplies are unloaded as fast as the crews can work.",
     ],
     air: [
@@ -473,7 +473,7 @@ KEY_BATTLE_CONFIGS.guadalcanalNaval42 = {
 };
 
 KEY_BATTLE_COMMANDERS.guadalcanalNaval42 = [
-  { id: "abe", name: "Vice Admiral Hiroaki Abe", role: "Commanding the bombardment force", category: "battleline", note: "He led Hiei and Kirishima down the Slot on the night of 12 November. Effort in Bombardment Battleships carries further under him.", reportLine: "Abe takes the battleships down the Slot toward Savo Island." },
+  { id: "abe", name: "Vice Admiral Hiroaki Abe", role: "Commanding the bombardment force", category: "battleline", note: "He led Hiei and Kirishima down the Slot on the night of 12 November. Effort in Bombardment Battleships carries further under him.", reportLine: "Abe takes the battleships down the Slot towards Savo Island." },
   { id: "mikawa", name: "Vice Admiral Gunichi Mikawa", role: "Commanding the Eighth Fleet's cruisers", category: "screen", note: "His cruisers shelled Henderson Field on the night of 13 November. Effort in Cruisers and Night Destroyers carries further under him.", reportLine: "Mikawa's cruisers close the island and open fire on the airfield." },
   { id: "tanaka", name: "Rear Admiral Raizo Tanaka", role: "Commanding the reinforcement convoy", category: "convoy", note: "He ran the destroyer supply runs down the Slot all autumn. Effort in Tanaka's Transports carries further under him.", reportLine: "Tanaka keeps the transports in formation and holds course for Tassafaronga." },
   { id: "kusaka", name: "Vice Admiral Jinichi Kusaka", role: "Commanding the 11th Air Fleet, Rabaul", category: "air", note: "The aircraft at Rabaul are his to send. Effort in Air Cover from Rabaul carries further under him.", reportLine: "Kusaka sends every aircraft at Rabaul that has the range to reach the convoy." },
@@ -793,7 +793,7 @@ KEY_BATTLE_POSTURES.philippineSea44 = [
     modifiers: { air: 0.9, battleline: 1.3, subs: 1, train: 1 },
     hints: [
       "Reports show many Japanese aircraft on Guam.",
-      "Radar shows aircraft flying from Guam toward the American fleet.",
+      "Radar shows aircraft flying from Guam towards the American fleet.",
     ],
     reveal: "Contact: Japanese aircraft are flying from Guam as well as from the carriers, and the screen is under attack from two directions.",
   },
@@ -951,7 +951,7 @@ KEY_BATTLE_CONFIGS.watchtowerAllied42 = {
   flashups: {
     landing: [
       "The first boats ground on the beach east of the Lunga River without a shot fired at them.",
-      "A Marine rifle company moves inland through the coconut groves toward the airfield.",
+      "A Marine rifle company moves inland through the coconut groves towards the airfield.",
       "The Raiders go ashore on Tulagi and meet fire from caves in the ridge.",
       "A Marine battalion crosses the Tenaru River and finds the Japanese camp deserted.",
       "Marines on Gavutu are pinned down on the beach by fire from the hill.",
@@ -1043,7 +1043,7 @@ KEY_BATTLE_POSTURES.watchtowerAllied42 = [
     weight: 2,
     modifiers: { landing: 1.1, carriers: 0.9, unload: 1.4, watch: 1.0 },
     hints: [
-      "Reconnaissance photographs show the Japanese camp near the airfield largely built by laborers.",
+      "Reconnaissance photographs show the Japanese camp near the airfield largely built by labourers.",
       "Coastwatchers report no Japanese combat units on Guadalcanal.",
     ],
     reveal: "Contact: the Japanese on Guadalcanal are mostly construction troops, and they are leaving the airfield and going west. The beach is the Marines' to use, and the question is how much can be put on it.",
@@ -1053,7 +1053,7 @@ KEY_BATTLE_POSTURES.watchtowerAllied42 = [
     name: "The Tulagi garrison fights to the last",
     modifiers: { landing: 1.4, carriers: 0.9, unload: 0.8, watch: 1.0 },
     hints: [
-      "Photographs show caves and dug-in positions on the ridge above Tulagi harbor.",
+      "Photographs show caves and dug-in positions on the ridge above Tulagi harbour.",
       "Reports speak of a naval landing force on Tulagi and Gavutu.",
     ],
     reveal: "Contact: the Japanese on Tulagi and Gavutu are naval troops in caves and dugouts, and they will not surrender. The fight is on the beaches and the ridge.",
@@ -1106,7 +1106,7 @@ KEY_BATTLE_CONFIGS.shoGo44 = {
   flavor:
     "The Combined Fleet has one plan left. Ozawa's carriers, with hardly any aircraft, are to draw the American covering fleet north, and Kurita's battleships are to go through San Bernardino Strait and Nishimura's squadron through Surigao Strait to fall on the landing at Leyte. The fleet has fuel for the voyage and not much more, and almost no air cover. How the effort is spread between the main body, the decoy, the southern force and the land-based aircraft decides how many of the ships reach the beaches.",
   categories: [
-    { id: "center", name: "Kurita's Center Force", meter: "manpower", strand: "flt" },
+    { id: "center", name: "Kurita's Centre Force", meter: "manpower", strand: "flt" },
     { id: "decoy", name: "Ozawa's Carrier Decoy", meter: "initiative", strand: "tmp" },
     { id: "south", name: "The Southern Force", meter: "fuel", strand: "oil" },
     { id: "air", name: "Land-Based Naval Air Forces", meter: "manpower", strand: "trn" },
@@ -1154,7 +1154,7 @@ KEY_BATTLE_CONFIGS.shoGo44 = {
     lockApproach: "forceTheStrait",
   },
   conditions:
-    "Fair weather in the Sibuyan Sea and on the approach to the straits. The American submarines are on station, and the American carriers are within range of the Center Force.",
+    "Fair weather in the Sibuyan Sea and on the approach to the straits. The American submarines are on station, and the American carriers are within range of the Centre Force.",
   terrainModifiers: { south: 1.1 },
   terrainNotes: { south: "narrow waters and a dark night in the strait" },
   decisions: [
@@ -1163,15 +1163,15 @@ KEY_BATTLE_CONFIGS.shoGo44 = {
       time: "1530",
       title: "After the Sibuyan Sea",
       prompt:
-        "Afternoon on 24 October. Musashi is sinking and the Center Force has been attacked from the air for most of the day. There has been no fighter cover. Kurita can press on toward San Bernardino Strait, turn back to the west to wait for the air attacks to lessen, or ask for air cover and slow the advance until it comes.",
+        "Afternoon on 24 October. Musashi is sinking and the Centre Force has been attacked from the air for most of the day. There has been no fighter cover. Kurita can press on towards San Bernardino Strait, turn back to the west to wait for the air attacks to lessen, or ask for air cover and slow the advance until it comes.",
       options: [
         {
           id: "pressOn",
-          name: "Press on toward the strait without a pause",
+          name: "Press on towards the strait without a pause",
           note: "Keeps the schedule, and the fleet is exposed to a further day of air attack.",
           bonus: 0,
           bonusByPosture: { halseyTakesBait: 3, halseyKeepsWatch: -3, oldendorfWaits: 0 },
-          reportLine: "Kurita holds his course toward San Bernardino Strait.",
+          reportLine: "Kurita holds his course towards San Bernardino Strait.",
         },
         {
           id: "turnWest",
@@ -1179,7 +1179,7 @@ KEY_BATTLE_CONFIGS.shoGo44 = {
           note: "The fleet is out of the American air attacks and loses hours of the schedule, and the Southern Force goes in alone.",
           bonus: 0,
           bonusByPosture: { halseyTakesBait: -2, halseyKeepsWatch: 3, oldendorfWaits: 1 },
-          reportLine: "The Center Force turns west and the air attacks fall away.",
+          reportLine: "The Centre Force turns west and the air attacks fall away.",
         },
         {
           id: "askForCover",
@@ -1188,8 +1188,8 @@ KEY_BATTLE_CONFIGS.shoGo44 = {
           bonus: 1,
           bonusByPosture: { oldendorfWaits: 3, halseyTakesBait: 0, halseyKeepsWatch: 1 },
           meters: { manpower: -1 },
-          costReason: "Land-based aircraft spent to cover the Center Force",
-          reportLine: "The Center Force slows and signals Luzon for fighters.",
+          costReason: "Land-based aircraft spent to cover the Centre Force",
+          reportLine: "The Centre Force slows and signals Luzon for fighters.",
         },
       ],
     },
@@ -1198,7 +1198,7 @@ KEY_BATTLE_CONFIGS.shoGo44 = {
     category: "center",
     severity: { halseyKeepsWatch: 2, halseyTakesBait: 0, oldendorfWaits: 1 },
     warn: {
-      1: "Radar shows large formations of American aircraft approaching the Center Force from the east.",
+      1: "Radar shows large formations of American aircraft approaching the Centre Force from the east.",
       2: "Wave after wave of American dive bombers and torpedo planes are over the fleet.",
     },
     results: {
@@ -1220,11 +1220,11 @@ KEY_BATTLE_CONFIGS.shoGo44 = {
   },
   flashups: {
     center: [
-      "The Center Force steams east through the Sibuyan Sea in a long column.",
+      "The Centre Force steams east through the Sibuyan Sea in a long column.",
       "A cruiser blows up and sinks after a hit from a submarine's torpedo.",
       "A battleship takes a torpedo hit and lists to port.",
       "Yamato opens fire with her main guns on the American escort carriers.",
-      "The fleet turns north and then back toward the strait in the dark.",
+      "The fleet turns north and then back towards the strait in the dark.",
     ],
     decoy: [
       "Ozawa's carriers steam south with their decks nearly bare.",
@@ -1281,7 +1281,7 @@ KEY_BATTLE_CONFIGS.shoGo44 = {
 };
 
 KEY_BATTLE_COMMANDERS.shoGo44 = [
-  { id: "kurita", name: "Vice Admiral Takeo Kurita", role: "Commanding the First Striking Force", category: "center", note: "He led the main body through the Sibuyan Sea and the strait. Effort in Kurita's Center Force carries further under him.", reportLine: "Kurita keeps the battleships in column and holds the course for San Bernardino Strait." },
+  { id: "kurita", name: "Vice Admiral Takeo Kurita", role: "Commanding the First Striking Force", category: "center", note: "He led the main body through the Sibuyan Sea and the strait. Effort in Kurita's Centre Force carries further under him.", reportLine: "Kurita keeps the battleships in column and holds the course for San Bernardino Strait." },
   { id: "ozawa", name: "Vice Admiral Jisaburo Ozawa", role: "Commanding the Main Body, the carrier force", category: "decoy", note: "He commanded the carriers that were sent out to be found. Effort in Ozawa's Carrier Decoy carries further under him.", reportLine: "Ozawa steams south with his carriers in plain view and signals the Americans his position." },
   { id: "nishimura", name: "Vice Admiral Shoji Nishimura", role: "Commanding the Southern Force", category: "south", note: "He led the old battleships into Surigao Strait. Effort in the Southern Force carries further under him.", reportLine: "Nishimura takes the column through the Sulu Sea at full speed." },
   { id: "onishi", name: "Vice Admiral Takijiro Onishi", role: "Commanding the First Air Fleet, Luzon", category: "air", note: "The land-based naval aircraft in the Philippines were his. Effort in Land-Based Naval Air Forces carries further under him.", reportLine: "Onishi sends the aircraft on Luzon against the American carriers." },
@@ -1292,7 +1292,7 @@ KEY_BATTLE_APPROACHES.shoGo44 = [
     id: "forceTheStrait",
     name: "Force the Strait",
     subtitle: "Send the main body through at once and accept the cost",
-    note: "Get the battleships to the beaches on schedule. Effort in Kurita's Center Force and in the Southern Force carries further; effort in Ozawa's Carrier Decoy carries less, the carriers not drawing the Americans away in time.",
+    note: "Get the battleships to the beaches on schedule. Effort in Kurita's Centre Force and in the Southern Force carries further; effort in Ozawa's Carrier Decoy carries less, the carriers not drawing the Americans away in time.",
     modifiers: { center: 0.6, south: 0.5, decoy: -0.5 },
     reportLine: "The main body and the southern force are sent through the straits on schedule.",
   },
@@ -1300,7 +1300,7 @@ KEY_BATTLE_APPROACHES.shoGo44 = [
     id: "bringHalseyNorth",
     name: "Bring Halsey North First",
     subtitle: "Make the decoy work before the battleships go through",
-    note: "Give the carriers time to draw the Americans away. Effort in Ozawa's Carrier Decoy and in the Land-Based Naval Air Forces carries further; effort in Kurita's Center Force carries less, the battleships waiting for the carriers to be found.",
+    note: "Give the carriers time to draw the Americans away. Effort in Ozawa's Carrier Decoy and in the Land-Based Naval Air Forces carries further; effort in Kurita's Centre Force carries less, the battleships waiting for the carriers to be found.",
     modifiers: { decoy: 0.6, air: 0.5, center: -0.5 },
     reportLine: "The decoy is shown to the Americans and the battleships wait for them to move.",
   },
@@ -1342,10 +1342,10 @@ KEY_BATTLE_POSTURES.shoGo44 = [
 
 KEY_BATTLE_ECHOES.shoGo44 = {
   counter: {
-    repulsed: "The air attacks on the Center Force were broken up before they did great harm.",
-    heldAtCost: "The Center Force was hit from the air, and a battleship was damaged.",
+    repulsed: "The air attacks on the Centre Force were broken up before they did great harm.",
+    heldAtCost: "The Centre Force was hit from the air, and a battleship was damaged.",
     broke: "The American aircraft concentrated on one battleship and sank her.",
-    gaveGround: "The Center Force turned away from the air attacks and lost a day.",
+    gaveGround: "The Centre Force turned away from the air attacks and lost a day.",
   },
   neglected: {
     center: "The battleships went in light, and the main body was short of heavy ships.",
@@ -1355,7 +1355,7 @@ KEY_BATTLE_ECHOES.shoGo44 = {
   },
   commander: {
     kurita: "Kurita is on the bridge of Yamato, with the strait behind him and the beaches ahead.",
-    ozawa: "Ozawa is on his flagship, still signaling the position of the carriers to the Americans.",
+    ozawa: "Ozawa is on his flagship, still signalling the position of the carriers to the Americans.",
     nishimura: "Nishimura's squadron is in the strait, and no word has come back.",
     onishi: "Onishi's staff on Luzon are counting the aircraft that are left.",
   },
@@ -1395,7 +1395,7 @@ KEY_BATTLE_CONFIGS.iwoJimaJapan45 = {
     },
     guns: {
       units: [
-        "The Army's artillery, heavy mortars and rocket units, and the Navy's coast defense and anti-aircraft guns",
+        "The Army's artillery, heavy mortars and rocket units, and the Navy's coast defence and anti-aircraft guns",
         "Gun positions in caves on Mount Suribachi and on the northern plateau, laid on the beaches and the airfields",
       ],
       real:
@@ -1552,7 +1552,7 @@ KEY_BATTLE_CONFIGS.iwoJimaJapan45 = {
 KEY_BATTLE_COMMANDERS.iwoJimaJapan45 = [
   { id: "kuribayashi", name: "Lieutenant General Tadamichi Kuribayashi", role: "Commanding the Ogasawara Group and the garrison", category: "garrison", note: "He chose to fight from the tunnels and not from the beaches. Effort in Infantry in the Tunnels carries further under him.", reportLine: "Kuribayashi moves between the strongpoints and holds the line in the rock." },
   { id: "ichimaru", name: "Rear Admiral Toshinosuke Ichimaru", role: "Commanding the Navy troops on the island", category: "guns", note: "The Navy manned many of the island's guns. Effort in Artillery, Mortars and Naval Guns carries further under him.", reportLine: "Ichimaru's naval gunners fire from the caves on Suribachi and fall back into the rock." },
-  { id: "nishi", name: "Colonel Baron Takeichi Nishi", role: "Commanding the 26th Tank Regiment", category: "tanks", note: "His tanks were the island's only armor. Effort in the Tank Regiment and Mobile Reserve carries further under him.", reportLine: "Nishi brings his tanks forward in the dark and digs them into the ash." },
+  { id: "nishi", name: "Colonel Baron Takeichi Nishi", role: "Commanding the 26th Tank Regiment", category: "tanks", note: "His tanks were the island's only armour. Effort in the Tank Regiment and Mobile Reserve carries further under him.", reportLine: "Nishi brings his tanks forward in the dark and digs them into the ash." },
 ];
 
 KEY_BATTLE_APPROACHES.iwoJimaJapan45 = [
@@ -1641,7 +1641,7 @@ KEY_BATTLE_CONFIGS.iwoJimaAllied45 = {
   id: "iwoJimaAllied45",
   title: "Order of Battle: Iwo Jima",
   flavor:
-    "Three Marine divisions are to take an island that the Navy has shelled for three days instead of the ten the Marines asked for. The airfields are close to Tokyo and the garrison is dug in. The beaches are soft black ash. How the effort is spread between the naval gunfire, the assault regiments, the beach parties and the intelligence on the defense decides how many Marines are alive when the island is taken.",
+    "Three Marine divisions are to take an island that the Navy has shelled for three days instead of the ten the Marines asked for. The airfields are close to Tokyo and the garrison is dug in. The beaches are soft black ash. How the effort is spread between the naval gunfire, the assault regiments, the beach parties and the intelligence on the defence decides how many Marines are alive when the island is taken.",
   categories: [
     { id: "assault", name: "The Marine Assault Regiments", meter: "manpower", strand: "trn" },
     { id: "gunfire", name: "Naval Gunfire and Carrier Air", meter: "manpower", strand: "flt" },
@@ -1666,7 +1666,7 @@ KEY_BATTLE_CONFIGS.iwoJimaAllied45 = {
         "Carrier aircraft from Task Force 58 and escort carriers",
       ],
       real:
-        "The fleet fired for three days before the landing, and Marine planners later said that the guns had done little to the buried defenses. Of the island's fortified positions, only a fraction had been destroyed when the Marines landed.",
+        "The fleet fired for three days before the landing, and Marine planners later said that the guns had done little to the buried defences. Of the island's fortified positions, only a fraction had been destroyed when the Marines landed.",
     },
     beach: {
       units: [
@@ -1682,7 +1682,7 @@ KEY_BATTLE_CONFIGS.iwoJimaAllied45 = {
         "Intelligence on the garrison's strength and positions, mostly from aerial photographs",
       ],
       real:
-        "The intelligence staff expected a hard fight and a fortified island, and the photographs showed few of the defenses. The Marines learned the scale of the tunnel system by finding it.",
+        "The intelligence staff expected a hard fight and a fortified island, and the photographs showed few of the defences. The Marines learned the scale of the tunnel system by finding it.",
     },
   },
   hardRule: {
@@ -1712,7 +1712,7 @@ KEY_BATTLE_CONFIGS.iwoJimaAllied45 = {
         {
           id: "holdReserve",
           name: "Hold the reserve afloat until the beaches are clear",
-          note: "Keeps the men out of the fire, and gives the defense time to recover.",
+          note: "Keeps the men out of the fire, and gives the defence time to recover.",
           bonus: 0,
           bonusByPosture: { fireOnTheBeaches: 3, tunnelsIntact: 0, kamikazeAtSea: -1 },
           reportLine: "The reserve stays in the transports while the beaches are cleared.",
@@ -1752,7 +1752,7 @@ KEY_BATTLE_CONFIGS.iwoJimaAllied45 = {
     beach:
       "The beaches decide whether the Marines are supplied. Each commitment puts more engineers, tractors and craft on the shore, and clears the wrecks sooner.",
     recon:
-      "The reconnaissance finds the defenses the guns must hit. Each commitment puts more aircraft and swimmers on the beaches, and gives the plan a truer picture.",
+      "The reconnaissance finds the defences the guns must hit. Each commitment puts more aircraft and swimmers on the beaches, and gives the plan a truer picture.",
   },
   flashups: {
     assault: [
@@ -1806,7 +1806,7 @@ KEY_BATTLE_CONFIGS.iwoJimaAllied45 = {
   verdicts: ["The Island Falls on the Timetable", "The Landing Stalls on the Beaches"],
   verdictGrades: {
     clean:
-      "The assault regiments got off the beaches, the fleet's guns were on call, the stores came ashore and the plan matched the defense, and the island was taken at a lower price than it might have been.",
+      "The assault regiments got off the beaches, the fleet's guns were on call, the stores came ashore and the plan matched the defence, and the island was taken at a lower price than it might have been.",
     costly:
       "The landing succeeded and the island was taken, but the Marines, the fleet and the beaches paid more than the plan had allowed for.",
     marginal:
@@ -1827,7 +1827,7 @@ KEY_BATTLE_APPROACHES.iwoJimaAllied45 = [
     id: "landInStrength",
     name: "Land in Strength",
     subtitle: "Put as many Marines ashore on the first day as the beaches will take",
-    note: "Get the assault regiments and the stores onto the island before the defense recovers. Effort in the Marine Assault Regiments and in Beach Parties and Logistics carries further; effort in Naval Gunfire and Carrier Air carries less, the landing going in before the guns have done their work.",
+    note: "Get the assault regiments and the stores onto the island before the defence recovers. Effort in the Marine Assault Regiments and in Beach Parties and Logistics carries further; effort in Naval Gunfire and Carrier Air carries less, the landing going in before the guns have done their work.",
     modifiers: { assault: 0.6, beach: 0.5, gunfire: -0.5 },
     reportLine: "The assault regiments land together on the first day, with the stores behind them.",
   },
@@ -1835,7 +1835,7 @@ KEY_BATTLE_APPROACHES.iwoJimaAllied45 = [
     id: "batterFirst",
     name: "Batter the Island First",
     subtitle: "Let the guns and the aircraft work for longer before the Marines land",
-    note: "Give the fleet time to find and destroy the defenses. Effort in Naval Gunfire and Carrier Air and in Reconnaissance and Intelligence carries further; effort in the Marine Assault Regiments carries less, the Marines waiting while the fleet works.",
+    note: "Give the fleet time to find and destroy the defences. Effort in Naval Gunfire and Carrier Air and in Reconnaissance and Intelligence carries further; effort in the Marine Assault Regiments carries less, the Marines waiting while the fleet works.",
     modifiers: { gunfire: 0.6, recon: 0.5, assault: -0.5 },
     reportLine: "The fleet keeps firing and the Marines wait offshore until the guns have done their work.",
   },
@@ -1886,7 +1886,7 @@ KEY_BATTLE_ECHOES.iwoJimaAllied45 = {
     assault: "Too few Marines were put ashore early, and the beachhead was held by a thin line.",
     gunfire: "The fleet's guns were held back, and the Japanese guns kept firing.",
     beach: "The beaches were jammed, and the stores came ashore slowly.",
-    recon: "The plan rested on old photographs, and the Marines found the defenses by running into them.",
+    recon: "The plan rested on old photographs, and the Marines found the defences by running into them.",
   },
   commander: {
     schmidt: "Schmidt is on his command ship, reading casualty reports.",
@@ -1930,7 +1930,7 @@ KEY_BATTLE_CONFIGS.okinawaJapan45 = {
     army: {
       units: [
         "Lieutenant General Mitsuru Ushijima's Thirty-Second Army, with about 100,000 men and Okinawan conscripts",
-        "A defense in depth on the Shuri line, with artillery in caves and little on the beaches",
+        "A defence in depth on the Shuri line, with artillery in caves and little on the beaches",
       ],
       real:
         "The army let the Americans land unopposed on 1 April and fought from the Shuri line for the next eighty days. A counteroffensive on 4 and 5 May was beaten, and Ushijima died in the south in June. Okinawan civilians died in the fighting in very large numbers.",
@@ -2237,7 +2237,7 @@ KEY_BATTLE_CONFIGS.okinawaAllied45 = {
       time: "1100",
       title: "The picket stations",
       prompt:
-        "The first Kikusui attack is expected. Each picket station has two destroyers and a handful of smaller craft, and the fighter patrols are thin. The fleet commander can reinforce every station with more ships, pull the stations in toward the fleet, or add fighters over the stations by drawing them from the carriers' strikes.",
+        "The first Kikusui attack is expected. Each picket station has two destroyers and a handful of smaller craft, and the fighter patrols are thin. The fleet commander can reinforce every station with more ships, pull the stations in towards the fleet, or add fighters over the stations by drawing them from the carriers' strikes.",
       options: [
         {
           id: "reinforceStations",
@@ -2251,11 +2251,11 @@ KEY_BATTLE_CONFIGS.okinawaAllied45 = {
         },
         {
           id: "pullStationsIn",
-          name: "Pull the stations in toward the fleet",
+          name: "Pull the stations in towards the fleet",
           note: "Fewer ships are lost on the stations, and the warning is shorter.",
           bonus: 0,
           bonusByPosture: { scatteredRaids: 3, massedKikusui: -2, nightAndWeather: 1 },
-          reportLine: "The stations are drawn in toward the anchorage.",
+          reportLine: "The stations are drawn in towards the anchorage.",
         },
         {
           id: "moreFighters",
@@ -2281,7 +2281,7 @@ KEY_BATTLE_CONFIGS.okinawaAllied45 = {
       repulsed: "The pickets and the fighters beat off the attacks, and the stations hold.",
       heldAtCost: "The stations hold, but several ships are hit and a destroyer is sunk.",
       broke: "A station is overwhelmed, and the ships on it are burned and sunk.",
-      gaveGround: "The surviving pickets are pulled back toward the fleet.",
+      gaveGround: "The surviving pickets are pulled back towards the fleet.",
     },
   },
   categoryContext: {
@@ -2303,7 +2303,7 @@ KEY_BATTLE_CONFIGS.okinawaAllied45 = {
       "A destroyer circles at full speed to avoid the aircraft overhead.",
     ],
     patrol: [
-      "A division of Corsairs climbs from the Yontan airfield toward the north.",
+      "A division of Corsairs climbs from the Yontan airfield towards the north.",
       "A fighter director sends the patrol to intercept a raid from the radar.",
       "Fighters intercept a formation of Japanese aircraft over the stations.",
       "A Marine night fighter patrols over the stations in the dark.",
@@ -2421,7 +2421,7 @@ KEY_BATTLE_ECHOES.okinawaAllied45 = {
     repulsed: "The pickets and the fighters beat off the attacks, and the stations held.",
     heldAtCost: "The stations held, but several ships were hit and a destroyer was sunk.",
     broke: "A station was overwhelmed and the ships on it were burned and sunk.",
-    gaveGround: "The surviving pickets were pulled back toward the fleet.",
+    gaveGround: "The surviving pickets were pulled back towards the fleet.",
   },
   neglected: {
     pickets: "The stations were thin, and the warning came late.",

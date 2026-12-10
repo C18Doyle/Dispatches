@@ -61,7 +61,7 @@ const MAP_OPS = {
   ],
   berlinDefense45: [
     { match: "Commit the Volkssturm", note: "Old men and boys are put into the line beside the regular troops, on the Seelow Heights and around Berlin.", arrows: [mapStand([13.4, 52.5]), mapStand([14.4, 52.55])] },
-    { match: "Limit the defense", note: "The line is held by regular troops alone, and falls back on the city when it is pierced.", arrows: [mapStand([14.38, 52.56]), mapArrow("withdraw", [14.38, 52.56], [13.4, 52.5])] },
+    { match: "Limit the defence", note: "The line is held by regular troops alone, and falls back on the city when it is pierced.", arrows: [mapStand([14.38, 52.56]), mapArrow("withdraw", [14.38, 52.56], [13.4, 52.5])] },
   ],
 
   },
@@ -76,7 +76,7 @@ const MAP_OPS = {
   ],
   leningrad41: [
     { match: "Hold the city", note: "The city is held and its people stay in it.", arrows: [mapStand([30.3, 59.95])] },
-    { match: "Prioritize evacuation", note: "Civilians and the wounded are taken over Lake Ladoga by boat before the ice is firm.", arrows: [mapArrow("move", [30.1, 60.1], [32.4, 59.95]), mapStand([30.3, 59.95])] },
+    { match: "Prioritise evacuation", note: "Civilians and the wounded are taken over Lake Ladoga by boat before the ice is firm.", arrows: [mapArrow("move", [30.1, 60.1], [32.4, 59.95]), mapStand([30.3, 59.95])] },
   ],
   moscowVyazma41: [
     { match: "Commit the Southwestern survivors", note: "The survivors from the south go into the gap at Vyazma at once, from Tula.", arrows: [mapArrow("attack", [37.6, 54.2], [34.5, 55.2]), mapStand([36.0, 55.5])] },
@@ -92,7 +92,7 @@ const MAP_OPS = {
     { match: "Skip Kharkov", note: "The reserve goes past Kharkov to the crossings of the Dnieper at Kremenchug.", arrows: [mapArrow("attack", [37.5, 50.0], [33.4, 49.07])] },
   ],
   kurskDefense43: [
-    { match: "Defense in depth", note: "The salient is held behind belts of mines and anti-tank guns, and the reserves are kept back.", arrows: [mapStand([36.2, 51.5]), mapStand([36.5, 51.0])] },
+    { match: "Defence in depth", note: "The salient is held behind belts of mines and anti-tank guns, and the reserves are kept back.", arrows: [mapStand([36.2, 51.5]), mapStand([36.5, 51.0])] },
     { match: "Preempt", note: "The Red Army strikes the German assembly areas at Orel and Belgorod before they can attack.", arrows: [mapArrow("attack", [36.1, 51.9], [36.07, 52.97]), mapArrow("attack", [36.6, 51.1], [36.6, 50.6])] },
   ],
   bagrationSoviet44: [
@@ -122,7 +122,7 @@ const MAP_OPS = {
   allied: {
   dunkirk40: [
     { match: "Full evacuation effort", note: "Every ship that can be found, large and small, lifts men from the beaches and the mole to Dover and Ramsgate.", arrows: [mapArrow("withdraw", [2.37, 51.03], [1.3, 51.13]), mapArrow("withdraw", [2.37, 51.03], [1.4, 51.33])] },
-    { match: "Prioritize the professional core", note: "The trained divisions are taken first and the rest hold the perimeter.", arrows: [mapArrow("withdraw", [2.37, 51.03], [1.3, 51.13]), mapStand([2.4, 51.0])] },
+    { match: "Prioritise the professional core", note: "The trained divisions are taken first and the rest hold the perimeter.", arrows: [mapArrow("withdraw", [2.37, 51.03], [1.3, 51.13]), mapStand([2.4, 51.0])] },
   ],
   sicilyHusky43: [
     { match: "Redirect naval and air assets", note: "Ships and aircraft from Tunisia are turned on the Strait of Messina to stop the Germans leaving.", arrows: [mapArrow("attack", [10.2, 36.8], [15.6, 38.1])] },
@@ -177,7 +177,7 @@ const MAP_OPS = {
     { match: "Hold the fortified camps", note: "The army stays in its camps around Sidi Barrani and trusts them to hold.", arrows: [mapStand([25.9, 31.6]), mapStand([25.5, 31.4])] },
   ],
   tobruk42: [
-    { match: "Press on toward Egypt", note: "The army goes on from Tobruk to the Alamein position, using what it has captured.", arrows: [mapArrow("attack", [23.97, 32.08], [28.95, 30.83])] },
+    { match: "Press on towards Egypt", note: "The army goes on from Tobruk to the Alamein position, using what it has captured.", arrows: [mapArrow("attack", [23.97, 32.08], [28.95, 30.83])] },
     { match: "Halt at the Libya-Egypt frontier", note: "The army stops at the frontier at Sollum and consolidates.", arrows: [mapArrow("attack", [23.97, 32.08], [25.15, 31.77]), mapStand([25.2, 31.57])] },
   ],
   alamein42: [
@@ -189,7 +189,7 @@ const MAP_OPS = {
     { match: "Limit the Tunisia commitment", note: "The experienced units are taken back to Italy and Tunisia is held with what is there.", arrows: [mapArrow("withdraw", [10.18, 36.8], [14.27, 40.85]), mapStand([10.18, 36.8])] },
   ],
   sicilyHusky43: [
-    { match: "Concentrate the defense on denying the Strait", note: "The garrison falls back through the island to Messina and crosses to the mainland.", arrows: [mapArrow("withdraw", [14.2, 37.4], [15.55, 38.19]), mapArrow("withdraw", [13.36, 38.12], [15.55, 38.19])] },
+    { match: "Concentrate the defence on denying the Strait", note: "The garrison falls back through the island to Messina and crosses to the mainland.", arrows: [mapArrow("withdraw", [14.2, 37.4], [15.55, 38.19]), mapArrow("withdraw", [13.36, 38.12], [15.55, 38.19])] },
     { match: "Order the garrison to hold Sicily", note: "The garrison stands where it is, at Gela, Catania and Palermo, and is not withdrawn.", arrows: [mapStand([14.2, 37.3]), mapStand([13.36, 38.12]), mapStand([14.9, 37.5])] },
   ],
   armisticeAnnounce43: [

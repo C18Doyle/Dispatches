@@ -292,7 +292,7 @@ function mapOverrides(year, flags, meters) {
     }
   }
   if (flags.openingVector === "southBlitz" && year === 1941) {
-    set("luzon", "contested", "No Pearl Harbor strike on this path: the Pacific Fleet's battleships and carriers remain intact at Hawaii (projection).");
+    set("luzon", "contested", "No Pearl Harbor strike in this war: the Pacific Fleet's battleships and carriers remain intact at Hawaii (projection).");
   }
   if (flags.midwayResult === "disaster" && year >= 1942) {
     if (year >= 1943) set("solomons", "allied", "Four Japanese fleet carriers and their veteran air crews were lost in a single morning at Midway: a loss the carrier air training pipeline never fully replaces.");
@@ -346,7 +346,7 @@ function mapOverrides(year, flags, meters) {
     notes.push("The November 1942 naval battles for Guadalcanal went worse than history's own close-run version: reinforcement convoys caught with less warning, more of the destroyer force lost in a single week than the historical campaign's attrition rate.");
   }
   if (flags.guadalcanalPath === "drumResupply" && year === 1943) {
-    notes.push("Destroyer resupply runs to Guadalcanal were abandoned entirely in favor of improvised drum-floats, a real historical method: the garrison held on at the barest possible margin before the eventual withdrawal.");
+    notes.push("Destroyer resupply runs to Guadalcanal were abandoned entirely in favour of improvised drum-floats, a real historical method: the garrison held on at the barest possible margin before the eventual withdrawal.");
   }
   // Kantokuen/Siberia: the single largest territorial divergence this game models —
   // Japan invading the Soviet Far East instead of, or in addition to, the Southern
@@ -363,7 +363,7 @@ function mapOverrides(year, flags, meters) {
     set("sovietFarEast", "axis", "Japan dug in to hold its Siberian gains through the winter rather than withdraw: a real, ongoing second front against the Soviet Union, fought alongside the war against America and Britain (projection).");
   }
   if (flags.siberianPath === "pressWest" && year >= 1942) {
-    set("sovietFarEast", "axis", "The Kwantung Army pressed west toward a Trans-Siberian rail link-up with German forces, a real Axis war aim (per Ribbentrop's own July 1941 telegram) neither side's actual logistics could reach: the deepest push into Soviet territory this counterfactual makes (projection).");
+    set("sovietFarEast", "axis", "The Kwantung Army pressed west towards a Trans-Siberian rail link-up with German forces, a real Axis war aim (per Ribbentrop's own July 1941 telegram) neither side's actual logistics could reach: the deepest push into Soviet territory this counterfactual makes (projection).");
   }
   if (flags.siberianPath === "withdraw" && year >= 1942) {
     set("sovietFarEast", "neutral", "The Kwantung Army withdrew back to the original Manchurian border after a single hard winter: the gamble conceded without the underlying argument for it ever being conceded (projection).");
@@ -393,13 +393,13 @@ function mapOverrides(year, flags, meters) {
   // regardless of the choice made. A color override here would misrepresent what the
   // game's own narrative says is actually contested: cost and timing, not control.
   if (flags.rangoonAlliedPath === "defend" && flags.rangoonDefendResult === "worthIt" && year === 1942) {
-    notes.push("The Chinese divisions committed to Rangoon's defense bought real extra weeks before the city fell, letting more of the wider Burma garrison reach India intact than the historical retreat managed.");
+    notes.push("The Chinese divisions committed to Rangoon's defence bought real extra weeks before the city fell, letting more of the wider Burma garrison reach India intact than the historical retreat managed.");
   }
   if (flags.rangoonAlliedPath === "defend" && flags.rangoonDefendResult === "wasted" && year === 1942) {
-    notes.push("Rangoon fell on very nearly the historical timetable regardless: the Chinese divisions committed to its defense were mauled holding a city British planning had already written off.");
+    notes.push("Rangoon fell on very nearly the historical timetable regardless: the Chinese divisions committed to its defence were mauled holding a city British planning had already written off.");
   }
   if (flags.overlandPath === "ledoRoad" && year === 1945) {
-    notes.push("The Ledo Road reached China in early 1945, a genuine engineering achievement, though one that arrived so late its actual strategic contribution was modest against the Hump airlift's own tonnage.");
+    notes.push("The Ledo Road reached China in early 1945, an engineering achievement, though one that arrived so late its actual strategic contribution was modest against the Hump airlift's own tonnage.");
   }
   // Australia: the baseline hardcodes "allied" every year, correct for every branch
   // except one — the japan-side Australia invasion thread's "beachhead" result, whose
@@ -629,7 +629,7 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
       className="text-[11px] uppercase tracking-widest text-[#000000] font-semibold mb-1 flex items-center justify-between flex-wrap gap-2"
       style={{ fontFamily: "'IBM Plex Mono', monospace" }}
     >
-      <span>{t("Pacific situation · {month} · Theater map", { month: monthLabel })}</span>
+      <span>{t("Pacific situation · {month} · Theatre map", { month: monthLabel })}</span>
       {maxMonth > MIN_MONTH && (
         <span className="flex items-center gap-2 normal-case tracking-normal font-normal">
           <input
@@ -671,7 +671,7 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
           style={{ background: "#a6bbb5", borderColor: "#3a2a18", aspectRatio: `${VBW} / ${VBH}` }}
         >
           <p className="text-[12px] text-[#3a2a18]" style={{ fontFamily: "'Courier Prime', monospace" }}>
-            {geometryFailed ? t("Theater map unavailable this session.") : t("Loading theater map…")}
+            {geometryFailed ? t("Theatre map unavailable this session.") : t("Loading theatre map…")}
           </p>
         </div>
       </div>
@@ -690,7 +690,7 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
       {/* dg-reportmap / dg-reportmap-inner: Night reading draws this map as it draws the European one (NIGHT_CSS in 38-conditions). */}
       <div className="dg-reportmap">
         <div className="dg-reportmap-inner">
-      <svg viewBox={`${view.x} ${view.y} ${view.w} ${view.h}`} role="group" aria-label={t("Pacific theater map, {month}", { month: monthLabel })} className="w-full border-[3px]" style={{ background: "#a6bbb5", borderColor: "#3a2a18" }}>
+      <svg viewBox={`${view.x} ${view.y} ${view.w} ${view.h}`} role="group" aria-label={t("Pacific theatre map, {month}", { month: monthLabel })} className="w-full border-[3px]" style={{ background: "#a6bbb5", borderColor: "#3a2a18" }}>
         <defs>
           {/* The European map's hatch for contested ground (checkpointContestedHatch in 30-warroom-and-maps.jsx). */}
           <pattern id={`pacContestedHatch${uid}`} width="4.5" height="4.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
@@ -892,7 +892,7 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
           <g>
             <rect x={VBW - 230} y={VBH - 56} width="216" height="42" fill="#f2ead9" stroke="#3a2a18" strokeWidth="2" />
             <text x={VBW - 220} y={VBH - 40} fontSize="9" fontWeight="700" fill="#3a2a18" style={{ fontFamily: "'IBM Plex Mono', monospace" }}>
-              {t("Theater map").toUpperCase()}
+              {t("Theatre map").toUpperCase()}
             </text>
             <text x={VBW - 220} y={VBH - 27} fontSize="8" fill="#3a2a18" style={{ fontFamily: "'IBM Plex Mono', monospace" }}>
               {t("Real coastlines · smaller points sized by population").toUpperCase()}
@@ -1426,7 +1426,7 @@ function ReportMap({ campaign, stage, nodeId, flags, meters, history, log }) {
       <div className="flex flex-wrap items-center gap-2 mt-2">
         {(frame || whole) && (
           <button onClick={() => setWhole(!whole)} aria-pressed={whole} className={button(whole)} style={mono}>
-            {whole ? t("Frame this report") : t("Show the whole theater")}
+            {whole ? t("Frame this report") : t("Show the whole theatre")}
           </button>
         )}
       </div>

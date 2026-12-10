@@ -19,7 +19,7 @@
           title: "The China Question, Unsolved",
           historicalRecord: true,
           situation:
-            "Three years into a war against Chiang Kai-shek's government that was supposed to be finished in months, the China war is consuming divisions and a budget that the Southern Operation's planners want for themselves. A negotiated settlement is not fantasy. Contacts through intermediaries in Hong Kong and Shanghai have floated terms more than once, and officers inside the Army itself say that a China still fighting is the biggest drain on everything Japan wants to do next. The alternative, and the policy in force, is a puppet government under Wang Jingwei in Nanjing, set up in March 1940 and recognized by almost nobody but Tokyo, while the war against Chiang's Nationalists, and increasingly Mao's Communists, continues without resolution.",
+            "Three years into a war against Chiang Kai-shek's government that was supposed to be finished in months, the China war is consuming divisions and a budget that the Southern Operation's planners want for themselves. A negotiated settlement is not fantasy. Contacts through intermediaries in Hong Kong and Shanghai have floated terms more than once, and officers inside the Army itself say that a China still fighting is the biggest drain on everything Japan wants to do next. The alternative, and the policy in force, is a puppet government under Wang Jingwei in Nanjing, set up in March 1940 and recognised by almost nobody but Tokyo, while the war against Chiang's Nationalists, and increasingly Mao's Communists, continues without resolution.",
           choices: [
             {
               label: "Continue backing the Wang Jingwei government: pursue victory over Chiang rather than terms with him",
@@ -29,10 +29,10 @@
               impact: { manpower: 0, fuel: -1, initiative: 0 },
               next: "indochinaMission40",
               outcome:
-                "China's war grinds on with no resolution, consuming roughly a million men Japan will spend the rest of the war wishing it had for the Southern Operation and, later, for the mainland crisis of 1944. Tokyo recognizes Wang Jingwei's government in November 1940, Germany and Italy in 1941, and almost no one else ever does.",
+                "China's war grinds on with no resolution, consuming roughly a million men Japan will spend the rest of the war wishing it had for the Southern Operation and, later, for the mainland crisis of 1944. Tokyo recognises Wang Jingwei's government in November 1940, Germany and Italy in 1941, and almost no one else ever does.",
             },
             {
-              label: "Pursue a genuine negotiated settlement with Chiang, offering real terms rather than a puppet government",
+              label: "Pursue a negotiated settlement with Chiang, offering real terms rather than a puppet government",
               advisor: { name: "Konoe", position: "Refusing to deal with Chiang's government has failed for three years, and continuing to refuse is the real weakness, however much saying so now sounds like weakness." },
               setFlags: { chinaPeacePath: "negotiate", suspicion: (flags.suspicion || 0) + 1 },
               impact: { manpower: 1, fuel: 1, initiative: -1 },
@@ -56,7 +56,7 @@
                 },
               ],
               outcome:
-                "A modeled alternative. In January 1938 Konoe's own government declared that it would no longer deal with Chiang's government, which closed off a settlement while the terms available were still fairly generous. Whether Chiang would have taken real terms seriously in 1940 is uncertain. Divisions freed by a settlement would change the arithmetic behind everything that follows.",
+                "A modelled alternative. In January 1938 Konoe's own government declared that it would no longer deal with Chiang's government, which closed off a settlement while the terms available were still fairly generous. Whether Chiang would have taken real terms seriously in 1940 is uncertain. Divisions freed by a settlement would change the arithmetic behind everything that follows.",
             },
             {
               label: "Escalate the military pressure while quietly keeping a back channel open: force better terms rather than choosing between war and peace",
@@ -78,7 +78,7 @@
           situation:
             "Foreign Minister Matsuoka has pushed hard for a formal alliance with Germany and Italy, on the theory that a three-power pact makes Washington think twice about opposing Japan's ambitions in Asia: deterrence through the threat of a two-front war America would rather avoid. The Navy's own leadership isn't convinced. Yamamoto in particular has told his superiors, in terms they found unwelcome, that an alliance meant to intimidate the United States risks provoking the confrontation it is meant to prevent, against an industrial base Japan cannot outproduce in a long war." +
             (flags.chinaPeaceResult === "accepted"
-              ? " This argument is being made by a government that just freed roughly a million men from a China war Chiang actually agreed to settle, a fact Matsuoka's own case for deterrence-through-strength doesn't quite know what to do with: the strength on offer is suddenly real rather than theoretical, and Yamamoto's skepticism has less to stand on than it would have a season ago."
+              ? " This argument is being made by a government that just freed roughly a million men from a China war Chiang agreed to settle, a fact Matsuoka's own case for deterrence-through-strength doesn't quite know what to do with: the strength on offer is suddenly real rather than theoretical, and Yamamoto's scepticism has less to stand on than it would have a season ago."
               : flags.chinaPeaceResult === "rejected"
               ? " This argument is being made by a government that just watched a negotiating effort with Chiang fail, a million men still committed to a war with no resolution in sight, which does nothing to help Matsuoka's case that Japan is negotiating from strength rather than searching for it."
               : "") +
@@ -89,18 +89,18 @@
               : flags.burmaRoadPath === "permanent" && flags.burmaRoadResult === "refused"
               ? " London refused the demand over the Burma Road in July. The Navy says this is what a pact with Germany will bring on, from Britain and from America."
               : flags.burmaRoadPath === "bombed"
-              ? " The Army's bombers have raided the Burma Road since July, and Chinese labor has repaired it each time."
+              ? " The Army's bombers have raided the Burma Road since July, and Chinese labour has repaired it each time."
               : "") + (flags.indochinaNorthPath === "inspectors" ? " Nishihara's inspectors have been in Hanoi since the summer, and the route to China through Indochina is closed to arms." : flags.indochinaNorthPath === "demand" && flags.indochinaMissionResult === "yielded" ? " France gave way to the demand for bases in the north of Indochina, and the Army has them." : flags.indochinaNorthPath === "demand" && flags.indochinaMissionResult === "refused" ? " France refused the demand for bases in the north of Indochina and has taken it to London and Washington." : flags.indochinaNorthPath === "leave" ? " The Army left Indochina alone this summer, and the railway to Kunming still carries part of what China needs." : ""),
           choices: [
             {
-              label: "Sign the Tripartite Pact, formalizing the alliance with Germany and Italy",
+              label: "Sign the Tripartite Pact, formalising the alliance with Germany and Italy",
               advisor: { name: "Matsuoka", position: "America respects strength and despises weakness, and a pact of three powers shows strength without a shot fired, so signing it keeps the peace." },
               historical: true,
               setFlags: { tripartitePath: "signed" },
               impact: { manpower: 0, fuel: 0, initiative: 1 },
               next: "unificationQuestion40",
               outcome:
-                "September 27, 1940: the pact is signed. Washington reads it as a hostile alignment, and American opposition hardens instead of weakening. Roosevelt's administration takes it as confirmation that Japan has chosen its side, and over the following year the room to maneuver that Matsuoka expected the alliance to buy gets smaller.",
+                "September 27, 1940: the pact is signed. Washington reads it as a hostile alignment, and American opposition hardens instead of weakening. Roosevelt's administration takes it as confirmation that Japan has chosen its side, and over the following year the room to manoeuvre that Matsuoka expected the alliance to buy gets smaller.",
             },
             {
               label: "Decline the pact, keeping Japan's diplomatic hands free rather than binding to Germany's fortunes",
@@ -109,16 +109,16 @@
               impact: { manpower: 1, fuel: 1, initiative: -1 },
               next: "unificationQuestion40",
               outcome:
-                "A modeled alternative, built on the argument the Navy's leadership made and lost. Matsuoka's deterrence theory is never tested, and Japan has no formal alliance to shape its largely uncoordinated dealings with Berlin for the rest of the war. Whether Washington reads Japan's intentions any differently is uncertain. The embargo that comes next was triggered by Indochina more than by Berlin.",
+                "A modelled alternative, built on the argument the Navy's leadership made and lost. Matsuoka's deterrence theory is never tested, and Japan has no formal alliance to shape its largely uncoordinated dealings with Berlin for the rest of the war. Whether Washington reads Japan's intentions any differently is uncertain. The embargo that comes next was triggered by Indochina more than by Berlin.",
             },
             {
-              label: "Negotiate a narrower agreement: technical and economic cooperation with Germany, without the mutual military defense commitment",
+              label: "Negotiate a narrower agreement: technical and economic cooperation with Germany, without the mutual military defence commitment",
               advisor: { name: "Yonai", position: "Germany's engineering is welcome. A clause that puts Japan's war decisions on a timetable Berlin sets is not, so the technology should be taken and the obligation declined." },
               setFlags: { tripartitePath: "limited" },
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "unificationQuestion40",
               outcome:
-                "A modeled alternative: German aircraft and submarine technology without the mutual-defense clause that turns a trade relationship into a shared war. Berlin wanted the full pact and would not easily accept a partner that takes the engineering and declines the obligation. If it did accept, Japan would get the technical benefit without the alliance that narrowed its diplomatic room.",
+                "A modelled alternative: German aircraft and submarine technology without the mutual-defence clause that turns a trade relationship into a shared war. Berlin wanted the full pact and would not easily accept a partner that takes the engineering and declines the obligation. If it did accept, Japan would get the technical benefit without the alliance that narrowed its diplomatic room.",
             },
           ],
         };
@@ -129,7 +129,7 @@
           title: "Two Services, Two Wars",
           historicalRecord: true,
           situation:
-            "The Army and Navy run separate codebreaking bureaus that rarely share results, separate aircraft procurement programs that duplicate engines and airframes neither service will let the other use, and separate intelligence networks that have, more than once, produced contradictory assessments of the same enemy fleet movement. Everyone in Imperial Headquarters knows it. It is a standing joke with operational costs, and before the war starts there is still time to fix some of it.",
+            "The Army and Navy run separate codebreaking bureaus that rarely share results, separate aircraft procurement programmes that duplicate engines and airframes neither service will let the other use, and separate intelligence networks that have, more than once, produced contradictory assessments of the same enemy fleet movement. Everyone in Imperial Headquarters knows it. It is a standing joke with operational costs, and before the war starts there is still time to fix some of it.",
           choices: [
             {
               label: "Leave the services running parallel: unification fights are for peacetime, not for a staff about to plan a war",
@@ -139,10 +139,10 @@
               impact: { manpower: 0, fuel: 0, initiative: 1 },
               next: "neutralityPact41",
               outcome:
-                "Separate codebreaking, separate intelligence assessments and separate aircraft programs that never converge on shared standards: this is how the Army and Navy fight the whole war. It drags on the war effort throughout, and no single day shows the cost, which is spread across four years.",
+                "Separate codebreaking, separate intelligence assessments and separate aircraft programmes that never converge on shared standards: this is how the Army and Navy fight the whole war. It drags on the war effort throughout, and no single day shows the cost, which is spread across four years.",
             },
             {
-              label: "Force a genuine joint command structure now, before the shooting starts",
+              label: "Force a joint command structure now, before the shooting starts",
               advisor: { name: "Nagano", position: "The fight over a joint command is unpopular in both services and still right, and the coming war will not forgive the years spent not fixing it." },
               setFlags: { unificationPath: "forced", suspicion: (flags.suspicion || 0) + 1 },
               impact: { manpower: 1, fuel: 1, initiative: -1 },
@@ -157,7 +157,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 1 },
               next: "neutralityPact41",
               outcome:
-                "A modeled alternative. The Army and Navy bureaus are merged into one office for decryption, and the services otherwise stay apart. It is a smaller change than a joint command and a less painful one. Intercepts are read once and shared, and the quarrel over aircraft and intelligence goes on.",
+                "A modelled alternative. The Army and Navy bureaus are merged into one office for decryption, and the services otherwise stay apart. It is a smaller change than a joint command and a less painful one. Intercepts are read once and shared, and the quarrel over aircraft and intelligence goes on.",
             },
           ],
         };
@@ -187,7 +187,7 @@
               impact: { manpower: -2, fuel: -1, initiative: 1 },
               next: "chinaPeaceQuestion40",
               outcome:
-                "A modeled alternative. Staff officers did plan to renew the fighting, and the ceasefire after the pact stopped it. A second battle against the same Soviet army, on the same ground and the same railhead, risks a second defeat, and it takes divisions that the China war is already using.",
+                "A modelled alternative. Staff officers did plan to renew the fighting, and the ceasefire after the pact stopped it. A second battle against the same Soviet army, on the same ground and the same railhead, risks a second defeat, and it takes divisions that the China war is already using.",
             },
           ],
         };
@@ -235,7 +235,7 @@
                 },
               ],
               outcome:
-                "A modeled alternative. The Army's wish was bases in the north of Indochina, and it got them in the autumn of 1940 by a harder road, after a short fight at Lang Son. Whether a demand in June would have been met is not something the record settles.",
+                "A modelled alternative. The Army's wish was bases in the north of Indochina, and it got them in the autumn of 1940 by a harder road, after a short fight at Lang Son. Whether a demand in June would have been met is not something the record settles.",
             },
             {
               label: "Leave Indochina alone and put the effort into the war in China",
@@ -244,7 +244,7 @@
               impact: { manpower: 1, fuel: 1, initiative: -1 },
               next: "burmaRoad40",
               outcome:
-                "A modeled alternative. The railway from Haiphong goes on carrying part of what China needs, and the Army's divisions in China have one fewer reason to complain. The southern argument is put off to a month when Germany is winning and Japan has less to say.",
+                "A modelled alternative. The railway from Haiphong goes on carrying part of what China needs, and the Army's divisions in China have one fewer reason to complain. The southern argument is put off to a month when Germany is winning and Japan has less to say.",
             },
           ],
         };
@@ -293,11 +293,11 @@
                   setFlags: { burmaRoadResult: "refused" },
                   impact: { manpower: -1, fuel: -1, initiative: -1 },
                   outcome:
-                    "Speculative. The demand goes further than London can accept. The road stays open, Britain's attention turns toward Washington, and the Foreign Ministry has spent a favor it needed later.",
+                    "Speculative. The demand goes further than London can accept. The road stays open, Britain's attention turns towards Washington, and the Foreign Ministry has spent a favour it needed later.",
                 },
               ],
               outcome:
-                "A modeled alternative. The Army's wish was a permanent closure, and the Foreign Ministry knew it could not be had without more pressure than Britain's position justified. Whether a harder demand in July 1940 would have been met is not something the record settles.",
+                "A modelled alternative. The Army's wish was a permanent closure, and the Foreign Ministry knew it could not be had without more pressure than Britain's position justified. Whether a harder demand in July 1940 would have been met is not something the record settles.",
             },
             {
               label: "Leave the diplomacy alone and cut the road from the air and from northern Indochina",
@@ -306,7 +306,7 @@
               impact: { manpower: -1, fuel: -1, initiative: 1 },
               next: "tripartitePact40",
               outcome:
-                "A modeled alternative. Bombers raid the bridges and the road, and Chinese labor repairs the damage by hand each time. The raids cost aircraft and fuel and do not stop the traffic, and Britain's goodwill is left alone.",
+                "A modelled alternative. Bombers raid the bridges and the road, and Chinese labour repairs the damage by hand each time. The raids cost aircraft and fuel and do not stop the traffic, and Britain's goodwill is left alone.",
             },
           ],
         };
@@ -339,7 +339,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 1 },
               next: "hokushinDebate41",
               outcome:
-                "A modeled alternative. Moscow leaves its Far East army where it is and watches Manchuria. The Army's northern plan is not closed, and Japan has no assurance on its northern border while the fleet turns south.",
+                "A modelled alternative. Moscow leaves its Far East army where it is and watches Manchuria. The Army's northern plan is not closed, and Japan has no assurance on its northern border while the fleet turns south.",
             },
           ],
         };
@@ -392,7 +392,7 @@
                 },
               ],
               outcome:
-                "A modeled alternative. Somerville was looking for a night action and never found Nagumo, and Nagumo never found him. Pressing the raid into a hunt takes the carriers further from the Pacific for longer.",
+                "A modelled alternative. Somerville was looking for a night action and never found Nagumo, and Nagumo never found him. Pressing the raid into a hunt takes the carriers further from the Pacific for longer.",
             },
             {
               label: "Skip the raid and send the carriers home to rest before the next operation",
@@ -401,7 +401,7 @@
               impact: { manpower: 1, fuel: 1, initiative: -2 },
               next: flags.openingVector === "southBlitz" ? "washingtonDecides42" : "bataanPOWQuestion42",
               outcome:
-                "A modeled alternative. The crews are rested and the aircraft overhauled a month before Coral Sea. The British Eastern Fleet is left to build up at Ceylon and Addu Atoll, and its convoys cross the Indian Ocean undisturbed.",
+                "A modelled alternative. The crews are rested and the aircraft overhauled a month before Coral Sea. The British Eastern Fleet is left to build up at Ceylon and Addu Atoll, and its convoys cross the Indian Ocean undisturbed.",
             },
           ],
         };
@@ -412,7 +412,7 @@
           title: "Kantokuen: The Road Not Taken North",
           historicalRecord: true,
           situation:
-            "Germany's invasion of the Soviet Union, begun on June 22, appears from every report reaching Tokyo to be succeeding faster than anyone expected. Army Group Center is already deep into Soviet territory, and if Moscow falls this year, the Kwantung Army's staff argue that Siberia becomes an undefended prize rather than the hardened frontier it's been since the humiliating defeat at Nomonhan two years ago. Kantokuen, the Kwantung Special Maneuvers, has quietly mobilized about 700,000 men on the Manchurian border under cover of an exercise, ready to strike north once Soviet forces in Siberia are thin enough. This is the last live moment in the old argument between the Army's northern strike and the Navy's southern one: whether Japan's war is against the Soviet Union, as the Army has preferred, or against the resource-rich south, as the Navy has needed." +
+            "Germany's invasion of the Soviet Union, begun on June 22, appears from every report reaching Tokyo to be succeeding faster than anyone expected. Army Group Centre is already deep into Soviet territory, and if Moscow falls this year, the Kwantung Army's staff argue that Siberia becomes an undefended prize rather than the hardened frontier it's been since the humiliating defeat at Nomonhan two years ago. Kantokuen, the Kwantung Special Manoeuvres, has quietly mobilised about 700,000 men on the Manchurian border under cover of an exercise, ready to strike north once Soviet forces in Siberia are thin enough. This is the last live moment in the old argument between the Army's northern strike and the Navy's southern one: whether Japan's war is against the Soviet Union, as the Army has preferred, or against the resource-rich south, as the Navy has needed." +
             (flags.sovietPactPath === "signed"
               ? " The neutrality pact signed in April is in force. Attacking now would tear it up, and the Kwantung Army's staff say that a treaty with a country about to lose its war binds nobody."
               : flags.sovietPactPath === "refused"
@@ -420,14 +420,14 @@
               : ""),
           choices: [
             {
-              label: "Hold to the Southern Operation: the resources that actually solve the oil problem are south, not north",
+              label: "Hold to the Southern Operation: the resources that solve the oil problem are south, not north",
               advisor: { name: "Nagano", position: "Kantokuen solves a problem Japan does not have. The shortage is fuel, which will bite in about eighteen months, and there is no fuel in Siberia worth the fleet's time." },
               historical: true,
               setFlags: { hokushinPath: "south", suspicion: (flags.suspicion || 0) + 1 },
               impact: { manpower: 0, fuel: 1, initiative: 0 },
               next: "indochinaOccupation41",
               outcome:
-                "On August 9 the General Staff concludes that Soviet strength in the Far East has not fallen enough to attack this year, and Kantokuen is stood down. The Kwantung Army's mobilized divisions go back to garrison duty, and some are later sent south. Japan's war, when it comes, will be fought in the south.",
+                "On August 9 the General Staff concludes that Soviet strength in the Far East has not fallen enough to attack this year, and Kantokuen is stood down. The Kwantung Army's mobilised divisions go back to garrison duty, and some are later sent south. Japan's war, when it comes, will be fought in the south.",
             },
             {
               label: "Execute Kantokuen: strike north into Siberia while Soviet attention is fixed on Germany",
@@ -442,12 +442,12 @@
               ? [
                   {
                     label: "Hold to the Southern Operation, but run a limited northern reconnaissance-in-force to test Soviet weakness rather than guess at it",
-                    advisor: { name: "Nagano", position: "The staff should stop arguing about Soviet weakness from rumor and Berlin's optimism and look across the border, on a scale that costs nothing if the answer is unfavorable." },
+                    advisor: { name: "Nagano", position: "The staff should stop arguing about Soviet weakness from rumour and Berlin's optimism and look across the border, on a scale that costs nothing if the answer is unfavourable." },
                     setFlags: { hokushinPath: "southWithProbe" },
                     impact: { manpower: -1, fuel: -1, initiative: 1 },
                     next: "indochinaOccupation41",
                     outcome:
-                      "A position the actual 1941 staff debate never had the fuel margin to seriously entertain: pursuing the Southern Operation as planned while still affording a genuine reconnaissance-in-force across the Manchurian border, real intelligence on Soviet Far East strength rather than the mix of rumor and German optimism the historical decision was really made on. It settles the same strategic argument the Navy had been winning for a decade, just with better information behind the settling than history's own version had.",
+                      "A position the actual 1941 staff debate never had the fuel margin to seriously entertain: pursuing the Southern Operation as planned while still affording a reconnaissance-in-force across the Manchurian border, real intelligence on Soviet Far East strength rather than the mix of rumour and German optimism the historical decision was really made on. It settles the same strategic argument the Navy had been winning for a decade, just with better information behind the settling than history's own version had.",
                   },
                 ]
               : []),
@@ -471,7 +471,7 @@
               gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
               next: "siberianReckoning42",
               outcome:
-                "Supply, the weakest part of any Kwantung Army estimate, is stretched past what Manchuria's railways can carry this far from the border, against a Soviet defense in depth much like the one that beat the Kwantung Army at Nomonhan two years earlier. An army whose staff studies never solved Nomonhan's supply problem has not solved it at three times the distance.",
+                "Supply, the weakest part of any Kwantung Army estimate, is stretched past what Manchuria's railways can carry this far from the border, against a Soviet defence in depth much like the one that beat the Kwantung Army at Nomonhan two years earlier. An army whose staff studies never solved Nomonhan's supply problem has not solved it at three times the distance.",
             },
             {
               label: "Limit the objective: seize the border regions and key resource areas, decline the deeper drive",
@@ -485,13 +485,13 @@
             ...(meters.manpower >= 6
               ? [
                   {
-                    label: "Hold the border and wait: commit nothing further until the Kwantung Army actually reaches the two-to-one edge its own staff studies say the offensive needs",
+                    label: "Hold the border and wait: commit nothing further until the Kwantung Army reaches the two-to-one edge its own staff studies say the offensive needs",
                     advisor: { name: "Nagano", position: "American intelligence puts Japan at rough parity with the Siberian army, while the staff's own studies call for two to one, and the army should have that margin before it spends men finding out it does not." },
                     setFlags: { kantokuenPath: "waitForEdge" },
                     impact: { manpower: 2, fuel: -1, initiative: -2 },
                     next: "siberianReckoning42",
                     outcome:
-                      "American military intelligence assessed the Kwantung Army and the Soviet Far Eastern forces at close to parity in October 1941, roughly 682,000 men against 684,000, and Japanese staff doctrine itself held that a two-to-one combat superiority was the real precondition for an offensive to make sense, regardless of what Tokyo's policy wanted. The Kwantung Army had already doubled in strength since July, reinforced quietly under cover of the so-called Special Maneuvers. Waiting for that buildup to actually reach the threshold this army's own doctrine required, rather than committing at parity, is the harder discipline this offensive was missing from the start.",
+                      "American military intelligence assessed the Kwantung Army and the Soviet Far Eastern forces at close to parity in October 1941, roughly 682,000 men against 684,000, and Japanese staff doctrine itself held that a two-to-one combat superiority was the real precondition for an offensive to make sense, regardless of what Tokyo's policy wanted. The Kwantung Army had already doubled in strength since July, reinforced quietly under cover of the so-called Special Manoeuvres. Waiting for that buildup to reach the threshold this army's own doctrine required, rather than committing at parity, is the harder discipline this offensive was missing from the start.",
                   },
                 ]
               : []),
@@ -508,9 +508,9 @@
             (flags.kantokuenPath === "deep"
               ? " The push for the Trans-Siberian Railway itself means the supply line stretched thinnest is also the one now most exposed to whatever the Soviets can spare to throw at it."
               : flags.kantokuenPath === "limited"
-              ? " The more limited objective chosen at the outset means less railway captured, but also a shorter, less exposed line to actually hold through a winter counteroffensive."
+              ? " The more limited objective chosen at the outset means less railway captured, but also a shorter, less exposed line to hold through a winter counteroffensive."
               : flags.kantokuenPath === "waitForEdge"
-              ? " The patience to wait for a two-to-one edge before committing at all means this army enters its first winter having never actually tested whether that edge, once reached, would have been enough. The question this discipline was supposed to settle is still open."
+              ? " The patience to wait for a two-to-one edge before committing at all means this army enters its first winter having never tested whether that edge, once reached, would have been enough. The question this discipline was supposed to settle is still open."
               : ""),
           choices: [
             {
@@ -536,15 +536,15 @@
             ...(meters.initiative >= 6
               ? [
                   {
-                    label: "Press for the actual German objective: drive west toward a link-up on the Trans-Siberian line before the window closes",
+                    label: "Press for the actual German objective: drive west towards a link-up on the Trans-Siberian line before the window closes",
                     advisor: { name: "Tojo", position: "Ribbentrop's telegram named the goal as a meeting of German and Japanese forces on the Trans-Siberian Railway, and every month spent digging in puts that goal further out of reach." },
                     setFlags: { siberianPath: "pressWest" },
                     impact: { manpower: -4, fuel: -3, initiative: 3 },
-                    disabledReason: meters.fuel <= -2 ? "There isn't fuel or rail capacity to drive west at all, let alone far enough to matter. A push toward a link-up that never gets close enough to attempt isn't a push, it's a further withdrawal in slow motion." : undefined,
+                    disabledReason: meters.fuel <= -2 ? "There isn't fuel or rail capacity to drive west at all, let alone far enough to matter. A push towards a link-up that never gets close enough to attempt isn't a push, it's a further withdrawal in slow motion." : undefined,
                     gateCheck: { meter: "fuel", threshold: -2, label: "Matériel" },
                     next: "twoFrontStrain44",
                     outcome:
-                      "A real German aim. In a telegram to the Tokyo embassy on July 10, 1941, Ribbentrop wrote that Germany and Japan should join hands on the Trans-Siberian railroad before winter. The distance, thousands of kilometers of Siberian terrain that neither army's logistics could have crossed, shows how far the alliance's war aims were from military fact. This push doesn't reach anything resembling a link-up. It reaches somewhat further west than the historical Kwantung Army ever operated, at a cost this front's own supply situation was never built to absorb, chasing a meeting point neither Axis power's actual military position in 1942 made remotely achievable.",
+                      "A real German aim. In a telegram to the Tokyo embassy on July 10, 1941, Ribbentrop wrote that Germany and Japan should join hands on the Trans-Siberian railroad before winter. The distance, thousands of kilometres of Siberian terrain that neither army's logistics could have crossed, shows how far the alliance's war aims were from military fact. This push doesn't reach anything resembling a link-up. It reaches somewhat further west than the historical Kwantung Army ever operated, at a cost this front's own supply situation was never built to absorb, chasing a meeting point neither Axis power's actual military position in 1942 made remotely achievable.",
                   },
                 ]
               : []),
@@ -561,7 +561,7 @@
             (flags.siberianPath === "holdGains"
               ? " That army is still committed north, dividing whatever the Southern Operation gets to work with."
               : flags.siberianPath === "pressWest"
-              ? " That army is scattered somewhere west of where it started, chasing a link-up with German forces that never got remotely close to happening, in worse shape to redeploy south than either a dug-in defense or a clean withdrawal would have left it."
+              ? " That army is scattered somewhere west of where it started, chasing a link-up with German forces that never got remotely close to happening, in worse shape to redeploy south than either a dug-in defence or a clean withdrawal would have left it."
               : " That army is at least undivided now."),
           choices: [
             {
@@ -573,7 +573,7 @@
               gateCheck: { meter: "fuel", threshold: -4, label: "Matériel" },
               next: "theDelayedStrike44",
               outcome:
-                "Speculative. A compressed, urgent Southern Operation, rushed and less prepared than the real one, starting from a worse oil position than in 1941 after two more years of consumption with no supply from the resource area. Whether speed makes up for the fuel deficit is the last open question on this path.",
+                "Speculative. A compressed, urgent Southern Operation, rushed and less prepared than the real one, starting from a worse oil position than in 1941 after two more years of consumption with no supply from the resource area. Whether speed makes up for the fuel deficit is the last open question in this war.",
             },
             {
               label: "Proceed deliberately: apply the caution the Siberian front's own hard lessons argue for, despite the compounding fuel deficit",
@@ -593,9 +593,9 @@
           title: "A Fleet That Was Never Attacked",
           historicalRecord: false,
           situation:
-            "Speculative. The fleet this operation is about to strike is not the one the real attack found at anchor. The Two-Ocean Navy Act, signed in July 1940 after the fall of France, authorized eighteen fleet carriers, seven battleships and more than a hundred destroyers, and two and a half more years of that program have produced ships that the real attack never faced at full strength. The undeclared naval war in the Atlantic has had two more years to cool or to escalate, and Tokyo cannot know which. Whatever is struck here is struck without the condition on which the real plan depended: an America with no reason yet to think of Japan as an enemy." +
+            "Speculative. The fleet this operation is about to strike is not the one the real attack found at anchor. The Two-Ocean Navy Act, signed in July 1940 after the fall of France, authorised eighteen fleet carriers, seven battleships and more than a hundred destroyers, and two and a half more years of that programme have produced ships that the real attack never faced at full strength. The undeclared naval war in the Atlantic has had two more years to cool or to escalate, and Tokyo cannot know which. Whatever is struck here is struck without the condition on which the real plan depended: an America with no reason yet to think of Japan as an enemy." +
             (flags.delayedSouthPath === "rushed"
-              ? " The rushed timetable means this fleet goes in with less reconnaissance on what that Two-Ocean construction has actually produced by now than the historical planners had on a fleet they'd been watching for years."
+              ? " The rushed timetable means this fleet goes in with less reconnaissance on what that Two-Ocean construction has produced by now than the historical planners had on a fleet they'd been watching for years."
               : " The deliberate timetable at least bought reconnaissance on what two and a half years of undisturbed American shipbuilding looks like."),
           choices: [
             {
@@ -608,7 +608,7 @@
                 "Speculative. Surprise, the one asset the delay has not spent, holds: an unwarned fleet is unwarned whatever its size. What the strike achieves against a force that may have more than double the real fleet's carrier strength is a different question from what the real attack achieved, and no wargame had data to answer it.",
             },
             {
-              label: "Reconnoiter first: confirm what the fleet has actually become before committing to a strike built on two-and-a-half-year-old intelligence",
+              label: "Reconnoiter first: confirm what the fleet has become before committing to a strike built on two-and-a-half-year-old intelligence",
               advisor: { name: "Nagano", position: "Nobody has properly observed the fleet since the detour began, so the navy should have one real look at what it is striking before it commits." },
               setFlags: { delayedStrikePath: "reconnoiter" },
               impact: { manpower: 1, fuel: -1, initiative: -2 },
@@ -658,18 +658,18 @@
           situation:
             "Speculative. Whatever the delayed Southern Operation achieved, the fleet and the Kwantung Army are drawing on the same shrinking fuel reserve, and Combined Fleet staff report that it cannot cover both a Siberian garrison and a Pacific naval presence at the levels either front's commanders consider adequate. This is the arithmetic Nagano warned of in 1941: a two-front empire spending fuel that a one-front war would never have had to divide." +
             (flags.delayedStrikePath === "strike"
-              ? " The strike went in on the surprise this operation still had left rather than a confirmed picture of what it actually hit, and this staff is now allocating fuel against results it can't yet fully verify."
+              ? " The strike went in on the surprise this operation still had left rather than a confirmed picture of what it hit, and this staff is now allocating fuel against results it can't yet fully verify."
               : flags.delayedStrikePath === "reconnoiter"
               ? " The reconnaissance this staff insisted on came back, and the picture it confirmed of a Two-Ocean Navy Act two and a half years further along than the historical attack ever had to face isn't the kind of intelligence that makes this fuel allocation easier to justify either way it's spent."
               : "") +
             (flags.resourceFieldsPath === "moveFast"
-              ? " Whether the fast landing actually beat the demolition teams to the fields is the number this whole ledger is really waiting on, and it isn't confirmed yet."
+              ? " Whether the fast landing beat the demolition teams to the fields is the number this whole ledger is really waiting on, and it isn't confirmed yet."
               : flags.resourceFieldsPath === "planForDamage"
               ? " This ledger was built assuming damaged fields from the start, which at least means today's numbers aren't a downward surprise on top of everything else already being allocated against a two-front shortfall."
               : ""),
           choices: [
             {
-              label: "Prioritize the fleet: the Pacific war is still the one this navy actually needs to fight",
+              label: "Prioritise the fleet: the Pacific war is still the one this navy needs to fight",
               advisor: { name: "Toyoda", position: "The Pacific war is the one the Navy needs to win, and the fleet needs fuel to remain a fleet more than the army needs it for garrison duty in Siberia." },
               setFlags: { fuelLedgerPath: "fleet" },
               impact: { manpower: 1, fuel: -1, initiative: 0 },
@@ -696,7 +696,7 @@
                 "Speculative. The fleet gets priority, and the Kwantung Army's Siberian position is no longer held at full strength. One front's readiness is quietly reduced to preserve the other's fuel.",
             },
             {
-              label: "Prioritize the army: the northern front IGHQ chose to open still has to be sustained on its own terms",
+              label: "Prioritise the army: the northern front IGHQ chose to open still has to be sustained on its own terms",
               advisor: { name: "Tojo", position: "A second front does not get starved the moment it becomes inconvenient to the Navy, and the army must have what it needs to hold what it was ordered to hold." },
               setFlags: { fuelLedgerPath: "army" },
               impact: { manpower: -1, fuel: 1, initiative: 0 },
@@ -707,13 +707,13 @@
             ...(meters.initiative >= 6
               ? [
                   {
-                    label: "Force genuine unified allocation: break the structural split where the Army controls captured oil and the Navy consumes most of it",
+                    label: "Force unified allocation: break the structural split where the Army controls captured oil and the Navy consumes most of it",
                     advisor: { name: "Nagano", position: "The Army administers the oilfields and the fleet burns most of what comes out of them. That arrangement was never designed, it costs fuel neither service can account for, and it needs one ledger instead of two." },
                     setFlags: { fuelLedgerPath: "unified" },
                     impact: { manpower: -2, fuel: 2, initiative: -1 },
                     next: "aSecondArmisticeQuestion44",
                     outcome:
-                      "A real, documented dysfunction, not an invented one: captured oil infrastructure in the resource area fell under Army administrative control from the occupation onward, while the Navy's own peacetime consumption estimate, 17.6 million barrels a year against the Army's 5.7 million, made it by far the larger claimant on what that infrastructure actually produced. Two separate procurement systems, two separate depot networks, and by some documented accounts entire cargoes withheld by one service from the other rather than pooled, wasted fuel neither front's own shortage could actually afford. Forcing a single ledger doesn't create fuel that doesn't exist. It stops losing what already does to an administrative seam nobody originally intended.",
+                      "A real, documented dysfunction, not an invented one: captured oil infrastructure in the resource area fell under Army administrative control from the occupation onward, while the Navy's own peacetime consumption estimate, 17.6 million barrels a year against the Army's 5.7 million, made it by far the larger claimant on what that infrastructure produced. Two separate procurement systems, two separate depot networks, and by some documented accounts entire cargoes withheld by one service from the other rather than pooled, wasted fuel neither front's own shortage could afford. Forcing a single ledger doesn't create fuel that doesn't exist. It stops losing what already does to an administrative seam nobody originally intended.",
                   },
                 ]
               : []),
@@ -726,9 +726,9 @@
           title: "A Second Front's Own Bill Comes Due",
           historicalRecord: false,
           situation:
-            "Speculative. Whether the delayed Southern Operation was rushed or deliberate, its results confirm what the detour has been building toward since Kantokuen was approved: a war fought in two sequential pieces does worse on both fronts than one undivided war. IGHQ's remaining choice is less about strategy than about how honestly to account for the position two years of sequential wars have produced." +
+            "Speculative. Whether the delayed Southern Operation was rushed or deliberate, its results confirm what the detour has been building towards since Kantokuen was approved: a war fought in two sequential pieces does worse on both fronts than one undivided war. IGHQ's remaining choice is less about strategy than about how honestly to account for the position two years of sequential wars have produced." +
             (flags.fuelLedgerResult === "helped"
-              ? " The fuel gamble at least paid off: the Pacific fleet got real weeks out of what the Kwantung Army gave up, one of the few line items in this whole two-front reckoning that came back showing a genuine return rather than a straight loss."
+              ? " The fuel gamble at least paid off: the Pacific fleet got real weeks out of what the Kwantung Army gave up, one of the few line items in this whole two-front reckoning that came back showing a return rather than a straight loss."
               : flags.fuelLedgerResult === "costly"
               ? " The fuel gamble didn't pay off: the Kwantung Army's thinner Siberian position bought the fleet a gain too marginal to show clearly in this accounting, one more line item in a two-front war's ledger that reads as cost without a matching return."
               : ""),
@@ -760,7 +760,7 @@
                     impact: { manpower: -1, fuel: 1, initiative: -1 },
                     next: "theBelatedReckoning45",
                     outcome:
-                      "The Total War Research Institute, a genuine Cabinet Office body of Japan's own top mid-career analysts, gathered in the summer of 1941 and told the actual Japanese cabinet directly that a war against the United States would end in defeat, a prediction that turned out accurate down to details its own authors had no way to know, everything short of the atomic bomb. The report was heard, in full, over two days, and changed nothing about the decision already being made. Binding this command to act on its own accounting in advance, rather than letting the finding arrive and quietly go nowhere the way the real one did, is the one thing the historical version of this moment never actually tried.",
+                      "The Total War Research Institute, a Cabinet Office body of Japan's own top mid-career analysts, gathered in the summer of 1941 and told the actual Japanese cabinet directly that a war against the United States would end in defeat, a prediction that turned out accurate down to details its own authors had no way to know, everything short of the atomic bomb. The report was heard, in full, over two days, and changed nothing about the decision already being made. Binding this command to act on its own accounting in advance, rather than letting the finding arrive and quietly go nowhere the way the real one did, is the one thing the historical version of this moment never tried.",
                   },
                 ]
               : []),
@@ -775,7 +775,7 @@
           noFlavor: true,
           situation:
             "Speculative. Japan reaches 1945 having fought two wars in sequence: a Siberian gambit" +
-            (flags.siberianPath === "holdGains" ? ", held through a hard winter at real cost, " : flags.siberianPath === "withdraw" ? ", conceded once the winter made the cost clear, " : flags.siberianPath === "pressWest" ? ", pushed toward a German link-up several thousand kilometers of Siberian terrain never let it reach, " : ", ") +
+            (flags.siberianPath === "holdGains" ? ", held through a hard winter at real cost, " : flags.siberianPath === "withdraw" ? ", conceded once the winter made the cost clear, " : flags.siberianPath === "pressWest" ? ", pushed towards a German link-up several thousand kilometres of Siberian terrain never let it reach, " : ", ") +
             "then a Southern Operation launched years behind the embargo clock." +
             (flags.delayedStrikePath === "strike"
               ? " That operation opened on the same surprise the historical attack used, against a fleet the real Two-Ocean Navy Act had two and a half more years to build than the historical one ever faced."
@@ -785,13 +785,13 @@
             (flags.resourceFieldsPath === "moveFast"
               ? " Whether the resource fields were reached before their own demolition or after was answered by the landing itself, not by this staff's own planning assumptions."
               : flags.resourceFieldsPath === "planForDamage"
-              ? " The resource fields were planned for as damaged from the outset, whatever they actually turned out to be, and that planning discipline is the one part of this operation's fuel math that wasn't left to hope."
+              ? " The resource fields were planned for as damaged from the outset, whatever they turned out to be, and that planning discipline is the one part of this operation's fuel math that wasn't left to hope."
               : " Whatever oil and rubber the resource area eventually provided arrived too late to offset what a delayed war and a divided, twice-committed army both cost.") +
             "" +
             (flags.armisticeQuestionPath === "accounting"
               ? " The staff at least knows, in writing, what the two-front choice really cost. Whatever gets decided from here starts from an honest number instead of an optimistic guess."
               : flags.armisticeQuestionPath === "boundInAdvance"
-              ? " This staff commissioned that accounting already bound to act on it, the one thing the real 1941 version of this moment never actually tried. Whatever gets decided from here isn't just informed by the honest number. It's already committed to following where that number points."
+              ? " This staff commissioned that accounting already bound to act on it, the one thing the real 1941 version of this moment never tried. Whatever gets decided from here isn't just informed by the honest number. It's already committed to following where that number points."
               : ""),
           choices: [
             {
@@ -821,7 +821,7 @@
                     impact: { manpower: -3, fuel: 0, initiative: 2 },
                     next: "kantokuenFinalWord46",
                     outcome:
-                      "The real historical version of this instinct, the Kyujo incident, an actual coup attempt against the Emperor's own surrender broadcast, came within hours of succeeding using officers who had fought one exhausting war, not two. An army and a war ministry worn down by a Siberian gambit and a Southern Operation both is, if anything, a more receptive audience for exactly this argument than the historical one was, not a less receptive one. Whether that makes the outcome more likely to succeed or simply louder on its way to the same failure the historical attempt met is a question this timeline's own exhaustion doesn't get to answer any more clearly than the real one did.",
+                      "The real historical version of this instinct, the Kyujo incident, an actual coup attempt against the Emperor's own surrender broadcast, came within hours of succeeding using officers who had fought one exhausting war, not two. An army and a war ministry worn down by a Siberian gambit and a Southern Operation both is, if anything, a more receptive audience for this argument than the historical one was, not a less receptive one. Whether that makes the outcome more likely to succeed or simply louder on its way to the same failure the historical attempt met is a question this timeline's own exhaustion doesn't get to answer any more clearly than the real one did.",
                   },
                 ]
               : []),
@@ -834,11 +834,11 @@
           title: "Two Fleets, Neither Blooded",
           historicalRecord: false,
           situation:
-            "Speculative. Two fleets meet that neither side's doctrine was built to fight. Japan's carrier air groups are still the elite prewar force that never bled at Midway or in the Solomons, but they have not improved: the Japanese naval air training system was never expanded beyond what a short war needed, because this timeline never produced the crisis that forced Tokyo to expand it. American naval aviation has had two and a half more years of a wartime aircraft industry and a training program that turns out many more pilots. Neither air group has fought the other.",
+            "Speculative. Two fleets meet that neither side's doctrine was built to fight. Japan's carrier air groups are still the elite prewar force that never bled at Midway or in the Solomons, but they have not improved: the Japanese naval air training system was never expanded beyond what a short war needed, because this timeline never produced the crisis that forced Tokyo to expand it. American naval aviation has had two and a half more years of a wartime aircraft industry and a training programme that turns out many more pilots. Neither air group has fought the other.",
           choices: [
             {
               label: "Trust the veterans: commit the fleet's experienced aircrew to a decisive engagement on skill this timeline never let America's newer pilots prove against Japan specifically",
-              advisor: { name: "Ozawa", position: "The aircrews that fought over Malaya and the Indian Ocean have never met American carrier aviation, and that gap may favor them more than the American aircraft numbers suggest." },
+              advisor: { name: "Ozawa", position: "The aircrews that fought over Malaya and the Indian Ocean have never met American carrier aviation, and that gap may favour them more than the American aircraft numbers suggest." },
               setFlags: { unbloodiedFleetsPath: "trustVeterans" },
               impact: { manpower: -3, fuel: -2, initiative: 2 },
               next: "kantokuenFinalWord46",
@@ -854,7 +854,7 @@
               gateCheck: { meter: "fuel", threshold: -5, label: "Matériel" },
               next: "kantokuenFinalWord46",
               outcome:
-                "Speculative. The cautious wager: an untested air group keeps its reputation because it is never tested, at the price of the decisive engagement the operation was meant to deliver. Whether an unresolved question is worth more than a result, win or lose, cannot be judged until long afterward.",
+                "Speculative. The cautious wager: an untested air group keeps its reputation because it is never tested, at the price of the decisive engagement the operation was meant to deliver. Whether an unresolved question is worth more than a result, win or lose, cannot be judged until long afterwards.",
             },
           ],
         };
@@ -895,7 +895,7 @@
           title: "Indochina and the Embargo Question",
           historicalRecord: true,
           situation:
-            "With Vichy France in no position to resist, the Army is pushing to occupy the whole of French Indochina rather than the limited northern access already secured, completing the encirclement of the Southern Resource Area's approaches. The Navy has quietly dreaded exactly this move for months: roughly eighty percent of Japan's oil comes from the United States, and a full occupation is the most likely trigger for a total embargo, which would leave the fleet about eighteen months of fuel.",
+            "With Vichy France in no position to resist, the Army is pushing to occupy the whole of French Indochina rather than the limited northern access already secured, completing the encirclement of the Southern Resource Area's approaches. The Navy has quietly dreaded this move for months: roughly eighty per cent of Japan's oil comes from the United States, and a full occupation is the most likely trigger for a total embargo, which would leave the fleet about eighteen months of fuel.",
           choices: [
             {
               label: "Proceed with the full occupation of southern Indochina",
@@ -909,12 +909,12 @@
             },
             {
               label: "Negotiate limited basing and transit rights instead: stop short of full occupation",
-              advisor: { name: "Nomura", position: "Full occupation would close the negotiating options Nomura has left, and he is the one who must sit across from Secretary Hull afterward." },
+              advisor: { name: "Nomura", position: "Full occupation would close the negotiating options Nomura has left, and he is the one who must sit across from Secretary Hull afterwards." },
               setFlags: { indochinaPath: "limited", suspicion: (flags.suspicion || 0) + 1 },
               impact: { manpower: 1, fuel: 1, initiative: -2 },
               next: "novemberUltimatum41",
               outcome:
-                "A modeled alternative, close to the cautious course Ambassador Nomura's cables argued for. Limited transit rights give most of the military value, staging bases within range of Malaya and the Indies, without the diplomatic cost of full occupation, and any embargo comes later and may be partial. Whether Washington would read restraint as an opening or as a slower version of the same expansion is not something the record settles.",
+                "A modelled alternative, close to the cautious course Ambassador Nomura's cables argued for. Limited transit rights give most of the military value, staging bases within range of Malaya and the Indies, without the diplomatic cost of full occupation, and any embargo comes later and may be partial. Whether Washington would read restraint as an opening or as a slower version of the same expansion is not something the record settles.",
             },
             {
               label: "Occupy in stages: take key ports and airfields first, hold the rest in reserve as leverage while watching Washington's response",
@@ -923,7 +923,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "novemberUltimatum41",
               outcome:
-                "A modeled alternative: key ports and airfields taken at once, and the rest of the colony left unoccupied as a card in hand. Historians are divided on whether a staged occupation would have brought the same freeze order or bought time, and the game does not pick a side. Tokyo keeps a decision that the full occupation made for it in the real war.",
+                "A modelled alternative: key ports and airfields taken at once, and the rest of the colony left unoccupied as a card in hand. Historians are divided on whether a staged occupation would have brought the same freeze order or bought time, and the game does not pick a side. Tokyo keeps a decision that the full occupation made for it in the real war.",
             },
           ],
         };
@@ -937,7 +937,7 @@
             "Secretary of State Hull's note of November 26 demands a complete Japanese withdrawal from China and Indochina in return for lifting the embargo. Every faction in the government reads it as an ultimatum, whatever Washington calls it. Prince Konoe, who resigned as prime minister in October, never arranged the summit with Roosevelt he had worked on for months. The Imperial Conference has to decide within days whether to confirm the war deadline already agreed in principle, or to try once more to extend the talks against odds nobody in the room thinks are good.",
           choices: [
             {
-              label: "Confirm the deadline: proceed toward the Southern Operation and the opening strike",
+              label: "Confirm the deadline: proceed towards the Southern Operation and the opening strike",
               advisor: { name: "Tojo", position: "The Hull Note asks Japan to surrender everything built since Manchuria, unilaterally and on trust, and further negotiation will not change those terms." },
               historical: true,
               setFlags: { novemberPath: "confirmed" },
@@ -955,7 +955,7 @@
               gateCheck: { meter: "fuel", threshold: -4, label: "Matériel" },
               next: "pearlHarbor41",
               outcome:
-                "A modeled alternative, close to the position Foreign Minister Togo held before he went along with the war decision. An extension buys weeks and no breakthrough, because Hull's terms were not likely to move and the embargo's clock keeps running. It changes something smaller and internal: the government has visibly asked for more time before choosing war, which counts for little with the war ministry's hardliners.",
+                "A modelled alternative, close to the position Foreign Minister Togo held before he went along with the war decision. An extension buys weeks and no breakthrough, because Hull's terms were not likely to move and the embargo's clock keeps running. It changes something smaller and internal: the government has visibly asked for more time before choosing war, which counts for little with the war ministry's hardliners.",
             },
             {
               label: "Counter-offer a partial withdrawal: pull out of southern Indochina while keeping northern positions and China off the table entirely",
@@ -1001,7 +1001,7 @@
               gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
               next: "unhinderedSouth42",
               outcome:
-                "A modeled alternative that the Naval General Staff argued and lost before Yamamoto's plan carried the day. Without a Hawaii strike there is no Pearl Harbor to unite American opinion at once. A Congress that spent 1941 divided over intervention in Europe must decide, on its own timetable, whether Japanese landings half a world away justify a two-ocean war. The Southern Operation runs faster and better supplied with every carrier committed to it. America still has an intact Pacific Fleet.",
+                "A modelled alternative that the Naval General Staff argued and lost before Yamamoto's plan carried the day. Without a Hawaii strike there is no Pearl Harbor to unite American opinion at once. A Congress that spent 1941 divided over intervention in Europe must decide, on its own timetable, whether Japanese landings half a world away justify a two-ocean war. The Southern Operation runs faster and better supplied with every carrier committed to it. America still has an intact Pacific Fleet.",
             },
             {
               label: "Execute the strike with orders for a follow-up wave against the oil tanks and the dockyards",
@@ -1028,7 +1028,7 @@
                 },
               ],
               outcome:
-                "A modeled alternative. Some of Nagumo's own staff argued for a follow-up strike after the real attack, and the commander declined it. Here the order is given in advance, and the risk to the carriers is taken on purpose.",
+                "A modelled alternative. Some of Nagumo's own staff argued for a follow-up strike after the real attack, and the commander declined it. Here the order is given in advance, and the risk to the carriers is taken on purpose.",
             },
           ],
         };
@@ -1039,14 +1039,14 @@
           title: "The Road to Rangoon",
           historicalRecord: true,
           situation:
-            "Fifteenth Army's drive into Burma is arguably the cleanest strategic objective of the whole Southern Operation: Rangoon's port and the road running north from it are the only route still supplying Chiang Kai-shek's government with Western war material, and cutting it starves China's resistance at the source rather than fighting through it directly. Lieutenant General Iida's divisions are pushing through jungle terrain no prewar staff study rated as passable this fast, racing a mixed British, Indian and Burmese defense and the first divisions of the Chinese Expeditionary Force, which Chiang sent across the border, after months of British hesitation, to help hold the road that keeps his government supplied." +
+            "Fifteenth Army's drive into Burma is arguably the cleanest strategic objective of the whole Southern Operation: Rangoon's port and the road running north from it are the only route still supplying Chiang Kai-shek's government with Western war material, and cutting it starves China's resistance at the source rather than fighting through it directly. Lieutenant General Iida's divisions are pushing through jungle no prewar staff study rated passable this fast. Against them stand a mixed British, Indian and Burmese defence and the first divisions of the Chinese Expeditionary Force, which Chiang sent across the border after months of British hesitation to help hold the road that keeps his government supplied." +
             (flags.openingVector === "southBlitz"
               ? " This campaign runs regardless of what happened at Hawaii. Burma was always the Army's war, not the Navy's, and Fifteenth Army's timetable was never built around Pearl Harbor at all."
               : "") +
             (flags.congressResult === "divided"
               ? " Washington's own Congress, still divided without a Pearl Harbor to unify it, isn't a variable Fifteenth Army's own staff tracks directly, but the wider bet it represents, that this war can be fought and won piece by piece before American opinion catches up, is the same bet this jungle campaign is quietly relying on too."
               : flags.congressResult === "unified"
-              ? " Washington's Congress unified over Manila and Singapore's fall despite never having its Pearl Harbor, a fact Fifteenth Army's own staff has no direct stake in but that quietly changes the shape of the war Japan is fighting toward: a fully mobilized America, not a divided one, waiting at the end of it."
+              ? " Washington's Congress unified over Manila and Singapore's fall despite never having its Pearl Harbor, a fact Fifteenth Army's own staff has no direct stake in but that quietly changes the shape of the war Japan is fighting towards: a fully mobilised America, not a divided one, waiting at the end of it."
               : ""),
           choices: [
             {
@@ -1066,18 +1066,18 @@
               impact: { manpower: 1, fuel: -1, initiative: -1 },
               next: "indianOceanRaid42",
               outcome:
-                "A modeled alternative. A slower advance still takes Rangoon, weeks later, and lets more of the retreating British, Indian and Chinese forces escape north with their equipment. That is a fair trade for the harder campaign toward Assam, which this path is better prepared for, and China keeps its supply line a little longer.",
+                "A modelled alternative. A slower advance still takes Rangoon, weeks later, and lets more of the retreating British, Indian and Chinese forces escape north with their equipment. That is a fair trade for the harder campaign towards Assam, which this course is better prepared for, and China keeps its supply line a little longer.",
             },
             ...(meters.initiative >= 6
               ? [
                   {
-                    label: "Divert divisions earmarked for Burma toward a genuine invasion of Ceylon, over the Army's real historical objection",
+                    label: "Divert divisions earmarked for Burma towards an invasion of Ceylon, over the Army's real historical objection",
                     advisor: { name: "Sugiyama", position: "The Navy has asked for these divisions three times and been refused, because Burma and the mainland already claim more of the army than it can supply, but at this rate of advance refusing is no longer clearly the more disciplined course." },
                     setFlags: { ceylonPath: "invade" },
                     impact: { manpower: -3, fuel: -2, initiative: -1 },
                     next: "indianOceanRaid42",
                     outcome:
-                      "The actual historical refusal, reversed: the Imperial Army declined to allocate troops for a Ceylon invasion in 1942, over the Navy's real objections that the opportunity wouldn't hold. Churchill himself later called the moment Japan's fleet turned toward Ceylon the single most dangerous of the entire war for Britain, by his own account worse than anything the Battle of Britain produced. What an actual invasion would have achieved, control of the Indian Ocean, isolation of Middle Eastern oil from Britain's war effort, is a question the historical refusal never let anyone test. This path spends real divisions finding out.",
+                      "The actual historical refusal, reversed: the Imperial Army declined to allocate troops for a Ceylon invasion in 1942, over the Navy's real objections that the opportunity wouldn't hold. Churchill himself later called the moment Japan's fleet turned towards Ceylon the single most dangerous of the entire war for Britain, by his own account worse than anything the Battle of Britain produced. What an actual invasion would have achieved, control of the Indian Ocean, isolation of Middle Eastern oil from Britain's war effort, is a question the historical refusal never let anyone test. This command spends real divisions finding out.",
                   },
                 ]
               : []),
@@ -1090,7 +1090,7 @@
               gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
               next: "indianOceanRaid42",
               outcome:
-                "A modeled alternative. The northern column outruns its supply and reaches Toungoo as a Chinese division is digging in there. Rangoon falls to the main body on schedule, and the road north is closed a few weeks sooner at the price of a division stretched thin.",
+                "A modelled alternative. The northern column outruns its supply and reaches Toungoo as a Chinese division is digging in there. Rangoon falls to the main body on schedule, and the road north is closed a few weeks sooner at the price of a division stretched thin.",
             },
           ],
         };
@@ -1101,7 +1101,7 @@
           title: "The Road to Rangoon, Months Late",
           historicalRecord: false,
           situation:
-            "Speculative. Fifteenth Army's drive into Burma, thinned by months of shipping diverted to the Australia gamble, is only now getting properly under way, long after the window in which the real campaign was won. Rangoon's port and the road running north from it are still the objective; whether they're still worth the same price is a different question. British and Chinese forces have had the better part of a year, not weeks, to reinforce a city the historical Fifteenth Army took before its defenders had time to organize a serious answer." +
+            "Speculative. Fifteenth Army's drive into Burma, thinned by months of shipping diverted to the Australia gamble, is only now getting properly under way, long after the window in which the real campaign was won. Rangoon's port and the road running north from it are still the objective; whether they're still worth the same price is a different question. British and Chinese forces have had the better part of a year, not weeks, to reinforce a city the historical Fifteenth Army took before its defenders had time to organise a serious answer." +
             (flags.openingVector === "southBlitz"
               ? " This campaign runs regardless of what happened at Hawaii. Burma was always the Army's war, not the Navy's, and Fifteenth Army's timetable was never built around Pearl Harbor at all, even if this specific timetable has clearly been built around something else instead."
               : "") +
@@ -1110,7 +1110,7 @@
               : " The Australia gamble that delayed this campaign bought nothing: a failed landing, real tonnage spent, and a Fifteenth Army paying for someone else's failure with a Burma campaign this understrength was never supposed to fight."),
           choices: [
             {
-              label: "Press the drive at speed regardless of the delay: take Rangoon before the reinforced defense hardens further",
+              label: "Press the drive at speed regardless of the delay: take Rangoon before the reinforced defence hardens further",
               advisor: { name: "Iida", position: "The window the plan was built for has already been lost, and a late start is no reason to lose the city as well by moving slowly." },
               setFlags: { burmaPath: "speedDelayed" },
               impact: { manpower: -2, fuel: 0, initiative: 1 },
@@ -1118,7 +1118,7 @@
               gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
               next: flags.openingVector === "southBlitz" ? "washingtonDecides42" : "bataanPOWQuestion42",
               outcome:
-                "The historical Fifteenth Army took Rangoon on March 8, 1942, before its defenders had time to organize a serious answer. This division, arriving months later against a city that's had the whole intervening stretch to reinforce, still takes it, but at a cost the historical timetable never had to pay: British and Chinese forces extract a slower, more contested withdrawal than the real one, and the Burma Road closes later and more expensively than it did in the actual war.",
+                "The historical Fifteenth Army took Rangoon on March 8, 1942, before its defenders had time to organise a serious answer. This division, arriving months later against a city that's had the whole intervening stretch to reinforce, still takes it, but at a cost the historical timetable never had to pay: British and Chinese forces extract a slower, more contested withdrawal than the real one, and the Burma Road closes later and more expensively than it did in the actual war.",
             },
             {
               label: "Advance methodically: accept an even longer delay rather than spend this weakened division on speed",
@@ -1127,7 +1127,7 @@
               impact: { manpower: 1, fuel: -1, initiative: -2 },
               next: flags.openingVector === "southBlitz" ? "washingtonDecides42" : "bataanPOWQuestion42",
               outcome:
-                "A slower version of an already-late campaign. Rangoon falls eventually, well outside the window the historical March 8th date represents, having let considerably more of the reinforced British-Indian and Chinese defense escape north intact than either the historical campaign or a faster version of this delayed one would have allowed. What it preserves is the division itself, spent thin already by the Australia detour and not spent further here.",
+                "A slower version of an already-late campaign. Rangoon falls eventually, well outside the window the historical March 8th date represents, having let considerably more of the reinforced British-Indian and Chinese defence escape north intact than either the historical campaign or a faster version of this delayed one would have allowed. What it preserves is the division itself, spent thin already by the Australia detour and not spent further here.",
             },
           ],
         };
@@ -1148,7 +1148,7 @@
               impact: { manpower: 1, fuel: 0, initiative: 1 },
               next: "doolittleRaid42",
               outcome:
-                "What happened. The prisoners walk and ride toward Camp O'Donnell over the following week, under guards who treat them with little regard for their lives, on a supply and medical plan built for a third of their number. Thousands die on the march, from beating, exhaustion, disease and neglect. Estimates run from 5,000 to 18,000 Filipinos and several hundred Americans. The death rate in Japanese camps was high throughout the war: about 27 percent of Western prisoners held by Japan died, against about 4 percent of those held by Germany and Italy. At the Pantingan River, 350 to 400 surrendered Filipino officers and NCOs are executed on the initiative of Colonel Masanobu Tsuji, against Homma's stated wish that the prisoners be moved without incident. Whether a commander who ordered none of it bears command responsibility for what his delegated authority produced was the question before the Manila tribunal that tried Homma in 1945–46. He was convicted and executed in April 1946.",
+                "What happened. The prisoners walk and ride towards Camp O'Donnell over the following week, under guards who treat them with little regard for their lives, on a supply and medical plan built for a third of their number. Thousands die on the march, from beating, exhaustion, disease and neglect. Estimates run from 5,000 to 18,000 Filipinos and several hundred Americans. The death rate in Japanese camps was high throughout the war: about 27 per cent of Western prisoners held by Japan died, against about 4 per cent of those held by Germany and Italy. At the Pantingan River, 350 to 400 surrendered Filipino officers and NCOs are executed on the initiative of Colonel Masanobu Tsuji, against Homma's stated wish that the prisoners be moved without incident. Whether a commander who ordered none of it bears command responsibility for what his delegated authority produced was the question before the Manila tribunal that tried Homma in 1945–46. He was convicted and executed in April 1946.",
             },
             {
               label: "Personally order humane transport standards for the entire march, backed by real enforcement down the chain of command",
@@ -1175,18 +1175,18 @@
                 },
               ],
               outcome:
-                "A modeled alternative. Homma takes his attention from the siege of Corregidor and treats the prisoners as his own responsibility instead of a delegated detail. Whether the men marching notice depends on whether an order from Manila survives officers in the field who do not share it, which is the same question Homma's defense argued at his tribunal.",
+                "A modelled alternative. Homma takes his attention from the siege of Corregidor and treats the prisoners as his own responsibility instead of a delegated detail. Whether the men marching notice depends on whether an order from Manila survives officers in the field who do not share it, which is the same question Homma's defence argued at his tribunal.",
             },
             ...(meters.fuel >= 6
               ? [
                   {
-                    label: "Divert real transport capacity, trucks and rail cars pulled from Corregidor's own siege supply, to actually move this many men rather than just order it",
+                    label: "Divert real transport capacity, trucks and rail cars pulled from Corregidor's own siege supply, to move this many men rather than just order it",
                     advisor: { name: "Kawane", position: "An order solves nothing if the trucks do not exist, and the command needs the transport the number of prisoners requires, after which the order enforces itself." },
                     setFlags: { bataanPath: "resourced" },
                     impact: { manpower: -3, fuel: -3, initiative: 1 },
                     next: "doolittleRaid42",
                     outcome:
-                      "The version of this decision that answers the actual bottleneck rather than the command's attention to it: real trucks and rail capacity, taken directly from Corregidor's own siege supply, move prisoners at something closer to the rate 78,000 men actually requires. Corregidor's own reduction slows measurably for it. What this buys isn't a clean outcome, disease and the general chaos of a surrender twice the planned size still cost real lives, but it removes the specific bottleneck, insufficient transport capacity, that the historical march never had answered at any level of the command, ordered or not.",
+                      "The version of this decision that answers the actual bottleneck rather than the command's attention to it: real trucks and rail capacity, taken directly from Corregidor's own siege supply, move prisoners at something closer to the rate 78,000 men requires. Corregidor's own reduction slows measurably for it. What this buys isn't a clean outcome, disease and the general chaos of a surrender twice the planned size still cost real lives, but it removes the specific bottleneck, insufficient transport capacity, that the historical march never had answered at any level of the command, ordered or not.",
                   },
                 ]
               : []),
@@ -1201,7 +1201,7 @@
           situation:
             "Sixteen twin-engine Army bombers, launched from a carrier far outside the range the Navy thought possible, have bombed Tokyo, Yokohama and four other cities. The damage is small by the standards of the war to come: Japanese records give some 87 civilians killed, and accounts vary. The embarrassment is large. The home islands were supposed to be safe from air attack, and the services had told the Emperor so. There is nothing left of the raid to answer militarily. The question is how urgently the gap that let it happen has to be closed." +
             (flags.ceylonPath === "invade"
-              ? " The timing could not be worse: the divisions and the fleet attention an actual Ceylon invasion demands are exactly what a homeland already this embarrassed would like back, and there is no honest way to have both a serious Indian Ocean campaign and a full-throated response to a raid that reached the Emperor's own capital."
+              ? " The timing could not be worse: the divisions and the fleet attention an actual Ceylon invasion demands are what a homeland already this embarrassed would like back, and there is no honest way to have both a serious Indian Ocean campaign and a full-throated response to a raid that reached the Emperor's own capital."
               : ""),
           choices: [
             {
@@ -1212,7 +1212,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 2 },
               next: "coralSea42",
               outcome:
-                "What happened, more or less. The raid did not create the case for Midway, which Yamamoto had been arguing already, but it left the plan's remaining skeptics in the Naval General Staff with little to say, and the operation is approved within days on a timetable that leaves little room to absorb the lessons of Coral Sea.",
+                "What happened, more or less. The raid did not create the case for Midway, which Yamamoto was already arguing, but it left the plan's remaining sceptics in the Naval General Staff with little to say. The operation is approved within days, on a timetable that leaves little room to absorb the lessons of Coral Sea.",
             },
             {
               label: "Treat it as a propaganda embarrassment, not a strategic one: decline to let it accelerate operations already running on their own schedule",
@@ -1223,7 +1223,7 @@
               gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
               next: "coralSea42",
               outcome:
-                "A modeled alternative, built on the skeptical view that existed in the Naval General Staff before the raid. The raid killed few people and destroyed little, and a slower, better prepared answer to the gap it exposed is a fair reading of the military stakes. It gives up the urgency that pushed the Midway operation through in the real war, and Midway's planning gets the extra weeks its critics wanted.",
+                "A modelled alternative, built on the sceptical view that existed in the Naval General Staff before the raid. The raid killed few people and destroyed little, and a slower, better prepared answer to the gap it exposed is a fair reading of the military stakes. It gives up the urgency that pushed the Midway operation through in the real war, and Midway's planning gets the extra weeks its critics wanted.",
             },
             {
               label: "Extend the picket line to a thousand miles out and ask the Army to move fighters to the home islands",
@@ -1231,7 +1231,7 @@
               impact: { manpower: 1, fuel: -1, initiative: 0 },
               next: "coralSea42",
               outcome:
-                "A modeled alternative. Patrol boats are sent out beyond the old line and an Army fighter group is moved to the home islands. It takes boats and aircraft from other tasks, and it does not stop the next raid from coming in from a different direction.",
+                "A modelled alternative. Patrol boats are sent out beyond the old line and an Army fighter group is moved to the home islands. It takes boats and aircraft from other tasks, and it does not stop the next raid from coming in from a different direction.",
             },
           ],
         };
@@ -1242,13 +1242,13 @@
           title: "The Captured Airmen",
           historicalRecord: true,
           situation:
-            "Eight of the raid's eighty airmen were captured after their aircraft went down in Japanese-held China. A military tribunal has tried them with no meaningful defense on a charge of strafing civilians, which the crews deny and for which there is no independent evidence. It has sentenced all eight to death, and Imperial Headquarters must decide whether to carry the sentences out and how many. A separate campaign is already under way regardless of their fate: General Hata's China Expeditionary Army is advancing into Zhejiang and Jiangxi, where villagers sheltered the raid's other crews. Estimates of the civilian dead run from tens of thousands to several hundred thousand, and no count settles the range. The method is not in dispute: whole villages were treated as guilty for the help given to American airmen." +
+            "Eight of the raid's eighty airmen were captured after their aircraft went down in Japanese-held China. A military tribunal has tried them with no meaningful defence on a charge of strafing civilians, which the crews deny and for which there is no independent evidence. It has sentenced all eight to death, and Imperial Headquarters must decide whether to carry the sentences out and how many. A separate campaign is already under way regardless of their fate: General Hata's China Expeditionary Army is advancing into Zhejiang and Jiangxi, where villagers sheltered the raid's other crews. Estimates of the civilian dead run from tens of thousands to several hundred thousand, and no count settles the range. The method is not in dispute: whole villages were treated as guilty for the help given to American airmen." +
             (flags.bataanPath === "personalOrder"
-              ? " This isn't the first time this command has had to decide, specifically, how prisoners actually get treated rather than simply delegating the question downward. Bataan asked the same thing of this command four months ago, and whether that earlier order actually held against the officers meant to carry it out is a fact this room already knows the answer to, whatever it decides about these eight men." +
+              ? " This isn't the first time this command has had to decide, specifically, how prisoners get treated rather than simply delegating the question downward. Bataan asked the same thing of this command four months ago, and whether that earlier order held against the officers meant to carry it out is a fact this room already knows the answer to, whatever it decides about these eight men." +
                 (flags.bataanResult === "orderHeld"
                   ? " It held, that time, checked rather than merely issued. Whether this room is prepared to check this decision the same way is a different question than whether it's prepared to issue one."
                   : flags.bataanResult === "orderDefied"
-                  ? " It didn't hold, that time, an order from this command overridden by an officer in the field who disagreed with it. Whatever this room decides about these eight men, the same defiance is available to whoever's actually responsible for carrying the decision out."
+                  ? " It didn't hold, that time, an order from this command overridden by an officer in the field who disagreed with it. Whatever this room decides about these eight men, the same defiance is available to whoever's responsible for carrying the decision out."
                   : "")
               : flags.bataanPath === "delegated"
               ? " Bataan asked this command the same underlying question four months ago and got an answer by default: attention stayed on Corregidor, transport stayed delegated, and thousands of men died on a march this command never personally supervised. Eight specific men and a documented tribunal finding are a different kind of decision than that was, but it's the same command being asked, again, how directly it wants to own what happens to prisoners in its custody."
@@ -1271,7 +1271,7 @@
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "guadalcanal42",
               outcome:
-                "A modeled alternative. Treating the airmen as ordinary prisoners of war costs the command nothing strategically and denies the war ministry's hardliners an execution to use at home as proof of resolve. It does not restore the credibility of Tokyo's air defense, and it does not touch Zhejiang and Jiangxi, where Hata's campaign proceeds on its own orders.",
+                "A modelled alternative. Treating the airmen as ordinary prisoners of war costs the command nothing strategically and denies the war ministry's hardliners an execution to use at home as proof of resolve. It does not restore the credibility of Tokyo's air defence, and it does not touch Zhejiang and Jiangxi, where Hata's campaign proceeds on its own orders.",
             },
           ],
         };
@@ -1294,7 +1294,7 @@
               : ""),
           choices: [
             {
-              label: "Accept the decisive battle Yamamoto wants: commit the fleet toward Midway",
+              label: "Accept the decisive battle Yamamoto wants: commit the fleet towards Midway",
               advisor: { name: "Yamamoto", position: "The Pacific Fleet's carriers are still afloat, each month brings America's shipyards closer to making the war unwinnable, and the carriers should be sunk before that month arrives." },
               historical: true,
               setFlags: { coralSeaPath: "midway" },
@@ -1316,7 +1316,7 @@
                   setFlags: { coralSeaPerimeterBet: "patient" },
                   impact: { manpower: 1, fuel: 1, initiative: 0 },
                   outcome:
-                    "Speculative. Inoue's argument holds up better than Combined Fleet staff expected. A perimeter defended atoll by atoll is expensive for an impatient American public to keep attacking, and for now the arithmetic Yamamoto worried about favors Japan.",
+                    "Speculative. Inoue's argument holds up better than Combined Fleet staff expected. A perimeter defended atoll by atoll is expensive for an impatient American public to keep attacking, and for now the arithmetic Yamamoto worried about favours Japan.",
                 },
                 {
                   weight: (() => { const w = modWeight(40, meters.manpower); return Math.max(5, 100 - w); })(),
@@ -1335,7 +1335,7 @@
               impact: { manpower: 0, fuel: -1, initiative: 1 },
               next: "midway42",
               outcome:
-                "A modeled alternative. The Aleutians operation is cancelled and Junyo and Ryujo sail with the main force. Nagumo's four carriers go to Midway with two more decks beside them, and the Army's landings on Attu and Kiska are put off.",
+                "A modelled alternative. The Aleutians operation is cancelled and Junyo and Ryujo sail with the main force. Nagumo's four carriers go to Midway with two more decks beside them, and the Army's landings on Attu and Kiska are put off.",
             },
           ],
         };
@@ -1346,9 +1346,9 @@
           title: "Midway: The Search for the Decisive Battle",
           historicalRecord: true,
           situation:
-            "Four fleet carriers, Akagi, Kaga, Soryu and Hiryu, approach Midway atoll under Nagumo, on a plan to draw the Pacific Fleet's remaining carriers into a battle that Japan's larger force should win. The plan does not know that American cryptanalysts have read enough of the naval code to identify Midway as the target weeks in advance, or that Yorktown, estimated to need ninety days of repair after Coral Sea, was patched in three days at Pearl Harbor and is sailing as a third carrier.\n\nAn alternative, argued and shelved months ago in the Naval General Staff, would have sent the carriers against Fiji and Samoa to cut the sea lanes between America and Australia, instead of seeking a fleet battle. The fleet has already sailed toward Midway. What remains open is how hard to press the search for American carriers that the staff assumes are not yet there." +
+            "Four fleet carriers, Akagi, Kaga, Soryu and Hiryu, approach Midway atoll under Nagumo, on a plan to draw the Pacific Fleet's remaining carriers into a battle that Japan's larger force should win. The plan does not know that American cryptanalysts have read enough of the naval code to identify Midway as the target weeks in advance. Nor does it know that Yorktown, estimated to need ninety days of repair after Coral Sea, was patched in three days at Pearl Harbor and is sailing as a third carrier.\n\nAn alternative, argued and shelved months ago in the Naval General Staff, would have sent the carriers against Fiji and Samoa to cut the sea lanes between America and Australia, instead of seeking a fleet battle. The fleet has already sailed towards Midway. What remains open is how hard to press the search for American carriers that the staff assumes are not yet there." +
             (flags.doolittlePath === "measured"
-              ? " This plan has the extra weeks its skeptics wanted after the Tokyo raid. Whether that changes anything about what Nagumo's search radars actually find today is a different question entirely."
+              ? " This plan has the extra weeks its sceptics wanted after the Tokyo raid. Whether that changes anything about what Nagumo's search radars find today is a different question entirely."
               : "") +
             (flags.forkYorktownDelayed
               ? " Naval Intelligence's unconfirmed reports of trouble in the American repair yards, if accurate, would mean whatever carrier force is out there tonight is thinner than this plan's own assumptions account for."
@@ -1401,11 +1401,12 @@
               label: "Redirect at sea: abandon the Midway plan, commit the carrier force to the Fiji-Samoa supply line operation instead",
               advisor: { name: "Ugaki", position: "Cutting the sea road between America and Australia forces every reinforcement promised to MacArthur onto a longer route. It is a slower way to win, and it does not stake the carriers on a fleet battle." },
               setFlags: { midwayPath: "diverted", suspicion: (flags.suspicion || 0) + 1, speculativePath: true },
-              // The carriers still sail, to the South Pacific (round 25 review: this order gained fuel and beat the plan as built by five points).
-              impact: { manpower: 1, fuel: 0, initiative: -2 },
+              // The carriers still sail, to the South Pacific, and burn the oil getting there (round 25 review: this order gained fuel and beat the plan
+              // as built by five points; at 0 it still beat it by just over four when Manpower was short).
+              impact: { manpower: 1, fuel: -1, initiative: -2 },
               next: "severSupplyLine42",
               outcome:
-                "A modeled alternative: the operation the Naval General Staff favored before Yamamoto's insistence on a decisive battle won out. The carriers sail against lightly defended islands in the South Pacific and degrade the Australia supply line without risking a fleet carrier against an enemy that was waiting at Midway, which the command cannot know. At the time it looks like caution.",
+                "A modelled alternative: the operation the Naval General Staff favoured before Yamamoto's insistence on a decisive battle won out. The carriers sail against lightly defended islands in the South Pacific and degrade the Australia supply line without risking a fleet carrier against an enemy that was waiting at Midway, which the command cannot know. At the time it looks like caution.",
             },
             {
               label: "Proceed with the plan, and bring the Main Body's battleships up to within a hundred miles of the carriers",
@@ -1446,7 +1447,7 @@
                 },
               ],
               outcome:
-                "A modeled alternative. The Main Body kept three hundred miles behind the carriers in the real plan, and the criticism of that distance began with the battle. Here the battleships come up, and they cost fuel the fleet has little of.",
+                "A modelled alternative. The Main Body kept three hundred miles behind the carriers in the real plan, and the criticism of that distance began with the battle. Here the battleships come up, and they cost fuel the fleet has little of.",
             },
           ],
         };
@@ -1460,7 +1461,7 @@
             "Speculative: here Midway is a Japanese victory and the American carriers are gone. Combined Fleet staff are considering, for the first time without dismissing it, an idea shelved months ago as fantasy: a follow-on strike on Hawaii, perhaps an invasion, while the Pacific Fleet has nothing afloat to contest it. Army planners, consulted briefly and unhappy to be asked, object on grounds that do not depend on the naval battle: Japan has no five spare divisions and not nearly the shipping an invasion and occupation of Hawaii would need. What is being decided is how far the Navy indulges the idea before returning to what it can do.",
           choices: [
             {
-              label: "Push toward Hawaii: commit to raids and reconnaissance in force, testing exactly how far this advantage extends",
+              label: "Push towards Hawaii: commit to raids and reconnaissance in force, testing exactly how far this advantage extends",
               advisor: { name: "Ugaki", position: "Hawaii cannot be held, but raids can make the Americans spend six months learning that, which is worth nearly as much." },
               setFlags: { ascendantPath: "pressHawaii" },
               impact: { manpower: -2, fuel: -3, initiative: 3 },
@@ -1510,7 +1511,7 @@
               next: "theMainlandCrisis44",
               outcome:
                 meters.manpower <= -4
-                  ? "Speculative. The year goes into the resource area's defenses instead of a coordination the alliance never supported, but the men and the staff for a full hardening program are not there: the perimeter is held where it stands and strengthened in a few places. The Pacific war reaches its later years still facing the same American production."
+                  ? "Speculative. The year goes into the resource area's defences instead of a coordination the alliance never supported, but the men and the staff for a full hardening programme are not there: the perimeter is held where it stands and strengthened in a few places. The Pacific war reaches its later years still facing the same American production."
                   : "Speculative. The year goes into making the existing resource empire harder to break, instead of reaching for a coordination that the alliance never supported. The Pacific war reaches its later years from a stronger defensive position and still faces the same American production.",
             },
           ],
@@ -1563,7 +1564,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 1 },
               next: "kokodaTrail42",
               outcome:
-                "The best negotiating position of the war goes unused, and the war continues on its original timetable toward three more years of attrition.",
+                "The best negotiating position of the war goes unused, and the war continues on its original timetable towards three more years of attrition.",
             },
             {
               label: "Explore a negotiated exit now, while the territorial position is still real leverage rather than a memory",
@@ -1599,7 +1600,7 @@
             "Speculative. Yonai's channel through neutral Switzerland carries an offer that the real war ministry never had the position to make: not a plea to bank wartime gains before they slip away, but a proposal from a Japan whose logistics and readiness are good enough that it reads as strength. There is no precedent for how Washington would receive it.",
           choices: [
             {
-              label: "Offer genuine, substantial withdrawal from China in exchange for a negotiated peace recognizing the rest",
+              label: "Offer  substantial withdrawal from China in exchange for a negotiated peace recognising the rest",
               advisor: { name: "Togo", position: "China is the concession that costs the war ministry something, which is why it is the one worth offering, because a peace bought with something real might hold." },
               setFlags: { strongerHandPath: "chinaWithdrawal" },
               impact: { manpower: 0, fuel: 1, initiative: -2 },
@@ -1625,7 +1626,7 @@
                 },
               ],
               outcome:
-                "A modeled alternative. Historians argue over whether a credible offer from strength, instead of desperation, could have found a more receptive Washington than Japan's weaker approaches ever tested. Roosevelt's unconditional surrender policy was still months from being announced at Casablanca, and whether he would have announced it against an adversary negotiating from strength is unknown.",
+                "A modelled alternative. Historians argue over whether a credible offer from strength, instead of desperation, could have found a more receptive Washington than Japan's weaker approaches ever tested. Roosevelt's unconditional surrender policy was still months from being announced at Casablanca, and whether he would have announced it against an adversary negotiating from strength is unknown.",
             },
             {
               label: "Hold the current territorial line as the offer: no further concessions, take the map as it stands or reject it",
@@ -1653,7 +1654,7 @@
                 },
               ],
               outcome:
-                "A modeled alternative: a harder position than Togo favored, betting that a well-run war effort is leverage enough without giving up China. Whether that holds against an American administration with every reason to test the line is open.",
+                "A modelled alternative: a harder position than Togo favoured, betting that a well-run war effort is leverage enough without giving up China. Whether that holds against an American administration with every reason to test the line is open.",
             },
           ],
         };
@@ -1670,7 +1671,8 @@
               label: "Accept a phased withdrawal from the Philippines and Malaya, retaining the Indies as the core of a smaller, negotiated resource sphere",
               advisor: { name: "Togo", position: "A peace on top of every territory the war seized is not on offer, so Japan should keep the resource area that justified the war and let the rest go rather than lose the negotiation trying to keep it all." },
               setFlags: { peaceShapePath: "phasedWithdrawal" },
-              impact: { manpower: 1, fuel: 2, initiative: -1 },
+              // The Indies alone yield less than the sphere did (round 25 review: this beat holding out by more than four points when Manpower was short).
+              impact: { manpower: 1, fuel: 1, initiative: -1 },
               next: "END",
               outcome:
                 "Speculative. A settlement on the resource logic Nagano and the Navy argued from the start: the oil and rubber the war was fought for, kept under a negotiated arrangement, while the Philippines and Malaya revert in phases. It is not the war Japan set out to win. The war ends in 1942, on terms that a strong hand could buy and exhaustion could not, and the three years that followed in the real war do not happen.",
@@ -1700,7 +1702,7 @@
                 },
               ],
               outcome:
-                "A modeled alternative: a more ambitious position than Togo favored, testing what a strong hand is worth instead of settling for the first credible terms. Whether Washington's patience survives an offer that keeps asking for more is what the negotiation is about to show.",
+                "A modelled alternative: a more ambitious position than Togo favoured, testing what a strong hand is worth instead of settling for the first credible terms. Whether Washington's patience survives an offer that keeps asking for more is what the negotiation is about to show.",
             },
           ],
         };
@@ -1777,7 +1779,7 @@
             "With the seaborne invasion of Port Moresby turned back at Coral Sea, Major General Horii's South Seas Detachment is attempting the only alternative: an overland march across the Owen Stanley Range on a single foot-track, carrying supplies on men's backs because no vehicle can follow. The detachment has pushed to within thirty miles of Port Moresby, but the supply line behind it, stretched past what porters can sustain, is failing faster than the advance." + (flags.midwayBattleLine === "close" ? " The battleships that closed up at Midway fired no shot, and the fuel they burned is missed in the south." : ""),
           choices: [
             {
-              label: "Press the final push toward Port Moresby despite the supply collapse behind it",
+              label: "Press the final push towards Port Moresby despite the supply collapse behind it",
               advisor: { name: "Horii", position: "The force has come further than any staff estimate thought possible, and its commander will not be the officer who turns back thirty miles from the objective because a supply line built for half the distance is failing." },
               historical: true,
               setFlags: { kokodaPath: "press" },
@@ -1793,7 +1795,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -2 },
               next: flags.doolittlePath ? "doolittleAirmen42" : "guadalcanal42", // round 25 review: the airmen's trial (August) after Coral Sea and Midway
               outcome:
-                "A modeled alternative, on the supply arithmetic that forced IGHQ's hand in the real war. Withdrawing before the advance exhausts itself keeps more of the detachment for the later fighting in New Guinea, at the price of never testing whether the last thirty miles could have been crossed. Most historians of the campaign judge Port Moresby out of reach given what the track could carry, so an early withdrawal spends fewer lives to reach the same limit.",
+                "A modelled alternative, on the supply arithmetic that forced IGHQ's hand in the real war. Withdrawing before the advance exhausts itself keeps more of the detachment for the later fighting in New Guinea, at the price of never testing whether the last thirty miles could have been crossed. Most historians of the campaign judge Port Moresby out of reach given what the track could carry, so an early withdrawal spends fewer lives to reach the same limit.",
             },
             {
               label: "Halt at Ioribaiwa and hold the high ground until the supply line is rebuilt",
@@ -1801,7 +1803,7 @@
               impact: { manpower: 0, fuel: -1, initiative: -1 },
               next: flags.doolittlePath ? "doolittleAirmen42" : "guadalcanal42", // round 25 review: the airmen's trial (August) after Coral Sea and Midway
               outcome:
-                "A modeled alternative. The South Seas Detachment digs in on the Ioribaiwa ridge, about thirty miles from Port Moresby, and lives on what carriers can bring up the track. It is not driven back by the Australians, and it does not go forward.",
+                "A modelled alternative. The South Seas Detachment digs in on the Ioribaiwa ridge, about thirty miles from Port Moresby, and lives on what carriers can bring up the track. It is not driven back by the Australians, and it does not go forward.",
             },
           ],
         };
@@ -1819,7 +1821,7 @@
               : "") +
             "American Marines have landed on Guadalcanal and seized the unfinished airfield the Navy was building there, Henderson Field, now flying American aircraft against the very supply line it was meant to protect. What follows is not the decisive battle either side planned: six months of night destroyer actions, starvation on both sides of the jungle line, and a steady loss of veteran naval aircrew that Japan's training system cannot replace at this rate." +
             (flags.kokodaPath === "press"
-              ? " Horii's column is still pushing toward Port Moresby on a supply line already failing, a second front bleeding the same limited transport capacity this campaign needs for its own night runs down the Slot."
+              ? " Horii's column is still pushing towards Port Moresby on a supply line already failing, a second front bleeding the same limited transport capacity this campaign needs for its own night runs down the Slot."
               : flags.kokodaPath === "earlyWithdraw"
               ? " The early withdrawal from the Kokoda Track freed transport capacity that, in principle, this campaign could use, though freed capacity and available capacity aren't quite the same thing once Guadalcanal's own demands are counted."
               : "") + (flags.earlyPeacePath === "fightOn" ? " Tokyo decided after Midway to fight on and put out no feelers about terms." : flags.earlyPeacePath === "explore" || flags.earlyPeacePath === "exploreFromStrength" ? " Feelers about terms went out after Midway, and nothing has come of them." : ""),
@@ -1860,7 +1862,7 @@
               impact: { manpower: 2, fuel: -1, initiative: -2 },
               next: "earlyPerimeter43",
               outcome:
-                "A modeled alternative. Conceding early spares the destroyers and the remaining naval aircrew six months of losses, at the price of giving up the initiative in the Solomons months ahead of the real schedule and handing American planners a forward base sooner.",
+                "A modelled alternative. Conceding early spares the destroyers and the remaining naval aircrew six months of losses, at the price of giving up the initiative in the Solomons months ahead of the real schedule and handing American planners a forward base sooner.",
             },
             ...(meters.fuel <= -6
               ? [
@@ -1871,7 +1873,7 @@
                     impact: { manpower: -1, fuel: 1, initiative: -1 },
                     next: "keGoWithdrawal43",
                     outcome:
-                      "A real, documented method, not an invented one: with destroyer runs no longer sustainable at any acceptable loss rate, the Navy improvised steel drums partially filled with food and medical supplies, sealed with enough trapped air to float, lashed together and cut loose offshore for the current and the garrison's own swimmers to recover under fire. It never approached what the destroyer runs, at full strength, could deliver, and a hard scramble in current and darkness was as likely to lose the drums to the sea as get them ashore intact. It kept a starving garrison fed at the barest possible margin, at a fuel cost the destroyer runs, however dangerous, never actually approached.",
+                      "A real, documented method, not an invented one: with destroyer runs no longer sustainable at any acceptable loss rate, the Navy improvised steel drums partially filled with food and medical supplies, sealed with enough trapped air to float, lashed together and cut loose offshore for the current and the garrison's own swimmers to recover under fire. It never approached what the destroyer runs, at full strength, could deliver, and a hard scramble in current and darkness was as likely to lose the drums to the sea as get them ashore intact. It kept a starving garrison fed at the barest possible margin, at a fuel cost the destroyer runs, however dangerous, never approached.",
                   },
                 ]
               : []),
@@ -1901,7 +1903,7 @@
                 },
               ],
               outcome:
-                "A modeled alternative. The Army wanted its divisions landed together. The Navy could not lift them without a convoy that daylight air power would find, and it sent them in packets instead.",
+                "A modelled alternative. The Army wanted its divisions landed together. The Navy could not lift them without a convoy that daylight air power would find, and it sent them in packets instead.",
             },
           ],
         };
@@ -1912,14 +1914,14 @@
           title: "Operation Ke-Go",
           historicalRecord: true,
           situation:
-            ("Guadalcanal is lost, and Imperial Headquarters has to decide how to get roughly 11,000 remaining soldiers off the island before American forces finish reducing the perimeter. The real operation, Ke-Go, is one of the most skillful pieces of naval logistics either side manages in the war: a buildup that leads the Americans to expect reinforcement, and an air campaign that draws their attention away from the destroyer runs." +
+            ("Guadalcanal is lost, and Imperial Headquarters has to decide how to get roughly 11,000 remaining soldiers off the island before American forces finish reducing the perimeter. The real operation, Ke-Go, is one of the most skilful pieces of naval logistics either side manages in the war: a buildup that leads the Americans to expect reinforcement, and an air campaign that draws their attention away from the destroyer runs." +
             (flags.guadalcanalPath === "drumResupply"
-              ? " The men being evacuated now are the same ones who spent the campaign's final weeks recovering sealed drums from the surf under fire rather than eating anything a destroyer actually delivered. Whatever this evacuation manages to save, it isn't saving a garrison that was ever properly fed."
+              ? " The men being evacuated now are the same ones who spent the campaign's final weeks recovering sealed drums from the surf under fire rather than eating anything a destroyer delivered. Whatever this evacuation manages to save, it isn't saving a garrison that was ever properly fed."
               : "") +
             (flags.guadalcanalNavalResult === "contested"
-              ? " The destroyer force this evacuation depends on is the same one that fought the November naval battles to a genuine standstill rather than a rout, a fighting chance that's part of why there's still enough of a squadron left to attempt Ke-Go's kind of precision at all."
+              ? " The destroyer force this evacuation depends on is the same one that fought the November naval battles to a standstill rather than a rout, a fighting chance that's part of why there's still enough of a squadron left to attempt Ke-Go's kind of precision at all."
               : flags.guadalcanalNavalResult === "disaster"
-              ? " The destroyer force this evacuation depends on is thinner than it should be, having taken losses in November closer to a rout than a contested fight, which is exactly the kind of shortfall a deception plan this precise has no real margin to absorb."
+              ? " The destroyer force this evacuation depends on is thinner than it should be, having taken losses in November closer to a rout than a contested fight, which is the kind of shortfall a deception plan this precise has no real margin to absorb."
               : "") + (flags.guadalcanalLiftResult === "landed" ? " The two divisions that landed together in the autumn are the force being evacuated now." : flags.guadalcanalLiftResult === "caught" ? " Two divisions were largely lost at sea in the autumn, and the force being evacuated is what was left." : "")) + (flags.guadalcanalPath === "commit" ? keyBattleEcho("guadalcanalNaval42", flags) : ""),
           choices: [
             {
@@ -1930,7 +1932,7 @@
               impact: { manpower: 1, fuel: -1, initiative: 1 },
               next: "yamamotoDeath43",
               outcome:
-                "On February 1, 4 and 7, destroyers lift more than 10,000 soldiers off Guadalcanal. The American command does not realize an evacuation is under way until it is nearly complete, having spent the preceding weeks expecting a reinforcement effort. It is a rare success: an evacuation that costs far less than the fighting it ends, and a deception that worked against an opponent whose intelligence was by 1943 very good at reading Japanese naval movements.",
+                "On February 1, 4 and 7, destroyers lift more than 10,000 soldiers off Guadalcanal. The American command does not realise an evacuation is under way until it is nearly complete, having spent the preceding weeks expecting a reinforcement effort. It is a rare success: an evacuation that costs far less than the fighting it ends, and a deception that worked against an opponent whose intelligence was by 1943 very good at reading Japanese naval movements.",
             },
             {
               label: "Skip the deception, evacuate directly under cover of the remaining air strength: faster, more exposed",
@@ -1953,11 +1955,11 @@
                   setFlags: { keGoResult: "costlyExposed" },
                   impact: { manpower: -2, fuel: -1, initiative: -1 },
                   outcome:
-                    "The likelier outcome. American reconnaissance identifies the withdrawal while it is happening, and the later runs go in against a defense that has had warning. More destroyers are lost and a larger part of the garrison is left behind when the window closes.",
+                    "The likelier outcome. American reconnaissance identifies the withdrawal while it is happening, and the later runs go in against a defence that has had warning. More destroyers are lost and a larger part of the garrison is left behind when the window closes.",
                 },
               ],
               outcome:
-                "A modeled alternative: a faster, more exposed evacuation that skips the weeks of false reinforcement and has to survive being seen for what it is.",
+                "A modelled alternative: a faster, more exposed evacuation that skips the weeks of false reinforcement and has to survive being seen for what it is.",
             },
           ],
         };
@@ -1972,17 +1974,17 @@
             (flags.keGoPath === "deception"
               ? " The deception plan that pulled Guadalcanal's garrison out under cover of a staged buildup worked, a real, recent success in managing what the enemy sees and what this government tells its own public. Whether the same discipline can be applied to a loss this personal, rather than a withdrawal this practical, is about to be tested."
               : flags.keGoPath === "direct"
-              ? " The direct evacuation chosen at Guadalcanal skipped the deception this government might otherwise have practiced managing bad news. There's less institutional muscle memory here for shaping what the country hears than there might have been."
+              ? " The direct evacuation chosen at Guadalcanal skipped the deception this government might otherwise have practised managing bad news. There's less institutional muscle memory here for shaping what the country hears than there might have been."
               : "") +
             (flags.keGoResult === "mostlyClean"
-              ? " Whatever this government tells the public about Yamamoto, it does so from a Guadalcanal withdrawal that actually held together, the garrison mostly out before American pressure caught up with it, a rare piece of recent news this staff didn't have to manage carefully."
+              ? " Whatever this government tells the public about Yamamoto, it does so from a Guadalcanal withdrawal that held together, the garrison mostly out before American pressure caught up with it, a rare piece of recent news this staff didn't have to manage carefully."
               : flags.keGoResult === "costlyExposed"
               ? " Whatever this government tells the public about Yamamoto, it does so from a Guadalcanal withdrawal that cost more than planned, American forces catching part of the garrison mid-evacuation, one more piece of bad news this staff has had to manage in the same stretch of weeks."
               : "") +
             (flags.perimeterResult === "denied"
-              ? " This is a staff that, weeks ago, actually denied the Americans their airfield outright, the rare early win this carrier gamble was actually sent to produce. Losing Yamamoto now lands against a record with at least one real success on it, not against an unbroken run of bad news."
+              ? " This is a staff that, weeks ago, denied the Americans their airfield outright, the rare early win this carrier gamble was sent to produce. Losing Yamamoto now lands against a record with at least one real success on it, not against an unbroken run of bad news."
               : flags.perimeterResult === "tooLate"
-              ? " This is a staff that spent its carrier force's early advantage at the Solomons without actually stopping the airfield it was sent to deny, one more setback in the same stretch of weeks Yamamoto's death now joins."
+              ? " This is a staff that spent its carrier force's early advantage at the Solomons without stopping the airfield it was sent to deny, one more setback in the same stretch of weeks Yamamoto's death now joins."
               : ""),
           choices: [
             {
@@ -2002,7 +2004,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 0 },
               next: "attu43",
               outcome:
-                "A modeled alternative: the loss is announced at once instead of after a month. Whether early honesty costs more in morale than the month of concealment bought is not settled here. Admiral Koga inherits a Combined Fleet that has lost its most influential voice on how to end the war.",
+                "A modelled alternative: the loss is announced at once instead of after a month. Whether early honesty costs more in morale than the month of concealment bought is not settled here. Admiral Koga inherits a Combined Fleet that has lost its most influential voice on how to end the war.",
             },
           ],
         };
@@ -2016,13 +2018,13 @@
             "The garrison holding Attu in the Aleutians, roughly 2,600 men under Colonel Yamasaki, is cut off, out of most of its ammunition, and facing an American force it has no realistic path to defeating or escaping. After the Komandorski Islands engagement in March there is no fleet in the region to attempt a relief, and no convoy IGHQ can promise and deliver. Yamasaki's message to Tokyo is not a request for rescue. It asks for instructions.",
           choices: [
             {
-              label: "Authorize surrender: order Yamasaki to lay down arms rather than continue an unwinnable defense",
+              label: "Authorise surrender: order Yamasaki to lay down arms rather than continue an unwinnable defence",
               advisor: { name: "Sugiyama", position: "The order costs the army's own doctrine something to issue, but twenty-six hundred men should not be spent on a battle already lost to prove a point about what the army will order." },
               setFlags: { attuPath: "surrender" },
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "theMainlandCrisis44",
               outcome:
-                "A modeled alternative that breaks with the doctrine governing every other besieged garrison: surrender instead of a final stand. It saves lives that the real battle spent. It also leaves IGHQ with a question its propaganda cannot answer: what to tell the public about a garrison that surrendered, in a war whose public story is gyokusai, the shattered jewel.",
+                "A modelled alternative that breaks with the doctrine governing every other besieged garrison: surrender instead of a final stand. It saves lives that the real battle spent. It also leaves IGHQ with a question its propaganda cannot answer: what to tell the public about a garrison that surrendered, in a war whose public story is gyokusai, the shattered jewel.",
             },
             {
               label: "Leave the decision to Yamasaki's own command: no order either way, let the garrison decide its own end",
@@ -2032,7 +2034,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 1 },
               next: "theMainlandCrisis44",
               outcome:
-                "What happened, in substance: no surrender order reaches Attu, and Yamasaki leads about 1,000 men still able to walk in a final charge on May 29 that breaks through the American lines before it is destroyed almost to the last man. Of the garrison of about 2,600, 28 are taken alive. It is an early example of the mass banzai charge that later defenses on Saipan and elsewhere repeat.",
+                "What happened, in substance: no surrender order reaches Attu, and Yamasaki leads about 1,000 men still able to walk in a final charge on May 29 that breaks through the American lines before it is destroyed almost to the last man. Of the garrison of about 2,600, 28 are taken alive. It is an early example of the mass banzai charge that later defences on Saipan and elsewhere repeat.",
             },
           ],
         };
@@ -2044,20 +2046,20 @@
           title: "Two Fronts, One Army Left",
           historicalRecord: true,
           situation:
-            "In early 1944 the mainland and Pacific fronts are competing for the same shrinking reserve of infantry divisions, and neither offensive on the table can be fully supplied without starving the other. Operation U-Go proposes a drive across the Chindwin into Assam to take Imphal and Kohima and break up the supply base Britain's Fourteenth Army has spent two years building. Operation Ichi-Go proposes the opposite theater: a drive by some 500,000 men through China to overrun the airfields from which General Chennault's Fourteenth Air Force attacks Japanese shipping and, increasingly, the home islands." +
+            "In early 1944 the mainland and Pacific fronts are competing for the same shrinking reserve of infantry divisions, and neither offensive on the table can be fully supplied without starving the other. Operation U-Go proposes a drive across the Chindwin into Assam to take Imphal and Kohima and break up the supply base Britain's Fourteenth Army has spent two years building. Operation Ichi-Go proposes the opposite theatre: a drive by some 500,000 men through China to overrun the airfields from which General Chennault's Fourteenth Air Force attacks Japanese shipping and, increasingly, the home islands." +
             (flags.burmaPath === "methodical"
               ? " Fifteenth Army's more deliberate advance into Burma two years ago has left it in somewhat better order for whatever comes next here than the historical record's harder-used divisions were."
               : "") +
             (flags.chinaPeacePath === "negotiate"
-              ? " The divisions a genuine 1940 settlement with Chiang would have freed are, in this history, exactly the divisions this crisis is short of. The war ministry's decision to keep fighting China instead of ending it is the debt coming due here."
+              ? " The divisions a genuine 1940 settlement with Chiang would have freed are, in this history, the divisions this crisis is short of. The war ministry's decision to keep fighting China instead of ending it is the debt coming due here."
               : "") +
             (fleetPreserved
               ? " None of this changes for having a fleet still afloat somewhere in the Pacific. The mainland's divisions were never the Navy's to allocate, and Army planning here runs on its own logic regardless of how the carrier war went."
               : "") +
             (flags.australiaLandingPath === "press"
-              ? " The shipping tonnage burned chasing a beachhead in northern Australia two years ago is exactly the tonnage this crisis needs and doesn't have. Nobody in this room says the word Darwin out loud. Nobody needs to."
+              ? " The shipping tonnage burned chasing a beachhead in northern Australia two years ago is the tonnage this crisis needs and doesn't have. Nobody in this room says the word Darwin out loud. Nobody needs to."
               : flags.australiaLandingPath === "abort"
-              ? " The recall off the Australian coast two years ago cost less than a pressed landing would have, but the tonnage stripped from three fronts to attempt it in the first place never fully came back, and this crisis is short exactly that much."
+              ? " The recall off the Australian coast two years ago cost less than a pressed landing would have, but the tonnage stripped from three fronts to attempt it in the first place never fully came back, and this crisis is short that much."
               : "") +
             (flags.attuPath === "surrender"
               ? " Attu's garrison surrendered rather than die in place, a quiet break from the historical record's own account of that island, and whatever men that decision preserved are, in some diminished form, part of what this crisis has left to draw on."
@@ -2065,9 +2067,9 @@
               ? " Attu's garrison got the historical order and the historical result: a banzai charge into American lines rather than surrender, and none of those men are any part of what this crisis has left to draw on now."
               : "") +
             (flags.ascendantPath === "pressHawaii"
-              ? " The raids pressed toward Hawaii two years ago cost real carrier time and aircrew this crisis could use now, spent testing a reach that never converted into anything this mainland front can currently draw on."
+              ? " The raids pressed towards Hawaii two years ago cost real carrier time and aircrew this crisis could use now, spent testing a reach that never converted into anything this mainland front can currently draw on."
               : flags.ascendantPath === "consolidate"
-              ? " The decision to consolidate rather than press toward Hawaii two years ago banked exactly the kind of reserve this mainland crisis is short of everywhere else."
+              ? " The decision to consolidate rather than press towards Hawaii two years ago banked the kind of reserve this mainland crisis is short of everywhere else."
               : ""),
           choices: [
             {
@@ -2078,16 +2080,17 @@
               impact: { manpower: -3, fuel: -2, initiative: 1 },
               next: fleetPreserved ? "theLongWarFooting45" : "philippineSea44",
               outcome:
-                "What happened: both offensives were launched within weeks of each other, U-Go in March and Ichi-Go in April. Ichi-Go becomes the largest Japanese ground offensive of the war, overrunning Chennault's forward airfields and opening a corridor through southern China. U-Go is a disaster: three divisions go forward on twenty days of rations into a campaign that the monsoon and Fourteenth Army's defense stretch past three months, and the retreat is one of the worst defeats the Imperial Army suffers anywhere, with some 55,000 casualties. Japan wins the battle it needed less and loses the one it needed more.",
+                "What happened: both offensives were launched within weeks of each other, U-Go in March and Ichi-Go in April. Ichi-Go becomes the largest Japanese ground offensive of the war, overrunning Chennault's forward airfields and opening a corridor through southern China. U-Go is a disaster: three divisions go forward on twenty days of rations into a campaign that the monsoon and Fourteenth Army's defence stretch past three months, and the retreat is one of the worst defeats the Imperial Army suffers anywhere, with some 55,000 casualties. Japan wins the battle it needed less and loses the one it needed more.",
             },
             {
-              label: "Recognize the logistics can't support both: commit fully to Ichi-Go, cancel U-Go outright",
+              label: "Recognise the logistics can't support both: commit fully to Ichi-Go, cancel U-Go outright",
               advisor: { name: "Kawabe", position: "Mutaguchi has not answered in two years what the divisions eat after day twenty, and the divisions should go to China instead." },
               setFlags: { mainlandPath: "ichiGoOnly", suspicion: (flags.suspicion || 0) + 1 },
               impact: { manpower: 0, fuel: -1, initiative: 1 },
-              next: "ichiGoTriumph44",
+              // Round 25 review: the corridor is complete in late 1944, so its report follows the Philippine Sea (June) when the fleet fights it.
+              next: fleetPreserved ? "ichiGoTriumph44" : "philippineSea44",
               outcome:
-                "A modeled alternative that concentrates the army. The divisions U-Go would have spent in Assam's monsoon reinforce a larger, better supplied Ichi-Go, and Britain's Fourteenth Army never fights the defensive battle at Imphal and Kohima. The casualties U-Go cost are not suffered there. What a fully supplied Ichi-Go buys is a separate question.",
+                "A modelled alternative that concentrates the army. The divisions U-Go would have spent in Assam's monsoon reinforce a larger, better supplied Ichi-Go, and Britain's Fourteenth Army never fights the defensive battle at Imphal and Kohima. The casualties U-Go cost are not suffered there. What a fully supplied Ichi-Go buys is a separate question.",
             },
             {
               label: "Launch both offensives, but hold back genuine reserves to resupply U-Go past the twenty-day ration assumption that doomed it historically",
@@ -2098,7 +2101,7 @@
               gateCheck: { meter: "manpower", threshold: 5, label: "Manpower" },
               next: fleetPreserved ? "theLongWarFooting45" : "philippineSea44",
               outcome:
-                "A modeled alternative. With a reserve in hand, U-Go need not repeat its real failure of three divisions on twenty days of rations in a campaign that ran past three months. Ichi-Go still succeeds much as it did. U-Go, properly resupplied, is a different fight from the one that cost some 55,000 casualties, but not necessarily a won one, because Fourteenth Army's defense of Imphal and Kohima did not depend only on Japanese logistics.",
+                "A modelled alternative. With a reserve in hand, U-Go need not repeat its real failure of three divisions on twenty days of rations in a campaign that ran past three months. Ichi-Go still succeeds much as it did. U-Go, properly resupplied, is a different fight from the one that cost some 55,000 casualties, but not necessarily a won one, because Fourteenth Army's defence of Imphal and Kohima did not depend only on Japanese logistics.",
             },
           ],
         };
@@ -2118,16 +2121,16 @@
               historical: true,
               setFlags: { ichiGoTriumphPath: "proofOfWin" },
               impact: { manpower: 0, fuel: -1, initiative: 1 },
-              next: fleetPreserved ? "theLongWarFooting45" : "philippineSea44",
+              next: fleetPreserved ? "theLongWarFooting45" : "onishiKamikaze44",
               outcome:
                 "The corridor holds, and holding it changes nothing in the war that decides the outcome. American submarines are still cutting the oil route from the Indies, and B-29s are still reaching the home islands from the Marianas, which the China campaign never threatened. A staff that spent a year measuring success in captured territory arrives at 1945 with a better map and a war going as badly as before.",
             },
             {
-              label: "Treat the corridor honestly, as a battlefield win with no bearing on the war Japan is actually losing",
+              label: "Treat the corridor honestly, as a battlefield win with no bearing on the war Japan is losing",
               advisor: { name: "Umezu", position: "A map is not a strategy, Chennault's airbases are gone, and the war those bases were never going to win for America is still being lost somewhere else entirely." },
               setFlags: { ichiGoTriumphPath: "honestAccounting" },
               impact: { manpower: -1, fuel: 0, initiative: -1 },
-              next: fleetPreserved ? "theLongWarFooting45" : "philippineSea44",
+              next: fleetPreserved ? "theLongWarFooting45" : "onishiKamikaze44",
               outcome:
                 "Speculative. The staff admits that a real victory in China is worth almost nothing against an opponent whose war was never decided there. Troop dispositions and resources change little. It changes what the men making the next decision let themselves believe about the one before it.",
             },
@@ -2155,7 +2158,7 @@
               ? " Carriers that never went down at Midway are the reason one more season of resistance can be argued for at all without sounding delusional."
               : "") +
             (flags.indochinaPath === "staged"
-              ? " The cautious, staged approach to Indochina back in 1941 bought a slower slide toward war than the historical full occupation did. Whether the caution was worth it is a question this government still hasn't had to answer honestly."
+              ? " The cautious, staged approach to Indochina back in 1941 bought a slower slide towards war than the historical full occupation did. Whether the caution was worth it is a question this government still hasn't had to answer honestly."
               : "") +
             (flags.unificationPath === "forced"
               ? " The joint command structure forced through in 1940, resented in both services ever since, is at least still running. Whatever gets decided here is being decided on one intelligence picture instead of two."
@@ -2163,11 +2166,11 @@
             (flags.ichiGoTriumphPath === "proofOfWin"
               ? " The China corridor is still, in some quarters, being cited as proof the war in China was winnable outright, an argument this room has heard enough times by now to have stopped fully believing it either way."
               : flags.ichiGoTriumphPath === "honestAccounting"
-              ? " Nobody in this room has to relitigate what the China corridor was actually worth. That honesty was bought once already, and it's still on the books."
+              ? " Nobody in this room has to relitigate what the China corridor was worth. That honesty was bought once already, and it's still on the books."
               : ""),
           choices: [
             {
-              label: "Use what's actually still intact to seek terms from a position of genuine remaining strength, rather than the historical exhaustion",
+              label: "Use what's still intact to seek terms from a position of remaining strength, rather than the historical exhaustion",
               advisor: { name: "Togo", position: "A ministry that goes to the table with nothing to offer and nothing to threaten with gets the terms it deserves, and the fleet, air arm or cadre that Tokyo assumed would be spent is worth using at a table as well as in a battle." },
               setFlags: { longWarPath: "terms", suspicion: (flags.suspicion || 0) + 2 },
               impact: { manpower: 1, fuel: 0, initiative: -2 },
@@ -2182,7 +2185,7 @@
               impact: { manpower: -3, fuel: -1, initiative: 2 },
               next: "afterHiroshima45",
               outcome:
-                "Speculative. The preserved strength is spent on the same home-islands defense Ketsu-Go always planned. The larger effect is inside Imperial Headquarters: a war ministry with a fleet or aircrew to point to can argue that the fight is not over with material behind it, and not only resolve.",
+                "Speculative. The preserved strength is spent on the same home-islands defence Ketsu-Go always planned. The larger effect is inside Imperial Headquarters: a war ministry with a fleet or aircrew to point to can argue that the fight is not over with material behind it, and not only resolve.",
             },
           ],
         };
@@ -2201,7 +2204,7 @@
               historical: true,
               setFlags: { philippineSeaPath: "commit" },
               impact: { manpower: -3, fuel: -1, initiative: 0 },
-              next: "onishiKamikaze44",
+              next: flags.mainlandPath === "ichiGoOnly" && !flags.ichiGoTriumphPath ? "ichiGoTriumph44" : "onishiKamikaze44",
               outcome:
                 "American pilots call it the Marianas Turkey Shoot. About 600 Japanese aircraft are lost over the two days against about 120 American, and it is the worst defeat Japanese naval aviation suffers in the war. Two fleet carriers, Taiho and Shokaku, are also sunk by submarines. The loss that matters most is the last pilots trained to a real standard, and the training system has neither the fuel nor the time to produce more.",
             },
@@ -2210,9 +2213,9 @@
               advisor: { name: "Toyoda", position: "The fleet can be committed and lost along with Saipan, or withheld and only Saipan lost, and it is not clear that committing it changes which of those happens." },
               setFlags: { philippineSeaPath: "withdraw" },
               impact: { manpower: 2, fuel: 0, initiative: -2 },
-              next: "onishiKamikaze44",
+              next: flags.mainlandPath === "ichiGoOnly" && !flags.ichiGoTriumphPath ? "ichiGoTriumph44" : "onishiKamikaze44",
               outcome:
-                "A modeled alternative. Ozawa's inexperienced air groups were unlikely to change the outcome on Saipan whether they fought or not, given the gap in training and the American advantage in radar and fighter control. Withdrawing keeps the fleet's ships and what is left of its pilots for a later battle, at the price of leaving Saipan's garrison and its civilians to face the invasion with no naval support at all.",
+                "A modelled alternative. Ozawa's inexperienced air groups were unlikely to change the outcome on Saipan whether they fought or not, given the gap in training and the American advantage in radar and fighter control. Withdrawing keeps the fleet's ships and what is left of its pilots for a later battle, at the price of leaving Saipan's garrison and its civilians to face the invasion with no naval support at all.",
             },
             ...(meters.manpower >= 4
               ? [
@@ -2221,7 +2224,7 @@
                     advisor: { name: "Ozawa", position: "These are not the pilots Nagumo had at Midway, but they are veterans and not the barely trained boys a rushed replacement pipeline would have sent, and that difference is the plan." },
                     setFlags: { philippineSeaPath: "commitTrained" },
                     impact: { manpower: -3, fuel: -1, initiative: 1 },
-                    next: "onishiKamikaze44",
+                    next: flags.mainlandPath === "ichiGoOnly" && !flags.ichiGoTriumphPath ? "ichiGoTriumph44" : "onishiKamikaze44",
                     uncertain: [
                       {
                         weight: modWeight(30, meters.manpower),
@@ -2254,9 +2257,9 @@
           title: "Onishi's Proposal",
           historicalRecord: true,
           situation:
-            "With the Leyte landing under way and the First Air Fleet down to about thirty operational aircraft, Vice Admiral Onishi has arrived in the Philippines with a proposal: to crash aircraft deliberately into American ships, not as the last act of individual pilots but as organized policy, with its own units and a name. He wants it made the fleet's doctrine and not an exception to it." +
+            "With the Leyte landing under way and the First Air Fleet down to about thirty operational aircraft, Vice Admiral Onishi has arrived in the Philippines with a proposal. Pilots would crash their aircraft deliberately into American ships, as organised policy rather than individual last acts, with units of their own and a name. He wants it made the fleet's doctrine and not an exception to it." +
             (flags.philippineSeaPath === "withdraw"
-              ? " The aircraft this fleet has left are fewer than they might have been, but not for the reason Onishi is describing. The Marianas withdrawal preserved something, and this proposal is being made from a position slightly less desperate than the historical one, for whatever difference that actually makes to the argument."
+              ? " The aircraft this fleet has left are fewer than they might have been, but not for the reason Onishi is describing. The Marianas withdrawal preserved something, and this proposal is being made from a position slightly less desperate than the historical one, for whatever difference that makes to the argument."
               : "") +
             (flags.philippineSeaResult === "genuineContest"
               ? " The air wing that fought a real, contested battle at the Marianas rather than the historical near-massacre is most of the reason Onishi has thirty aircraft left to describe at all, rather than fewer still."
@@ -2265,24 +2268,24 @@
               : ""),
           choices: [
             {
-              label: "Approve organized suicide attacks as formal naval doctrine",
-              advisor: { name: "Onishi", position: "In the present situation there is only one way to channel Japan's meager strength into maximum efficiency: organize suicide attack units of Zero fighters armed with 250-kilogram bombs, each plane to crash-dive into an enemy carrier." },
+              label: "Approve organised suicide attacks as formal naval doctrine",
+              advisor: { name: "Onishi", position: "In the present situation there is only one way to channel Japan's meager strength into maximum efficiency: organise suicide attack units of Zero fighters armed with 250-kilogram bombs, each plane to crash-dive into an enemy carrier." },
               attested: { by: "Onishi", text: "organize suicide attack units composed of Zero fighters armed with 250 kilogram bombs, with each plane to crash-dive into enemy carriers", source: "Onishi to the staff of the 201st Air Group, 19 October 1944, as recorded in Inoguchi and Nakajima, The Divine Wind (1958)" },
               historical: true,
               setFlags: { kamikazePath: "approved" },
               impact: { manpower: -1, fuel: 0, initiative: 2 },
               next: "leyteGulf44",
               outcome:
-                "Within days the first organized kamikaze attacks hit escort carriers off Leyte, and the practice spreads from one air fleet to Navy and Army policy for the rest of the war, ending in the massed Kikusui attacks at Okinawa. Onishi kills himself on August 16, 1945, the day after the surrender broadcast.",
+                "Within days the first organised kamikaze attacks hit escort carriers off Leyte, and the practice spreads from one air fleet to Navy and Army policy for the rest of the war, ending in the massed Kikusui attacks at Okinawa. Onishi kills himself on August 16, 1945, the day after the surrender broadcast.",
             },
             {
-              label: "Decline to formalize it: permit individual voluntary acts but refuse to make suicide attack organized policy",
-              advisor: { name: "Toyoda", position: "The Navy should not make suicide attacks its doctrine on paper, with a name and a training pipeline, because what individual pilots choose to do in extremity is not what a command chooses to institutionalize." },
+              label: "Decline to formalise it: permit individual voluntary acts but refuse to make suicide attack organised policy",
+              advisor: { name: "Toyoda", position: "The Navy should not make suicide attacks its doctrine on paper, with a name and a training pipeline, because what individual pilots choose to do in extremity is not what a command chooses to institutionalise." },
               setFlags: { kamikazePath: "declinedFormal", suspicion: (flags.suspicion || 0) + 1 },
               impact: { manpower: 1, fuel: 0, initiative: -2 },
               next: "leyteGulf44",
               outcome:
-                "A modeled alternative that draws a line the real Navy leadership largely did not: individual acts are tolerated, and the practice is not made doctrine. Pilots in desperate circumstances may still choose it, but it has no units, no training and none of the scale that policy gave it, at a cost in conventional strike capability.",
+                "A modelled alternative that draws a line the real Navy leadership largely did not: individual acts are tolerated, and the practice is not made doctrine. Pilots in desperate circumstances may still choose it, but it has no units, no training and none of the scale that policy gave it, at a cost in conventional strike capability.",
             },
           ],
         };
@@ -2334,7 +2337,7 @@
               gateCheck: { meter: "fuel", threshold: -5, label: "Matériel" },
               next: "oilRoadCut45",
               outcome:
-                "A modeled alternative. Keeping the fleet in being preserves a defensive force, but giving up the Philippines without a naval fight cuts the oil route from the Indies completely, months ahead of the real timetable, and a fleet that survives has no fuel to move.",
+                "A modelled alternative. Keeping the fleet in being preserves a defensive force, but giving up the Philippines without a naval fight cuts the oil route from the Indies completely, months ahead of the real timetable, and a fleet that survives has no fuel to move.",
             },
             {
               label: "Send the Southern Force through San Bernardino Strait behind Kurita, in one column",
@@ -2345,7 +2348,7 @@
               gateCheck: { meter: "fuel", threshold: -4, label: "Matériel" },
               next: "kuritaAtLeyte44",
               outcome:
-                "A modeled alternative. Nishimura's battleships join Kurita's column and the combined fleet comes through the strait together. The fleet that meets Taffy 3 is stronger, and the Southern Force is not lost alone in Surigao Strait the same night.",
+                "A modelled alternative. Nishimura's battleships join Kurita's column and the combined fleet comes through the strait together. The fleet that meets Taffy 3 is stronger, and the Southern Force is not lost alone in Surigao Strait the same night.",
             },
           ],
         };
@@ -2375,7 +2378,7 @@
               impact: { manpower: -2, fuel: -1, initiative: 3 },
               next: "leyteBeachheadAftermath44",
               outcome:
-                "A modeled alternative. Taffy 3's destroyers keep contesting the approach with a ferocity that rattled the Japanese line, but a battleship force of this size, committed and not withdrawn, has the firepower to get through to a beachhead with almost nothing left to defend it.",
+                "A modelled alternative. Taffy 3's destroyers keep contesting the approach with a ferocity that rattled the Japanese line, but a battleship force of this size, committed and not withdrawn, has the firepower to get through to a beachhead with almost nothing left to defend it.",
             },
           ],
         };
@@ -2416,13 +2419,13 @@
                 "Speculative, and the most speculative naval branch in the game. Historians of the battle are divided on how much damage Kurita's force could have done to an exposed beachhead, and on how quickly returning American air and surface forces would have made the raid too costly.",
             },
             {
-              label: "Conduct a limited strike and withdraw before American carrier air power can fully organize a response",
-              advisor: { name: "Kurita", position: "The commander is prepared to have pressed further than caution would argue, but not to lose the whole fleet for a beachhead Japan cannot hold or occupy afterward." },
+              label: "Conduct a limited strike and withdraw before American carrier air power can fully organise a response",
+              advisor: { name: "Kurita", position: "The commander is prepared to have pressed further than caution would argue, but not to lose the whole fleet for a beachhead Japan cannot hold or occupy afterwards." },
               setFlags: { beachheadPath: "limitedStrike" },
               impact: { manpower: -1, fuel: -1, initiative: 1 },
               next: "iwoJima45",
               outcome:
-                "A modeled alternative between the real withdrawal and an all-out bombardment: damage is done in a short window and the line withdraws before American air power organizes against it. It is arguably the most defensible way to press the attack, with a cost imposed and the fleet kept for a day that may not come.",
+                "A modelled alternative between the real withdrawal and an all-out bombardment: damage is done in a short window and the line withdraws before American air power organises against it. It is arguably the most defensible way to press the attack, with a cost imposed and the fleet kept for a day that may not come.",
             },
           ],
         };
@@ -2433,7 +2436,7 @@
           title: "Iwo Jima: The Doctrine That Abandoned the Beach",
           historicalRecord: true,
           situation:
-            "American Marines are landing on eight square miles of volcanic ash whose value is its airfields, close enough to escort B-29s to Tokyo and back. Lieutenant General Kuribayashi has abandoned the beach-defense doctrine that failed on earlier islands: no counterattack at the water's edge, no banzai charge to waste the garrison in an afternoon. Instead, over eleven miles of tunnels cut into volcanic rock, he means to bleed the invasion for as long as possible. Imperial Headquarters has one real decision left: whether the garrison already there is the last reinforcement the island gets, or whether more can still be found." + (flags.leyteResult === "stopped" ? keyBattleEcho("shoGo44", flags) : ""),
+            "American Marines are landing on eight square miles of volcanic ash whose value is its airfields, close enough to escort B-29s to Tokyo and back. Lieutenant General Kuribayashi has abandoned the beach-defence doctrine that failed on earlier islands: no counterattack at the water's edge, no banzai charge to waste the garrison in an afternoon. Instead, over eleven miles of tunnels cut into volcanic rock, he means to bleed the invasion for as long as possible. Imperial Headquarters has one real decision left: whether the garrison already there is the last reinforcement the island gets, or whether more can still be found." + (flags.leyteResult === "stopped" ? keyBattleEcho("shoGo44", flags) : ""),
           choices: [
             {
               label: "Reinforce and hold as long as the garrison physically can: no evacuation, no withdrawal",
@@ -2471,7 +2474,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "okinawa45",
               outcome:
-                "A modeled alternative. Kuribayashi's garrison fights much the same battle whatever IGHQ decides, because there was little capacity to reinforce an island already cut off by American naval and air power. The change is small: fewer units are assigned to a fight IGHQ expects to lose, and a slightly larger reserve is left for Okinawa.",
+                "A modelled alternative. Kuribayashi's garrison fights much the same battle whatever IGHQ decides, because there was little capacity to reinforce an island already cut off by American naval and air power. The change is small: fewer units are assigned to a fight IGHQ expects to lose, and a slightly larger reserve is left for Okinawa.",
             },
           ],
         };
@@ -2484,7 +2487,7 @@
           situation:
             "The largest amphibious landing of the Pacific War is under way on the last island before the home islands. The Navy's remaining offensive strength is its kamikaze aircraft and the battleship Yamato, with a handful of destroyers, ordered on a sortie in which her loss is assumed. Operation Ten-Go and the mass kamikaze attacks called Kikusui are the last coordinated offensive the Navy can mount. The question is whether to spend all of it here or hold some back for the home islands." +
             (flags.kamikazePath === "declinedFormal"
-              ? " The scale of what's being spent here is smaller than history's Kikusui waves. Without a formal doctrine and training pipeline behind it, this fleet has fewer pilots trained toward this specific end than the historical Navy had by this point in the war."
+              ? " The scale of what's being spent here is smaller than history's Kikusui waves. Without a formal doctrine and training pipeline behind it, this fleet has fewer pilots trained towards this specific end than the historical Navy had by this point in the war."
               : "") +
             (flags.iwoJimaPath === "conserve"
               ? " Whatever was held back rather than sent to Kuribayashi's tunnels is part of what's being weighed here now. It wasn't enough to save the island. Whether it's enough to matter here is a different question."
@@ -2520,13 +2523,13 @@
                 "On April 7 American carrier aircraft sink Yamato before she reaches Okinawa, and about 3,000 of her crew die. The ten Kikusui mass attacks over the following three months sink or damage more American ships than any other campaign of the Pacific War, and the Navy's remaining kamikaze pilots are almost all used up. Okinawa is the costliest battle of the war for the U.S. Navy, and it does not change its outcome.",
             },
             {
-              label: "Withhold Yamato and conserve remaining kamikaze-capable aircraft for the home islands' own defense instead",
+              label: "Withhold Yamato and conserve remaining kamikaze-capable aircraft for the home islands' own defence instead",
               advisor: { name: "Toyoda", position: "Spending Yamato at Okinawa buys nothing that Yamato at Kyushu would not buy more of, and if the Navy has one more mission it should choose where." },
               setFlags: { okinawaPath: "husband", suspicion: (flags.suspicion || 0) + 1 },
               impact: { manpower: 2, fuel: -1, initiative: -2 },
               next: "theSubmarineCarriersQuestion45",
               outcome:
-                "A modeled alternative. The war ministry, already suspicious of restraint, reads it as the hesitation that the real order for Yamato's sortie was meant to rule out. Whether Yamato kept for Kyushu would change Ketsu-Go's arithmetic is uncertain, since a fleet held back this late in the war tends to reach the next decision weaker, not stronger.",
+                "A modelled alternative. The war ministry, already suspicious of restraint, reads it as the hesitation that the real order for Yamato's sortie was meant to rule out. Whether Yamato kept for Kyushu would change Ketsu-Go's arithmetic is uncertain, since a fleet held back this late in the war tends to reach the next decision weaker, not stronger.",
             },
           ],
         };
@@ -2547,10 +2550,10 @@
               impact: { manpower: -1, fuel: -2, initiative: 2 },
               next: "ketsuGo45",
               outcome:
-                "Speculative. The Canal Zone's real defenses, fighters on patrol, regular submarine sweeps and a base built on the assumption that someone would try this, were never tested against it. What two submarines and six floatplanes could have done to locks built to survive far more is a question the real war never answered.",
+                "Speculative. The Canal Zone's real defences, fighters on patrol, regular submarine sweeps and a base built on the assumption that someone would try this, were never tested against it. What two submarines and six floatplanes could have done to locks built to survive far more is a question the real war never answered.",
             },
             {
-              label: "Redirect toward the closer target: American forces massing at Ulithi Atoll, the same decision the real Imperial Japanese Headquarters made on June 25th, 1945",
+              label: "Redirect towards the closer target: American forces massing at Ulithi Atoll, the same decision the real Imperial Japanese Headquarters made on June 25th, 1945",
               advisor: { name: "Toyoda", position: "The Americans are no longer two oceans away and are at Okinawa, and the Navy's last submarines should strike something they can still reach." },
               historical: true,
               setFlags: { submarineCarriersPath: "ulithi" },
@@ -2568,7 +2571,7 @@
           title: "Ketsu-Go: The Home Islands Question",
           historicalRecord: true,
           situation:
-            "The surface navy is gone, the merchant fleet is being strangled by submarines and mines faster than it can be replaced, and American bombers are burning Japan's cities faster than air defense can answer. Ketsu-Go, the plan to defend the home islands with civilian militia and suicide boats, on the assumption that the cost of an invasion can be made politically unbearable for the Americans, is IGHQ's last coherent strategy. The alternative, not formally proposed at this stage but possible to raise, is to use neutral channels to find out what terms a negotiated end might carry." +
+            "The surface navy is gone, the merchant fleet is being strangled by submarines and mines faster than it can be replaced, and American bombers are burning Japan's cities faster than air defence can answer. Ketsu-Go, the plan to defend the home islands with civilian militia and suicide boats, on the assumption that the cost of an invasion can be made politically unbearable for the Americans, is IGHQ's last coherent strategy. The alternative, not formally proposed at this stage but possible to raise, is to use neutral channels to find out what terms a negotiated end might carry." +
             (flags.leytePath === "abandonPhilippines"
               ? " The fleet preserved rather than spent at Leyte has nowhere left to sail. The fuel is gone regardless of how many hulls remain."
               : "") +
@@ -2576,7 +2579,7 @@
               ? " Whatever was held back from Okinawa is still, nominally, on the ledger, for whatever that turns out to be worth against an invasion fleet this navy no longer has the fuel or the aircrew to seriously contest."
               : "") +
             (flags.guadalcanalPath === "earlyWithdraw"
-              ? " The men pulled back early from Guadalcanal, three years ago now, are among the veteran cadre this militia plan is counting on. Whether that early call bought this moment anything measurable is exactly the kind of arithmetic nobody at IGHQ has time left to run."
+              ? " The men pulled back early from Guadalcanal, three years ago now, are among the veteran cadre this militia plan is counting on. Whether that early call bought this moment anything measurable is the kind of arithmetic nobody at IGHQ has time left to run."
               : "") +
             (flags.mainlandPath === "ichiGoOnly"
               ? " The China divisions freed by declining U-Go three years ago are, in some diminished form, still part of what's left to defend these islands with. It isn't much. It's more than the alternative would have left."
@@ -2589,14 +2592,14 @@
               : "") + (flags.submarineCarriersPath === "panama" ? " I-400 and I-401 sailed in June for the Panama Canal, and the home islands are without them." : flags.submarineCarriersPath === "ulithi" ? " I-400 and I-401 were ordered against the American anchorage at Ulithi." : ""),
           choices: [
             {
-              label: "Commit to Ketsu-Go: mobilize civilian militia, prepare the home islands for invasion",
+              label: "Commit to Ketsu-Go: mobilise civilian militia, prepare the home islands for invasion",
               advisor: { name: "Anami", position: "The army's slogan that a hundred million die together rather than surrender is not offered lightly, and the minister will not abandon it while the army still stands." },
               historical: true,
               setFlags: { endgamePath: "ketsuGo" },
               impact: { manpower: -3, fuel: -3, initiative: 2 },
               next: "afterHiroshima45",
               outcome:
-                "The militia mobilization goes ahead through the summer of 1945: suicide boats, bamboo spears for civilians with no rifles to issue, and a doctrine aimed at making an invasion too costly and not at winning. The war ministry's hardliners call it the empire's last real chance. Togo's foreign ministry privately calls it a plan with no way out.",
+                "The militia mobilisation goes ahead through the summer of 1945: suicide boats, bamboo spears for civilians with no rifles to issue, and a doctrine aimed at making an invasion too costly and not at winning. The war ministry's hardliners call it the empire's last real chance. Togo's foreign ministry privately calls it a plan with no way out.",
             },
             {
               label: "Open a conditional surrender inquiry through neutral channels",
@@ -2605,7 +2608,7 @@
               impact: { manpower: 1, fuel: 1, initiative: -3 },
               next: "moscowMediates45",
               outcome:
-                "A modeled alternative, close to the path Togo's foreign ministry pushed and lost to the war ministry's wish to hold out for better terms. In the real war Togo did approach Moscow in the final weeks, asking the still-neutral Soviets to mediate with the Americans, and Stalin left the approach unanswered while he moved forces for his own invasion of Manchuria. An earlier channel, without the shock of the bombs or the Soviet declaration to break the cabinet's deadlock, risks the same fate: the militarists would treat it as defeatism, and no neutral intermediary was sure to carry a serious offer to a United States committed to unconditional surrender.",
+                "A modelled alternative, close to the path Togo's foreign ministry pushed and lost to the war ministry's wish to hold out for better terms. In the real war Togo did approach Moscow in the final weeks, asking the still-neutral Soviets to mediate with the Americans, and Stalin left the approach unanswered while he moved forces for his own invasion of Manchuria. An earlier channel, without the shock of the bombs or the Soviet declaration to break the cabinet's deadlock, risks the same fate: the militarists would treat it as defeatism, and no neutral intermediary was sure to carry a serious offer to a United States committed to unconditional surrender.",
             },
             {
               label: "Move preemptively against the peace faction: foreclose any surrender inquiry before it can be raised",
@@ -2621,13 +2624,13 @@
             ...(meters.fuel <= -7
               ? [
                   {
-                    label: "Divert every gallon the pine-root program actually yields to the kamikaze reserve, at the cost of everything else that still burns fuel",
+                    label: "Divert every gallon the pine-root programme yields to the kamikaze reserve, at the cost of everything else that still burns fuel",
                     advisor: { name: "Toyoda", position: "Two hundred pine roots, properly distilled, keep one aircraft in the air for an hour, which sounds as it sounds, and it is the only fuel the Navy has left to allocate." },
                     setFlags: { endgamePath: "pineRootDiversion" },
                     impact: { manpower: -2, fuel: 1, initiative: 1 },
                     next: "afterHiroshima45",
                     outcome:
-                      "A real, desperate program, not an invented one: by 1945 roughly thirty-seven thousand improvised stills across Japan were distilling pine tree roots, dug up in places by entire classes of schoolchildren, into a raw oil so contaminated that Allied jeeps testing it after the surrender broke down within days. The program's total output across the whole war never exceeded around three thousand barrels of usable aviation fuel, against a prewar Combined Fleet consumption once measured in the hundreds of thousands. Diverting what little of it exists entirely to the kamikaze reserve doesn't change that arithmetic. It only decides, with total clarity for the first time, exactly what the last of it gets spent on.",
+                      "A real, desperate programme, not an invented one: by 1945 roughly thirty-seven thousand improvised stills across Japan were distilling pine tree roots, dug up in places by entire classes of schoolchildren, into a raw oil so contaminated that Allied jeeps testing it after the surrender broke down within days. The programme's total output across the whole war never exceeded around three thousand barrels of usable aviation fuel, against a prewar Combined Fleet consumption once measured in the hundreds of thousands. Diverting what little of it exists entirely to the kamikaze reserve doesn't change that arithmetic. It only decides, with total clarity for the first time, what the last of it gets spent on.",
                   },
                 ]
               : []),
@@ -2640,14 +2643,14 @@
                     impact: { manpower: -1, fuel: 0, initiative: 1 },
                     next: "afterHiroshima45",
                     outcome:
-                      "The real Volunteer Fighting Corps, established by an actual June 1945 conscription law, already reached further than most accounts of the war remember: every man from fifteen to sixty, every unmarried woman from seventeen to forty, a pool of some twenty-eight million people, of whom roughly two million were actually under arms by the surrender. The exemptions that remained, married women, the very old, the very young, were never a matter of military logic so much as the last shape the historical war ministry's imagination hadn't yet been forced to abandon. Removing them here doesn't materially change the invasion's outcome. It only removes the last line nobody, historically, ever actually had to cross.",
+                      "The real Volunteer Fighting Corps, established by an actual June 1945 conscription law, already reached further than most accounts of the war remember: every man from fifteen to sixty, every unmarried woman from seventeen to forty, a pool of some twenty-eight million people, of whom roughly two million were under arms by the surrender. The exemptions that remained, married women, the very old, the very young, were never a matter of military logic so much as the last shape the historical war ministry's imagination hadn't yet been forced to abandon. Removing them here doesn't materially change the invasion's outcome. It only removes the last line nobody, historically, ever had to cross.",
                   },
                 ]
               : []),
             ...(meters.manpower >= 5 && meters.fuel >= 3
               ? [
                   {
-                    label: "Negotiate from what's still intact: open the surrender channel backed by genuine remaining strength, not desperation",
+                    label: "Negotiate from what's still intact: open the surrender channel backed by remaining strength, not desperation",
                     advisor: { name: "Togo", position: "Earlier arguments for surrender were lost while the war ministry held nothing it thought worth trading, and this time Japan is not holding nothing." },
                     setFlags: { endgamePath: "negotiatedFromStrength" },
                     impact: { manpower: -2, fuel: -1, initiative: -1 },
@@ -2667,7 +2670,7 @@
           historicalRecord: true,
           noFlavor: true,
           situation:
-            "At 8:15 in the morning a single American bomber destroys Hiroshima with a single weapon, unlike anything used in any war. Early reports reaching Tokyo are fragmentary and contradictory, and some credit an ordinary large raid, but within a day the scale cannot be explained any other way. The Supreme Council for the Direction of the War, the Big Six, has to decide what this changes, if anything. The war ministry's position is that one bomb, however terrible, is not by itself a reason to abandon a defense the empire has spent the summer preparing.",
+            "At 8:15 in the morning a single American bomber destroys Hiroshima with a single weapon, unlike anything used in any war. Early reports reaching Tokyo are fragmentary and contradictory, and some credit an ordinary large raid, but within a day the scale cannot be explained any other way. The Supreme Council for the Direction of the War, the Big Six, has to decide what this changes, if anything. The war ministry's position is that one bomb, however terrible, is not by itself a reason to abandon a defence the empire has spent the summer preparing.",
           choices: [
             {
               label: "Move to surrender now, before a second weapon falls",
@@ -2676,11 +2679,11 @@
               impact: { manpower: 1, fuel: 1, initiative: -2 },
               next: "END",
               outcome:
-                "A modeled alternative, which the real Big Six never seriously considered: even after Hiroshima was confirmed, the war ministry held its position for three more days while a second city waited. Surrender before Nagasaki is what Togo's diplomatic instincts wanted and never had the votes for. Whether one destroyed city could move men who had accepted a hundred million deaths as a price is the question this choice answers by not waiting to find out.",
+                "A modelled alternative, which the real Big Six never seriously considered: even after Hiroshima was confirmed, the war ministry held its position for three more days while a second city waited. Surrender before Nagasaki is what Togo's diplomatic instincts wanted and never had the votes for. Whether one destroyed city could move men who had accepted a hundred million deaths as a price is the question this choice answers by not waiting to find out.",
             },
             {
               label: "Hold the position: one bomb, however terrible, does not by itself void Ketsu-Go's own logic",
-              advisor: { name: "Anami", position: "One city, against an invasion the empire means to make impossibly costly, is no reason to abandon a defense built on that cost, because the enemy has found a more efficient way to burn a city than the hundred he has already burned." },
+              advisor: { name: "Anami", position: "One city, against an invasion the empire means to make impossibly costly, is no reason to abandon a defence built on that cost, because the enemy has found a more efficient way to burn a city than the hundred he has already burned." },
               historical: true,
               setFlags: { hiroshimaResponsePath: "holdPosition" },
               impact: { manpower: -2, fuel: -1, initiative: 1 },
@@ -2698,7 +2701,7 @@
           historicalRecord: true,
           noFlavor: true,
           situation:
-            "Early on August 9 the Soviet Union declares war, and Red Army formations move into Manchuria against a Kwantung Army that cannot resist them. Hours later a second bomb destroys Nagasaki. The Big Six meet again and split three to three: three ministers for surrender on the single condition that the Emperor is preserved, three for surrender only with further conditions that Washington has signaled it will not accept. Two atomic bombs and a second front have not produced agreement, and the council's procedures have no way to break the tie.",
+            "Early on August 9 the Soviet Union declares war, and Red Army formations move into Manchuria against a Kwantung Army that cannot resist them. Hours later a second bomb destroys Nagasaki. The Big Six meet again and split three to three: three ministers for surrender on the single condition that the Emperor is preserved, three for surrender only with further conditions that Washington has signalled it will not accept. Two atomic bombs and a second front have not produced agreement, and the council's procedures have no way to break the tie.",
           choices: [
             {
               label: "Defer to the Emperor's own direct intervention: let the sacred decision break the deadlock",
@@ -2708,7 +2711,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "sacredDecision45",
               outcome:
-                "What actually happened: with the council unable to break its own three-three deadlock, Prime Minister Suzuki takes the unprecedented step of asking the Emperor to decide, in a way the constitutional order was not meant to work. Hirohito's answer, given in the small hours of August 10, is that the war must end.",
+                "What happened: with the council unable to break its own three-three deadlock, Prime Minister Suzuki takes the unprecedented step of asking the Emperor to decide, in a way the constitutional order was not meant to work. Hirohito's answer, given in the small hours of August 10, is that the war must end.",
             },
             {
               label: "Reject the deadlock-breaking precedent: the council's own split stands, and the war ministry's hardliners hold the line regardless",
@@ -2717,7 +2720,7 @@
               impact: { manpower: -3, fuel: -1, initiative: 2 },
               next: "ketsuGoFinalStand45",
               outcome:
-                "A modeled alternative. Without the request to the Emperor, the three-three deadlock stands, with no lawful way left to settle it. Anami's warning that not every officer would accept a decision reached by unusual means is tested anyway by the Kyujo incident. Here nobody finds out whether the Emperor's intervention would have held, and the war ministry fractures slowly, without the single clear authority that held the army together long enough to stand down in the real war.",
+                "A modelled alternative. Without the request to the Emperor, the three-three deadlock stands, with no lawful way left to settle it. Anami's warning that not every officer would accept a decision reached by unusual means is tested anyway by the Kyujo incident. Here nobody finds out whether the Emperor's intervention would have held, and the war ministry fractures slowly, without the single clear authority that held the army together long enough to stand down in the real war.",
             },
           ],
         };
@@ -2772,13 +2775,13 @@
                 "Speculative. One minister of the war ministry's bloc crosses to the peace faction under the pressure of a possible third bomb and a Soviet army already past negotiating. The real deadlock was broken another way, and there is no evidence whether a defection like this was more or less plausible than the Emperor's intervention.",
             },
             {
-              label: "The deadlock holds: no third path emerges, and Ketsu-Go proceeds toward whatever invasion actually arrives",
+              label: "The deadlock holds: no third path emerges, and Ketsu-Go proceeds towards whatever invasion arrives",
               advisor: { name: "Anami", position: "Then nothing has been decided, the minister did not create the deadlock, and he will not manufacture a resolution the council never reached." },
               setFlags: { deadlockPath: "unresolved" },
               impact: { manpower: -3, fuel: -2, initiative: 1 },
               next: "theDeadlockHolds45",
               outcome:
-                "Speculative. A council too evenly split to decide, a defense still nominally in force, and an American invasion that in the real war was never tested because the war ended first. Whether Ketsu-Go's logic, that the cost of invasion could be made politically unbearable, would have held against the planned Operations Olympic and Coronet is a question the real ending spared everyone. This history does not.",
+                "Speculative. A council too evenly split to decide, a defence still nominally in force, and an American invasion that in the real war was never tested because the war ended first. Whether Ketsu-Go's logic, that the cost of invasion could be made politically unbearable, would have held against the planned Operations Olympic and Coronet is a question the real ending spared everyone. This history does not.",
             },
           ],
         };
@@ -2795,11 +2798,11 @@
           choices: [
             {
               label: "IGHQ orders no change: the deadlock in the war ministry is a civilian government question, not a military one, and the military keeps executing Ketsu-Go's existing plan without waiting on Tokyo to decide anything",
-              advisor: { name: "Umezu", position: "The council's paralysis is its own failure to resolve and not the chief of staff's to solve by exceeding his authority, so the staff goes on preparing the defense it was already preparing." },
+              advisor: { name: "Umezu", position: "The council's paralysis is its own failure to resolve and not the chief of staff's to solve by exceeding his authority, so the staff goes on preparing the defence it was already preparing." },
               impact: { manpower: -1, fuel: -1, initiative: 0 },
               next: "END",
               outcome:
-                "Speculative. The government does not collapse. Every part of it goes on doing what it was doing, because nobody with the authority to change it has. The military keeps preparing a defense against an invasion whose date no one in this history knows, and the two blocs of three votes stay where they were. What ends the war, another bomb, an invasion, a defection, is not recorded here.",
+                "Speculative. The government does not collapse. Every part of it goes on doing what it was doing, because nobody with the authority to change it has. The military keeps preparing a defence against an invasion whose date no one in this history knows, and the two blocs of three votes stay where they were. What ends the war, another bomb, an invasion, a defection, is not recorded here.",
             },
             {
               label: "Send the deadlock itself to the Emperor as a formal question, without asking him to break it: state plainly that the council could not decide, and let him choose what, if anything, that information changes",
@@ -2836,7 +2839,7 @@
               impact: { manpower: -1, fuel: -1, initiative: 1 },
               next: "END",
               outcome:
-                "A harder ask than Togo favored, using remaining strength as leverage for more than the real negotiation ever had standing to request. Historians treat a negotiated occupation timeline for an undefeated Japan with skepticism, because American pressure for a swift and total end to the war was strong whatever Japan still had in the field.",
+                "A harder ask than Togo favoured, using remaining strength as leverage for more than the real negotiation ever had standing to request. Historians treat a negotiated occupation timeline for an undefeated Japan with scepticism, because American pressure for a swift and total end to the war was strong whatever Japan still had in the field.",
             },
           ],
         };
@@ -2873,7 +2876,7 @@
                   setFlags: { congressResult: "divided" },
                   impact: { manpower: 1, fuel: 0, initiative: 0 },
                   outcome:
-                    "Speculative. Without a single galvanizing attack Congress stays about as split as it was in December, with isolationists holding real ground. Tokyo has bought something the real war never gave it: time to watch Washington argue with itself.",
+                    "Speculative. Without a single galvanising attack Congress stays about as split as it was in December, with isolationists holding real ground. Tokyo has bought something the real war never gave it: time to watch Washington argue with itself.",
                 },
                 {
                   weight: (() => { const w = modWeight(45, meters.manpower); return Math.max(5, 100 - w); })(),
@@ -2886,7 +2889,7 @@
               ],
             },
             {
-              label: "Push further still: commit the fleet toward an outright invasion of Australia",
+              label: "Push further still: commit the fleet towards an outright invasion of Australia",
               advisor: { name: "Sugiyama", position: "The Army's planners say there is not the shipping to invade Australia and no version of the war ends with Japan finding it, and the chief of staff recommends against the invasion and does not propose it." },
               setFlags: { southPath: "australiaGamble" },
               impact: { manpower: -3, fuel: -2, initiative: 2 },
@@ -2928,13 +2931,13 @@
                   setFlags: { australiaResult: "disaster" },
                   impact: { manpower: -2, fuel: -1, initiative: -1 },
                   outcome:
-                    "The likelier outcome, and the one Sugiyama's staff study predicted. The escort is too thin to cover the transports, Allied air power operates from bases the fleet was never strong enough to neutralize first, and the landing fails to establish a defensible position before the ships carrying its supplies are turned back or sunk.",
+                    "The likelier outcome, and the one Sugiyama's staff study predicted. The escort is too thin to cover the transports, Allied air power operates from bases the fleet was never strong enough to neutralise first, and the landing fails to establish a defensible position before the ships carrying its supplies are turned back or sunk.",
                 },
               ],
             },
             {
               label: "Abort the landing: recall the fleet before the losses compound further",
-              advisor: { name: "Yamamoto", position: "The operation did not have the admiral's support in the planning room, and it is failing in exactly the way he was told it would, so it should be abandoned." },
+              advisor: { name: "Yamamoto", position: "The operation did not have the admiral's support in the planning room, and it is failing in the way he was told it would, so it should be abandoned." },
               setFlags: { australiaLandingPath: "abort" },
               impact: { manpower: -1, fuel: -2, initiative: -1 },
               next: "burmaRangoon42Delayed",
@@ -2976,7 +2979,7 @@
               gateCheck: { meter: "fuel", threshold: -3, label: "Matériel" },
               next: "americaDecides44",
               outcome:
-                "Speculative. The resource arc, from Burma to the Indies to the mandates, is fortified far more thoroughly than the real 1942 perimeter, with garrisons and coastal defenses built in time and not improvised under attack. Whatever war arrives meets a defense in better order than the real one. The cost is a diplomatic window that is never tested.",
+                "Speculative. The resource arc, from Burma to the Indies to the mandates, is fortified far more thoroughly than the real 1942 perimeter, with garrisons and coastal defences built in time and not improvised under attack. Whatever war arrives meets a defence in better order than the real one. The cost is a diplomatic window that is never tested.",
             },
           ],
         };
@@ -2987,7 +2990,7 @@
           title: "Two Years Without a Pearl Harbor",
           historicalRecord: false,
           situation:
-            "Speculative. Two years into a Pacific standoff with no shooting war, IGHQ's intelligence on Washington's intentions is what it was in 1942: educated guessing. Congress has authorized rearmament at a pace that could support entry into the Pacific at any time but has passed no declaration, and American shipping moves around the edges of the resource arc without confrontation. This is speculation about American politics over several years, far less certain than anywhere else in the game.",
+            "Speculative. Two years into a Pacific standoff with no shooting war, IGHQ's intelligence on Washington's intentions is what it was in 1942: educated guessing. Congress has authorised rearmament at a pace that could support entry into the Pacific at any time but has passed no declaration, and American shipping moves around the edges of the resource arc without confrontation. This is speculation about American politics over several years, far less certain than anywhere else in the game.",
           choices: [
             {
               label: "Spend the remaining window preparing for war, betting the standoff won't hold forever",
@@ -2996,7 +2999,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "aQuietEmpire45",
               outcome:
-                "Speculative. A bet that the standoff is a delay and not a resolution. Defenses and stockpiles are built for a war treated as close to inevitable once any trigger forces Washington's hand. Whether the trigger comes is the question the final chapter on this path has to answer.",
+                "Speculative. A bet that the standoff is a delay and not a resolution. Defences and stockpiles are built for a war treated as close to inevitable once any trigger forces Washington's hand. Whether the trigger comes is the question the final chapter has to answer.",
             },
             {
               label: "Keep building the resource-area empire as is, betting Congress never fully commits",
@@ -3007,7 +3010,7 @@
               gateCheck: { meter: "manpower", threshold: -5, label: "Manpower" },
               next: "aQuietEmpire45",
               outcome:
-                "Speculative. The optimistic bet, and the one with the least evidence behind it: a divided, isolationist Congress that never rearms fully for a Pacific war it was not attacked into. What Japan builds with two peaceful years is the question the final chapter on this path has to answer.",
+                "Speculative. The optimistic bet, and the one with the least evidence behind it: a divided, isolationist Congress that never rearms fully for a Pacific war it was not attacked into. What Japan builds with two peaceful years is the question the final chapter has to answer.",
             },
             ...(meters.initiative >= 6
               ? [
@@ -3018,7 +3021,7 @@
                     impact: { manpower: -1, fuel: -1, initiative: 2 },
                     next: "aQuietEmpire45",
                     outcome:
-                      "The actual Japanese Committee on Trade and Information ran out of the San Francisco consulate from 1937, using distinctly American political language, New Deal, Manifest Destiny, Open Door, to reach the business and academic audiences with real standing to influence Congress. Funding a larger version of the same effort, aimed at a genuine two-year ambiguity instead of a war already underway, is a bet on a documented method, the actual apparatus expanded rather than invented from nothing. Whether propaganda built to sustain uncertainty works as well as propaganda built to defend an already-committed policy is a question the historical committee, shut down and its staff eventually imprisoned once the real war started, never actually had the chance to answer either way.",
+                      "The actual Japanese Committee on Trade and Information ran out of the San Francisco consulate from 1937, using distinctly American political language, New Deal, Manifest Destiny, Open Door, to reach the business and academic audiences with real standing to influence Congress. Funding a larger version of the same effort, aimed at a genuine two-year ambiguity instead of a war already underway, is a bet on a documented method, the actual apparatus expanded rather than invented from nothing. Whether propaganda built to sustain uncertainty works as well as propaganda built to defend an already-committed policy is a question the historical committee, shut down and its staff eventually imprisoned once the real war started, never had the chance to answer either way.",
                   },
                 ]
               : []),
@@ -3042,13 +3045,13 @@
               : ""),
           choices: [
             {
-              label: "Treat the standoff as a genuine, if fragile, peace: stand down from a war footing",
+              label: "Treat the standoff as a  if fragile, peace: stand down from a war footing",
               advisor: { name: "Nagano", position: "Japan has gone longer without this war than most of the staff thought possible in 1941, and that can be called something other than luck." },
               setFlags: { quietEmpirePath: "standDown" },
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "newWorldOrder45",
               outcome:
-                "Speculative. The empire stands down from a war footing and turns to administration and consolidation. What the late 1940s bring is open: an America turning to Europe and the opening Cold War might leave a completed Japanese conquest unaddressed for years, as Manchukuo was in the 1930s, or a Japan holding the Indies' oil and Malaya's rubber without defeat might become an unresolved colonial question that a postwar order built on decolonization has no place for. Both are plausible, and the standoff is not the last question this government has to answer.",
+                "Speculative. The empire stands down from a war footing and turns to administration and consolidation. What the late 1940s bring is open: an America turning to Europe and the opening Cold War might leave a completed Japanese conquest unaddressed for years, as Manchukuo was in the 1930s, or a Japan holding the Indies' oil and Malaya's rubber without defeat might become an unresolved colonial question that a postwar order built on decolonisation has no place for. Both are plausible, and the standoff is not the last question this government has to answer.",
             },
             {
               label: "Treat the standoff as borrowed time: commit to permanent war footing regardless of the peace's apparent stability",
@@ -3057,18 +3060,18 @@
               impact: { manpower: -1, fuel: -2, initiative: 1 },
               next: "newWorldOrder45",
               outcome:
-                "Speculative. A Japan permanently mobilized against a war that has not arrived, at a cost to the civilian economy that the real Japan never bore for so many years. If the reckoning comes, in 1946 or 1950 or whenever American attention turns back to the Pacific, this is the Japan best placed to meet it. If it never comes, this is the Japan that spent a decade bankrupting itself preparing for a ghost.",
+                "Speculative. A Japan permanently mobilised against a war that has not arrived, at a cost to the civilian economy that the real Japan never bore for so many years. If the reckoning comes, in 1946 or 1950 or whenever American attention turns back to the Pacific, this is the Japan best placed to meet it. If it never comes, this is the Japan that spent a decade bankrupting itself preparing for a ghost.",
             },
             ...(meters.fuel >= 6
               ? [
                   {
-                    label: "Convert to an armed-neutrality reserve model: low standing costs, a citizen-militia structure built for rapid mobilization rather than permanent readiness or genuine demobilization",
+                    label: "Convert to an armed-neutrality reserve model: low standing costs, a citizen-militia structure built for rapid mobilisation rather than permanent readiness or demobilisation",
                     advisor: { name: "Sugiyama", position: "The choice is not between spending everything and spending nothing, and Switzerland and Sweden built real deterrence from a militia that costs little to keep and a great deal to fight against, a structure Japan should copy." },
                     setFlags: { quietEmpirePath: "armedNeutrality" },
                     impact: { manpower: -1, fuel: 2, initiative: -1 },
                     next: "newWorldOrder45",
                     outcome:
-                      "The actual Swiss and Swedish Cold War doctrine of armed neutrality rested on a citizen-militia system, low standing costs, genuine mass on rapid recall, that let both countries maintain credible deterrence for a fraction of what a comparable standing army cost to garrison year-round. Switzerland alone could field over four hundred thousand men within days by relying almost entirely on part-time reservists who trained regularly and kept their equipment at home. Converting this resource empire's own posture along the same lines isn't a weaker version of either extreme available here, and it isn't a compromise invented to split the difference between them. It's a different strategic philosophy entirely, betting that latent capability, cheaply maintained, deters as effectively as expensive capability kept constantly ready.",
+                      "The actual Swiss and Swedish Cold War doctrine of armed neutrality rested on a citizen-militia system, low standing costs, mass on rapid recall, that let both countries maintain credible deterrence for a fraction of what a comparable standing army cost to garrison year-round. Switzerland alone could field over four hundred thousand men within days by relying almost entirely on part-time reservists who trained regularly and kept their equipment at home. Converting this resource empire's own posture along the same lines isn't a weaker version of either extreme available here, and it isn't a compromise invented to split the difference between them. It's a different strategic philosophy entirely, betting that latent capability, cheaply maintained, deters as effectively as expensive capability kept constantly ready.",
                   },
                 ]
               : []),
@@ -3110,7 +3113,7 @@
                     impact: { manpower: -1, fuel: 0, initiative: 2 },
                     next: "coldWarOpening48",
                     outcome:
-                      "A real, specific asymmetry, not an invented one: Chile's actual February 1945 declaration of war on Japan came after years of neutrality, driven by the practical need for founding UN membership rather than any genuine hostility, the real historical record's own closest parallel to this Japan's own never-quite-a-war status. Working one delegation that understands the difference between a real war and a procedural one, rather than petitioning a full body of fifty signatories with wildly different actual grievances, is a narrower, more targeted bet. Whether one sympathetic voice inside the room accomplishes more than a formal argument addressed to all of them is exactly the kind of question this specific channel is built to test.",
+                      "A real, specific asymmetry, not an invented one: Chile's actual February 1945 declaration of war on Japan came after years of neutrality, driven by the practical need for founding UN membership rather than any genuine hostility, the real historical record's own closest parallel to this Japan's own never-quite-a-war status. Working one delegation that understands the difference between a real war and a procedural one, rather than petitioning a full body of fifty signatories with wildly different actual grievances, is a narrower, more targeted bet. Whether one sympathetic voice inside the room accomplishes more than a formal argument addressed to all of them is the kind of question this specific channel is built to test.",
                   },
                 ]
               : []),
@@ -3123,7 +3126,7 @@
           title: "The Uses of an Unconquered Japan",
           historicalRecord: false,
           situation:
-            "Speculative. By 1948 the Cold War is under way here as in the real war, and Washington's China policy is collapsing as Mao's forces close on final victory. In the real war the United States, watching its investment in an occupied Japan become the anchor of its Pacific containment strategy, rewrote its occupation priorities to rebuild Japanese industry as a bulwark against communism. This Japan was never occupied and never needed rebuilding. It has an intact industrial base, a working empire and a Communist government about to take power next door, which is what containment strategy is built to court, if Washington can treat a government it spent years refusing to recognize as something other than an unresolved enemy." +
+            "Speculative. By 1948 the Cold War is under way here as in the real war, and Washington's China policy is collapsing as Mao's forces close on final victory. In the real war the United States, watching its investment in an occupied Japan become the anchor of its Pacific containment strategy, rewrote its occupation priorities to rebuild Japanese industry as a bulwark against communism. This Japan was never occupied and never needed rebuilding. It has an intact industrial base, a working empire and a Communist government about to take power next door, which is what containment strategy is built to court, if Washington can treat a government it spent years refusing to recognise as something other than an unresolved enemy." +
             (flags.newOrderPath === "petition"
               ? " The petition Togo's ministry filed three years ago is still sitting, formally unanswered, in a filing cabinet in a UN building that has other things on its mind. It may finally be worth revisiting."
               : flags.newOrderPath === "chileChannel"
@@ -3141,7 +3144,7 @@
             },
             {
               label: "Hold the line: continue treating recognition as beneath negotiation, whatever Washington's China problem is worth to them",
-              advisor: { name: "Kido", position: "The Americans ignored Japan when it cost them nothing, Japan will not be useful to them now that it costs them something, and the empire should stay exactly as unresolved as they left it." },
+              advisor: { name: "Kido", position: "The Americans ignored Japan when it cost them nothing, Japan will not be useful to them now that it costs them something, and the empire should stay as unresolved as they left it." },
               setFlags: { coldWarPath: "holdLine" },
               impact: { manpower: -1, fuel: -1, initiative: 2 },
               next: "END",
@@ -3157,7 +3160,7 @@
                     impact: { manpower: -2, fuel: -3, initiative: 2 },
                     next: "END",
                     outcome:
-                      "NSC 13/2, issued October 7, 1948, formally directed American strategy to prioritize a war-damaged Japan's economic stabilization and internal security as a bulwark against communism, the actual paper trail behind the historical reverse course. Proposing a matching formal framework here, for an empire with an intact industrial base that document's own authors never had to plan around, is a considerably bolder opening bid than an informal channel content to develop slowly. Whether Washington's own containment strategists find an unoccupied, unconquered Japan proposing its own terms more useful than a defeated one accepting them, or simply harder to trust, is the real question this proposal puts directly in front of them rather than letting it develop at its own pace.",
+                      "NSC 13/2, issued October 7, 1948, formally directed American strategy to prioritise a war-damaged Japan's economic stabilisation and internal security as a bulwark against communism, the actual paper trail behind the historical reverse course. Proposing a matching formal framework here, for an empire with an intact industrial base that document's own authors never had to plan around, is a considerably bolder opening bid than an informal channel content to develop slowly. Whether Washington's own containment strategists find an unoccupied, unconquered Japan proposing its own terms more useful than a defeated one accepting them, or simply harder to trust, is the real question this proposal puts directly in front of them rather than letting it develop at its own pace.",
                   },
                 ]
               : []),
@@ -3170,7 +3173,7 @@
           title: "The Fortress That Held Longer",
           historicalRecord: false,
           situation:
-            "Declining to press toward a decisive fleet battle after Coral Sea leaves the carrier force intact and the Southern Operation's gains consolidated into a genuine defensive ring: Rabaul, the Indies, Malaya, held rather than extended. There is no Midway on this path; the four fleet carriers that historically burned in a single June morning remain, for now, afloat. What this buys against an American war machine already converting to a wartime production footing is the open question." +
+            "Declining to press toward a decisive fleet battle after Coral Sea leaves the carrier force intact and the Southern Operation's gains consolidated into a defensive ring: Rabaul, the Indies, Malaya, held rather than extended. There is no Midway in this war; the four fleet carriers that historically burned in a single June morning remain, for now, afloat. What this buys against an American war machine already converting to a wartime production footing is the open question." +
             (flags.coralSeaPerimeterBet === "patient"
               ? " Inoue's own bet on American patience running out first held up through the spring. Whether that holds for another season, with the carrier force this decision is about to spend, is a different question."
               : flags.coralSeaPerimeterBet === "impatient"
@@ -3198,14 +3201,14 @@
                   setFlags: { perimeterResult: "tooLate" },
                   impact: { manpower: -1, fuel: -1, initiative: -1 },
                   outcome:
-                    "The likelier outcome: an early landing is contestable, but the airfield itself, once construction starts, is defensible even against an intact carrier force offshore. The fleet spends its early advantage without actually preventing what it was sent to prevent.",
+                    "The likelier outcome: an early landing is contestable, but the airfield itself, once construction starts, is defensible even against an intact carrier force offshore. The fleet spends its early advantage without preventing what it was sent to prevent.",
                 },
               ],
               outcome:
-                "A pre-emptive move into the Solomons with the fleet carrier force still intact. Whether four carriers committed early enough could have denied Henderson Field's construction entirely is a real, open strategic question: what's not in doubt is that this path never pays Midway's price, for better or worse, and the war's later chapters unfold from a materially different starting position than the one history actually reached.",
+                "A pre-emptive move into the Solomons with the fleet carrier force still intact. Whether four carriers committed early enough could have denied Henderson Field's construction entirely is a real, open strategic question: what's not in doubt is that this course never pays Midway's price, for better or worse, and the war's later chapters unfold from a materially different starting position than the one history reached.",
             },
             {
-              label: "Hold the fleet in reserve: let the perimeter's static defenses absorb the first American attacks",
+              label: "Hold the fleet in reserve: let the perimeter's static defences absorb the first American attacks",
               advisor: { name: "Inoue", position: "The enemy should break himself on Rabaul's air garrison first, and the fleet should be spent when spending it decides something." },
               setFlags: { perimeterPath: "reserve", suspicion: (flags.suspicion || 0) + 1 },
               impact: { manpower: 2, fuel: 0, initiative: -2 },
@@ -3225,8 +3228,8 @@
             "The carrier force that historically burned at Midway sails instead against Fiji and Samoa, degrading the sea lanes between the United States and Australia rather than seeking the decisive battle Yamamoto wanted. American codebreakers, who had Midway's location read weeks in advance, have no ambush to spring against a fleet that never arrives at the coordinates they were watching. Four fleet carriers and their trained air crews, the war's least replaceable asset, remain intact, for now, on a path history never took.",
           choices: [
             {
-              label: "Press the supply-line campaign further: extend operations toward the New Hebrides and threaten the Australia route directly",
-              advisor: { name: "Ugaki", position: "Japan has already done what Midway was meant to make possible, degraded the road to Australia, and should finish the job while the Americans are reorganizing around an ambush that never happened." },
+              label: "Press the supply-line campaign further: extend operations towards the New Hebrides and threaten the Australia route directly",
+              advisor: { name: "Ugaki", position: "Japan has already done what Midway was meant to make possible, degraded the road to Australia, and should finish the job while the Americans are reorganising around an ambush that never happened." },
               setFlags: { supplyLinePath: "extend" },
               impact: { manpower: -1, fuel: 2, initiative: 1 },
               disabledReason: meters.manpower <= -3 ? "There isn't the strike capacity left to extend this campaign further. The carrier force that survived Midway can defend what it's already taken, not push past it." : undefined,
@@ -3248,12 +3251,12 @@
               ? [
                   {
                     label: "Escalate the submarine campaign against Australia itself, past what the historical raids ever sustained: coastal shipping, port cities, and the shock of it kept up rather than left as isolated incidents",
-                    advisor: { name: "Yamamoto", position: "Japan's submarines hit Sydney Harbor, shelled Newcastle and sank ships off the coast for a few months and then let it fade into what the Australians call nuisance attacks, and the same campaign sustained would be something more." },
+                    advisor: { name: "Yamamoto", position: "Japan's submarines hit Sydney Harbour, shelled Newcastle and sank ships off the coast for a few months and then let it fade into what the Australians call nuisance attacks, and the same campaign sustained would be something more." },
                     setFlags: { supplyLinePath: "terrorCampaign" },
                     impact: { manpower: -2, fuel: -1, initiative: 2 },
                     next: "operationFsCulmination42",
                     outcome:
-                      "A real campaign, escalated past its actual historical scale rather than invented from nothing: Japanese submarines raided Sydney Harbor in a midget-submarine attack that killed twenty-one sailors, shelled Newcastle and Sydney's own suburbs, and sank Allied shipping off the Australian coast through mid-1942, a run of attacks serious enough to force convoying but ultimately limited enough that Australian histories call the whole effort a nuisance campaign, not a real interdiction. Sustaining it instead of letting it trail off after a few months, as the historical Sixth Fleet did, tests whether the actual constraint was ever really about capability or simply about a command that stopped pressing an advantage it never fully committed to in the first place.",
+                      "A real campaign, escalated past its actual historical scale rather than invented from nothing: Japanese submarines raided Sydney Harbour in a midget-submarine attack that killed twenty-one sailors, shelled Newcastle and Sydney's own suburbs, and sank Allied shipping off the Australian coast through mid-1942, a run of attacks serious enough to force convoying but ultimately limited enough that Australian histories call the whole effort a nuisance campaign, not a real interdiction. Sustaining it instead of letting it trail off after a few months, as the historical Sixth Fleet did, tests whether the actual constraint was ever really about capability or simply about a command that stopped pressing an advantage it never fully committed to in the first place.",
                   },
                 ]
               : []),
@@ -3266,11 +3269,11 @@
           title: "Finishing What FS Started",
           historicalRecord: false,
           situation:
-            "Operation FS, the actual, historical plan to seize Fiji, New Caledonia, and Samoa and cut Australia off from American resupply entirely, was shelved in the real war after Coral Sea's carrier losses made it unaffordable. On this path, the carriers Coral Sea would have bled are the ones Midway never got to burn either; the plan that history couldn't fund still sits on Combined Fleet's table. Reconnaissance is also reporting more American reinforcement convoys threading the South Pacific than the timetable expected, which is either a reason to finish the job before the window closes or a reason to believe the window is closing already." +
+            "Operation FS, the actual, historical plan to seize Fiji, New Caledonia, and Samoa and cut Australia off from American resupply entirely, was shelved in the real war after Coral Sea's carrier losses made it unaffordable. In this war, the carriers Coral Sea would have bled are the ones Midway never got to burn either; the plan that history couldn't fund still sits on Combined Fleet's table. Reconnaissance is also reporting more American reinforcement convoys threading the South Pacific than the timetable expected, which is either a reason to finish the job before the window closes or a reason to believe the window is closing already." +
             (flags.supplyLinePath === "extend"
-              ? " The fleet is already committed to an aggressive posture in these waters, having pressed the supply-line campaign toward the New Hebrides rather than withdraw when the chance came. Launching FS now is less a new decision than a continuation of one already made."
+              ? " The fleet is already committed to an aggressive posture in these waters, having pressed the supply-line campaign towards the New Hebrides rather than withdraw when the chance came. Launching FS now is less a new decision than a continuation of one already made."
               : flags.supplyLinePath === "bank"
-              ? " The fleet withdrew to consolidate rather than press further into contested waters the last time this exact question came up. Whatever argument favors FS now has to overcome a more cautious posture than the one already chosen once."
+              ? " The fleet withdrew to consolidate rather than press further into contested waters the last time this exact question came up. Whatever argument favours FS now has to overcome a more cautious posture than the one already chosen once."
               : flags.supplyLinePath === "terrorCampaign"
               ? " The submarine campaign against Australia's own coast is still running, sustained rather than left to trail off, and FS would mean this command committing to two simultaneous pressure campaigns against the same strategic goal, cutting Australia off, rather than choosing between them."
               : ""),
@@ -3284,7 +3287,7 @@
               gateCheck: { meter: "fuel", threshold: -2, label: "Matériel" },
               next: "yamamotoDeath43",
               outcome:
-                "Speculative. Fiji and New Caledonia are taken, and Australia's American lifeline is cut at the root. It is the biggest prize on this path, and the point where Japan's supply chain, stretched across an arc no logistics plan was built to sustain, begins to show the strain that led to the cancellation of Operation FS in the real war. The mainland front is about to make its own demands on the same shrinking reserve of divisions.",
+                "Speculative. Fiji and New Caledonia are taken, and Australia's American lifeline is cut at the root. It is the biggest prize in this war, and the point where Japan's supply chain, stretched across an arc no logistics plan was built to sustain, begins to show the strain that led to the cancellation of Operation FS in the real war. The mainland front is about to make its own demands on the same shrinking reserve of divisions.",
             },
             {
               label: "Stop short: consolidate the raiding gains already won rather than risk the overextension Coral Sea's cancellation was meant to prevent",
@@ -3317,7 +3320,7 @@
                 "Speculative. Japan's carrier air groups never recovered from the attrition of the Solomons, and a veteran cadre that trains replacements a year earlier is a different foundation for the next fleet action. A mainland crisis is coming regardless of how the Solomons went, and it will test it.",
             },
             {
-              label: "Reinforce Bougainville and Rabaul's static defenses: dig the perimeter in rather than rebuild for offense",
+              label: "Reinforce Bougainville and Rabaul's static defences: dig the perimeter in rather than rebuild for offence",
               advisor: { name: "Kusaka", position: "A pilot cadre saved for a future battle has to survive until that battle comes, and the time bought is better spent making the line unbreakable." },
               setFlags: { earlyPerimeterPath: "fortify" },
               impact: { manpower: 1, fuel: -2, initiative: -2 },
@@ -3363,7 +3366,7 @@
                 },
               ],
               outcome:
-                "Speculative. A formal request on the channel Togo's ministry used in the war's final weeks, opened earlier in the hope that more lead time changes Moscow's answer. Stalin's commitment to Roosevelt at Yalta had nothing to do with how earnestly Tokyo asked, and historians are skeptical that an earlier request could have changed a decision made elsewhere.",
+                "Speculative. A formal request on the channel Togo's ministry used in the war's final weeks, opened earlier in the hope that more lead time changes Moscow's answer. Stalin's commitment to Roosevelt at Yalta had nothing to do with how earnestly Tokyo asked, and historians are sceptical that an earlier request could have changed a decision made elsewhere.",
             },
             {
               label: "Offer territorial concessions directly: propose ceding the southern Kurils in exchange for continued neutrality",
@@ -3422,7 +3425,7 @@
               impact: { manpower: 0, fuel: 1, initiative: -2 },
               next: "surrenderInquiry45",
               outcome:
-                "A modeled alternative. The fleet keeps steaming and training on fuel from the wells nearby, and it is now a force for the defence of Singapore and the Indies, not of Japan. When the Americans come to the approaches of the home islands, the ships that might have met them are five thousand kilometres away.",
+                "A modelled alternative. The fleet keeps steaming and training on fuel from the wells nearby, and it is now a force for the defence of Singapore and the Indies, not of Japan. When the Americans come to the approaches of the home islands, the ships that might have met them are five thousand kilometres away.",
             },
             {
               label: "Bring the heavy ships home to the Inland Sea as floating batteries, and send their crews ashore for the defence of the homeland",
@@ -3431,7 +3434,7 @@
               impact: { manpower: 2, fuel: -1, initiative: -1 },
               next: "surrenderInquiry45",
               outcome:
-                "A modeled alternative, and what the record came to in the spring of 1945: ships without fuel moored in the Inland Sea as anti-aircraft batteries, their crews and guns sent ashore. Here it comes months sooner, and the army's plan for the homeland gets trained men the navy has no further use for.",
+                "A modelled alternative, and what the record came to in the spring of 1945: ships without fuel moored in the Inland Sea as anti-aircraft batteries, their crews and guns sent ashore. Here it comes months sooner, and the army's plan for the homeland gets trained men the navy has no further use for.",
             },
           ],
         };
@@ -3458,7 +3461,7 @@
               : ""),
           choices: [
             {
-              label: "Commit the preserved fleet to a final defense of the home waters",
+              label: "Commit the preserved fleet to a final defence of the home waters",
               advisor: { name: "Toyoda", position: "The fleet was kept alive for a reason, and that reason is now." },
               setFlags: { finalPath: "lastStand" },
               impact: { manpower: -3, fuel: -1, initiative: 1 },
@@ -3555,13 +3558,13 @@
         return "A strong negotiating position, offered in good faith and backed by real material strength rather than desperation, read by Washington as an opening to press harder rather than an offer worth meeting halfway. The China concession is spent for nothing, and the war continues on a timetable this government's own genuine strength was never enough to shorten.";
       }
       if (flags.strongerHandPath === "holdLine") {
-        return "A negotiating position built on genuine strength, offered without spending China as a further concession, betting that a well-managed war effort is leverage enough on its own. Whether that calculation would have held against an American administration with every reason to test how firm the line really was is worth raising honestly, without pretending to an answer no one actually has. Whether the line holds and this is where the war actually ends, or breaks and the war proceeds toward its historical shape regardless, several more years of exactly the fighting this offer was meant to avoid, is left open rather than resolved either way.";
+        return "A negotiating position built on genuine strength, offered without spending China as a further concession, betting that a well-managed war effort is leverage enough on its own. Whether that calculation would have held against an American administration with every reason to test how firm the line really was is worth raising honestly, without pretending to an answer no one has. Whether the line holds and this is where the war ends, or breaks and the war proceeds towards its historical shape regardless, several more years of the fighting this offer was meant to avoid, is left open rather than resolved either way.";
       }
       if (flags.termsPath === "throne") {
-        return "The one term the historical war ministry held firm on, the Emperor's institutional survival, holds here too, backed by a stronger hand than history ever had to play it with. Whether real strength moved unconditional surrender doctrine any further than exhaustion alone would have was never put to the test. What isn't tested either is whether securing this one term actually ends the war here, or simply becomes one more position in a negotiation that still runs its historical course regardless, several more years of war neither side has actually avoided yet.";
+        return "The one term the historical war ministry held firm on, the Emperor's institutional survival, holds here too, backed by a stronger hand than history ever had to play it with. Whether real strength moved unconditional surrender doctrine any further than exhaustion alone would have was never put to the test. What isn't tested either is whether securing this one term ends the war here, or simply becomes one more position in a negotiation that still runs its historical course regardless, several more years of war neither side has avoided yet.";
       }
       if (flags.termsPath === "broader") {
-        return "This ministry asks for more than the historical negotiation ever had standing to request, the throne, and a negotiated withdrawal timeline besides, using real strength as leverage the real war ministry never possessed. Whether Washington's own pressure for a swift, total end to the war would ever have bent that far is exactly the kind of claim that doesn't survive close scrutiny. Whether asking for more here means getting less, a rejected offer and a war that proceeds toward its historical length regardless, is the real risk this broader ask runs and doesn't get to resolve.";
+        return "This ministry asks for more than the historical negotiation ever had standing to request, the throne, and a negotiated withdrawal timeline besides, using real strength as leverage the real war ministry never possessed. Whether Washington's own pressure for a swift, total end to the war would ever have bent that far is the kind of claim that doesn't survive close scrutiny. Whether asking for more here means getting less, a rejected offer and a war that proceeds towards its historical length regardless, is the real risk this broader ask runs and doesn't get to resolve.";
       }
       if (flags.beachheadPath === "fullBombardment") {
         return "The beachhead his battleships reached paid for the historical retreat's absence in burned supplies and sunk transports." +
@@ -3570,10 +3573,10 @@
             : flags.beachheadResult === "limited"
             ? " The damage is real but doesn't fully compound before Taffy 3's resistance and returning air power force the withdrawal, a beachhead badly bruised rather than broken."
             : "") +
-          " MacArthur's liberation of the Philippines survives, wounded in a way the historical campaign never had to absorb, forced to rebuild its own logistics before resuming an advance the real timetable never had to interrupt. The most speculative naval counterfactual here: nobody can say with confidence how much damage was actually achievable here.";
+          " MacArthur's liberation of the Philippines survives, wounded in a way the historical campaign never had to absorb, forced to rebuild its own logistics before resuming an advance the real timetable never had to interrupt. The most speculative naval counterfactual here: nobody can say with confidence how much damage was achievable here.";
       }
       if (flags.beachheadPath === "limitedStrike") {
-        return "A compressed strike, then a withdrawal before American air power could fully organize against the battle line. Less dramatic than either the historical full retreat or an all-in bombardment, and arguably the most tactically defensible version of pressing the attack at all: real cost imposed on Leyte's landing, the fleet preserved to fight another day it may or may not get.";
+        return "A compressed strike, then a withdrawal before American air power could fully organise against the battle line. Less dramatic than either the historical full retreat or an all-in bombardment, and arguably the most tactically defensible version of pressing the attack at all: real cost imposed on Leyte's landing, the fleet preserved to fight another day it may or may not get.";
       }
       if (flags.earlyPeaceFinalPath === "askedEarly") {
         return "After the historical Midway disaster, IGHQ pressed for a negotiated exit in 1942 rather than waiting three more years to ask the question the war ministry never entertained. The channel went nowhere. The question was asked anyway, years before history's version of the same government finally asked it.";
@@ -3585,13 +3588,13 @@
         const siberia = flags.siberianPath === "holdGains"
           ? "held the Siberian gains through a hard winter rather than withdraw,"
           : flags.siberianPath === "pressWest"
-          ? "pushed west chasing a German link-up several thousand kilometers of terrain never let it reach,"
+          ? "pushed west chasing a German link-up several thousand kilometres of terrain never let it reach,"
           : "withdrew from Siberia once the winter made the gamble's cost clear,";
         const south = flags.delayedSouthPath === "rushed"
           ? "raced the delayed Southern Operation against a two-year fuel deficit,"
           : "ran that delayed operation deliberately, spending time it couldn't fully spare,";
         const fuel = flags.fuelLedgerPath === "fleet"
-          ? "starving the Kwantung Army's own allocation to keep the Navy fueled."
+          ? "starving the Kwantung Army's own allocation to keep the Navy fuelled."
           : flags.fuelLedgerPath === "unified"
           ? "forcing the Army and Navy onto a single fuel ledger rather than let two separate procurement systems keep losing fuel neither front could afford to an administrative seam."
           : "starving the fleet's reserves to keep the Army's northern garrison intact.";
@@ -3599,17 +3602,17 @@
           ? "On balance, this was the harder road available to Tokyo in 1941."
           : "The Navy's decade-long argument against this war was right, and this whole detour exists mainly to show how right.";
         const secondFront = flags.armisticeQuestionPath === "accounting"
-          ? " The full accounting this staff commissioned afterward confirmed what the numbers already implied: a war fought in two sequential pieces performed worse on both fronts than the single, undivided war history never had to compare it against. No case study said otherwise, because no real war was ever fought this way."
+          ? " The full accounting this staff commissioned afterwards confirmed what the numbers already implied: a war fought in two sequential pieces performed worse on both fronts than the single, undivided war history never had to compare it against. No case study said otherwise, because no real war was ever fought this way."
           : flags.armisticeQuestionPath === "pressForward"
           ? " This staff declined to reckon with the cost in writing and pressed forward instead, the same unexamined momentum that let the original 1941 optimism go untested against Nomonhan's own lessons for as long as it did. The southern war fought two years late, on a ledger this command chose not to read, closes out anyway."
           : flags.armisticeQuestionPath === "boundInAdvance"
-          ? " This staff commissioned its accounting already bound to act on the answer, the one real difference between this reckoning and the Total War Research Institute's actual 1941 prediction, heard in full by the actual cabinet and then filed and ignored regardless. Whether being bound in advance changed what the accounting actually found is a separate question from whether it changed what got done about it."
-          : " Whatever the delayed Southern Operation itself achieves, years late and against an American industrial base this whole detour never actually weakened, is a second war this timeline still has to fight and still, on the same arithmetic the historical war never escaped, loses.";
+          ? " This staff commissioned its accounting already bound to act on the answer, the one real difference between this reckoning and the Total War Research Institute's actual 1941 prediction, heard in full by the actual cabinet and then filed and ignored regardless. Whether being bound in advance changed what the accounting found is a separate question from whether it changed what got done about it."
+          : " Whatever the delayed Southern Operation itself achieves, years late and against an American industrial base this whole detour never weakened, is a second war this timeline still has to fight and still, on the same arithmetic the historical war never escaped, loses.";
         const legacy = flags.kantokuenLegacyPath === "hardlinerSeizure"
-          ? " The war ministry's hardest faction did, in the end, get the argument it wanted: civilian government sidelined, the decision to keep fighting made by exactly the officers a real, historical coup attempt was made by too, in a war too exhausted by two sequential fronts to produce the same last-minute reversal that actually happened."
+          ? " The war ministry's hardest faction did, in the end, get the argument it wanted: civilian government sidelined, the decision to keep fighting made by the officers a real, historical coup attempt was made by too, in a war too exhausted by two sequential fronts to produce the same last-minute reversal that happened."
           : "";
         const fleets = flags.unbloodiedFleetsPath === "trustVeterans"
-          ? " The veteran air groups this timeline never bled out at Midway got their one real test against an American carrier force neither side had ever actually faced, a genuine unknown resolved rather than left standing, whatever the resolution actually cost."
+          ? " The veteran air groups this timeline never bled out at Midway got their one real test against an American carrier force neither side had ever faced, an unknown resolved rather than left standing, whatever the resolution cost."
           : flags.unbloodiedFleetsPath === "decline"
           ? " The veteran air groups this timeline preserved intact through two and a half years never did get tested against the fleet they were preserved to eventually meet. Whether that restraint was wisdom or simply delay is a question this timeline's own ending doesn't get to settle any more clearly than the choice itself did."
           : "";
@@ -3622,7 +3625,7 @@
         return "The Cold War's opening arrives, and is declined. What's left is a resource empire that never earned recognition through victory, never lost it through defeat, and never asked for it on any terms but its own. Whether that holds, or is just a quieter version of the same deferred question, no one can yet say.";
       }
       if (flags.quietEmpirePath === "standDown" && flags.coldWarPath === "formalProposal") {
-        return "A demobilized empire makes the boldest opening bid available to it anyway: a formal partnership proposal matching Washington's own real NSC 13/2 framework, offered by a government that stood down from war footing years before this Cold War opening ever appeared. Whether Washington's containment strategists find a peaceable, unoccupied Japan proposing its own terms more trustworthy than a defeated one accepting theirs, or simply harder to categorize, is the question this specific combination, a quiet empire making a loud opening move, leaves open longer than either simpler path would have.";
+        return "A demobilised empire makes the boldest opening bid available to it anyway: a formal partnership proposal matching Washington's own real NSC 13/2 framework, offered by a government that stood down from war footing years before this Cold War opening ever appeared. Whether Washington's containment strategists find a peaceable, unoccupied Japan proposing its own terms more trustworthy than a defeated one accepting theirs, or simply harder to categorise, is the question this specific combination, a quiet empire making a loud opening move, leaves open longer than either simpler path would have.";
       }
       const southernExtent =
         flags.southPath === "australiaGamble" || flags.australiaLandingPath === "press"
@@ -3633,40 +3636,40 @@
           ? "a resource area consolidated rather than pressed further, held securely if not at its widest possible reach"
           : "";
       if (flags.quietEmpirePath === "permanentReadiness" && flags.coldWarPath === "align") {
-        return "Years spent bankrupting the civilian economy to prepare for a war that never came instead buy something else: Washington's containment strategy finds real use for a permanently mobilized, anti-communist Japan the enemy-state question never fully closed off. The spending built a harder bargaining position, not the war it was built for." +
-          (southernExtent ? ` What that bargaining position is actually built on is real: ${southernExtent}, held without ever having to fight the war that, historically, cost Japan every acre of it.` : "");
+        return "Years spent bankrupting the civilian economy to prepare for a war that never came instead buy something else: Washington's containment strategy finds real use for a permanently mobilised, anti-communist Japan the enemy-state question never fully closed off. The spending built a harder bargaining position, not the war it was built for." +
+          (southernExtent ? ` What that bargaining position is built on is real: ${southernExtent}, held without ever having to fight the war that, historically, cost Japan every acre of it.` : "");
       }
       if (flags.quietEmpirePath === "permanentReadiness" && flags.coldWarPath === "holdLine") {
-        return "The posture holds even once an opening exists to stand down from it. A resource empire kept permanently mobilized against a ghost, still waiting on a reckoning, or a recognition, it spent a decade refusing on principle rather than being denied." +
-          (southernExtent ? ` What it's mobilized to defend is real: ${southernExtent}, the actual territorial fact standing behind a decade of refusing to negotiate its own legitimacy.` : "");
+        return "The posture holds even once an opening exists to stand down from it. A resource empire kept permanently mobilised against a ghost, still waiting on a reckoning, or a recognition, it spent a decade refusing on principle rather than being denied." +
+          (southernExtent ? ` What it's mobilised to defend is real: ${southernExtent}, the actual territorial fact standing behind a decade of refusing to negotiate its own legitimacy.` : "");
       }
       if (flags.quietEmpirePath === "permanentReadiness" && flags.coldWarPath === "formalProposal") {
-        return "A decade of permanent mobilization finally gets spent on something other than waiting: a formal partnership proposal, matched directly against Washington's own real October 1948 policy framework, backed by a readiness posture the historical, occupied Japan never had the independent standing to build. This is a harder bargaining position than either simpler path produces, an empire arriving at the table already armed rather than either courted quietly or holding a line nobody's actually testing." +
+        return "A decade of permanent mobilisation finally gets spent on something other than waiting: a formal partnership proposal, matched directly against Washington's own real October 1948 policy framework, backed by a readiness posture the historical, occupied Japan never had the independent standing to build. This is a harder bargaining position than either simpler path produces, an empire arriving at the table already armed rather than either courted quietly or holding a line nobody's testing." +
           (southernExtent ? ` What it's bargaining with is real: ${southernExtent}, spent here as leverage rather than just defended as territory.` : "");
       }
       if (flags.quietEmpirePath === "armedNeutrality" && flags.coldWarPath === "align") {
-        return "A militia empire, built on the real Swiss and Swedish Cold War model of cheap standing costs and expensive latent capability, turns out to be exactly the kind of stable, low-maintenance anti-communist partner containment strategy can work with. Washington's courtship arrives at a government that never bankrupted itself proving readiness and never fully stood down either, a middle path that reads, from outside, as genuine strategic discipline rather than indecision." +
+        return "A militia empire, built on the real Swiss and Swedish Cold War model of cheap standing costs and expensive latent capability, turns out to be the kind of stable, low-maintenance anti-communist partner containment strategy can work with. Washington's courtship arrives at a government that never bankrupted itself proving readiness and never fully stood down either, a middle path that reads, from outside, as strategic discipline rather than indecision." +
           (southernExtent ? ` What it's defending at that discipline's low cost is real: ${southernExtent}.` : "");
       }
       if (flags.quietEmpirePath === "armedNeutrality" && flags.coldWarPath === "holdLine") {
-        return "The same real Swiss and Swedish logic that let armed neutrality function throughout an actual Cold War holds up here too: deterrence maintained cheaply, on principle, without needing Washington's validation to justify the cost. Declining the opening isn't the harder sacrifice permanent readiness would have made it. A structure built for exactly this kind of prolonged, unresolved standoff doesn't have to choose between bankrupting itself and disarming just because nobody's offering recognition." +
+        return "The same real Swiss and Swedish logic that let armed neutrality function throughout an actual Cold War holds up here too: deterrence maintained cheaply, on principle, without needing Washington's validation to justify the cost. Declining the opening isn't the harder sacrifice permanent readiness would have made it. A structure built for this kind of prolonged, unresolved standoff doesn't have to choose between bankrupting itself and disarming just because nobody's offering recognition." +
           (southernExtent ? ` What it holds without needing anyone's validation is real: ${southernExtent}.` : "");
       }
       if (flags.quietEmpirePath === "armedNeutrality" && flags.coldWarPath === "formalProposal") {
-        return "The real armed-neutrality model, cheap standing costs and genuine latent mass, becomes the actual argument in a formal proposal matched against Washington's own October 1948 policy framework: not a defeated Japan needing rebuilding, and not a permanently mobilized one straining its own economy, but a government offering exactly the kind of disciplined, sustainable deterrence containment strategy claims to want. Whether Washington's own planners find that argument more credible than either simpler pitch, or simply harder to categorize against a framework built for occupied and defeated governments, is the real test this specific combination puts in front of them." +
+        return "The real armed-neutrality model, cheap standing costs and latent mass, becomes the actual argument in a formal proposal matched against Washington's own October 1948 policy framework: not a defeated Japan needing rebuilding, and not a permanently mobilised one straining its own economy, but a government offering the kind of disciplined, sustainable deterrence containment strategy claims to want. Whether Washington's own planners find that argument more credible than either simpler pitch, or simply harder to categorise against a framework built for occupied and defeated governments, is the real test this specific combination puts in front of them." +
           (southernExtent ? ` What's on the table, held cheaply rather than expensively, is real: ${southernExtent}.` : "");
       }
       if (flags.quietEmpirePath === "standDown") {
-        return "No Pearl Harbor, no carrier war, no island campaigns. A resource empire stood down from war footing, holding the Indies' oil and Malaya's rubber into a postwar world it never earned through victory or lost through defeat, the one unresolved colonial question a decolonizing order may not be able to leave alone." +
-          (flags.southPath === "australiaGamble" || flags.australiaLandingPath === "press" ? " What it's actually standing down from is the furthest extent this empire ever reached, an attempted invasion of northern Australia among it, held rather than fought over now that there's no war left to settle the question by force." : "");
+        return "No Pearl Harbor, no carrier war, no island campaigns. A resource empire stood down from war footing, holding the Indies' oil and Malaya's rubber into a postwar world it never earned through victory or lost through defeat, the one unresolved colonial question a decolonising order may not be able to leave alone." +
+          (flags.southPath === "australiaGamble" || flags.australiaLandingPath === "press" ? " What it's standing down from is the furthest extent this empire ever reached, an attempted invasion of northern Australia among it, held rather than fought over now that there's no war left to settle the question by force." : "");
       }
       if (flags.quietEmpirePath === "permanentReadiness") {
-        return "A resource empire kept permanently mobilized against a reckoning that may arrive in 1946, in 1950, or never, at a cost to its own civilian economy the historical Japan was spared by losing the war on a fixed schedule instead of an open-ended one." +
+        return "A resource empire kept permanently mobilised against a reckoning that may arrive in 1946, in 1950, or never, at a cost to its own civilian economy the historical Japan was spared by losing the war on a fixed schedule instead of an open-ended one." +
           (southernExtent ? ` The empire being defended at that cost is real: ${southernExtent}.` : "");
       }
       if (flags.quietEmpirePath === "armedNeutrality") {
-        return "A resource empire that split the difference deliberately rather than by indecision: the real Swiss and Swedish model of cheap standing costs and genuine rapid-mobilization capability, adapted to a standoff neither side has resolved. Whatever comes of it, this empire never bankrupted itself proving readiness the way permanent mobilization would have, and never gambled its deterrence away the way full demobilization would have either." +
-          (southernExtent ? ` What that discipline is actually built to defend is real: ${southernExtent}.` : "");
+        return "A resource empire that split the difference deliberately rather than by indecision: the real Swiss and Swedish model of cheap standing costs and rapid-mobilisation capability, adapted to a standoff neither side has resolved. Whatever comes of it, this empire never bankrupted itself proving readiness the way permanent mobilisation would have, and never gambled its deterrence away the way full demobilisation would have either." +
+          (southernExtent ? ` What that discipline is built to defend is real: ${southernExtent}.` : "");
       }
       if (flags.longWarPath === "terms") {
         return opening + "and by 1945 fought from a materially different carrier or air-cadre position than the historical record ever held, ends on Togo's argument that a Japan with something left to offer has more to negotiate with than a Japan with nothing left to lose. A negotiated armistice rather than unconditional surrender leaves real questions open that the historical occupation closed immediately: whether Korea and Formosa stay under Japanese administration into the late 1940s rather than passing to Allied control at once, whether the imperial institution's postwar authority gets settled by treaty rather than dictated by an American occupation government, and how an early Cold War divides its attention when Japan's alignment isn't already fixed. None of it is certain. A Japan that keeps something at the table in 1945 is a Japan the rest of the decade has to negotiate with, not simply administer.";
@@ -3676,14 +3679,14 @@
         : flags.nagasakiResponsePath === "imperialIntervention" && flags.coupOutcomePath === "suppressed"
         ? " Both cities were lost. The Big Six's own deadlock broke only when the Emperor intervened directly, and the coup that followed, real and nearly successful, was suppressed by dawn, the historical finish arrived at by the historical route."
         : flags.nagasakiResponsePath === "imperialIntervention" && flags.coupOutcomePath === "succeeded"
-        ? " Both cities were lost, the Emperor's own intervention broke the cabinet's deadlock, and the coup that followed came further than the real one did: the recording seized rather than found, the broadcast delayed rather than airing on schedule, an ending the historical record's own narrow margin didn't actually produce."
+        ? " Both cities were lost, the Emperor's own intervention broke the cabinet's deadlock, and the coup that followed came further than the real one did: the recording seized rather than found, the broadcast delayed rather than airing on schedule, an ending the historical record's own narrow margin didn't produce."
         : flags.deadlockPath === "brokenByDefection"
         ? " Both cities were lost, and rather than ask the Emperor to break the Big Six's own deadlock, a single minister crossed his own faction to end it, a resolution the historical council never needed because it resolved a different way."
         : flags.deadlockPath === "unresolved"
-        ? " Both cities were lost, and the deadlock that historically broke under the Emperor's own direct intervention was never given the chance to: no one asked, and the council's three-three split stood, unresolved. What doesn't pause for it: a third weapon, already in production on a schedule that owes nothing to this room's paperwork; conventional bombing raids against cities the council hasn't gotten to discussing; and a Soviet army already inside Manchuria with no reason of its own to wait on Tokyo. The deadlock is a real, honest place for this history to end, not a resolution deferred to some later point this record reaches. It is not a place where the war itself was waiting."
+        ? " Both cities were lost, and the deadlock that historically broke under the Emperor's own direct intervention was never given the chance to: no one asked, and the council's three-three split stood, unresolved. What doesn't pause for it: a third weapon, already in production on a schedule that owes nothing to this room's paperwork; conventional bombing raids against cities the council has not yet got round to discussing; and a Soviet army already inside Manchuria with no reason of its own to wait on Tokyo. The deadlock is a real, honest place for this history to end, not a resolution deferred to some later point this record reaches. It is not a place where the war itself was waiting."
         : " The war reaches the same historical finish everything else here reaches, the bombs, the Soviet declaration, the Emperor's own intervention, largely unmoved by the specifics of this particular choice.";
       if (flags.longWarPath === "ketsuGoRegardless") {
-        return opening + "and by 1945 held assets the historical record never let Japan keep, ends with those assets spent on the same home-islands defense Ketsu-Go always planned for regardless. The preserved strength didn't change the production arithmetic behind the war's broad ending; it changed how long the war ministry's hardliners could keep insisting the fight wasn't over." + atomicChainOutcome;
+        return opening + "and by 1945 held assets the historical record never let Japan keep, ends with those assets spent on the same home-islands defence Ketsu-Go always planned for regardless. The preserved strength didn't change the production arithmetic behind the war's broad ending; it changed how long the war ministry's hardliners could keep insisting the fight wasn't over." + atomicChainOutcome;
       }
       if (flags.moscowResult === "neutralityHolds") {
         return opening + "reaches its end without the Soviet declaration of war that historically arrived in its final week, for reasons no surviving cable or record ever explains. Stalin's real commitment at Yalta, made to Roosevelt months earlier and entirely independent of anything Tokyo asked, simply doesn't hold here. Japan fights the rest of this war, and loses it, against the Western Allies alone, without the two-front collapse that historically broke the war ministry's last argument, a rare branch, kept honest about how thin the historical basis for it is.";
@@ -3695,42 +3698,42 @@
         return opening + "reaches its end not at the historical moment the Emperor's own intervention finally broke a deadlocked cabinet, but earlier: Togo's peace faction opening a channel Imperial Headquarters never historically tested this soon, without the shock of the bombs or the Soviet declaration to force the war ministry's hand. Whether that channel reached anyone in Washington ready to use it is uncertain; what's certain is the shape of the argument happening inside Tokyo, months before history's version of the same argument finally ended.";
       }
       if (flags.endgamePath === "purgePeaceFaction") {
-        return opening + "removes the one internal check that historically kept the war ministry's most extreme instincts from running unopposed. The final word on this thread: institutionalizing that instinct in advance, rather than leaving it as a last failed gasp, was the clearest bad decision available here, not a defensible alternative in different clothes." + atomicChainOutcome;
+        return opening + "removes the one internal check that historically kept the war ministry's most extreme instincts from running unopposed. The final word on this thread: institutionalising that instinct in advance, rather than leaving it as a last failed gasp, was the clearest bad decision available here, not a defensible alternative in different clothes." + atomicChainOutcome;
       }
       if (flags.endgamePath === "ketsuGo") {
-        return opening + "runs its full course toward the historical finish: militia mobilized, the home islands prepared for an invasion." +
-          " The same real 1945 planning study that gave American staff a range of 1.7 to 4 million U.S. casualties for an actual landing projected five to ten million Japanese dead on the other side of that same invasion, a range built on the same assumption this militia mobilization makes real: large-scale civilian participation in the defense of the home islands. The invasion never actually comes." +
+        return opening + "runs its full course towards the historical finish: militia mobilised, the home islands prepared for an invasion." +
+          " The same real 1945 planning study that gave American staff a range of 1.7 to 4 million U.S. casualties for an actual landing projected five to ten million Japanese dead on the other side of that same invasion, a range built on the same assumption this militia mobilisation makes real: large-scale civilian participation in the defence of the home islands. The invasion never comes." +
           atomicChainOutcome;
       }
       if (flags.endgamePath === "pineRootDiversion") {
-        return opening + "runs its full course toward the same historical finish." + atomicChainOutcome + " What's different here is smaller and more specific: a navy's last coherent fuel policy, decided in the full knowledge that thirty-seven thousand improvised stills across the country were never going to produce enough pine-root oil to matter strategically, spent anyway, on the theory that a decision made with total clarity is worth more than one made in denial of what little was actually left.";
+        return opening + "runs its full course towards the same historical finish." + atomicChainOutcome + " What's different here is smaller and more specific: a navy's last coherent fuel policy, decided in the full knowledge that thirty-seven thousand improvised stills across the country were never going to produce enough pine-root oil to matter strategically, spent anyway, on the theory that a decision made with total clarity is worth more than one made in denial of what little was left.";
       }
       if (flags.endgamePath === "totalMobilization") {
-        return opening + "runs its full course toward the same historical finish." + atomicChainOutcome + " What's different here is a real, if narrow, expansion past a conscription law the historical government left standing, the exemptions for married women and the very old and the very young removed here for a defense that, historically and here alike, the war's actual ending arrived before anyone had to fully test.";
+        return opening + "runs its full course towards the same historical finish." + atomicChainOutcome + " What's different here is a real, if narrow, expansion past a conscription law the historical government left standing, the exemptions for married women and the very old and the very young removed here for a defence that, historically and here alike, the war's actual ending arrived before anyone had to fully test.";
       }
       if (flags.washingtonPath === "negotiate") {
         return "Pearl Harbor never happened, and IGHQ chose to seek terms instead of fighting for them, testing whether a Congress really divided over intervention would take a negotiated peace seriously. The confidence here is real but bounded: what Tokyo tried is known; what Washington's Congress would really have done with an offer history never had to answer isn't, and no pretense is made otherwise.";
       }
       if (flags.washingtonPath === "fortify") {
-        return "There was no Pearl Harbor in this history, and the opening advantage went into hardening the whole resource arc instead of testing diplomacy, a bet that American entry, if it came at all, would meet a defense in far better order than history's improvised one ever was. Whether that defense was ever tested is more than this venture was ever positioned to answer.";
+        return "There was no Pearl Harbor in this history, and the opening advantage went into hardening the whole resource arc instead of testing diplomacy, a bet that American entry, if it came at all, would meet a defence in far better order than history's improvised one ever was. Whether that defence was ever tested is more than this venture was ever positioned to answer.";
       }
       if (flags.finalPath === "lastStand") {
-        return "The Philippines were conceded without a fleet action at Leyte, and whatever the Navy preserved by not spending it there gets committed instead to a final defense in home waters. A different final chapter than the historical one, but leaving Japan facing an identical bottom line: a Japan with no navy left and a surrender still to negotiate. The closest real analogue isn't hypothetical: the actual Yamato, held back from Leyte's own fighting, was sent on exactly this kind of one-way final sortie six months later anyway, Operation Ten-Go in April 1945, fuel for a single trip and orders to beach herself as a coastal gun platform once the fuel ran out. She and her escorts were found and sunk before reaching Okinawa at all, roughly 3,700 to 4,200 Japanese sailors dead, Yamato alone losing 3,055 of her 3,332 crew, against ten American aircraft lost taking her down. Whatever fleet survives to be spent here is being spent on a mission the actual historical record already ran once, at almost exactly this cost.";
+        return "The Philippines were conceded without a fleet action at Leyte, and whatever the Navy preserved by not spending it there gets committed instead to a final defence in home waters. A different final chapter than the historical one, but leaving Japan facing an identical bottom line: a Japan with no navy left and a surrender still to negotiate. The closest real analogue isn't hypothetical: the actual Yamato, held back from Leyte's own fighting, was sent on this kind of one-way final sortie six months later anyway, Operation Ten-Go in April 1945, fuel for a single trip and orders to beach herself as a coastal gun platform once the fuel ran out. She and her escorts were found and sunk before reaching Okinawa at all, roughly 3,700 to 4,200 Japanese sailors dead, Yamato alone losing 3,055 of her 3,332 crew, against ten American aircraft lost taking her down. Whatever fleet survives to be spent here is being spent on a mission the actual historical record already ran once, at almost this cost.";
       }
       if (flags.finalPath === "leverage") {
-        return "Leyte never happened. The fleet that would have been spent there survives Manila's loss instead, and becomes a bargaining chip rather than a weapon in the war's final diplomatic maneuvering. Whether an intact fleet changed Washington's committed insistence on unconditional surrender is uncertain, and probably didn't: American terms weren't primarily a function of Japan's remaining naval strength. What it changed was the shape of the argument happening inside Japan's own war ministry in the war's final weeks. The real Yamato never got this chance: preserved through Leyte only to be spent six months later anyway, on a one-way sortie that cost roughly 3,700 to 4,200 Japanese sailors and never reached its target. A fleet that survives long enough to matter at the negotiating table, rather than being spent the same way regardless, is the rarer outcome this path actually tests.";
+        return "Leyte never happened. The fleet that would have been spent there survives Manila's loss instead, and becomes a bargaining chip rather than a weapon in the war's final diplomatic manoeuvring. Whether an intact fleet changed Washington's committed insistence on unconditional surrender is uncertain, and probably didn't: American terms weren't primarily a function of Japan's remaining naval strength. What it changed was the shape of the argument happening inside Japan's own war ministry in the war's final weeks. The real Yamato never got this chance: preserved through Leyte only to be spent six months later anyway, on a one-way sortie that cost roughly 3,700 to 4,200 Japanese sailors and never reached its target. A fleet that survives long enough to matter at the negotiating table, rather than being spent the same way regardless, is the rarer outcome this course tests.";
       }
       if (flags.rommelPath === "pressAnyway") {
-        return "Midway broke the other way, one of the rarest breaks in this war, and the free hand it bought sailed for the Indian Ocean only to find Rommel already beaten at El Alamein. The squadron pressed on and degraded British shipping anyway, a modest result that doesn't change the Mediterranean war's already-settled trajectory. The coordination imagined here never had a German partner capable of using it by the time Japan's fleet was actually in position to offer it.";
+        return "Midway broke the other way, one of the rarest breaks in this war, and the free hand it bought sailed for the Indian Ocean only to find Rommel already beaten at El Alamein. The squadron pressed on and degraded British shipping anyway, a modest result that doesn't change the Mediterranean war's already-settled trajectory. The coordination imagined here never had a German partner capable of using it by the time Japan's fleet was in position to offer it.";
       }
       if (flags.rommelPath === "recall") {
-        return "Midway broke the other way, one of the rarest breaks in this war, and the free hand it bought sailed for the Indian Ocean only to find Rommel already beaten at El Alamein. Rather than spend more fuel on a coordination that arrived too late to matter, the fleet turned for home, a quieter ending to the most speculative attempt at genuine Axis partnership than the historical alliance, which never got this far in the first place, ever had to reckon with.";
+        return "Midway broke the other way, one of the rarest breaks in this war, and the free hand it bought sailed for the Indian Ocean only to find Rommel already beaten at El Alamein. Rather than spend more fuel on a coordination that arrived too late to matter, the fleet turned for home, a quieter ending to the most speculative attempt at Axis partnership than the historical alliance, which never got this far in the first place, ever had to reckon with.";
       }
       if (flags.pacificWonPath === "indianOcean") {
         return "Midway broke the other way, one of the rarest breaks in this war, and Combined Fleet staff spent the free hand it bought reaching for a coordination with Germany the real wartime alliance never developed the habits to support. Whether a single won naval battle changes an alliance built on distance and distrust more than shared planning is a real, unresolved question.";
       }
       if (flags.pacificWonPath === "harden") {
-        return "One of the rarest breaks in this war went Japan's way at Midway, and bought the one thing Yamamoto actually asked for at the start of this war: time, spent hardening the resource empire rather than reaching for a wider coordination this war's actual alliance structure never supported. What Japan does with a stronger defensive position in the later years isn't covered here, a question this venture never gets to answer.";
+        return "One of the rarest breaks in this war went Japan's way at Midway, and bought the one thing Yamamoto asked for at the start of this war: time, spent hardening the resource empire rather than reaching for a wider coordination this war's actual alliance structure never supported. What Japan does with a stronger defensive position in the later years isn't covered here, a question this venture never gets to answer.";
       }
       const expansionMarkers = [
         flags.perimeterPath === "contest",
@@ -3741,11 +3744,11 @@
         flags.southPath === "accelerate",
       ].filter(Boolean).length;
       if (expansionMarkers >= 3) {
-        return opening + "reaches its historical conclusion regardless: the atomic bombs, the Soviet declaration, and a war cabinet that runs out of arguments arrive on essentially the same schedule no empire's territorial extent ever actually changed. What's real and worth naming plainly is that this empire, at its widest point here, held ground the historical one often couldn't afford to hold, spent on choices that pressed rather than conserved at nearly every opportunity offered. None of it was ever going to be enough against an opponent whose industrial base was never in question. It was still, on its own terms, held.";
+        return opening + "reaches its historical conclusion regardless: the atomic bombs, the Soviet declaration, and a war cabinet that runs out of arguments arrive on essentially the same schedule no empire's territorial extent ever changed. What's real and worth naming plainly is that this empire, at its widest point here, held ground the historical one often couldn't afford to hold, spent on choices that pressed rather than conserved at nearly every opportunity offered. None of it was ever going to be enough against an opponent whose industrial base was never in question. It was still, on its own terms, held.";
       }
       if (expansionMarkers >= 1) {
-        return opening + "reaches its historical conclusion by whatever route this specific run of choices carved to it, an ending the broad record would still recognize even where the path here diverged from it in the details. Some real ground was pressed for and held along the way rather than conserved, without changing what the war's own arithmetic was always going to decide regardless.";
+        return opening + "reaches its historical conclusion by whatever route this specific run of choices carved to it, an ending the broad record would still recognise even where the path here diverged from it in the details. Some real ground was pressed for and held along the way rather than conserved, without changing what the war's own arithmetic was always going to decide regardless.";
       }
-      return "The war reaches its historical conclusion by whatever route this history's specific choices carved to it, an ending the broad record would still recognize even where the path here diverged from it in the details.";
+      return "The war reaches its historical conclusion by whatever route this history's specific choices carved to it, an ending the broad record would still recognise even where the path here diverged from it in the details.";
     },
   },

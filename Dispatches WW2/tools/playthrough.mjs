@@ -33,7 +33,7 @@ const PLAYS = [
   { label: "easy-manual", mode: "Easy", seed: 7, staff: false },
   { label: "hard-staff", mode: "Hard", seed: 23, staff: true },
 ].slice(0, RUNS);
-const MIME = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml", ".png": "image/png", ".json": "application/json" };
+const MIME = { ".woff2": "font/woff2", ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml", ".png": "image/png", ".json": "application/json" };
 const SKIP = /^(\W?show|\W?hide|save|home|back|rewind|text size|restart|switch|new campaign|copy|share|download|settings|map|close|pause|resume|skip to|how it works)/i;
 const PROCEED = /^(continue|proceed|acknowledge|next|file|report|commit|confirm|begin|start|issue|resolve|reveal|end|enter|deploy|execute|launch|submit|accept|read)/i;
 const ENDED = /File Closed|Command Terminated|Front Collapsed/i;
@@ -136,7 +136,7 @@ async function playOne(browser, [id, prefix], play) {
         if (play.staff && bs.find((x) => /^Let Your Staff Plan It/i.test(x.label))) pick = bs.find((x) => /^Let Your Staff Plan It/i.test(x.label));
         else {
           const chits = bs.filter((x) => /^Add effort/.test(x.label));
-          const others = bs.filter((x) => !/^Add effort|favors|^(✓ )?No particular emphasis|Reconnaissance Pass|^Spread effort|^Clear all effort|^Ask the staff|^Let Your Staff Plan It|^At the planned hour|^Wait a day|^Go in before the plan|^Wait for the full picture/i.test(x.label));
+          const others = bs.filter((x) => !/^Add effort|favou?rs|^(✓ )?No particular emphasis|Reconnaissance Pass|^Spread effort|^Clear all effort|^Ask the staff|^Let Your Staff Plan It|^At the planned hour|^Wait a day|^Go in before the plan|^Wait for the full picture/i.test(x.label));
           // a tactical approach is a toggle (aria-pressed), never the commit button, even when its name starts like one ("Launch at Once")
           const toggles = new Set(await page.evaluate(() => [...document.querySelectorAll("[data-bot][aria-pressed]")].map((e) => Number(e.getAttribute("data-bot")))));
           const commit = others.find((x) => PROCEED.test(x.label) && !toggles.has(x.i));

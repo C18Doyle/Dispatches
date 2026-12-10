@@ -55,10 +55,13 @@
 };
 
 // ---------- WHO OWNS EACH ALLIED REPORT ----------
-// Every report of the two source files belongs to the British command, the American command, or both (BOTH: Yalta, the one conference
-// neither file has twice). The other conferences are in both source files under two ids (Arcadia: europeFirst42 and arcadia41; Casablanca:
-// casablanca43 and unconditionalSurrender43; Tehran: tehran43 and tehransPromise43), so each command takes one of them and passes the other
-// by the record. A report missing from both lists below is American (most of CINCPAC's file).
+// Every report of the two source files belongs to the British command, the American command, or both. The conferences are in both source
+// files under two ids (Arcadia: europeFirst42 and arcadia41; Casablanca: casablanca43 and unconditionalSurrender43; Tehran: tehran43 and
+// tehransPromise43), so each command takes one of them and passes the other by the record. A report missing from both lists below is
+// American (most of CINCPAC's file).
+// A report that only follows another's order off the record goes with the command that can give that order: a command passes the other's
+// reports by the record, so it never reaches what lies behind them (round 25 review: four British reports and one American were reached by
+// no one, and ten of SHAEF's endings with them).
 const BRITISH_REPORTS = new Set([
   // 1939 to 1941, the British war before America's
   "saar39", "dyle39", "altmarkRaid40", "finland40", "wilfred40", "narvik40", "dunkirk40", "halifaxCrisis40", "battleOfBritain40",
@@ -66,20 +69,28 @@ const BRITISH_REPORTS = new Set([
   // the conferences from London's chair
   "europeFirst42", "casablanca43", "tehran43",
   // the sea, the bombers and the Mediterranean
-  "atlanticConvoys42", "pq17_1942", "australiaLifeline42", "dieppe42", "bomberDirective43", "italyOrOverlord43", "dodecanese43", "aegeanReckoning43",
-  "turkishQuestion44", "turkishBelligerence44", "anzio44", "anzioSiege44", "romeDividend44", "gothicLineEarly44", "ljubljanaGap44", "gapStalled44",
-  "viennaStandoff44", "strategicBombing45",
+  "atlanticConvoys42", "pq17_1942", "dieppe42", "bomberDirective43", "italyOrOverlord43", "dodecanese43", "aegeanReckoning43",
+  "turkishQuestion44", "turkishBelligerence44", "anzio44", "anzioSiege44", "romeDividend44", "gothicLineEarly44", "strategicBombing45",
+  // what follows the cancellation of Dieppe, a British order: the untried doctrine of 1944 (the American file never cancels the raid)
+  "untestedDoctrine44",
   // Montgomery's front
   "marketGarden44", "arnhemPerimeter44", "scheldt44",
   // the Commonwealth's war in Asia (from CINCPAC's file)
   "curtinsTurn42", "rangoonRetreatAllied42", "kokodaTrailAllied42", "burmaReconquest45",
 ]);
-const BOTH_REPORTS = new Set(["yaltaFeb45"]);
+// Played in both files: Yalta, which neither source file has twice; Stalin's test of the united front that Yalta can make; and the two
+// decisions of the western war that London fought as hard as Washington made them (Dragoon against the Balkans, which Churchill opposed to
+// the last, and the halt on the Elbe, which he protested), with the reports that follow them off the record.
+const BOTH_REPORTS = new Set([
+  "yaltaFeb45", "stalinTestsTheFront45",
+  "anvilDragoon44", "ljubljanaGap44", "gapStalled44", "viennaStandoff44",
+  "berlinDecision45", "berlinRace45", "westernCollapse45",
+]);
 const AMERICAN_FROM_ALLIED = new Set([
-  "pacificPressure42", "secondFront42", "darlanDeal42", "resistanceContact44", "sicilyHusky43", "untestedDoctrine44", "overlordPrep44",
+  // what follows King's demand refused (pacificPressure42, off the record): the lifeline to Australia
+  "pacificPressure42", "australiaLifeline42", "secondFront42", "darlanDeal42", "resistanceContact44", "sicilyHusky43", "overlordPrep44",
   "omahaCrisis44", "omahaIsolated44", "omahaBreakthroughLate44", "omahaToehold44", "falaise44", "normandy44", "eisenhowerIntervenes44",
-  "anvilDragoon44", "ardennesResponse44", "bulgeExploited44", "stalinTestsTheFront45", "westernCollapse45", "berlinDecision45", "berlinRace45",
-  "germanyOccupation45",
+  "ardennesResponse44", "bulgeExploited44", "germanyOccupation45",
 ]);
 
 /** Whether a report of one of the two Allied source files is played in this command's file. */

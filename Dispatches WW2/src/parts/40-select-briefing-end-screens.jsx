@@ -7,7 +7,7 @@ function SelectScreen({ onChooseCampaign, onResume, onStartGrand, confirmOrders,
     (async () => {
       try {
         const result = await window.storage.get("dispatches-ww2-record");
-        if (result && result.value) setRecord(JSON.parse(result.value));
+        if (result && result.value) setRecord(migrateRecord(JSON.parse(result.value)));
       } catch (e) {
         setRecord(null);
       }
@@ -33,6 +33,8 @@ function SelectScreen({ onChooseCampaign, onResume, onStartGrand, confirmOrders,
   const runs = record ? record.runs || [] : [];
   const discovered = record ? (record.nodes || []).length : 0;
   const endings = record ? [...new Set(runs.map((r) => r.label).filter(Boolean))] : [];
+  // The gallery lists each command's own endings; an old SHAEF or CINCPAC file's ending that no command plays now is listed once reached.
+  const gallery = ENDINGS_GALLERY.filter((e) => !LEGACY_GALLERY_SEALS.has(e.campaign) || endings.includes(e.label));
   const earnedObjectiveCount = record && record.objectives ? record.objectives.length : 0;
   const objectivesComplete =
     !!record && !!record.objectives && OBJECTIVES.every((o) => record.objectives.includes(o.id));
@@ -288,7 +290,7 @@ function SelectScreen({ onChooseCampaign, onResume, onStartGrand, confirmOrders,
                     fontFamily: "'Courier Prime', monospace",
                   }}
                 >
-                  {done ? "★" : "☆"} <b>{o.title}</b>: {o.desc}
+                  {done ? "★" : "☆"} <b>{t(o.title)}</b>: {t(o.desc)}
                 </div>
               );
             })}
@@ -299,10 +301,10 @@ function SelectScreen({ onChooseCampaign, onResume, onStartGrand, confirmOrders,
             className="text-xs uppercase tracking-[0.25em] font-bold text-[#000000] cursor-pointer select-none"
             style={{ fontFamily: "'IBM Plex Mono', monospace" }}
           >
-            {t("Endings Gallery: {length} of {ENDINGS_GALLERYLength} named endings", { length: ENDINGS_GALLERY.filter((e) => endings.includes(e.label)).length, ENDINGS_GALLERYLength: ENDINGS_GALLERY.length })}
+            {t("Endings Gallery: {length} of {ENDINGS_GALLERYLength} named endings", { length: gallery.filter((e) => endings.includes(e.label)).length, ENDINGS_GALLERYLength: gallery.length })}
           </summary>
           <div className="mt-3">
-            {ENDINGS_GALLERY.map((e, i) => {
+            {gallery.map((e, i) => {
               const found = endings.includes(e.label);
               return (
                 <div key={i} className="flex items-baseline gap-2 mb-1 text-[13px]" style={{ fontFamily: "'Courier Prime', monospace" }}>
@@ -543,7 +545,7 @@ function SelectScreen({ onChooseCampaign, onResume, onStartGrand, confirmOrders,
               <b>{t("Projected scenarios.")}</b> {" "}{t("Anything beyond the historical record is labelled as reasoned projection and never claims to be what happened.")}
             </p>
             <p>
-              <b>{t("⚠ Speculative.")}</b> {" "}{t("A very small number of branches go further: past reasoned projection into territory the scholarly consensus argues against. These carry a distinct amber warning, exist only through chains of low-probability rolls, and this campaign computes and shows you exactly how unlikely the path you walked was.")}
+              <b>{t("⚠ Speculative.")}</b> {" "}{t("A very small number of reports go further, past reasoned projection into ground the scholarly consensus argues against. They carry an amber warning, are reached only through chains of unlikely rolls, and the end of the file shows how unlikely the rolls that led there were.")}
             </p>
           </div>
         </details>
@@ -705,7 +707,7 @@ function meterStaffNotes(key, meters, flags) {
   if (key === "manpower") {
     if (meters.manpower <= -4) out.push({ grave: true, text: t("STAFF NOTE: Reserves are at breaking point. The front cannot absorb another major loss.") });
     else if (meters.manpower <= -3) out.push({ grave: true, text: t("STAFF NOTE: Manpower reserves are running dangerously thin.") });
-    if (total >= 3) out.push({ grave: false, text: t("STAFF NOTE: The army remains coherent. A sustained final defense may yet be within reach.") });
+    if (total >= 3) out.push({ grave: false, text: t("STAFF NOTE: The army remains coherent. A sustained final defence may yet be within reach.") });
   }
   if (key === "fuel") {
     if (meters.fuel <= -8) out.push({ grave: true, text: t("STAFF NOTE: Matériel is exhausted on every count. Formations are fighting on what they carry, and no offensive order has anything behind it.") });
@@ -804,12 +806,12 @@ const MONTHS = MONTH_NAMES.map((m) => m.toUpperCase());
 const CAMPAIGN_REPORT_TERMS = {
   german: { situation: "Lagebericht", directive: "Weisung", outcome: "Gefechtsbericht" },
   soviet: { situation: "Оперсводка", directive: "Директива", outcome: "Донесение" },
-  allied: { situation: T("SITREP"), directive: T("Theater Directive"), outcome: T("After Action Report") },
+  allied: { situation: T("SITREP"), directive: T("Theatre Directive"), outcome: T("After Action Report") },
   italy: { situation: T("Bollettino"), directive: T("Direttiva"), outcome: T("Rapporto") },
 };
 function campaignReportLabel(campaignId, kind) {
   const terms = CAMPAIGN_REPORT_TERMS[campaignId];
-  return (terms && terms[kind] && t(terms[kind])) || (kind === "outcome" ? t("After Action Report") : kind === "directive" ? t("Theater Directive") : t("Situation Report"));
+  return (terms && terms[kind] && t(terms[kind])) || (kind === "outcome" ? t("After Action Report") : kind === "directive" ? t("Theatre Directive") : t("Situation Report"));
 }
 
 // Truncates at the last complete sentence within budget rather than a hard character cut, so
@@ -833,8 +835,8 @@ function truncateBrief(text, maxLen) {
 // dedicated threads.
 const WIRE_HEADLINES = [
   { id: "italy-declares", year: 1940, month: "JUNE", headline: "Italy Declares War, Strikes Southern France", dek: "Mussolini's forces cross the Alps as the French collapse continues in the north. Italian gains reported minimal against fortified positions." },
-  { id: "battle-of-britain", year: 1940, month: "SEPTEMBER", headline: "RAF and Luftwaffe Losses Mount Over Southern England", dek: "Daylight air battles over Kent and Sussex continue for a third week. Both air ministries claim favorable exchange ratios; neither claim is independently verifiable." },
-  { id: "lend-lease", year: 1941, month: "MARCH", headline: "US Congress Passes Lend-Lease Act", dek: "Washington authorizes material aid to Britain without direct combat entry. Isolationist opposition in Congress was substantial but did not prevail." },
+  { id: "battle-of-britain", year: 1940, month: "SEPTEMBER", headline: "RAF and Luftwaffe Losses Mount Over Southern England", dek: "Daylight air battles over Kent and Sussex continue for a third week. Both air ministries claim favourable exchange ratios; neither claim is independently verifiable." },
+  { id: "lend-lease", year: 1941, month: "MARCH", headline: "US Congress Passes Lend-Lease Act", dek: "Washington authorises material aid to Britain without direct combat entry. Isolationist opposition in Congress was substantial but did not prevail." },
   { id: "singapore-falls", year: 1942, month: "FEBRUARY", headline: "Singapore Falls to Japanese Forces", dek: "Garrison of over 80,000 troops surrenders. Churchill calls it the worst disaster in British military history." },
   { id: "midway", year: 1942, month: "JUNE", headline: "Naval Battle Reported Near Midway Atoll", dek: "Both Tokyo and Washington claim a victory in the Pacific. Ship losses on both sides remain unconfirmed pending fuller reports." },
   { id: "tunisia-surrenders", year: 1943, month: "MAY", headline: "Axis Forces in Tunisia Surrender", dek: "Remaining German and Italian forces in North Africa lay down arms. Over 250,000 taken prisoner in the campaign's final weeks." },
@@ -1618,7 +1620,7 @@ function mapOverrides(year, flags, meters, dayKey) {
     // (The original o.czechia = "soviet" here was a no-op — MAP_YEAR_STATUS[1945].czechia is
     // already "soviet", so the note had nothing to actually show.)
     o.austria = "soviet";
-    note("The west-weighted final defense let Soviet forces take all of Austria rather than share it: the postwar dividing line sits further west than the historical map (projection).", ["austria"]);
+    note("The west-weighted final defence let Soviet forces take all of Austria rather than share it: the postwar dividing line sits further west than the historical map (projection).", ["austria"]);
   }
   if (flags.reichStand === "east" && year >= 1945) {
     // The mirror case: German defense weighted east means the west collapses faster, so
@@ -1638,7 +1640,7 @@ function mapOverrides(year, flags, meters, dayKey) {
     o.switzerland = flags.tannenbaumOutcome === "quagmire" && year <= 1941 ? "contested" : "axis";
     note(
       flags.tannenbaumOutcome === "quagmire"
-        ? "Switzerland was invaded rather than left neutral: the Alpine Réduit kept organized resistance alive well past the lowland occupation (projection)."
+        ? "Switzerland was invaded rather than left neutral: the Alpine Réduit kept organised resistance alive well past the lowland occupation (projection)."
         : "Switzerland was invaded rather than left neutral (projection).",
       ["switzerland"]
     );
@@ -1649,7 +1651,7 @@ function mapOverrides(year, flags, meters, dayKey) {
       o.france = "axis";
       o.benelux = "axis";
       if (year === 1944)
-        note("No eastern front on this path: the Soviet border stays quiet, and no cross-Channel invasion has been attempted against an undistracted Wehrmacht (projection).", [...EAST_ALL, "france", "benelux"]);
+        note("No eastern front in this war: the Soviet border stays quiet, and no cross-Channel invasion has been attempted against an undistracted Wehrmacht (projection).", [...EAST_ALL, "france", "benelux"]);
     }
     if (year >= 1945) {
       o.germany = "allied"; o.austria = "allied"; o.czechia = "allied"; o.poland = "allied";
@@ -1676,7 +1678,7 @@ function mapOverrides(year, flags, meters, dayKey) {
     // Kursk sits in the Don & Volga zone (ussrDon; tools/split-ussr-zones.mjs checks it against a list of named
     // places) — round 14 narrowed this from the old whole-blob "ussr", round 25 from the old South zone.
     o.ussrDon = "axisAllied";
-    note("The early Kursk strike's breach was pushed rather than banked: a rare, genuine eastern gain the historical July offensive never had the room to attempt (projection).", ["ussrDon"]);
+    note("The early Kursk strike's breach was pushed rather than banked: a rare, eastern gain the historical July offensive never had the room to attempt (projection).", ["ussrDon"]);
   }
   if (flags.dnieper === "sealed" && year === 1943) {
     o.ussrUkraine = "axisAllied";
@@ -1720,7 +1722,7 @@ function mapOverrides(year, flags, meters, dayKey) {
       note(
         flags.malta40 === "fell"
           ? "Malta fell to an Italian invasion in the summer of 1940: years before the historical war ever seriously put the island at risk (projection)."
-          : "Malta fell to Operation Hercules in 1941: the invasion the historical Comando Supremo planned for a year and never actually ordered (projection).",
+          : "Malta fell to Operation Hercules in 1941: the invasion the historical Comando Supremo planned for a year and never ordered (projection).",
         ["malta", "libya"]
       );
     }
@@ -1746,14 +1748,14 @@ function mapOverrides(year, flags, meters, dayKey) {
     note("General collapse in the east, roughly nine months ahead of the historical schedule (projection).", ["poland", "germany", ...EAST_ALL]);
   }
   if (flags.eastStand && year === 1944)
-    note("Army Group Center retreats as an army: the eastern line anchors in better order than the historical rout (projection).", ["poland"]);
+    note("Army Group Centre retreats as an army: the eastern line anchors in better order than the historical rout (projection).", ["poland"]);
   if (flags.eastern44 === "preempt" && year >= 1944) {
     o.poland = "contested";
     note("The 1944 preemptive eastern war rages along the old demarcation line (projection).", ["poland"]);
   }
   if ((meters.initiative || 0) >= 4 && year >= 1945 && flags.pathVariant !== "noBarbarossa") {
     o.germany = "contested";
-    note("Organized resistance continues past the historical May 1945 surrender (projection).", ["germany"]);
+    note("Organised resistance continues past the historical May 1945 surrender (projection).", ["germany"]);
   }
 
   // Historical Divergence Mode's 12 forks (DIVERGENCE_FORKS) — until this pass, none of these
@@ -1792,7 +1794,7 @@ function mapOverrides(year, flags, meters, dayKey) {
     // A slower opening across the whole invasion front — every front zone, same as
     // barbarossa/medFirst above.
     setZones(EAST_FRONT, "soviet");
-    note("A slower opening than the historical invasion gave the frontier armies more time to organize a defense (projection).", EAST_FRONT);
+    note("A slower opening than the historical invasion gave the frontier armies more time to organise a defence (projection).", EAST_FRONT);
   }
   if (flags.forkKievPush && year === 1941) {
     // Round 14: this fork's own text is specifically "no southern turn toward Kiev — the
@@ -1800,12 +1802,12 @@ function mapOverrides(year, flags, meters, dayKey) {
     // approach), and explicitly NOT Ukraine's, since the whole point is that Kiev wasn't
     // taken this way. Only ussrMoscow moves; ussrUkraine stays at its 1941 baseline.
     o.ussrMoscow = "axis";
-    note("No southern turn toward Kiev: the direct drive on the capital reached further than the historical detour allowed (projection).", ["ussrMoscow"]);
+    note("No southern turn towards Kiev: the direct drive on the capital reached further than the historical detour allowed (projection).", ["ussrMoscow"]);
   }
   if (flags.forkStalingradConsolidate && year === 1942) {
     // Stalingrad sits in the Don & Volga zone.
     o.ussrDon = "soviet";
-    note("The pause short of Stalingrad's outskirts gave the defense more time to consolidate than the historical record shows (projection).", ["ussrDon"]);
+    note("The pause short of Stalingrad's outskirts gave the defence more time to consolidate than the historical record shows (projection).", ["ussrDon"]);
   }
   if (flags.forkNarvikHeld && year === 1940) {
     o.norway = "contested";
@@ -1820,7 +1822,7 @@ function mapOverrides(year, flags, meters, dayKey) {
   }
   if (flags.narvik40 === "hold" && since(1940, 4, 9) && before(1941, 1, 1)) {
     o.norway = "contested";
-    note("Narvik was held and reinforced instead of evacuated, so organized resistance in Norway outlasted the historical June collapse (projection).", ["norway"]);
+    note("Narvik was held and reinforced instead of evacuated, so organised resistance in Norway outlasted the historical June collapse (projection).", ["norway"]);
   }
   // Round 24: other decisions that plainly decided a country's fate and never reached the map.
   if (flags.vichy === "restrained" && since(1942, 11, 11) && before(1944, 6, 6)) {
@@ -1864,7 +1866,7 @@ function mapOverrides(year, flags, meters, dayKey) {
   // case, same as sealion === "launched" above.
   if (flags.forkArnhemLucky && year === 1944) {
     o.benelux = "allied";
-    note("No SS armor near the drop zones: the corridor held, and the Netherlands were further along toward liberation by year's end than the historical record shows (projection).", ["benelux"]);
+    note("No SS armour near the drop zones: the corridor held, and the Netherlands were further along towards liberation by year's end than the historical record shows (projection).", ["benelux"]);
   }
   if (flags.forkGreeceResistance && year === 1940) {
     o.greece = "neutral";
@@ -1930,7 +1932,7 @@ function mapOverrides(year, flags, meters, dayKey) {
   // historicalRecord:false/speculative:true branch and often an uncertain roll on top of that.
   if (flags.finlandOutcome === "occupation" && year >= 1944) {
     o.finland = "soviet";
-    note("Finland was pressed into direct Soviet occupation rather than left to a negotiated armistice: brought into the Soviet sphere the way the Baltic states were, not the way Finland actually was (projection).", ["finland"]);
+    note("Finland was pressed into direct Soviet occupation rather than left to a negotiated armistice: brought into the Soviet sphere the way the Baltic states were, not the way Finland was (projection).", ["finland"]);
   }
   if (flags.balkans44soviet === "greece" && flags.athensStandoff44 === "hold" && year >= 1944) {
     o.greece = "contested";
@@ -1938,7 +1940,7 @@ function mapOverrides(year, flags, meters, dayKey) {
   }
   if (flags.polishQuestion45 === "standApart" && year >= 1945) {
     o.poland = "contested";
-    note("An independent, London-loyal Home Army held apart rather than being absorbed into the Soviet-recognized Polish forces: Poland's postwar alignment is genuinely contested here, not the settled Soviet sphere the historical record shows (projection).", ["poland"]);
+    note("An independent, London-loyal Home Army held apart rather than being absorbed into the Soviet-recognised Polish forces: Poland's postwar alignment is genuinely contested here, not the settled Soviet sphere the historical record shows (projection).", ["poland"]);
   }
   if (flags.berlinFeb45 && year >= 1945) {
     o.germany = "soviet";
@@ -1946,7 +1948,7 @@ function mapOverrides(year, flags, meters, dayKey) {
   }
   if (flags.westernCollapse45 && year >= 1945) {
     o.germany = "contested";
-    note("Army Group B's mass surrender in the Ruhr collapsed the western front roughly six weeks ahead of the historical schedule while the eastern front was still being fought: Germany's status this spring is a genuine east/west split, not yet the war's actual, later four-power settlement (projection).", ["germany"]);
+    note("Army Group B's mass surrender in the Ruhr collapsed the western front roughly six weeks ahead of the historical schedule while the eastern front was still being fought: Germany's status this spring is an east/west split, not yet the war's actual, later four-power settlement (projection).", ["germany"]);
   }
   if (flags.viennaStandoff44 && year === 1944) {
     o.austria = "contested";
@@ -1982,7 +1984,7 @@ function TheaterGraph({ statuses, highlightSet, divergedRegions, selectedRegion,
       viewBox={`0 0 ${VBW} ${VBH}`}
       className="w-full h-auto border-2 border-[#3a2a18]"
       role="img"
-      aria-label={t("Theater map showing {MAP_REGIONSLength} regions and their current control status", { MAP_REGIONSLength: MAP_REGIONS.length })}
+      aria-label={t("Theatre map showing {MAP_REGIONSLength} regions and their current control status", { MAP_REGIONSLength: MAP_REGIONS.length })}
     >
       <defs>
         {/* STATUS_COLORS.divided refers to url(#divideGradient). Without this def the fill
@@ -2227,7 +2229,7 @@ function EuropeMap({ year, accent, flags, meters, highlightRegions, maxYear, res
         className="text-[11px] uppercase tracking-widest text-[#000000] font-semibold mb-1"
         style={{ fontFamily: "'IBM Plex Mono', monospace" }}
       >
-        {t("Continental Situation: End of {clampedYear} · Theater Map", { clampedYear })}
+        {t("Continental Situation: End of {clampedYear} · Theatre Map", { clampedYear })}
       </div>
 
       <div className="flex items-center gap-2 mb-2">
@@ -2244,7 +2246,7 @@ function EuropeMap({ year, accent, flags, meters, highlightRegions, maxYear, res
             setScrubYear(parseInt(e.target.value, 10));
             setSelectedRegion(null);
           }}
-          aria-label={t("Scrub the theater status board by year, currently {scrubYear}, up to {cappedMax}", { scrubYear, cappedMax })}
+          aria-label={t("Scrub the theatre status board by year, currently {scrubYear}, up to {cappedMax}", { scrubYear, cappedMax })}
           className="flex-1 accent-black"
         />
         <span className="text-[10px] uppercase tracking-widest font-bold text-[#000000] opacity-60 shrink-0" style={{ fontFamily: "'IBM Plex Mono', monospace" }}>
@@ -2253,7 +2255,7 @@ function EuropeMap({ year, accent, flags, meters, highlightRegions, maxYear, res
       </div>
 
       <p className="sr-only">
-        {t("Theater status board, end of {clampedYear}. {p}{p2}", { clampedYear, p: THEATERS.flatMap((theater) =>
+        {t("Theatre status board, end of {clampedYear}. {p}{p2}", { clampedYear, p: THEATERS.flatMap((theater) =>
           theater.ids.map((id) => `${nameOf(id)}: ${t(STATUS_LABELS[statuses[id] || "neutral"])}`)
         ).join(". "), p2: notes.length > 0 ? ". " + notes.map((n) => n.text).join(". ") : "" })}
       </p>
@@ -2336,7 +2338,7 @@ const METER_NOTES = {
       critical: [T("Replacement drafts scheduled for this month never arrived. Divisions are filling rifle gaps with cooks and clerks.")],
       good: [
         T("Manpower reserves are, unusually, ahead of what the campaign actually needs."),
-        T("The replacement pipeline has, unusually, gotten ahead of the casualty lists."),
+        T("The replacement pipeline has, unusually, got ahead of the casualty lists."),
       ],
     },
     fuel: {
@@ -2403,7 +2405,7 @@ const METER_NOTES = {
         T("Replacement drafts are arriving thinner than the casualty lists they're meant to answer."),
         T("Divisions are being reported understrength as routine now, not exception."),
       ],
-      critical: [T("Replacement centers are sending men forward with days, not weeks, of training behind them.")],
+      critical: [T("Replacement centres are sending men forward with days, not weeks, of training behind them.")],
       good: [
         T("Replacement drafts have, against the usual pattern, kept pace with what the campaign has actually spent."),
         T("Manpower reserves are unusually deep for this stage of the campaign."),
@@ -2416,7 +2418,7 @@ const METER_NOTES = {
       ],
       critical: [T("Quartermasters are rationing fuel by the truckload now, unit by unit, day by day.")],
       good: [
-        T("Matériel and supply stocks are, this time, not the limiting factor on what SHAEF can authorize."),
+        T("Matériel and supply stocks are, this time, not the limiting factor on what SHAEF can authorise."),
         T("The logistics picture is better than the historical campaign generally had it."),
       ],
     },
@@ -2435,7 +2437,7 @@ const METER_NOTES = {
   italy: {
     manpower: {
       bad: [
-        T("Replacement drafts are arriving thinner than the casualty lists they're meant to answer: the mobilization tables never accounted for a war run this long."),
+        T("Replacement drafts are arriving thinner than the casualty lists they're meant to answer: the mobilisation tables never accounted for a war run this long."),
         T("Divisions are being reported understrength as a matter of course, not exception."),
       ],
       critical: [T("Whole formations exist now only on the order-of-battle chart Comando Supremo keeps for the newspapers.")],
@@ -2447,9 +2449,9 @@ const METER_NOTES = {
     fuel: {
       bad: [
         T("The convoy losses to Malta's aircraft and submarines are outrunning what any single month's shipping can replace."),
-        T("Matériel allocations are being argued over by fronts that all consider their own theater decisive."),
+        T("Matériel allocations are being argued over by fronts that all consider their own theatre decisive."),
       ],
-      critical: [T("Tanks and trucks in the desert are being cannibalized for parts because no convoy has reached port in weeks.")],
+      critical: [T("Tanks and trucks in the desert are being cannibalised for parts because no convoy has reached port in weeks.")],
       good: [
         T("Matériel and supply stocks are, for the moment, not the limiting factor on what this command can actually order."),
         T("The convoy picture is better than the historical campaign generally had it."),
@@ -2506,9 +2508,26 @@ const REDACTION_PCT = { strong: 0, healthy: 0, strained: 0.045, severe: 0.09, ca
 const TIME_ROTATION_DEG = { strong: 0, healthy: -2, strained: -6, severe: -10, catastrophic: -15 };
 const FILING_NOTE = { strong: "", healthy: "", strained: T("filed with minor delay"), severe: T("filed late, out of sequence"), catastrophic: T("filed out of sequence, pages missing") };
 
+// A generator seeded from the text and the severity (FNV-1a hash, then mulberry32), so the same report under the
+// same strain loses the same words on every visit, after a reload and in every replay.
+function redactionRandom(text, severity) {
+  let h = 2166136261;
+  const s = severity + "|" + text;
+  for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619);
+  let a = h >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) | 0;
+    let x = Math.imul(a ^ (a >>> 15), 1 | a);
+    x = (x + Math.imul(x ^ (x >>> 7), 61 | x)) ^ x;
+    return ((x ^ (x >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
 // Redacts a light percentage of eligible words (5+ letters only, so sentence structure stays
-// readable) with block characters. Deterministic per call — callers memoize on [text, severity]
-// so it doesn't reshuffle mid-typewriter-animation or on unrelated re-renders.
+// readable) with block characters. Which words go depends only on the text and the severity
+// (redactionRandom above), never on Math.random: the dice of the contested orders use Math.random,
+// so a redaction that drew from it shifted every later roll (round 25 review: rewording a report
+// changed how a seeded hard-mode run ended). Callers still memoize on [text, severity].
 function redactWearText(text, severity) {
   const pct = REDACTION_PCT[severity] || 0;
   if (!pct || !text) return text;
@@ -2519,7 +2538,13 @@ function redactWearText(text, severity) {
   });
   const numToRedact = Math.round(eligible.length * pct);
   if (numToRedact <= 0) return text;
-  const shuffled = [...eligible].sort(() => Math.random() - 0.5);
+  // Fisher-Yates with the seeded generator (the old sort(() => Math.random() - 0.5) was also a biased shuffle).
+  const rnd = redactionRandom(text, severity);
+  const shuffled = [...eligible];
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(rnd() * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
   const chosen = new Set(shuffled.slice(0, numToRedact));
   return tokens
     .map((t, i) => {
@@ -2811,7 +2836,7 @@ function BriefingScreen({ campaign, stage, nodeId, meters, flags, reportNumber, 
               className="text-xs uppercase tracking-widest text-[#000000] font-semibold outline-none"
               style={{ fontFamily: "'IBM Plex Mono', monospace" }}
             >
-              {t("{p} · No. {reportNumber}", { p: campaign.dynamic ? campaignReportLabel(campaign.id, stage.directive ? "directive" : "situation") : stage.directive ? t("Theater Directive") : t("Situation Report"), reportNumber })}
+              {t("{p} · No. {reportNumber}", { p: campaign.dynamic ? campaignReportLabel(campaign.id, stage.directive ? "directive" : "situation") : stage.directive ? t("Theatre Directive") : t("Situation Report"), reportNumber })}
               {campaign.dynamic && FILING_NOTE[timeSev] && (
                 <span className="opacity-70 italic normal-case tracking-normal"> · {t(FILING_NOTE[timeSev])}</span>
               )}
@@ -2870,7 +2895,7 @@ function BriefingScreen({ campaign, stage, nodeId, meters, flags, reportNumber, 
             className="w-full text-left mb-4 border-2 border-black px-3 py-2 text-xs uppercase tracking-[0.25em] text-[#000000] font-semibold cursor-pointer select-none hover:bg-[#000000] hover:text-[#ffffff] transition-colors duration-150"
             style={{ fontFamily: "'IBM Plex Mono', monospace" }}
           >
-            {t("Show Theater Map")}
+            {t("Show Theatre Map")}
           </button>
         )}
         {SHOW_LEGACY_SCHEMATIC_MAP && campaign.dynamic && (
@@ -3790,7 +3815,7 @@ function BattleAllocationScreen({ campaign, config, meters, flags, mode, soundOn
                 <div className="text-sm font-semibold">
                   {commanderId === null && <span aria-hidden="true">✓ </span>}{t("No particular emphasis")}
                 </div>
-                <div className="text-[11px] opacity-80">{t("Command as planned, no single lever favored.")}</div>
+                <div className="text-[11px] opacity-80">{t("Command as planned, no single lever favoured.")}</div>
               </button>
               {commanderRoster.map((cmd) => {
                 const cat = categories.find((c) => c.id === cmd.category);
@@ -3813,7 +3838,7 @@ function BattleAllocationScreen({ campaign, config, meters, flags, mode, soundOn
                       {cmd.name}
                     </div>
                     <div className="text-[11px] opacity-80">
-                      {t("{cmdRole}: favors {p}", { cmdRole: cmd.role, p: cat ? cat.name : cmd.category })}
+                      {t("{cmdRole}: favours {p}", { cmdRole: cmd.role, p: cat ? cat.name : cmd.category })}
                     </div>
                   </button>
                 );
@@ -5237,9 +5262,9 @@ function EndScreen({ campaign, flags, meters, log, pastStages, rewinds, mode, fa
         (rewinds > 0 ? t(" You reached it across {rewinds} {rewinds, plural, one {rewind} other {rewinds}}.", { rewinds }) : "")
       : "";
   const pathNote = flags.alternateHistoryPath
-    ? t("Parts of this path are marked alternate history: invented beyond the point where any serious historian's argument would follow.")
+    ? t("Parts of this war are marked alternate history: invented beyond the point where any serious historian's argument would follow.")
     : flags.speculativePath
-    ? t("Parts of this path are marked speculative: beyond what the evidence supports.")
+    ? t("Parts of this war are marked speculative: beyond what the evidence supports.")
     : "";
   // The summary a player can copy and share: plain lines, in the order a reader wants them.
   const shareText = () => {
@@ -5262,7 +5287,7 @@ function EndScreen({ campaign, flags, meters, log, pastStages, rewinds, mode, fa
     lines.push(
       rolls.length > 0 ? t("Contested outcomes: {rollsLength} (path likelihood about {compoundPct}){p}", { rollsLength: rolls.length, compoundPct, p: rewinds > 0 ? `, across ${rewinds} rewinds` : t(", no rewinds") }) : null,
       topAdvisors.length > 0 ? t("Advisers heeded most: {p}", { p: topAdvisors.map(([n, c]) => `${n} (${c})`).join(", ") }) : null,
-      earnedObjectives.length > 0 ? t("Objectives: {p}", { p: earnedObjectives.map((id) => (OBJECTIVES.find((x) => x.id === id) || {}).title).filter(Boolean).join(", ") }) : null
+      earnedObjectives.length > 0 ? t("Objectives: {p}", { p: earnedObjectives.map((id) => (OBJECTIVES.find((x) => x.id === id) || {}).title).filter(Boolean).map((x) => t(x)).join(", ") }) : null
     );
     return lines.filter((l) => l !== null).join("\n");
   };
@@ -5340,7 +5365,7 @@ function EndScreen({ campaign, flags, meters, log, pastStages, rewinds, mode, fa
         {campaign.projectedEnd && campaign.dynamic && (
           <details className="mb-6">
             <summary className="text-xs uppercase tracking-[0.25em] font-semibold text-[#000000] cursor-pointer select-none py-1" style={{ fontFamily: "'IBM Plex Mono', monospace" }}>
-              {t("The Theater Map at the end of the war")}
+              {t("The Theatre Map at the end of the war")}
             </summary>
             <CheckpointMap
               embedded
@@ -5361,7 +5386,7 @@ function EndScreen({ campaign, flags, meters, log, pastStages, rewinds, mode, fa
         {(PACIFIC_COMMANDS.includes(campaign.id) || campaign.endSource === "alliedPacific") && campaign.dynamic && (log || []).length > 0 && (
           <details className="mb-6">
             <summary className="text-xs uppercase tracking-[0.25em] font-semibold text-[#000000] cursor-pointer select-none py-1" style={{ fontFamily: "'IBM Plex Mono', monospace" }}>
-              {t("The Theater Map at the end of the war")}
+              {t("The Theatre Map at the end of the war")}
             </summary>
             <PacificEndMap log={log} history={history} flags={flags} meters={meters} accent={campaign.accent} />
           </details>
@@ -5459,7 +5484,7 @@ function EndScreen({ campaign, flags, meters, log, pastStages, rewinds, mode, fa
               const o = OBJECTIVES.find((x) => x.id === id);
               return o ? (
                 <div key={id} className="text-sm text-[#000000] border-l-4 pl-2 mb-1" style={{ borderColor: "#b08d3f", fontFamily: "'Courier Prime', monospace" }}>
-                  ★ <b>{o.title}</b>: {o.desc}
+                  ★ <b>{t(o.title)}</b>: {t(o.desc)}
                 </div>
               ) : null;
             })}
@@ -5593,7 +5618,7 @@ function EndScreen({ campaign, flags, meters, log, pastStages, rewinds, mode, fa
             className="border-2 border-[#000000] px-5 py-2 uppercase tracking-widest text-sm hover:bg-[#000000] hover:text-[#ffffff] transition-colors duration-150 focus:outline-none focus-visible:ring-4 focus-visible:ring-[#b08d3f]"
             style={{ fontFamily: "Oswald, sans-serif" }}
           >
-            {t("Choose Another Theater")}
+            {t("Choose Another Theatre")}
           </button>
         </div>
       </div>

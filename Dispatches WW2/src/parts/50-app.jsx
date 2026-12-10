@@ -877,7 +877,6 @@ function WW2CommandInner() {
       <style>{INPUT_CSS}</style>
       <style>{ARBITRARY_CSS}</style>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Courier+Prime:ital@0;1&family=IBM+Plex+Mono:wght@400;500;700&family=Caveat:wght@500;600&display=swap');
         @keyframes stampIn {
           0% { transform: scale(2.4) rotate(-14deg); opacity: 0; }
           65% { transform: scale(0.94) rotate(-3deg); opacity: 1; }
