@@ -22,7 +22,7 @@ const OUT = join(ROOT, (args.find((a) => a.startsWith("--out=")) || "--out=store
 const MUSIC = !args.includes("--no-music");
 const CARDS = !args.includes("--no-cards");
 const VIEW = { width: 1920, height: 1080 };
-const MIME = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".png": "image/png", ".jpg": "image/jpeg", ".webp": "image/webp", ".opus": "audio/ogg", ".svg": "image/svg+xml" };
+const MIME = { ".woff2": "font/woff2", ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".png": "image/png", ".jpg": "image/jpeg", ".webp": "image/webp", ".opus": "audio/ogg", ".svg": "image/svg+xml" };
 if (!existsSync(join(DIST, "index.html"))) {
   console.error("No build in dist/full: run npm run build:nozip first.");
   process.exit(1);
@@ -217,7 +217,7 @@ await take("battle", async (page, mark) => {
   }
   // The tactical approach (a toggle, aria-pressed): the first one that is not a timing or an emphasis.
   await page.evaluate(() => {
-    const not = /^(✓ )?No particular emphasis|favors|At the planned hour|Wait a day|Go in before the plan|Wait for the full picture|Instant|Show|Hide/i;
+    const not = /^(✓ )?No particular emphasis|favou?rs|At the planned hour|Wait a day|Go in before the plan|Wait for the full picture|Instant|Show|Hide/i;
     const b = [...document.querySelectorAll('button[aria-pressed="false"]')].find((x) => !x.disabled && x.getBoundingClientRect().width && !not.test((x.innerText || "").trim()));
     if (b) {
       b.scrollIntoView({ block: "center" });

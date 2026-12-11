@@ -31,6 +31,9 @@ When a rule and a sentence disagree, rewrite the sentence.
 10. **Do not explain the joke or the lesson.** If a result shows the cost of an order, do not add a sentence that says what the
     cost teaches.
 11. **One spelling.** Pick one convention per game (British or American) and keep it. Proper names keep their own spelling.
+    WW2 is British: armour, defence, theatre, organise, towards, kilometre. Pearl Harbor, the Medal of Honor and a US Armored
+    Division keep their own, an attested quotation keeps its source's words, and the game's meters stay meters (they are gauges,
+    not lengths).
 12. **Be careful with the dead.** Never make a game of the Holocaust or of any atrocity: they are described, briefly and
     accurately, outside the decisions (see the Holocaust section in the 1940 dossiers), and not turned into a choice, a meter or a
     score.
@@ -53,4 +56,6 @@ When a rule and a sentence disagree, rewrite the sentence.
 
 `node tools/check-writing.mjs "<game folder>"` lists the em dashes in a game's on-screen text (comments, quotation lines and
 attributions are ignored). Add `--strict` to make it fail. 1940 runs it strictly in `test:fast`; the other games are brought up to
-it one at a time, and then switch to strict. The other rules need a reader: read the new text aloud before it goes in.
+it one at a time, and then switch to strict. Add `--british` for a game in British spelling (WW2 runs both strictly): it also
+lists American spellings in the on-screen prose, leaving class lists, CSS values, identifiers and kept proper names alone; a line
+marked `spelling: kept` (an old saved title) is skipped. The other rules need a reader: read the new text aloud before it goes in.

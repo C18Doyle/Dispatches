@@ -1,3 +1,22 @@
+// The page on a large screen (round 25 review). The layout is a 600px column built for a phone; on a 1920x1080 window, which is how the
+// Steam build is usually played, it sat small in the middle. From 1440px wide the page is scaled up with the text size (a CSS zoom on <main>,
+// as the text size setting already is), by the lesser of width/1280 and height/760, in steps of 0.05 and at most 1.5: about 1.4 at 1920x1080.
+// Below 1440px nothing changes, so phones, laptops, the Steam Deck (1280x800) and the visual baselines (1280x800) are as they were.
+function screenScaleFor(w, h) {
+  if (!(w >= 1440)) return 1;
+  return Math.max(1, Math.min(1.5, Math.round(Math.min(w / 1280, h / 760) * 20) / 20));
+}
+function useScreenScale() {
+  const read = () => (typeof window === "undefined" ? 1 : screenScaleFor(window.innerWidth, window.innerHeight));
+  const [scale, setScale] = useState(read);
+  useEffect(() => {
+    const onResize = () => setScale(read());
+    window.addEventListener("resize", onResize);
+    return () => window.removeEventListener("resize", onResize);
+  }, []);
+  return scale;
+}
+
 function WW2CommandInner() {
   // Re-renders the whole tree when the language is changed (every text is read with t() while rendering).
   const language = useLanguage();
@@ -41,6 +60,7 @@ function WW2CommandInner() {
   const [instantText, setInstantText] = useKeptSetting("dispatchesWW2_instant_text", false);
   const [soundOn, setSoundOn] = useState(false);
   const [fontScale, setFontScale] = useKeptSetting("dispatchesWW2_text_size", 1);
+  const screenScale = useScreenScale();
   const [reducedMotion, setReducedMotion] = useKeptSetting("dispatchesWW2_reduced_motion", false);
   // Motion is off when the player turns it off here or the system asks for less of it (both, everywhere motion is decided in code).
   const systemReducedMotion = usePrefersReducedMotion();
@@ -853,11 +873,10 @@ function WW2CommandInner() {
   };
 
   return (
-    <main style={{ zoom: fontScale }}>
+    <main style={{ zoom: fontScale * screenScale }}>
       <style>{INPUT_CSS}</style>
       <style>{ARBITRARY_CSS}</style>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Courier+Prime:ital@0;1&family=IBM+Plex+Mono:wght@400;500;700&family=Caveat:wght@500;600&display=swap');
         @keyframes stampIn {
           0% { transform: scale(2.4) rotate(-14deg); opacity: 0; }
           65% { transform: scale(0.94) rotate(-3deg); opacity: 1; }

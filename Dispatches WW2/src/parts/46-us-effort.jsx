@@ -61,7 +61,7 @@ const EFFORT_PAPERS = {
     1942: {
       title: "The Navy's Year",
       text: [
-        "After the first victories the Navy wants to go further: Port Moresby, Midway, and the islands toward Fiji and Samoa. The Army holds most of its strength in China and Manchuria and wants to keep it there.",
+        "After the first victories the Navy wants to go further: Port Moresby, Midway, and the islands towards Fiji and Samoa. The Army holds most of its strength in China and Manchuria and wants to keep it there.",
         "In the record the Navy had its way: the Coral Sea in May, Midway in June, and the long struggle for Guadalcanal from August.",
       ],
     },

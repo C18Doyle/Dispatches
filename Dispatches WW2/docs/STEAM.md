@@ -11,8 +11,9 @@ are out of date:
 
 | File | From | Use |
 | --- | --- | --- |
-| `steam/achievements.json` | part 45, `ACHIEVEMENTS` | Enter each achievement in the Steamworks partner site under its `api` name, with the names and descriptions given (English, and the other eight languages where the game has them). The icons named there are still to be made. |
+| `steam/achievements.json` | part 45, `ACHIEVEMENTS` | Enter each achievement in the Steamworks partner site under its `api` name, with the names and descriptions given (English, and the other eight languages where the game has them). Upload the icons it names from `steam/icons` (256 x 256 JPG, a drawn locked icon for each). |
 | `steam/input/game_actions_APPID.vdf` | `src/shell-core.js`, `STEAM_INPUT_ACTIONS` | The Steam Input action manifest. Rename it to `game_actions_<app id>.vdf` and place it as the Steamworks documentation for In-Game Actions says, once the app has an id. |
+| `steam/icons/<api>.jpg`, `<api>_locked.jpg` | `tools/achievement-icons.mjs` | The achievement icons, drawn from the achievement list in the look of the game's papers: 256 x 256 (Steamworks recommends 256 and accepts 64 at least), JPG, one motif each that reads at 64 x 64 and carries no words a player would need translated. `--sheet <file>` also writes a contact sheet. The stamps and labels are set in the game's own typefaces from `assets/fonts`. `npm run check-steam` fails when one is missing. |
 
 ## Achievements
 

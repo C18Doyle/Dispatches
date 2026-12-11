@@ -226,4 +226,17 @@ const dataNode = (data, id, meters) => {
 // alliedPacific: nodes that are plain data live in src/data/alliedPacific.nodes.json (inlined at assembly). Nodes that read flags or meters stay code in the campaign part.
 const ALLIED_PACIFIC_DATA = /*@inline-json src/data/alliedPacific.nodes.json*/null;
 
+// OKW: where the file goes after the declaration on the United States (pearlHarbor, 11 December 1941). Round 25 review: a captured
+// Moscow (moscowFalls41, December 1941) used to reach the declaration only after the Soviet fracture of January to spring 1942, a step
+// back in time; it now reaches the declaration first, and the winter of 1942 after it.
+function germanAfterDeclaration(flags) {
+  if (flags.pathVariant === "staticEast") return "staticEast";
+  if (flags.pathVariant === "noBarbarossa") return "mediterranean41";
+  return flags.barbarossa === "postponed" ? "east42Launch" : "herkules42";
+}
+function germanAfterPearlHarbor(flags) {
+  if (flags.moscowCaptured && !flags.sovietState && !flags.volgaOverreach42) return flags.pursuitOverreached ? "volgaOverreach42" : "sovietFracture42";
+  return germanAfterDeclaration(flags);
+}
+
 const CAMPAIGNS = {

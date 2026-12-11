@@ -37,13 +37,13 @@ const KEY_BATTLE_COMMANDERS = {
       name: "Generaloberst Hermann Hoth",
       role: "Commanding, 4th Panzer Army",
       category: "armour",
-      note: "The offensive's main armored fist: roughly 700 tanks under his direct command. Effort put into Mechanised Armour carries further with him running that push.",
+      note: "The offensive's main armoured fist: roughly 700 tanks under his direct command. Effort put into Mechanised Armour carries further with him running that push.",
       // Round 9 report lines (Craig's item #4 — commander/approach voice in the battle report).
       // Each verified 2026-09-21: Hoth "had discussed [turning toward Prokhorovka] with
       // Manstein since early May, as he expected large Soviet armoured reserve forces to arrive
       // from the east" (Wikipedia, Battle of Prokhorovka) — so an early-May strike under Hoth
       // carrying that same intent is consistent, not anachronistic.
-      reportLine: "Hoth angles the SS panzer corps toward Prokhorovka, braced for the Soviet armour he expects from the east.",
+      reportLine: "Hoth angles the SS panzer corps towards Prokhorovka, braced for the Soviet armour he expects from the east.",
     },
     {
       id: "kempf",
@@ -201,7 +201,7 @@ const KEY_BATTLE_COMMANDERS = {
     {
       id: "dapino",
       name: "General Vincenzo Dapino",
-      role: "Commanding, 1st Motorized Group",
+      role: "Commanding, 1st Motorised Group",
       category: "assault",
       note: "His group is the Piemonte and Bersaglieri battalions making the climb. Effort put into Alpine & Bersaglieri Assault carries further under him.",
       reportLine: "Dapino pushes the assault line up the last stretch of trail himself.",
@@ -247,7 +247,7 @@ const KEY_BATTLE_COMMANDERS = {
       name: "Major General Lucian K. Truscott Jr.",
       role: "Commanding, 3rd Infantry Division",
       category: "armor",
-      note: "His division leads the push toward the Alban Hills, armor included: the same thrust he will later argue should never have stopped short of Valmontone. Effort put into Armored Exploitation carries further under him.",
+      note: "His division leads the push towards the Alban Hills, armour included: the same thrust he will later argue should never have stopped short of Valmontone. Effort put into Armoured Exploitation carries further under him.",
       reportLine: "Truscott pushes his division's own column forward without waiting on the corps to confirm it.",
     },
     {
@@ -281,7 +281,7 @@ const KEY_BATTLE_COMMANDERS = {
       name: "Lieutenant General Brian Horrocks",
       role: "Commanding, XXX Corps",
       category: "corpsPush",
-      note: "His corps is the column stalled on the one road north of Nijmegen. Effort put into XXX Corps Armored Push carries further under him.",
+      note: "His corps is the column stalled on the one road north of Nijmegen. Effort put into XXX Corps Armoured Push carries further under him.",
       reportLine: "Horrocks pushes the column forward on his own authority rather than wait for the road to clear itself.",
     },
     {
@@ -623,7 +623,7 @@ const KEY_BATTLE_COMMANDERS = {
     {
       id: "dapino",
       name: "General Vincenzo Dapino",
-      role: "Commanding, 1st Motorized Group",
+      role: "Commanding, 1st Motorised Group",
       category: "infantry",
       note: "The Group is his, and its main body is the 67th Regiment that will climb the hill. Effort put into the 67th Infantry Regiment carries further under him.",
       reportLine: "Dapino keeps the regiment moving up the slope as the mist thins.",
@@ -669,15 +669,15 @@ const KEY_BATTLE_COMMANDERS = {
     {
       id: "ryabyshev",
       name: "Dmitry Ryabyshev",
-      role: "Commanding, 8th Mechanized Corps",
+      role: "Commanding, 8th Mechanised Corps",
       category: "armour",
-      note: "His corps has 899 tanks on paper, and one of its groups takes Dubno in the middle of the battle. Effort put into Mechanized Corps carries further under him.",
-      reportLine: "Ryabyshev drives his tank divisions on toward Brody.",
+      note: "His corps has 899 tanks on paper, and one of its groups takes Dubno in the middle of the battle. Effort put into Mechanised Corps carries further under him.",
+      reportLine: "Ryabyshev drives his tank divisions on towards Brody.",
     },
     {
       id: "rokossovsky",
       name: "Konstantin Rokossovsky",
-      role: "Commanding, 9th Mechanized Corps",
+      role: "Commanding, 9th Mechanised Corps",
       category: "infantry",
       note: "His corps has no T-34s. He commandeers trucks and puts his infantry on the tanks to get them to the fight. Effort put into Infantry & Rifle Corps carries further under him.",
       reportLine: "Rokossovsky mounts his infantry on the tanks and sends them forward.",
@@ -706,7 +706,7 @@ const KEY_BATTLE_COMMANDERS = {
       role: "Commanding, 33rd Army",
       category: "armies",
       note: "His army is the southern arm of the pincer, and he leads its striking force himself. Effort put into Pincer Armies carries further under him.",
-      reportLine: "Yefremov leads the 33rd Army's striking force toward Vyazma.",
+      reportLine: "Yefremov leads the 33rd Army's striking force towards Vyazma.",
     },
     {
       id: "levashev",
@@ -752,7 +752,7 @@ const KEY_BATTLE_COMMANDERS = {
       role: "Commanding, II SS Panzer Corps",
       category: "ssCorps",
       note: "The SS divisions are his, and he has already left Kharkov once against orders. Effort put into the SS Panzer Corps carries further under him.",
-      reportLine: "Hausser turns his three divisions back toward Kharkov.",
+      reportLine: "Hausser turns his three divisions back towards Kharkov.",
     },
     {
       id: "hoth",
@@ -848,7 +848,7 @@ const KEY_BATTLE_COMMANDERS = {
       role: "Commanding, 1st Guards Tank Army",
       category: "tanks",
       note: "His tank army is the weight behind the first assault, and the road is narrow. Effort put into the tank armies carries further under him.",
-      reportLine: "Katukov's tanks move up the one dry road toward the heights.",
+      reportLine: "Katukov's tanks move up the one dry road towards the heights.",
     },
   ],
   // Round 8 (Craig: "if limit it to a max of 3 commanders"): cut from four names to three. The
@@ -899,9 +899,9 @@ const KEY_BATTLE_APPROACHES = {
   kursk: [
     {
       id: "spearhead",
-      name: "Concentrated Armored Spearhead",
+      name: "Concentrated Armoured Spearhead",
       subtitle: "Hoth's approach: the southern pincer",
-      note: "Lead with the tanks. A narrow armored wedge (Tigers forward, the rest fanning to the flanks and rear) punches through fast, the way 4th Panzer Army's own attack did. Speed outruns its own supply tail: effort in Mechanised Armour carries further, effort in Supply carries less.",
+      note: "Lead with the tanks. A narrow armoured wedge (Tigers forward, the rest fanning to the flanks and rear) punches through fast, the way 4th Panzer Army's own attack did. Speed outruns its own supply tail: effort in Mechanised Armour carries further, effort in Supply carries less.",
       modifiers: { armour: 0.7, supply: -0.5 },
       reportLine: "The attack goes in as a wedge: Tigers at the point, the lighter tanks fanning out behind.",
     },
@@ -957,9 +957,9 @@ const KEY_BATTLE_APPROACHES = {
   stalingrad: [
     {
       id: "armoredThrust",
-      name: "Concentrated Armored Thrust",
+      name: "Concentrated Armoured Thrust",
       subtitle: "Lead with what panzer strength survived Uranus",
-      note: "Put the tanks at the front of the column and drive for open ground before the ring hardens. Effort in Mechanised Armour carries further; every kilometer spends fuel nobody is flying in a second load of, so effort in Supply carries less.",
+      note: "Put the tanks at the front of the column and drive for open ground before the ring hardens. Effort in Mechanised Armour carries further; every kilometre spends fuel nobody is flying in a second load of, so effort in Supply carries less.",
       modifiers: { armour: 0.7, supply: -0.5 },
       reportLine: "The panzer screen forms up at the head of the column and pushes west first.",
     },
@@ -1035,7 +1035,7 @@ const KEY_BATTLE_APPROACHES = {
       id: "deepEncirclement",
       name: "Bypass and Encircle",
       subtitle: "Drive the tank armies deep, leave the strongpoints behind",
-      note: "Push the tank armies past the fortified towns rather than reduce them, closing the ring on the open country behind the line. Effort in Mechanised Armour carries further; every kilometer driven around a strongpoint is a kilometer the rear services haven't caught up to yet, so effort in Supply carries less.",
+      note: "Push the tank armies past the fortified towns rather than reduce them, closing the ring on the open country behind the line. Effort in Mechanised Armour carries further; every kilometre driven around a strongpoint is a kilometre the rear services haven't caught up to yet, so effort in Supply carries less.",
       modifiers: { armour: 0.7, supply: -0.5 },
       reportLine: "The tank armies bypass the fortified towns and drive for open country behind the line.",
     },
@@ -1060,7 +1060,7 @@ const KEY_BATTLE_APPROACHES = {
       id: "pushInland",
       name: "Push the Column Inland Now",
       subtitle: "Truscott's argument: commit the exploitation force while the roads are open",
-      note: "Send the armor and its screening infantry up the road toward the Alban Hills before the German response can organize. Effort in Armored Exploitation carries further; the beachhead's own infantry line, thinned to feed the column, carries less. Effort in Infantry Beachhead carries less.",
+      note: "Send the armour and its screening infantry up the road towards the Alban Hills before the German response can organise. Effort in Armoured Exploitation carries further; the beachhead's own infantry line, thinned to feed the column, carries less. Effort in Infantry Beachhead carries less.",
       modifiers: { armor: 0.7, assault: -0.5 },
       reportLine: "The exploitation column moves out on the road inland without waiting for the beachhead to fully consolidate.",
     },
@@ -1068,9 +1068,9 @@ const KEY_BATTLE_APPROACHES = {
       id: "securePerimeter",
       name: "Secure the Perimeter First",
       subtitle: "Lucas's actual order: entrench the beachhead against the counterattack he expects",
-      note: "Hold the armor back and dig the infantry line in before committing anything inland, the way the historical corps commander actually ordered it. Effort in Infantry Beachhead carries further; effort in Armored Exploitation carries less, held in reserve rather than leading.",
+      note: "Hold the armour back and dig the infantry line in before committing anything inland, the way the historical corps commander actually ordered it. Effort in Infantry Beachhead carries further; effort in Armoured Exploitation carries less, held in reserve rather than leading.",
       modifiers: { assault: 0.7, armor: -0.5 },
-      reportLine: "The infantry digs in on the beachhead's own perimeter while the armor stays back in reserve.",
+      reportLine: "The infantry digs in on the beachhead's own perimeter while the armour stays back in reserve.",
     },
   ],
   // Round 15, battle #8 (Arnhem). A real, sourced tension, not an invented one: "Hell's
@@ -1082,7 +1082,7 @@ const KEY_BATTLE_APPROACHES = {
   arnhemPerimeter44: [
     {
       id: "directAssault",
-      name: "Push the Armor Straight at the River",
+      name: "Push the Armour Straight at the River",
       subtitle: "Send the spearhead for the crossing directly, corridor security secondary",
       note: "Drive the column for the river without pausing to widen the road behind it. Effort in XXX Corps Armored Push carries further; the single road left thin behind the spearhead is exactly what let the Germans cut it near Koevering: effort in Supply Drop carries less, the corridor's own security being what keeps any resupply moving at all.",
       modifiers: { corpsPush: 0.7, resupply: -0.5 },
@@ -1092,7 +1092,7 @@ const KEY_BATTLE_APPROACHES = {
       id: "securedAdvance",
       name: "Clear and Hold the Corridor First",
       subtitle: "Widen and secure the road north before committing the spearhead further",
-      note: "Spend the effort holding Hell's Highway open before pushing the spearhead any further. Effort in Supply Drop carries further; effort in XXX Corps Armored Push carries less, held to the pace the secured road actually allows.",
+      note: "Spend the effort holding Hell's Highway open before pushing the spearhead any further. Effort in Supply Drop carries further; effort in XXX Corps Armoured Push carries less, held to the pace the secured road actually allows.",
       modifiers: { resupply: 0.7, corpsPush: -0.5 },
       reportLine: "The corps spends its effort holding the road open rather than pushing the spearhead further north.",
     },
@@ -1208,7 +1208,7 @@ const KEY_BATTLE_APPROACHES = {
       subtitle: "Ask the Duxford Wing to cover the capital while 11 Group meets the first blow",
       note: "Ask 12 Group to come south at the first warning, so there are more fighters over the capital. Effort in Duxford Wing carries further; effort in 11 Group Squadrons carries less, held back to cover the sector stations.",
       modifiers: { wing: 0.7, squadrons: -0.5 },
-      reportLine: "Park calls on 12 Group at the first warning, and the Duxford Wing climbs south toward London.",
+      reportLine: "Park calls on 12 Group at the first warning, and the Duxford Wing climbs south towards London.",
     },
   ],
   // Round 21, the Alps. Modeled tradeoff, disclosed: the documented fact is a main attack in the
@@ -1413,13 +1413,13 @@ const KEY_BATTLE_APPROACHES = {
       subtitle: "Directive No. 3: deep concentric blows by the 5th and 6th Armies",
       note: "Carry out the directive as written: the tank corps drive deep toward Lublin and the rest follow. Effort in Mechanized Corps carries further; effort in Orders & Signals carries less, the corps running far ahead of the front's staff and its telephone lines.",
       modifiers: { armour: 0.7, signals: -0.5 },
-      reportLine: "The tank corps drive deep toward Lublin, outrunning the front's staff.",
+      reportLine: "The tank corps drive deep towards Lublin, outrunning the front's staff.",
     },
     {
       id: "hitTheSalient",
       name: "Hit the Spearhead Near Dubno",
       subtitle: "Kirponos's way: strike the German thrust where it is, not where Lublin is",
-      note: "Use the corps against the German spearhead near Dubno, Lutsk and Brody, and keep the staff's grip on them. Effort in Orders & Signals carries further; effort in Mechanized Corps carries less, held to a shorter reach.",
+      note: "Use the corps against the German spearhead near Dubno, Lutsk and Brody, and keep the staff's grip on them. Effort in Orders & Signals carries further; effort in Mechanised Corps carries less, held to a shorter reach.",
       modifiers: { signals: 0.7, armour: -0.5 },
       reportLine: "The corps are turned on the German spearhead near Dubno, on a shorter reach and a tighter rein.",
     },
@@ -1689,7 +1689,7 @@ const KEY_BATTLE_POSTURES = {
       name: "A gap that hasn't closed yet",
       modifiers: { armour: 1.3, divisions: 1.2, supply: 0.9 },
       hints: [
-        "A returning patrol reports a stretch of the ring with no organized position at all, just outposts.",
+        "A returning patrol reports a stretch of the ring with no organised position at all, just outposts.",
         "Prisoners taken west of the pocket describe units still arriving, not yet dug in.",
       ],
       reveal: "Contact: there's a real gap, for now: a stretch of the ring that's outposts and arriving units, not a finished line.",
@@ -1746,13 +1746,13 @@ const KEY_BATTLE_POSTURES = {
     },
     {
       id: "hullDownLine",
-      name: "The ridge isn't maneuvering",
+      name: "The ridge isn't manoeuvring",
       modifiers: { armour: 0.6, divisions: 0.75, supply: 1.35 },
       hints: [
         "Prisoners describe orders to hold fixed positions and let the attack come to them, not to counter-charge.",
-        "The armor on the ridge hasn't moved from its dug-in line since first contact was reported.",
+        "The armour on the ridge hasn't moved from its dug-in line since first contact was reported.",
       ],
-      reveal: "Contact: the ridge isn't maneuvering: the tanks up there are dug in hull-down behind their own guns, waiting, the way this army usually makes the British wait.",
+      reveal: "Contact: the ridge isn't manoeuvring: the tanks up there are dug in hull-down behind their own guns, waiting, the way this army usually makes the British wait.",
     },
   ],
   // Round 15, battle #5 (Monte Marrone). Three sourced facts (Wikipedia, Battle of Monte
@@ -1775,7 +1775,7 @@ const KEY_BATTLE_POSTURES = {
       modifiers: { assault: 0.7, paratroops: 0.75, artillery: 1.2, supply: 0.85 },
       hints: [
         "Prisoners describe fresh mountain-trained units moving into the sector, not the garrison troops briefed.",
-        "Reconnaissance reports a column with mule transport of its own moving toward the peak from the German rear.",
+        "Reconnaissance reports a column with mule transport of its own moving towards the peak from the German rear.",
       ],
       reveal: "Contact: these aren't garrison troops: Gebirgsjäger, German mountain specialists, are moving up in strength, and the guns are what's going to have to answer them.",
     },
@@ -1815,7 +1815,7 @@ const KEY_BATTLE_POSTURES = {
       weight: 2,
       modifiers: { divisions: 1.15, armour: 0.85, air: 0.9, supply: 0.85 },
       hints: [
-        "Signals intercepts still show the German reserve armies oriented south, toward Lvov.",
+        "Signals intercepts still show the German reserve armies oriented south, towards Lvov.",
         "No sign yet that Berlin has read this front's own buildup for what it actually is.",
       ],
       reveal: "Contact: the deception is holding: whatever reserves the Germans have left are still watching the wrong front, and this one is wide open in front of the rifle armies.",
@@ -1838,7 +1838,7 @@ const KEY_BATTLE_POSTURES = {
         "Reports describe entire regiments surrendering without a fight along stretches of the line.",
         "Radio discipline on the German side has broken down; whole units are transmitting in the clear.",
       ],
-      reveal: "Contact: this isn't a defense giving ground anymore, it's a front coming apart: the rifle armies are the ones positioned to take advantage of it fastest.",
+      reveal: "Contact: this isn't a defence giving ground anymore, it's a front coming apart: the rifle armies are the ones positioned to take advantage of it fastest.",
     },
   ],
   // Round 15, battle #7 (Anzio). Three sourced facts (Wikipedia, Battle of Anzio): Kesselring's
@@ -1857,7 +1857,7 @@ const KEY_BATTLE_POSTURES = {
       weight: 2,
       modifiers: { assault: 1.05, armor: 0.6, rangers: 0.8, naval: 1.0 },
       hints: [
-        "Reconnaissance reports German armored cars already moving on the road to Campoleone.",
+        "Reconnaissance reports German armoured cars already moving on the road to Campoleone.",
         "Radio intercepts suggest a corps-level order went out from German headquarters before dawn was fully broken.",
       ],
       reveal: "Contact: Kesselring's own order went out at first light: Kampfgruppe elements of the Hermann Göring and 4th Parachute Divisions are already moving to block the roads to Campoleone and Cisterna, and every hour spent deciding is an hour closer to that order being finished.",
@@ -1920,13 +1920,13 @@ const KEY_BATTLE_POSTURES = {
     },
     {
       id: "freshPanzerReserves",
-      name: "Fresh armor is reaching the ring",
+      name: "Fresh armour is reaching the ring",
       modifiers: { perimeter: 0.65, corpsPush: 0.9, resupply: 0.95, poles: 0.95 },
       hints: [
-        "Prisoners describe armor moving up that wasn't in the line yesterday.",
+        "Prisoners describe armour moving up that wasn't in the line yesterday.",
         "A forward post reports the unmistakable sound of heavier tanks somewhere past the tree line.",
       ],
-      reveal: "Contact: fresh armor is reaching the ring: heavier than what the perimeter has faced so far, and it's the wire itself that's going to have to answer it.",
+      reveal: "Contact: fresh armour is reaching the ring: heavier than what the perimeter has faced so far, and it's the wire itself that's going to have to answer it.",
     },
   ],
   // Round 15, battle #9 (PQ-17). Three real, period-accurate threat pictures a convoy on this
@@ -2029,9 +2029,9 @@ const KEY_BATTLE_POSTURES = {
       modifiers: { targeting: 1.15, formation: 0.6, escort: 0.8, diversion: 0.85 },
       hints: [
         "Prior missions to this target report flak concentrations denser than the fighter threat itself.",
-        "Intelligence flags the target's own defenses as the heavier risk on this run, not the fighter screen.",
+        "Intelligence flags the target's own defences as the heavier risk on this run, not the fighter screen.",
       ],
-      reveal: "Contact: the target itself is ringed with flak dense enough that only a disciplined run gets bombs through it: the fighters are not today's real defense.",
+      reveal: "Contact: the target itself is ringed with flak dense enough that only a disciplined run gets bombs through it: the fighters are not today's real defence.",
     },
   ],
   // Round 21, Sedan. Three real conditions the crossing met, all verified 2026-10-05
@@ -2083,7 +2083,7 @@ const KEY_BATTLE_POSTURES = {
         "Reconnaissance reports French armour on the roads south of Sedan, moving north.",
         "Radio intercepts talk of a reserve division being brought forward to the heights above the town.",
       ],
-      reveal: "Contact: French armour is moving up toward the bridgehead, and the tanks on this side of the river can do nothing until the bridge is built.",
+      reveal: "Contact: French armour is moving up towards the bridgehead, and the tanks on this side of the river can do nothing until the bridge is built.",
     },
   ],
   // Round 21, Moscow. Three conditions the German line actually offered, verified 2026-10-05
@@ -2261,7 +2261,7 @@ const KEY_BATTLE_POSTURES = {
       modifiers: { perimeter: 1.3, navy: 0.85, smallCraft: 0.9, air: 0.9 },
       hints: [
         "The French at Lille report heavy attacks on the south of the perimeter.",
-        "German infantry columns are moving up toward the canal line.",
+        "German infantry columns are moving up towards the canal line.",
       ],
       reveal: "Contact: a heavy German ground attack is going in on the perimeter, and every hour the rearguard holds is an hour of lift.",
     },
@@ -2475,7 +2475,7 @@ const KEY_BATTLE_POSTURES = {
       modifiers: { infantry: 1.25, bersaglieri: 1.15, guns: 0.8, recon: 0.85 },
       hints: [
         "The Germans seem to be holding the whole gap with very few men, and the posts on the hill are far apart.",
-        "No fresh troops have been seen moving up toward Monte Lungo in the last day.",
+        "No fresh troops have been seen moving up towards Monte Lungo in the last day.",
       ],
       reveal: "Contact: the hill is thinly held, and whoever gets up the slope quickly will find gaps in the line.",
     },
@@ -2796,7 +2796,7 @@ const KEY_BATTLE_POSTURES = {
         "German infantry are massing in the ruins near the railway station.",
         "Aircraft are bombing the central landing stage and the ferry crossing heavily.",
       ],
-      reveal: "Contact: the Germans attack toward the central landing stage in force, to reach the river and cut the army in two.",
+      reveal: "Contact: the Germans attack towards the central landing stage in force, to reach the river and cut the army in two.",
     },
     {
       id: "factoryWeight",
@@ -2961,7 +2961,7 @@ const KEY_BATTLE_ECHOES = {
       supply: "Behind the front, the mine lanes the engineers never reached are still closed.",
     },
     commander: {
-      hoth: "Hoth has the SS panzer corps angled toward Prokhorovka, watching the east.",
+      hoth: "Hoth has the SS panzer corps angled towards Prokhorovka, watching the east.",
       kempf: "Kempf's corps is across the Donets and holding the right flank.",
       richthofen: "Luftflotte 4 is flying from first light to dark over the front.",
     },
@@ -2970,7 +2970,7 @@ const KEY_BATTLE_ECHOES = {
     counter: {
       repulsed: "The German counterattack on the bluff top was stopped before dark.",
       heldAtCost: "The bluff top held against the German counterattack, barely, and the companies up there are badly thinned.",
-      broke: "The German counterattack drove the forward companies back down toward the shingle.",
+      broke: "The German counterattack drove the forward companies back down towards the shingle.",
       gaveGround: "The forward companies gave up the bluff top to the counterattack and are dug in at its edge.",
     },
     neglected: {
@@ -3004,7 +3004,7 @@ const KEY_BATTLE_ECHOES = {
     },
     neglected: {
       divisions: "The column came out with its tanks intact and its infantry a fraction of what it started with.",
-      armour: "What made it out marched the whole way; there was no armor left to screen it.",
+      armour: "What made it out marched the whole way; there was no armour left to screen it.",
       air: "Nothing flew over the column from the first day to the last. Whatever found it, found it alone.",
       supply: "What's left of the army came out with its rifles and little else: the depots were never stripped before the order went out.",
     },
@@ -3019,11 +3019,11 @@ const KEY_BATTLE_ECHOES = {
       repulsed: "The dug-in gun line on the ridge was answered and held off, and the panzer screen kept its ground.",
       heldAtCost: "The panzer screen held its ground on the ridge, at a real cost to the tanks that held it.",
       broke: "The dug-in guns on the ridge broke the panzer spearhead before it ever closed the range.",
-      gaveGround: "The armor pulled back off the ridge's open ground rather than fight the gun line at close range.",
+      gaveGround: "The armour pulled back off the ridge's open ground rather than fight the gun line at close range.",
     },
     neglected: {
       divisions: "The panzers took the ridge alone; the infantry corps never caught up to hold what they took.",
-      armour: "What reached the ridge got there on foot; there was no armored spearhead left to lead it.",
+      armour: "What reached the ridge got there on foot; there was no armoured spearhead left to lead it.",
       air: "Nothing flew over the column from the first hour to the last. The Desert Air Force never had to share the sky.",
       supply: "What's left of the army reached the ridge running on fumes: the reserve dump was never touched before the order went out.",
     },
@@ -3037,7 +3037,7 @@ const KEY_BATTLE_ECHOES = {
     counter: {
       repulsed: "The Gebirgsjäger counterattack was thrown back whole, and the line on the peak never gave an inch.",
       heldAtCost: "The line on the peak held against the Gebirgsjäger, at a real cost to the company that held it.",
-      broke: "The Gebirgsjäger broke into the line, and the peak was held afterward only by retaking ground hand to hand.",
+      broke: "The Gebirgsjäger broke into the line, and the peak was held afterwards only by retaking ground hand to hand.",
       gaveGround: "The line gave up its most exposed ground rather than fight the Gebirgsjäger out where they hit it.",
     },
     neglected: {
@@ -3970,16 +3970,16 @@ const DIVERGENCE_HEADLINES = {
   moscowHolds: { id: "moscowHolds", year: 1941, month: "SEPTEMBER", headline: "Reports Suggest Thinner Siberian Reinforcement Than Expected", dek: "Fremde Heere Ost cannot fully confirm the picture, but early indications are that fewer of the divisions watching Japan have been released west than earlier estimates assumed." },
   torchShift: { id: "torchShift", year: 1942, month: "NOVEMBER", headline: "Allied Landing Fleet Reported Delayed by Weather", dek: "North African convoys said to be running days behind their expected schedule. Whether this changes anything at Toulon is, for the moment, an open question." },
   barbarossaDelay: { id: "barbarossaDelay", year: 1941, month: "JUNE", headline: "Frontier Reports Describe a Slower Opening Than Feared", dek: "Some formations expected at the border in the war's first hours are still reportedly arriving. Stavka's own picture of the opening days remains unusually incomplete." },
-  kievPush: { id: "kievPush", year: 1941, month: "SEPTEMBER", headline: "No Southern Turn Reported in German Axis of Advance", dek: "Army Group Center's spearheads are described as continuing directly toward the capital rather than diverting south, contrary to the pattern Stavka's planners had expected." },
+  kievPush: { id: "kievPush", year: 1941, month: "SEPTEMBER", headline: "No Southern Turn Reported in German Axis of Advance", dek: "Army Group Centre's spearheads are described as continuing directly towards the capital rather than diverting south, contrary to the pattern Stavka's planners had expected." },
   stalingradConsolidate: { id: "stalingradConsolidate", year: 1942, month: "JULY", headline: "German Advance Reportedly Consolidating Short of the City", dek: "Rather than pressing directly into Stalingrad's outskirts, forward units are said to be regrouping: an uncharacteristic pause Stavka's staff cannot yet explain." },
   narvikHeld: { id: "narvikHeld", year: 1940, month: "APRIL", headline: "Narvik Garrison Reports Successful Reinforcement", dek: "Allied troops holding the port say German counter-landings have so far failed to dislodge them. The ore route's fate remains unresolved for now." },
-  luftwaffeShift: { id: "luftwaffeShift", year: 1940, month: "SEPTEMBER", headline: "Luftwaffe Raids Reported Still Concentrated on Airfields", dek: "The expected shift toward city targets has not yet materialized. Fighter Command's own assessment of what this means for its reserves is, so far, not being made public." },
-  arnhemLucky: { id: "arnhemLucky", year: 1944, month: "SEPTEMBER", headline: "No SS Armor Reported Near Arnhem Drop Zones", dek: "Aerial reconnaissance ahead of the operation found the area unusually quiet. Planners are said to be treating the absence with some suspicion rather than relief." },
-  greeceResistance: { id: "greeceResistance", year: 1940, month: "OCTOBER", headline: "Greek Frontier Units Reported Standing Firmer Than Expected", dek: "Early contact reports describe organized resistance where Comando Supremo's planning assumed a rapid collapse. Albania command is said to be revising its timetable already." },
+  luftwaffeShift: { id: "luftwaffeShift", year: 1940, month: "SEPTEMBER", headline: "Luftwaffe Raids Reported Still Concentrated on Airfields", dek: "The expected shift towards city targets has not yet materialised. Fighter Command's own assessment of what this means for its reserves is, so far, not being made public." },
+  arnhemLucky: { id: "arnhemLucky", year: 1944, month: "SEPTEMBER", headline: "No SS Armour Reported Near Arnhem Drop Zones", dek: "Aerial reconnaissance ahead of the operation found the area unusually quiet. Planners are said to be treating the absence with some suspicion rather than relief." },
+  greeceResistance: { id: "greeceResistance", year: 1940, month: "OCTOBER", headline: "Greek Frontier Units Reported Standing Firmer Than Expected", dek: "Early contact reports describe organised resistance where Comando Supremo's planning assumed a rapid collapse. Albania command is said to be revising its timetable already." },
   eastAfricaSlow: { id: "eastAfricaSlow", year: 1941, month: "MAY", headline: "Commonwealth Advance on East Africa Reported Slowing", dek: "Supply difficulties across Kenya and Sudan are said to be delaying the converging columns. Whether this changes anything for the garrisons still holding out is not yet clear." },
   maltaWeak: { id: "maltaWeak", year: 1941, month: "AUGUST", headline: "Convoy Losses to Africa Reported Down This Month", dek: "Escort commanders describe unusually light interference from the island's air and submarine forces. Naval staff are not yet prepared to call the improvement durable." },
   // Round 20 additions (8 new forks, 2 per campaign).
-  panthersFixed: { id: "panthersFixed", year: 1943, month: "MAY", headline: "Panther Reliability Reports Unusually Positive Ahead of Kursk", dek: "Maintenance units describe the engine-fire problem that plagued earlier trials as substantially addressed. Armor inspectors are, for once, not the ones raising objections at this planning stage." },
+  panthersFixed: { id: "panthersFixed", year: 1943, month: "MAY", headline: "Panther Reliability Reports Unusually Positive Ahead of Kursk", dek: "Maintenance units describe the engine-fire problem that plagued earlier trials as substantially addressed. Armour inspectors are, for once, not the ones raising objections at this planning stage." },
   caucasusReservesThin: { id: "caucasusReservesThin", year: 1942, month: "JUNE", headline: "Southern Front Intelligence Revises Soviet Reserve Estimate Downward", dek: "Early prisoner interrogations along the Don bend suggest the cautious end of FHO's range, not the alarming one, may be the figure worth trusting this time." },
   rzhevGarrisonThin: { id: "rzhevGarrisonThin", year: 1942, month: "NOVEMBER", headline: "Rzhev Garrison Reports Described as Under Strength", dek: "Reserves that should be backstopping the salient by the usual winter pattern are not where the order of battle says they should be. Front intelligence cannot yet explain the gap." },
   deceptionPartlySeen: { id: "deceptionPartlySeen", year: 1944, month: "JUNE", headline: "Unusual German Reconnaissance Activity Reported Over Concentration Areas", dek: "Persistent flights over ground the deception plan was supposed to keep uninteresting to German air reconnaissance cannot yet be explained away as routine patrolling." },

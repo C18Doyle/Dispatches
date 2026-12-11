@@ -194,7 +194,7 @@ function SettingsRows({ idp = "setting-", confirmOrders = "one", onSetConfirmOrd
               step="0.05"
               value={musicVolume}
               onChange={(e) => onMusicVolumeChange(parseFloat(e.target.value))}
-              aria-label={t("Music volume, currently {p} percent", { p: Math.round(musicVolume * 100) })}
+              aria-label={t("Music volume, currently {p} per cent", { p: Math.round(musicVolume * 100) })}
               className="w-full accent-black"
             />
           )}

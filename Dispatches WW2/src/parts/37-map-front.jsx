@@ -676,7 +676,7 @@ function ReportMap({ campaign, stage, nodeId, flags, meters, history, onOpen }) 
         </div>
       </div>
       <div className="flex flex-wrap items-center gap-2 mt-2">
-        <button onClick={onOpen} className={button} style={mono}>{t("Show Theater Map")}</button>
+        <button onClick={onOpen} className={button} style={mono}>{t("Show Theatre Map")}</button>
         {here && bbox && (frame || whole) && (
           <button onClick={() => setWhole(!whole)} aria-pressed={whole} className={button} style={mono}>{whole ? t("Frame this report") : t("Show the whole theatre")}</button>
         )}

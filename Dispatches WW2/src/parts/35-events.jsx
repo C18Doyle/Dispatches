@@ -441,7 +441,7 @@ const PACIFIC_STATE_EVENTS = [
     title: "The Ministry of Munitions",
     when: (f) => f.unificationPath !== "forced",
     paras: [
-      "In November 1943 the government sets up a Ministry of Munitions to unify the production of arms, aircraft above all. The Army and the Navy have been bidding against each other for aluminum and engines, and each has kept its own factories and its own designs.",
+      "In November 1943 the government sets up a Ministry of Munitions to unify the production of arms, aircraft above all. The Army and the Navy have been bidding against each other for aluminium and engines, and each has kept its own factories and its own designs.",
       "The new ministry moves the quarrel into one building and does not end it. Aircraft output goes on rising through 1944, and the pilots to fly the aircraft do not keep pace.",
     ],
   },
@@ -481,7 +481,7 @@ const PACIFIC_STATE_EVENTS = [
     title: "The Rice Crop",
     when: (f, m) => m.fuel <= -3,
     paras: [
-      "The year's rice crop is poor, and the city ration has already been cut to a level that leaves people hungry. Farm labor has gone to the war, and the blockade has stopped the rice that came from Korea, Taiwan and Indochina.",
+      "The year's rice crop is poor, and the city ration has already been cut to a level that leaves people hungry. Farm labour has gone to the war, and the blockade has stopped the rice that came from Korea, Taiwan and Indochina.",
       "The ministries tell the cabinet that the food will not last into the winter. It is one of the figures the cabinet is shown that summer.",
     ],
   },
@@ -522,7 +522,7 @@ const PACIFIC_STATE_EVENTS = [
     title: "The President Is Dead",
     when: () => true,
     paras: [
-      "President Roosevelt dies at Warm Springs, Georgia, on 12 April 1945. Vice President Truman is sworn in that evening, and he has been told almost nothing of the war's secret programs.",
+      "President Roosevelt dies at Warm Springs, Georgia, on 12 April 1945. Vice President Truman is sworn in that evening, and he has been told almost nothing of the war's secret programmes.",
       "The Joint Chiefs carry on as they were. The fleet is off Okinawa, and the war does not pause for the change of President.",
     ],
   },
@@ -564,7 +564,7 @@ const PACIFIC_STATE_EVENTS = [
     when: () => true,
     paras: [
       "Singapore surrenders on 15 February 1942. Percival gives up a garrison of tens of thousands of British, Indian and Australian troops, the largest surrender in British military history.",
-      "In Washington and Canberra the fall is read as the end of the Malay Barrier. The Australian government, with its best divisions in the Middle East, turns to the United States for its defense.",
+      "In Washington and Canberra the fall is read as the end of the Malay Barrier. The Australian government, with its best divisions in the Middle East, turns to the United States for its defence.",
     ],
   },
   {
@@ -627,7 +627,7 @@ const EUROPE_STATE_EVENTS = [
     when: (f, m) => m.manpower <= -4,
     paras: [
       "A decree of 25 September 1944, announced in October, calls up every man from sixteen to sixty not already in the forces into the Volkssturm, a people's militia raised by the Party, not the army. The men keep their jobs and drill on Sundays.",
-      "Many have no uniform but an armband, and their weapons are old rifles and the new Panzerfaust. Battalions of them are sent to the frontier in the East and the West as the armies fall back toward the Reich.",
+      "Many have no uniform but an armband, and their weapons are old rifles and the new Panzerfaust. Battalions of them are sent to the frontier in the East and the West as the armies fall back towards the Reich.",
     ],
   },
   // ---- STAVKA ----

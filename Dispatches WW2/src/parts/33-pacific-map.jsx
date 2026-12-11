@@ -33,42 +33,42 @@ const THEATERS = [
 // every region used to be, just now positioned by real verified lat/long instead of a
 // schematic guess — see PIN_SOURCES in that same build script for the coordinates.
 const MAP_REGIONS = [
-  { id: "japan", name: "Japan", kind: "polygon" },
-  { id: "formosa", name: "Formosa", kind: "polygon" },
-  { id: "okinawa", name: "Okinawa", kind: "pin" },
-  { id: "manchuria", name: "Manchukuo", kind: "polygon" },
-  { id: "northChina", name: "North China", kind: "polygon" },
-  { id: "eastChina", name: "East China", kind: "polygon" },
-  { id: "southChina", name: "Guangdong", kind: "polygon" },
-  { id: "hunanGuangxi", name: "Hunan-Guangxi", kind: "polygon" },
-  { id: "freeChina", name: "Free China", kind: "polygon" },
-  { id: "yanan", name: "Yan'an", kind: "polygon" },
-  { id: "farWest", name: "Tibet & Xinjiang", kind: "polygon" },
-  { id: "indochina", name: "Indochina", kind: "polygon" },
-  { id: "thailand", name: "Thailand", kind: "polygon" },
-  { id: "burma", name: "Burma", kind: "polygon" },
-  { id: "india", name: "India", kind: "polygon" },
-  { id: "malaya", name: "Malaya", kind: "polygon" },
-  { id: "sumatra", name: "Sumatra", kind: "polygon" },
-  { id: "java", name: "Java", kind: "polygon" },
-  { id: "borneo", name: "Borneo", kind: "polygon" },
-  { id: "celebes", name: "Celebes", kind: "polygon" },
-  { id: "eastIndies", name: "Moluccas & Timor", kind: "polygon" },
-  { id: "luzon", name: "Luzon", kind: "polygon" },
-  { id: "visayas", name: "Visayas", kind: "polygon" },
-  { id: "mindanao", name: "Mindanao", kind: "polygon" },
-  { id: "newGuinea", name: "New Guinea", kind: "polygon" },
-  { id: "solomons", name: "Solomons", kind: "polygon" },
-  { id: "australia", name: "Australia", kind: "polygon" },
-  { id: "gilberts", name: "Gilberts", kind: "polygon" },
-  { id: "marshalls", name: "Marshalls", kind: "polygon" },
-  { id: "marianas", name: "Marianas", kind: "polygon" },
-  { id: "iwoJima", name: "Iwo Jima", kind: "pin" },
-  { id: "pearlHarbor", name: "Pearl Harbor", kind: "pin" },
-  { id: "midway", name: "Midway", kind: "pin" },
-  { id: "attu", name: "Attu / Aleutians", kind: "pin" },
-  { id: "sovietFarEast", name: "Vladivostok", kind: "pin" },
-  { id: "palau", name: "Palau", kind: "polygon" },
+  { id: "japan", name: T("Japan"), kind: "polygon" },
+  { id: "formosa", name: T("Formosa"), kind: "polygon" },
+  { id: "okinawa", name: T("Okinawa"), kind: "pin" },
+  { id: "manchuria", name: T("Manchukuo"), kind: "polygon" },
+  { id: "northChina", name: T("North China"), kind: "polygon" },
+  { id: "eastChina", name: T("East China"), kind: "polygon" },
+  { id: "southChina", name: T("Guangdong"), kind: "polygon" },
+  { id: "hunanGuangxi", name: T("Hunan-Guangxi"), kind: "polygon" },
+  { id: "freeChina", name: T("Free China"), kind: "polygon" },
+  { id: "yanan", name: T("Yan'an"), kind: "polygon" },
+  { id: "farWest", name: T("Tibet & Xinjiang"), kind: "polygon" },
+  { id: "indochina", name: T("Indochina"), kind: "polygon" },
+  { id: "thailand", name: T("Thailand"), kind: "polygon" },
+  { id: "burma", name: T("Burma"), kind: "polygon" },
+  { id: "india", name: T("India"), kind: "polygon" },
+  { id: "malaya", name: T("Malaya"), kind: "polygon" },
+  { id: "sumatra", name: T("Sumatra"), kind: "polygon" },
+  { id: "java", name: T("Java"), kind: "polygon" },
+  { id: "borneo", name: T("Borneo"), kind: "polygon" },
+  { id: "celebes", name: T("Celebes"), kind: "polygon" },
+  { id: "eastIndies", name: T("Moluccas & Timor"), kind: "polygon" },
+  { id: "luzon", name: T("Luzon"), kind: "polygon" },
+  { id: "visayas", name: T("Visayas"), kind: "polygon" },
+  { id: "mindanao", name: T("Mindanao"), kind: "polygon" },
+  { id: "newGuinea", name: T("New Guinea"), kind: "polygon" },
+  { id: "solomons", name: T("Solomons"), kind: "polygon" },
+  { id: "australia", name: T("Australia"), kind: "polygon" },
+  { id: "gilberts", name: T("Gilberts"), kind: "polygon" },
+  { id: "marshalls", name: T("Marshalls"), kind: "polygon" },
+  { id: "marianas", name: T("Marianas"), kind: "polygon" },
+  { id: "iwoJima", name: T("Iwo Jima"), kind: "pin" },
+  { id: "pearlHarbor", name: T("Pearl Harbor"), kind: "pin" },
+  { id: "midway", name: T("Midway"), kind: "pin" },
+  { id: "attu", name: T("Attu / Aleutians"), kind: "pin" },
+  { id: "sovietFarEast", name: T("Vladivostok"), kind: "pin" },
+  { id: "palau", name: T("Palau"), kind: "polygon" },
 ];
 
 // Circa-1940 population, driving node size. Two figures verified by search this
@@ -146,16 +146,16 @@ const STATUS_COLORS = {
 };
 
 const STATUS_LABELS = {
-  axis: "Japanese-controlled",
-  axisAllied: "Japanese puppet / occupied ally",
-  allied: "Allied-controlled / liberated",
-  neutral: "Neutral / not yet contested",
-  contested: "Contested",
+  axis: T("Japanese-controlled"),
+  axisAllied: T("Japanese puppet / occupied ally"),
+  allied: T("Allied-controlled / liberated"),
+  neutral: T("Neutral / not yet contested"),
+  contested: T("Contested"),
 };
 
 // The baseline map follows the calendar. Each region has a list of [date, status] entries, the date being the day the status began; a report's
-// map shows the state on the day the report opens (see nodeDayKey), so nothing is shown that the report is about to decide and nothing is left out
-// that had already happened. Run-specific changes come from mapOverrides. Sources and what is still unchecked: claims/map-dates-round1.json.
+// map shows the state on the day the report opens (see nodeDayKey), a change dated on that day included (the Soviet entry into Manchuria on the
+// Nagasaki report of 9 August 1945). Run-specific changes come from mapOverrides. Sources and what is still unchecked: claims/map-dates-round1.json.
 // The year-end table below (MAP_YEAR_STATUS) is derived from this one. 'axisAllied' is a Japanese puppet or an occupied ally, 'contested' a front
 // running through the region. China is eight zones, and the dates are those of the standard accounts:
 //  - Manchukuo is a Japanese puppet throughout; the Soviet offensive opens on 9 August 1945.
@@ -258,7 +258,7 @@ function baselineStatuses(dayKey) {
   for (const [id, entries] of Object.entries(MAP_TIMELINE)) {
     let status = entries[0][1];
     for (const [d, s] of entries) {
-      if (Number(d.replace(/-/g, "")) < dayKey) status = s;
+      if (Number(d.replace(/-/g, "")) <= dayKey) status = s;
       else break;
     }
     out[id] = status;
@@ -267,7 +267,7 @@ function baselineStatuses(dayKey) {
 }
 
 // Year-end snapshots, derived from the timeline.
-const MAP_YEAR_STATUS = Object.fromEntries([1940, 1941, 1942, 1943, 1944, 1945].map((y) => [y, baselineStatuses((y + 1) * 10000 + 101)]));
+const MAP_YEAR_STATUS = Object.fromEntries([1940, 1941, 1942, 1943, 1944, 1945].map((y) => [y, baselineStatuses(y * 10000 + 1232)]));
 
 // Tier 2 — the map reads the run's own divergences. First-slice coverage: the major
 // named forks this build currently has content for. Extend as more nodes are added.
@@ -292,7 +292,7 @@ function mapOverrides(year, flags, meters) {
     }
   }
   if (flags.openingVector === "southBlitz" && year === 1941) {
-    set("luzon", "contested", "No Pearl Harbor strike on this path: the Pacific Fleet's battleships and carriers remain intact at Hawaii (projection).");
+    set("luzon", "contested", "No Pearl Harbor strike in this war: the Pacific Fleet's battleships and carriers remain intact at Hawaii (projection).");
   }
   if (flags.midwayResult === "disaster" && year >= 1942) {
     if (year >= 1943) set("solomons", "allied", "Four Japanese fleet carriers and their veteran air crews were lost in a single morning at Midway: a loss the carrier air training pipeline never fully replaces.");
@@ -346,7 +346,7 @@ function mapOverrides(year, flags, meters) {
     notes.push("The November 1942 naval battles for Guadalcanal went worse than history's own close-run version: reinforcement convoys caught with less warning, more of the destroyer force lost in a single week than the historical campaign's attrition rate.");
   }
   if (flags.guadalcanalPath === "drumResupply" && year === 1943) {
-    notes.push("Destroyer resupply runs to Guadalcanal were abandoned entirely in favor of improvised drum-floats, a real historical method: the garrison held on at the barest possible margin before the eventual withdrawal.");
+    notes.push("Destroyer resupply runs to Guadalcanal were abandoned entirely in favour of improvised drum-floats, a real historical method: the garrison held on at the barest possible margin before the eventual withdrawal.");
   }
   // Kantokuen/Siberia: the single largest territorial divergence this game models —
   // Japan invading the Soviet Far East instead of, or in addition to, the Southern
@@ -363,7 +363,7 @@ function mapOverrides(year, flags, meters) {
     set("sovietFarEast", "axis", "Japan dug in to hold its Siberian gains through the winter rather than withdraw: a real, ongoing second front against the Soviet Union, fought alongside the war against America and Britain (projection).");
   }
   if (flags.siberianPath === "pressWest" && year >= 1942) {
-    set("sovietFarEast", "axis", "The Kwantung Army pressed west toward a Trans-Siberian rail link-up with German forces, a real Axis war aim (per Ribbentrop's own July 1941 telegram) neither side's actual logistics could reach: the deepest push into Soviet territory this counterfactual makes (projection).");
+    set("sovietFarEast", "axis", "The Kwantung Army pressed west towards a Trans-Siberian rail link-up with German forces, a real Axis war aim (per Ribbentrop's own July 1941 telegram) neither side's actual logistics could reach: the deepest push into Soviet territory this counterfactual makes (projection).");
   }
   if (flags.siberianPath === "withdraw" && year >= 1942) {
     set("sovietFarEast", "neutral", "The Kwantung Army withdrew back to the original Manchurian border after a single hard winter: the gamble conceded without the underlying argument for it ever being conceded (projection).");
@@ -393,13 +393,13 @@ function mapOverrides(year, flags, meters) {
   // regardless of the choice made. A color override here would misrepresent what the
   // game's own narrative says is actually contested: cost and timing, not control.
   if (flags.rangoonAlliedPath === "defend" && flags.rangoonDefendResult === "worthIt" && year === 1942) {
-    notes.push("The Chinese divisions committed to Rangoon's defense bought real extra weeks before the city fell, letting more of the wider Burma garrison reach India intact than the historical retreat managed.");
+    notes.push("The Chinese divisions committed to Rangoon's defence bought real extra weeks before the city fell, letting more of the wider Burma garrison reach India intact than the historical retreat managed.");
   }
   if (flags.rangoonAlliedPath === "defend" && flags.rangoonDefendResult === "wasted" && year === 1942) {
-    notes.push("Rangoon fell on very nearly the historical timetable regardless: the Chinese divisions committed to its defense were mauled holding a city British planning had already written off.");
+    notes.push("Rangoon fell on very nearly the historical timetable regardless: the Chinese divisions committed to its defence were mauled holding a city British planning had already written off.");
   }
   if (flags.overlandPath === "ledoRoad" && year === 1945) {
-    notes.push("The Ledo Road reached China in early 1945, a genuine engineering achievement, though one that arrived so late its actual strategic contribution was modest against the Hump airlift's own tonnage.");
+    notes.push("The Ledo Road reached China in early 1945, an engineering achievement, though one that arrived so late its actual strategic contribution was modest against the Hump airlift's own tonnage.");
   }
   // Australia: the baseline hardcodes "allied" every year, correct for every branch
   // except one — the japan-side Australia invasion thread's "beachhead" result, whose
@@ -575,16 +575,18 @@ function ringsPathD(rings) {
 }
 
 // `date` is the report's own date (the map shows the state on the day it opens); `atEnd` shows the war as it ended; `year` is the fallback for a
-// caller with only a year. The slider steps back month by month to January 1940.
+// caller with only a year. The slider steps back month by month to August 1939, the month of IGHQ's first report (Nomonhan); before the round
+// 25 review it stopped at January 1940, so a report of 1939 showed a map of 1940. The timeline's first entries stand for the months before 1940.
 function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }) {
-  const MIN_MONTH = 1940 * 12;
-  const maxKey = atEnd ? 19451231 : nodeDayKey(date) || (year ? Math.max(1940, Math.min(1945, year)) * 10000 + 101 : 19450101);
+  const MIN_MONTH = 1939 * 12 + 7;
+  const maxKey = atEnd ? 19451231 : nodeDayKey(date) || (year ? Math.max(1939, Math.min(1945, year)) * 10000 + 101 : 19450101);
   const monthOf = (key) => Math.floor(key / 10000) * 12 + (Math.floor(key / 100) % 100) - 1;
   const maxMonth = Math.max(MIN_MONTH, monthOf(maxKey));
   const [scrubMonth, setScrubMonth] = useState(maxMonth);
   const month = Math.max(MIN_MONTH, Math.min(maxMonth, scrubMonth));
   const dayKey = month === maxMonth ? maxKey : Math.floor(month / 12) * 10000 + ((month % 12) + 1) * 100 + 1;
-  const monthLabel = atEnd && month === maxMonth ? "The war as it ended" : `${MAP_MONTH_NAMES[month % 12]} ${Math.floor(month / 12)}`;
+  const monthName = (mm) => `${localiseDate(MAP_MONTH_NAMES[mm % 12].toUpperCase())} ${Math.floor(mm / 12)}`;
+  const monthLabel = atEnd && month === maxMonth ? t("The war as it ended") : monthName(month);
   const clampedYear = Math.floor(dayKey / 10000);
   const [selectedRegion, setSelectedRegion] = useState(null);
   const uid = useId().replace(/:/g, "");
@@ -601,7 +603,11 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
   const { o, notes, regionNotes } = mapOverrides(clampedYear, flags, meters);
   const statuses = { ...base, ...o };
   const usedStatuses = [...new Set(Object.values(statuses))];
-  const nameOf = (id) => (MAP_REGIONS.find((r) => r.id === id) || {}).name || id;
+  const nameOf = (id) => t((MAP_REGIONS.find((r) => r.id === id) || {}).name || id);
+  const regionSays = (id, status, hasNote) => {
+    const p = { region: nameOf(id), status: t(STATUS_LABELS[status]) };
+    return hasNote ? t("{region}: {status}. Tap for why.", p) : t("{region}: {status}", p);
+  };
   const highlightRegions = (nodeId && NODE_REGION_HINTS[nodeId]) || [];
   // Labels flagged to render below the region instead of above, to keep the crowded
   // Japan/Formosa/Okinawa/Iwo Jima/Attu cluster legible — checked by actual pixel
@@ -615,13 +621,15 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
   const view = report && report.frame ? report.frame : { x: 0, y: 0, w: VBW, h: VBH };
   const markScale = Math.max(0.55, Math.min(1, (view.w / VBW) * 1.5));
   const fronts = frontsOn(dayKey, statuses);
+  // Where the report is set, when its mark is drawn (on the report's own month): see the region names below.
+  const herePt = report && report.marks && report.marks.here && month === maxMonth ? pacificXY(report.marks.here[0], report.marks.here[1]) : null;
 
   const header = (
     <div
       className="text-[11px] uppercase tracking-widest text-[#000000] font-semibold mb-1 flex items-center justify-between flex-wrap gap-2"
       style={{ fontFamily: "'IBM Plex Mono', monospace" }}
     >
-      <span>Pacific Situation · {monthLabel} · Theater Map</span>
+      <span>{t("Pacific situation · {month} · Theatre map", { month: monthLabel })}</span>
       {maxMonth > MIN_MONTH && (
         <span className="flex items-center gap-2 normal-case tracking-normal font-normal">
           <input
@@ -630,7 +638,7 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
             max={maxMonth}
             value={month}
             onChange={(e) => { setScrubMonth(Number(e.target.value)); setSelectedRegion(null); }}
-            aria-label={`View month: ${monthLabel}`}
+            aria-label={t("View month: {month}", { month: monthLabel })}
             aria-valuetext={monthLabel}
             className="w-28 sm:w-40 accent-current"
             style={{ accentColor: accent }}
@@ -641,7 +649,7 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
               className="text-[10px] uppercase tracking-widest border px-2 py-[2px]"
               style={{ borderColor: accent, color: accent, fontFamily: "'IBM Plex Mono', monospace" }}
             >
-              Back to {atEnd ? "the end" : `${MAP_MONTH_NAMES[maxMonth % 12]} ${Math.floor(maxMonth / 12)}`}
+              {atEnd ? t("Back to the end") : t("Back to {month}", { month: monthName(maxMonth) })}
             </button>
           )}
         </span>
@@ -663,7 +671,7 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
           style={{ background: "#a6bbb5", borderColor: "#3a2a18", aspectRatio: `${VBW} / ${VBH}` }}
         >
           <p className="text-[12px] text-[#3a2a18]" style={{ fontFamily: "'Courier Prime', monospace" }}>
-            {geometryFailed ? "Theater map unavailable this session." : "Loading theater map…"}
+            {geometryFailed ? t("Theatre map unavailable this session.") : t("Loading theatre map…")}
           </p>
         </div>
       </div>
@@ -682,7 +690,7 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
       {/* dg-reportmap / dg-reportmap-inner: Night reading draws this map as it draws the European one (NIGHT_CSS in 38-conditions). */}
       <div className="dg-reportmap">
         <div className="dg-reportmap-inner">
-      <svg viewBox={`${view.x} ${view.y} ${view.w} ${view.h}`} role="group" aria-label={`Pacific theater map, ${monthLabel}`} className="w-full border-[3px]" style={{ background: "#a6bbb5", borderColor: "#3a2a18" }}>
+      <svg viewBox={`${view.x} ${view.y} ${view.w} ${view.h}`} role="group" aria-label={t("Pacific theatre map, {month}", { month: monthLabel })} className="w-full border-[3px]" style={{ background: "#a6bbb5", borderColor: "#3a2a18" }}>
         <defs>
           {/* The European map's hatch for contested ground (checkpointContestedHatch in 30-warroom-and-maps.jsx). */}
           <pattern id={`pacContestedHatch${uid}`} width="4.5" height="4.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
@@ -781,9 +789,9 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
               style={{ cursor: hasNote ? "pointer" : "default" }}
               role={hasNote ? "button" : undefined}
               tabIndex={hasNote ? 0 : undefined}
-              aria-label={hasNote ? `${nameOf(id)}: ${STATUS_LABELS[status]}. Tap for why.` : `${nameOf(id)}: ${STATUS_LABELS[status]}`}
+              aria-label={regionSays(id, status, hasNote)}
             >
-              <title>{`${nameOf(id)}: ${STATUS_LABELS[status]}${hasNote ? " (tap for why)" : ""}`}</title>
+              <title>{regionSays(id, status, hasNote)}</title>
               <path d={d} fill={status === "contested" ? `url(#pacContestedHatch${uid})` : STATUS_COLORS[status]} fillOpacity="0.5" stroke="#241a10" strokeWidth="1" />
               {isHighlighted && <path d={d} fill="none" stroke={accent} strokeWidth="3" strokeDasharray="6 3" />}
               {hasNote && <circle cx={lx + 12} cy={ly - 10} r="4" fill="#241a10" opacity="0.85" />}
@@ -795,11 +803,16 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
         <g aria-hidden="true" pointerEvents="none">
           {MAP_REGIONS.filter((r) => r.kind === "polygon" && regionById[r.id]).map((region) => {
             const [lx, ly] = regionById[region.id].label;
+            const baseY = LABEL_BELOW[region.id] ? ly + 16 : ly - 10;
+            // The report's own place can fall on a region's name (Nomonhan, on the M of Manchukuo): the name then goes below the mark,
+            // whose outer ring is about 15 units at full scale (PacificMarks: r 12·s, stroke 6·s); a letter of the 9-unit italic is about 6.4 units wide. Round 25 review.
+            const ring = 15 * markScale;
+            const onName = herePt && Math.abs(herePt[0] - lx) < nameOf(region.id).length * 3.2 + ring && herePt[1] > baseY - 9 - ring && herePt[1] < baseY + ring;
             return (
               <text
                 key={region.id}
                 x={lx}
-                y={LABEL_BELOW[region.id] ? ly + 16 : ly - 10}
+                y={onName ? herePt[1] + ring + 9 : baseY}
                 textAnchor="middle"
                 fontSize="9"
                 fontWeight="700"
@@ -846,9 +859,9 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
               style={{ cursor: hasNote ? "pointer" : "default" }}
               role={hasNote ? "button" : undefined}
               tabIndex={hasNote ? 0 : undefined}
-              aria-label={hasNote ? `${nameOf(id)}: ${STATUS_LABELS[status]}. Tap for why.` : `${nameOf(id)}: ${STATUS_LABELS[status]}`}
+              aria-label={regionSays(id, status, hasNote)}
             >
-              <title>{`${nameOf(id)}: ${STATUS_LABELS[status]}${hasNote ? " (tap for why)" : ""}`}</title>
+              <title>{regionSays(id, status, hasNote)}</title>
               {isHighlighted && (
                 <circle cx={x} cy={y} r={r + 5} fill="none" stroke={accent} strokeWidth="3" strokeDasharray="6 3" />
               )}
@@ -879,10 +892,10 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
           <g>
             <rect x={VBW - 230} y={VBH - 56} width="216" height="42" fill="#f2ead9" stroke="#3a2a18" strokeWidth="2" />
             <text x={VBW - 220} y={VBH - 40} fontSize="9" fontWeight="700" fill="#3a2a18" style={{ fontFamily: "'IBM Plex Mono', monospace" }}>
-              THEATER MAP
+              {t("Theatre map").toUpperCase()}
             </text>
             <text x={VBW - 220} y={VBH - 27} fontSize="8" fill="#3a2a18" style={{ fontFamily: "'IBM Plex Mono', monospace" }}>
-              REAL COASTLINES · SMALLER POINTS SIZED BY POPULATION
+              {t("Real coastlines · smaller points sized by population").toUpperCase()}
             </text>
           </g>
         )}
@@ -890,16 +903,16 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
         </div>
       </div>
       <p className="sr-only">
-        {`The map on ${monthLabel}. `}
-        {report && report.marks && report.marks.name ? `This report is set at ${report.marks.name}. ` : ""}
+        {t("The map on {date}.", { date: monthLabel }) + " "}
+        {report && report.marks && report.marks.name ? t("This report is set at {place}.", { place: report.marks.name }) + " " : ""}
         {Object.entries(
           MAP_REGIONS.reduce((acc, r) => {
             const st = statuses[r.id] || "neutral";
-            (acc[st] = acc[st] || []).push(r.name);
+            (acc[st] = acc[st] || []).push(t(r.name));
             return acc;
           }, {})
         )
-          .map(([st, names]) => `${STATUS_LABELS[st]}: ${names.join(", ")}.`)
+          .map(([st, names]) => t("{status}: {regions}.", { status: t(STATUS_LABELS[st]), regions: names.join(", ") }))
           .join(" ")}
       </p>
       {selectedRegion && regionNotes[selectedRegion] && (
@@ -917,7 +930,7 @@ function PacificMap({ year, date, atEnd, accent, flags, meters, nodeId, report }
               className="inline-block w-3 h-3 border border-black"
               style={{ background: STATUS_COLORS[s] }}
             />
-            {STATUS_LABELS[s]}
+            {t(STATUS_LABELS[s])}
           </div>
         ))}
       </div>
@@ -1400,7 +1413,7 @@ function ReportMap({ campaign, stage, nodeId, flags, meters, history, log }) {
   const button = (on) => `border-2 border-black px-2 py-1 text-[10px] uppercase tracking-widest font-bold hover:bg-[#000000] hover:text-[#ffffff] transition-colors duration-150 focus:outline-none focus-visible:ring-4 focus-visible:ring-[#b08d3f] ${on ? "bg-[#000000] text-[#ffffff]" : "text-[#000000]"}`;
   const marks = { here, trail, name: place ? place[2] : null, offLabel };
   return (
-    <div className="mb-4" role="group" aria-label="The map on the day of this report">
+    <div className="mb-4" role="group" aria-label={t("The map of the front on the day of this report")}>
       <PacificMap
         date={stage.date}
         year={yearFrom(stage.date, 1941)}
@@ -1413,17 +1426,17 @@ function ReportMap({ campaign, stage, nodeId, flags, meters, history, log }) {
       <div className="flex flex-wrap items-center gap-2 mt-2">
         {(frame || whole) && (
           <button onClick={() => setWhole(!whole)} aria-pressed={whole} className={button(whole)} style={mono}>
-            {whole ? "Show this report's place" : "Show the whole theater"}
+            {whole ? t("Frame this report") : t("Show the whole theatre")}
           </button>
         )}
       </div>
       {orders.length > 0 && (
-        <div className="mt-2" role="group" aria-label="Orders drawn on the map">
-          <div className="text-[10px] uppercase tracking-widest font-bold text-[#000000] mb-1" style={mono}>Show an order on the map</div>
+        <div className="mt-2" role="group" aria-label={t("Orders drawn on the map")}>
+          <div className="text-[10px] uppercase tracking-widest font-bold text-[#000000] mb-1" style={mono}>{t("Show an order on the map")}</div>
           <div className="flex flex-wrap gap-2">
             {orders.map((o) => (
               <button key={o.index} onClick={() => setFocus(focus === o.index ? null : o.index)} aria-pressed={focus === o.index} className={button(focus === o.index)} style={mono}>
-                {`Show order ${o.index + 1}`}
+                {t("Show order {n}", { n: o.index + 1 })}
               </button>
             ))}
           </div>
@@ -1435,7 +1448,7 @@ function ReportMap({ campaign, stage, nodeId, flags, meters, history, log }) {
         </div>
       )}
       <p className="text-[11px] leading-snug mt-2 opacity-80" style={{ fontFamily: "'Courier Prime', monospace" }}>
-        Front lines and arrows are drawn from the course of the fighting. They are not surveyed.
+        {t("Front lines and arrows are drawn from the course of the fighting. They are not surveyed.")}
       </p>
     </div>
   );
