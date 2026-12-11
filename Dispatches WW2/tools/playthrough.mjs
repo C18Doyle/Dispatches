@@ -36,7 +36,10 @@ const PLAYS = [
 const MIME = { ".woff2": "font/woff2", ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml", ".png": "image/png", ".json": "application/json" };
 const SKIP = /^(\W?show|\W?hide|save|home|back|rewind|text size|restart|switch|new campaign|copy|share|download|settings|map|close|pause|resume|skip to|how it works)/i;
 const PROCEED = /^(continue|proceed|acknowledge|next|file|report|commit|confirm|begin|start|issue|resolve|reveal|end|enter|deploy|execute|launch|submit|accept|read)/i;
+// The ending is the end screen's stamp, read from the stamp itself: a report can use the same words in its text (OKW's "The Stockholm Channel",
+// late 1943, says "the file closed with nothing gained"), and a pattern over the whole page took that for the ending.
 const ENDED = /File Closed|Command Terminated|Front Collapsed/i;
+const atEnding = (page) => page.evaluate((src) => [...document.querySelectorAll(".stamp-in")].some((e) => new RegExp(src, "i").test(e.textContent)), ENDED.source);
 
 if (!existsSync(join(DIST, "index.html"))) { console.error(`No build in ${DIST}: run npm run build:nozip first.`); process.exit(1); }
 const server = await new Promise((resolve) => {
@@ -114,7 +117,7 @@ async function playOne(browser, [id, prefix], play) {
         }
       }
       if (/The File Was Damaged/.test(text)) { problems.push(`${where}: step ${step}: the damaged-file screen is shown`); break; }
-      if (ENDED.test(text)) {
+      if (ENDED.test(text) && (await atEnding(page))) {
         ended = true;
         const res = await new AxeBuilder({ page }).analyze();
         for (const v of res.violations.filter((x) => x.impact === "serious" || x.impact === "critical")) problems.push(`${where}: ending: axe ${v.id} on ${v.nodes.length} element(s): ${v.nodes[0].target.join(" ")} ${(v.nodes[0].any[0] && v.nodes[0].any[0].message || "").slice(0, 140)} [${v.nodes[0].html.slice(0, 110)}]`);

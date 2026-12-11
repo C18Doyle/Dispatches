@@ -56,6 +56,8 @@ const text = (page) => page.evaluate(() => document.body.innerText);
 const reportNo = async (page) => Number(((await text(page)).match(/· No\. (\d+)/i) || [])[1] || 0);
 const has = (page, sel) => page.evaluate((s) => [...document.querySelectorAll(s)].some((e) => !e.disabled && e.getBoundingClientRect().width > 0), sel);
 const dialogOpen = (page) => page.evaluate(() => !!document.querySelector('[role="dialog"][aria-modal="true"]'));
+// The ending is the end screen's stamp, read from the stamp itself: a report can use the same words in its text ("the file closed with nothing gained").
+const atEnding = (page) => page.evaluate(() => [...document.querySelectorAll(".stamp-in")].some((e) => /File Closed|Command Terminated|Front Collapsed/i.test(e.textContent)));
 async function blur(page) {
   await page.evaluate(() => document.activeElement && document.activeElement.blur && document.activeElement.blur());
 }
@@ -94,7 +96,7 @@ async function openCommand(page, seal) {
   let last = "";
   for (let i = 0; i < 1500 && !ended; i++) {
     const t = await text(page);
-    if (/File Closed|Command Terminated|Front Collapsed/i.test(t)) {
+    if (/File Closed|Command Terminated|Front Collapsed/i.test(t) && (await atEnding(page))) {
       ended = true;
       break;
     }
