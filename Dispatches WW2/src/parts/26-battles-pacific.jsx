@@ -15,7 +15,7 @@ const KEY_BATTLE_CONFIGS = {
     id: "midwayAllied42",
     title: "Order of Battle: Midway",
     flavor:
-      "Three carriers, an island and a codebreaking cell have to find four Japanese carriers before the Japanese find them. Nothing is certain except the date: the carrier fleet is reading Nagumo's plan and the Japanese are not reading Nimitz's. How the American air strength is spread across the day decides whether the blow lands in the one window that counts.",
+      "Three carriers, an island and a codebreaking cell have to find four Japanese carriers before the Japanese find them. Nothing is certain except the date. Nimitz's codebreakers are reading the Japanese plan, and the Japanese are not reading his. How the American air strength is spread across the day decides whether the blow lands in the one window that counts.",
     categories: [
       { id: "dive", name: "Carrier Dive Bombers", meter: "manpower", strand: "trn" },
       { id: "torpedo", name: "Carrier Torpedo Squadrons", meter: "manpower", strand: "flt" },
@@ -52,7 +52,7 @@ const KEY_BATTLE_CONFIGS = {
           "Yorktown's scouting squadron, flying the carriers' own patrols",
         ],
         real:
-          "Rochefort's team told Nimitz that the target was Midway, which the Japanese called AF, and gave the date weeks ahead. A PBY found the Japanese carriers at about 05:30 on June 4, so the American carriers knew where the enemy was before the enemy knew they were there.",
+          "Rochefort's team told Nimitz that the target was Midway, which the Japanese called AF, and gave the date weeks ahead. A PBY found the Japanese carriers at about 05:30 on 4 June, so the American carriers knew where the enemy was before the enemy knew they were there.",
       },
       island: {
         units: [
@@ -65,7 +65,7 @@ const KEY_BATTLE_CONFIGS = {
       },
     },
     hardRule: {
-      text: "Nimitz has ordered the principle of calculated risk: the carriers are not to be exposed to superior force without a good prospect of damaging the enemy, so the strike is to be made together and not piecemeal.",
+      text: "Nimitz has ordered the principle of calculated risk. The carriers are not to be exposed to superior force without a good prospect of damaging the enemy, so the strike is to be made together and not piecemeal.",
       lockApproach: "strikeTogether",
     },
     conditions:
@@ -203,7 +203,7 @@ const KEY_BATTLE_CONFIGS = {
 // Commanders: each is tied to the arm of his own documented command (modeled bonus, not a claim about his skill).
 KEY_BATTLE_COMMANDERS.midwayAllied42 = [
   { id: "spruance", name: "Rear Admiral Raymond Spruance", role: "Commanding Task Force 16 (Enterprise and Hornet)", category: "dive", note: "He launched the full deck load at extreme range. Effort in Carrier Dive Bombers carries further under him.", reportLine: "Spruance orders the dive bombers launched and keeps the carriers closed up behind them." },
-  { id: "rochefort", name: "Commander Joseph Rochefort", role: "Chief of Station HYPO, Pearl Harbor", category: "search", note: "His codebreakers read the plan and the date. Effort in Search and Codebreaking carries further under him.", reportLine: "Rochefort's team has the Japanese plan on the table and gives the carriers their time and place." },
+  { id: "rochefort", name: "Commander Joseph Rochefort", role: "Chief of Station HYPO, Pearl Harbor", category: "search", note: "His codebreakers read the plan and the date. Effort in Search and Codebreaking carries further under him.", reportLine: "Rochefort's team has the Japanese plan and gives the carriers their time and place." },
   { id: "simard", name: "Captain Cyril Simard", role: "Commanding Naval Air Station Midway", category: "island", note: "Every aircraft on the atoll is his to fly. Effort in Midway's Own Aircraft carries further under him.", reportLine: "Simard sends everything on the atoll into the air, and keeps the airstrip ready for the survivors." },
   { id: "massey", name: "Lieutenant Commander Lance Massey", role: "Commanding Torpedo Three, Yorktown", category: "torpedo", note: "His squadron goes in with no escort. Effort in Carrier Torpedo Squadrons carries further under him.", reportLine: "Massey leads Torpedo Three in low over the water towards the carriers." },
 ];
@@ -851,7 +851,7 @@ KEY_BATTLE_CONFIGS.watchtowerAllied42 = {
         "The 1st Raider Battalion and the 1st Parachute Battalion, landing on Tulagi, Gavutu and Tanambogo",
       ],
       real:
-        "The Marines took Tulagi, Gavutu and Tanambogo against a determined garrison in two days, and walked onto the unfinished airfield on Guadalcanal on 8 August almost unopposed: the Japanese there were mostly construction troops and had gone west into the jungle.",
+        "The Marines took Tulagi, Gavutu and Tanambogo against a determined garrison in two days, and walked onto the unfinished airfield on Guadalcanal on 8 August almost unopposed. The Japanese there were mostly construction troops and had gone west into the jungle.",
     },
     carriers: {
       units: [
@@ -1046,7 +1046,7 @@ KEY_BATTLE_POSTURES.watchtowerAllied42 = [
       "Reconnaissance photographs show the Japanese camp near the airfield largely built by labourers.",
       "Coastwatchers report no Japanese combat units on Guadalcanal.",
     ],
-    reveal: "Contact: the Japanese on Guadalcanal are mostly construction troops, and they are leaving the airfield and going west. The beach is the Marines' to use, and the question is how much can be put on it.",
+    reveal: "Contact: the Japanese on Guadalcanal are mostly construction troops, and they are leaving the airfield and going west. The beach is the Marines' to use, and the next step is to put as much on it as possible.",
   },
   {
     id: "tulagiHolds",
@@ -1272,7 +1272,7 @@ KEY_BATTLE_CONFIGS.shoGo44 = {
     clean:
       "The decoy drew the American carriers north, the main body came through the strait with its heavy ships, and the southern force and the aircraft pulled their weight.",
     costly:
-      "The fleet reached the beaches in the end, but the main body, the decoy and the aircraft were spent more than the plan allowed for.",
+      "The fleet still reached the beaches, but the main body, the decoy and the aircraft were spent faster than the plan allowed.",
     marginal:
       "The fleet got through the straits and the decoy drew the Americans north, but the battleships arrived with too little to destroy the landing.",
     total:
@@ -1316,7 +1316,7 @@ KEY_BATTLE_POSTURES.shoGo44 = [
       "Signals traffic shows the American carriers have turned north.",
       "A search aircraft reports American carriers moving away from San Bernardino Strait.",
     ],
-    reveal: "Contact: the American covering fleet has gone north after Ozawa, and the strait is open. The question is how much of the main body reaches the other end.",
+    reveal: "Contact: the American covering fleet has gone north after Ozawa, and the strait is open. Nobody yet knows how much of the main body will reach the other end.",
   },
   {
     id: "halseyKeepsWatch",
@@ -1810,7 +1810,7 @@ KEY_BATTLE_CONFIGS.iwoJimaAllied45 = {
     costly:
       "The landing succeeded and the island was taken, but the Marines, the fleet and the beaches paid more than the plan had allowed for.",
     marginal:
-      "The island was taken in the end, but the guns did too little, the beaches were jammed and the Marines paid for the delay.",
+      "The island was taken, but the guns did too little, the beaches were jammed and the Marines paid for the delay.",
     total:
       "The landing, the gunfire and the beach parties worked at cross purposes, and the Marines were pinned on the beaches for days.",
   },

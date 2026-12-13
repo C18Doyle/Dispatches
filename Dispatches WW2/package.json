@@ -12,7 +12,7 @@
     "check-battle-balance": "node tools/check-battle-balance.js src/App.jsx",
     "check-materiel-strands": "node tools/check-materiel-strands.mjs",
     "check-quotations": "node tools/check-quotations.js",
-    "check-writing": "node ../tools/check-writing.mjs . --strict --british",
+    "check-writing": "node ../tools/check-writing.mjs . --strict --british --voice --colon-ceiling=4.5",
     "check-map": "node tools/check-map.mjs",
     "playthrough": "node tools/playthrough.mjs",
     "balance": "node tools/balance.mjs",

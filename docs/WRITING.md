@@ -58,4 +58,22 @@ When a rule and a sentence disagree, rewrite the sentence.
 attributions are ignored). Add `--strict` to make it fail. 1940 runs it strictly in `test:fast`; the other games are brought up to
 it one at a time, and then switch to strict. Add `--british` for a game in British spelling (WW2 runs both strictly): it also
 lists American spellings in the on-screen prose, leaving class lists, CSS values, identifiers and kept proper names alone; a line
-marked `spelling: kept` (an old saved title) is skipped. The other rules need a reader: read the new text aloud before it goes in.
+marked `spelling: kept` (an old saved title) is skipped.
+
+Add `--voice` for rules 5 and 6 (WW2 runs it strictly). It reads the same prose sentence by sentence and lists:
+
+- the stock words and phrases of rule 6, and the stock adverbs (essentially, ultimately, arguably, crucially, inevitably);
+- money and gambling metaphors (a bet, a gamble, a ledger, arithmetic, a dividend, something that pays off), which the WW2
+  campaigns once leaned on for every hard choice;
+- framing phrases ("the real question", "what matters", "it cuts both ways", "in the end") and the game talking about itself
+  ("this branch");
+- any sentence that turns on two colons.
+
+It also reports the share of sentences that turn on a colon ("The plan was bold: Halder knew it."). A colon after a short
+label that opens a sentence ("Contact:", "Costs Matériel:") is not counted. A choice label written as "Verb: detail" is counted,
+which is why the share will never be nil. With `--colon-ceiling=<percent>` a share above the ceiling fails. The ceiling is a ratchet: lower it when
+a pass brings the share down, and do not raise it to let new text in. A line that has to keep a listed word (a saved title, the
+real name of a document) is marked `voice: kept`.
+
+The rest needs a reader: hindsight, three-beat rhythm, neat closing lines and "quietly" where nothing is secret. Read the new text
+aloud before it goes in.

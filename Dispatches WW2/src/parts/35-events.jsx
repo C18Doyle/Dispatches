@@ -668,7 +668,7 @@ const EUROPE_STATE_EVENTS = [
     title: "Lend-Lease",
     when: (f, m) => m.fuel <= -2,
     paras: [
-      "Britain's gold and dollars are nearly gone: the cash the United States has demanded for every ship, aircraft and shell since 1939 can no longer be found. On 11 March 1941 President Roosevelt signs the Lend-Lease Act, which lets him lend or lease arms and supplies to any country whose defence he judges vital to that of the United States.",
+      "Britain's gold and dollars are nearly gone, and the cash the United States has demanded for every ship, aircraft and shell since 1939 can no longer be found. On 11 March 1941 President Roosevelt signs the Lend-Lease Act, which lets him lend or lease arms and supplies to any country whose defence he judges vital to that of the United States.",
       "Payment is put off until after the war. The first cargoes are food and steel as much as weapons, and the shipping to carry them has still to get through the Atlantic.",
     ],
   },
@@ -678,7 +678,7 @@ const EUROPE_STATE_EVENTS = [
     title: "The Beveridge Report",
     when: () => true,
     paras: [
-      "On 1 December 1942 Sir William Beveridge publishes his report on social insurance: a single scheme to pay for sickness, unemployment and old age, against what he calls the five giants of want, disease, ignorance, squalor and idleness.",
+      "On 1 December 1942 Sir William Beveridge publishes his report on social insurance. It proposes a single scheme to pay for sickness, unemployment and old age, against what he calls the five giants of want, disease, ignorance, squalor and idleness.",
       "Long queues form to buy it, and hundreds of thousands of copies are sold. The government is wary of the cost while the war lasts, and in February 1943 more than a hundred members of the Commons vote against its delay.",
     ],
   },
@@ -779,7 +779,7 @@ const ENEMY_REACTIONS = [
     at: ["vWeaponsProduction44", "normandy"],
     date: "SPRING 1944", title: "The Wall Is Thinner Than the Newsreels",
     paras: [
-      "The West has had less than Directive 51 gave it. Rommel's inspection reports from the Channel coast say so plainly: the beach obstacles and minefields are behind his programme, and the divisions in reserve are short of tanks and of fuel.",
+      "The West has had less than Directive 51 gave it. Rommel's inspection reports from the Channel coast say so plainly. The beach obstacles and minefields are behind his programme, and the divisions in reserve are short of tanks and fuel.",
       "Speculative. The Allied air forces see the same gaps, and their attack on the railways into Normandy begins against a coast with less to hold it.",
     ],
     source: "In the record Directive 51 of 3 November 1943 gave the West first call on reinforcements, and Rommel, sent to the coast that autumn, had several million mines laid before June 1944.",
@@ -794,7 +794,7 @@ const ENEMY_REACTIONS = [
       "The navy has had less of the year's steel and aircraft than its plans asked for. The carrier air groups home from the Indian Ocean are refitting with fewer aircraft than they lost, and the training schools are told to send their pilots forward early.",
       "Speculative. The American carriers are raiding again, and the naval staff go into the summer's battles with air groups that are short before the first strike is flown.",
     ],
-    source: "In the record the navy had first call in 1942 and still went to Midway without two of its six fleet carriers: Shokaku damaged and Zuikaku short of aircraft after the Coral Sea.",
+    source: "In the record the navy had first call in 1942 and still went to Midway without two of its six fleet carriers, because Shokaku was damaged and Zuikaku short of aircraft after the Coral Sea.",
     impact: { initiative: -1 },
   },
   {
@@ -858,7 +858,7 @@ const ENEMY_REACTIONS = [
     at: ["atlanticConvoys42", "pq17_1942", "secondFront42", "dieppe42", "darlanDeal42"],
     date: "1942", title: "The U-Boats Come Inshore",
     paras: [
-      "The Atlantic has had less of the year's escorts and shipping than Europe First promised. Dönitz has read it before the Navy Department has: his U-boats work closer to the American coast and the Caribbean, where tankers still sail alone.",
+      "The Atlantic has had less of the year's escorts and shipping than Europe First promised. Dönitz has read it before the Navy Department has. His U-boats work closer to the American coast and the Caribbean, where tankers still sail alone.",
       "Speculative. Each tanker sunk is fuel the build-up in Britain does not receive, and the planners for the second front count their landing craft against a shipping programme that is losing ground.",
     ],
     source: "In the record the U-boats sank hundreds of ships off the American coast and in the Caribbean in the first half of 1942, before coastal convoys were introduced.",
@@ -891,7 +891,7 @@ const ENEMY_REACTIONS = [
     at: ["bismarckSea43", "yamamotoIntercept43", "centralPacificDrive43", "theTarawaQuestion43"],
     date: "1943", title: "The Gilberts Are Fortified",
     paras: [
-      "The Pacific has had less of the year than King asked for, and the Central Pacific drive waits for carriers and landing craft. The Japanese use the months: Betio, in the Gilberts, is ringed with bunkers, coast guns and a seawall.",
+      "The Pacific has had less of the year than King asked for, and the Central Pacific drive waits for carriers and landing craft. The Japanese use the months well. Betio, in the Gilberts, is ringed with bunkers, coast guns and a seawall.",
       "Speculative. When the Marines go in, they go in against defences that had longer to grow, and the staff plan for the casualties that buys.",
     ],
     source: "In the record the Central Pacific drive began at Tarawa in November 1943, where about 1,000 Americans were killed in three days on Betio.",
@@ -905,7 +905,7 @@ const ENEMY_REACTIONS = [
       "Europe has had less of the year than Overlord's planners were promised, and the shortage is counted in landing ships. Every tank landing ship kept in the Pacific is one fewer for the Channel, and the Germans in France use the months to finish their work on the coast.",
       "Speculative. The invasion goes in on a narrower front or later in the summer, and the staff weigh every week against the weather in the Channel.",
     ],
-    source: "In the record the shortage of landing craft decided the size and the date of the invasion: Overlord was widened to five beaches and put back to June, and the landing in southern France was postponed to August.",
+    source: "In the record the shortage of landing craft decided the size and the date of the invasion. Overlord was widened to five beaches and put back to June, and the landing in southern France was postponed to August.",
     impact: { initiative: -1 },
   },
 ];

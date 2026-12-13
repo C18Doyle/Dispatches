@@ -20,7 +20,7 @@ const INTEL_ITEMS = {
     ],
     barbarossa41: [
       { id: "clay", grade: "firm", holds: false, relied: [0], source: "the assessment of Fremde Heere Ost",
-        text: "The Red Army is a colossus with feet of clay: its officers purged, its tanks obsolete, it will break in a single season.",
+        text: "The Red Army is a colossus with feet of clay. Its officers have been purged and its tanks are obsolete, and it will break in a single season.",
         truth: "Halder wrote in August 1941 that the army had reckoned with about 200 Soviet divisions and had already counted 360. The Red Army was far larger than the staff had allowed for, and it did not break in a season." },
     ],
     bagration44: [
@@ -33,7 +33,7 @@ const INTEL_ITEMS = {
     plan40: [
       { id: "south", grade: "firm", holds: false, relied: [0], source: "Stalin's own reading of what Hitler wants",
         text: "The main German blow will fall in the south, for the grain of Ukraine and the coal of the Donbas.",
-        truth: "In June 1941 the German weight was in the centre: Army Group Centre had two of the four panzer groups and drove for Minsk and Smolensk, while Army Group South attacked with one." },
+        truth: "In June 1941 the German weight was in the centre. Army Group Centre had two of the four panzer groups and drove for Minsk and Smolensk, while Army Group South attacked with one." },
     ],
     memo41: [
       { id: "notthisyear", grade: "firm", holds: false, relied: [2], source: "Stalin's own judgement, and the reports that fitted it",

@@ -8,7 +8,7 @@ const EFFORT_PAPERS = {
     1942: {
       title: "Germany First, in Principle",
       text: [
-        "At Arcadia Roosevelt and Churchill have confirmed that Germany is to be beaten first. The Pacific is still burning: the Philippines are falling, the sea lanes to Australia lie open, and Admiral King wants ships, aircraft and men to hold the line from Hawaii to Australia. General Marshall wants the army's divisions gathered in Britain for a landing in France.",
+        "At Arcadia Roosevelt and Churchill have confirmed that Germany is to be beaten first. The Pacific is still burning. The Philippines are falling, the sea lanes to Australia lie open, and Admiral King wants ships, aircraft and men to hold the line from Hawaii to Australia. General Marshall wants the army's divisions gathered in Britain for a landing in France.",
         "In the record Germany came first in principle and the Pacific had about as much in fact. By the end of 1942 more American troops overseas faced Japan than faced Germany.",
       ],
     },
@@ -16,13 +16,13 @@ const EFFORT_PAPERS = {
       title: "Fifteen Per Cent or Thirty",
       text: [
         "At Casablanca Admiral King tells the British that the war against Japan receives some fifteen per cent of the Allied effort, and that it needs thirty to keep the Japanese from digging in. The British want the Mediterranean and the bombing of Germany to come before anything else in the Pacific.",
-        "In the record the two wars had roughly equal shares again: the Mediterranean in the spring and summer, and the Central Pacific drive from Tarawa in November.",
+        "In the record the two wars had roughly equal shares again, with the Mediterranean in the spring and summer and the Central Pacific drive from Tarawa in November.",
       ],
     },
     1944: {
       title: "The Year of Overlord",
       text: [
-        "Overlord has first call on the year: on landing craft above all, and on the divisions and aircraft gathered in Britain. The Pacific fleets are larger than they have ever been, and Nimitz and MacArthur each want the main effort for their own road to Japan.",
+        "Overlord has first call on the year, on landing craft above all and on the divisions and aircraft gathered in Britain. The Pacific fleets are larger than they have ever been, and Nimitz and MacArthur each want the main effort for their own road to Japan.",
         "In the record Germany came first. The landing craft were kept for Normandy and the south of France, and the Pacific advanced with what the shipyards added.",
       ],
     },
@@ -52,7 +52,7 @@ const EFFORT_PAPERS = {
     1944: {
       title: "Directive 51",
       text: [
-        "In November 1943 Hitler's Directive 51 says that the danger in the West is now the greater: the East has space to give up, and the West does not. The East still holds most of the army.",
+        "In November 1943 Hitler's Directive 51 says that the danger in the West is now the greater, because the East has space to give up and the West does not. The East still holds most of the army.",
         "In the record the West had first call on new armour and guns through the first half of 1944, and in the autumn the last reserves were gathered in the West for the Ardennes.",
       ],
     },
@@ -61,8 +61,8 @@ const EFFORT_PAPERS = {
     1942: {
       title: "The Navy's Year",
       text: [
-        "After the first victories the Navy wants to go further: Port Moresby, Midway, and the islands towards Fiji and Samoa. The Army holds most of its strength in China and Manchuria and wants to keep it there.",
-        "In the record the Navy had its way: the Coral Sea in May, Midway in June, and the long struggle for Guadalcanal from August.",
+        "After the first victories the Navy wants to go further, to Port Moresby, Midway and the islands towards Fiji and Samoa. The Army holds most of its strength in China and Manchuria and wants to keep it there.",
+        "In the record the Navy had its way, and the result was the Coral Sea in May, Midway in June and the long struggle for Guadalcanal from August.",
       ],
     },
     1943: {
@@ -106,14 +106,14 @@ const EFFORT_PAPERS = {
       title: "Bagration",
       text: [
         "The armies are larger and better equipped than ever, and they move on Lend-Lease trucks. STAVKA plans the summer offensive in Belorussia.",
-        "In the record everything went forward: Bagration in June, and one offensive after another until the autumn.",
+        "In the record everything went forward, Bagration in June and then one offensive after another until the autumn.",
       ],
     },
     1945: {
       title: "Berlin",
       text: [
         "The fronts stand on the Oder and in Hungary, and the Western Allies are coming up to the Rhine. STAVKA can throw everything into the last offensives, or begin to hold strength back for what comes after, among it the war against Japan promised at Yalta.",
-        "In the record everything went forward: the Berlin operation in April, with Zhukov's and Konev's fronts racing each other into the city, while armies began the journey east across Siberia for Manchuria.",
+        "In the record everything went forward. The Berlin operation opened in April, with Zhukov's and Konev's fronts racing each other into the city, while other armies began the journey east across Siberia for Manchuria.",
       ],
     },
   },
@@ -372,7 +372,7 @@ const CONFERENCE_PAPERS = {
     title: "Casablanca: The Date and the Mediterranean",
     text: [
       "In January 1943 the Combined Chiefs of Staff meet at Casablanca. General Marshall wants a firm commitment to a landing in France. Brooke and the British staff want Sicily next and the Mediterranean kept open, and Admiral King says the war against Japan receives some fifteen per cent of the Allied effort and needs more.",
-      "In the record the British carried Sicily, and the date for France was fixed at the next conference, in Washington in May: May 1944.",
+      "In the record the British carried Sicily, and the next conference, in Washington in May, fixed the date for France as May 1944.",
     ],
     orders: {
       record: { label: "Sicily now, and a date for France in 1944", note: "The record's compromise." },
@@ -384,12 +384,12 @@ const CONFERENCE_PAPERS = {
     title: "Casablanca: Sicily, France and Thirty Per Cent",
     text: [
       "In January 1943 the Combined Chiefs of Staff meet at Casablanca. The British want Sicily next. Marshall wants the landing in France, and King wants thirty per cent of the Allied effort for the war against Japan, not fifteen.",
-      "In the record the Americans accepted Sicily, the Pacific had about as much as King asked for in fact if not on paper, and the date for France was fixed in May: May 1944.",
+      "In the record the Americans accepted Sicily, the Pacific got about as much as King asked for in fact if not on paper, and in May the date for France was fixed for May 1944.",
     ],
     orders: {
       record: { label: "Accept Sicily, and a date for France in 1944", note: "The record's compromise." },
       france: { label: "Hold out for France in 1943, and no Sicily", note: "The Bulge: one chit more; Manpower −1. The British may refuse ({chance}% they accept); refused, Initiative −1." },
-      pacific: { label: "Concede the Mediterranean for thirty per cent of the effort for the Pacific", note: "The Philippine Sea: one chit more; the Bulge: one fewer. The British may refuse ({chance}% they accept); refused, Initiative −1." },
+      pacific: { label: "Concede the Mediterranean for thirty per cent of the effort for the Pacific", note: "One chit more for the Philippine Sea, one fewer for the Bulge. The British may refuse ({chance}% they accept); refused, Initiative −1." },
     },
   },
 };
@@ -446,7 +446,7 @@ const LEND_LEASE_PAPERS = {
   1945: {
     title: "The Protocol for 1945",
     text: [
-      "Deliveries run on into the spring. Part of the Fourth Protocol is no longer for the war against Germany: since October 1944 a stockpile for a war in the Far East has been gathered under the name Milepost.",
+      "Deliveries run on into the spring. Part of the Fourth Protocol is no longer for the war against Germany. Since October 1944 a stockpile for a war in the Far East has been gathered under the name Milepost.",
       "The commissariat asks what the year's protocol should put first in what is left for the West.",
     ],
   },

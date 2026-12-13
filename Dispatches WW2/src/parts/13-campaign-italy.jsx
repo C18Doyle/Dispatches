@@ -21,7 +21,7 @@
           title: "The Word for Waiting",
           historicalRecord: true,
           situation:
-            "Germany invaded Poland on 1 September, and Britain and France declared war on 3 September. Italy signed the Pact of Steel with Germany in May, an alliance that binds each to the other's side in a war, and the Duce has been told by his own staff that the army and the navy will not be ready for a war before 1942. Hitler did not warn Rome of the date. In the last days of August the Italian side sent a list of what it would need to fight, so long that the Germans said they could not supply it, and Berlin has let it be understood that it does not ask Italy for troops in the first months. Britain and France would sooner have Italy out of the war than in it. Mussolini has to give the word for what Italy is: allied, neutral, or something that has not been named." +
+            "Germany invaded Poland on 1 September, and Britain and France declared war on 3 September. Italy signed the Pact of Steel with Germany in May, an alliance that binds each to the other's side in a war, and the Duce has been told by his own staff that the army and the navy will not be ready for a war before 1942. Hitler did not warn Rome of the date. In the last days of August the Italian side sent a list of what it would need to fight, so long that the Germans said they could not supply it, and Berlin has let it be understood that it does not ask Italy for troops in the first months. Britain and France would sooner have Italy out of the war than in it. Mussolini has to give the word for what Italy is. It can be an ally, a neutral, or something that has not yet been named." +
             (flags.hardMode ? " Whatever word is chosen will be read in Berlin as a verdict on the alliance." : ""),
           choices: [
             {
@@ -69,7 +69,7 @@
           title: "Coal",
           historicalRecord: true,
           situation:
-            "Italy has hardly any coal of its own, and what it burns comes by sea. Before the war most of it came from Britain and Poland, and since the autumn the British have been making the passage harder with contraband control, and Italy's own ships have been stopped and searched in the Mediterranean. In February the Germans offered coal by rail through the Brenner, to be paid for in Italian goods, and from 1 March the Royal Navy has stopped German coal going to Italy by sea. The Italian staff knows what it means: the country can have its coal from the ally that is at war with Britain, or it can seek an arrangement with the power that controls the sea. The railway is open. The harbours are not. The navy needs oil more than coal, and the oil also comes by sea." +
+            "Italy has hardly any coal of its own, and what it burns comes by sea. Before the war most of it came from Britain and Poland, and since the autumn the British have been making the passage harder with contraband control, and Italy's own ships have been stopped and searched in the Mediterranean. In February the Germans offered coal by rail through the Brenner, to be paid for in Italian goods, and from 1 March the Royal Navy has stopped German coal going to Italy by sea. The Italian staff knows what it means. The country can have its coal from the ally that is at war with Britain, or it can seek an arrangement with the power that controls the sea. The railway is open. The harbours are not. The navy needs oil more than coal, and the oil also comes by sea." +
             (flags.nb39 === "wait" ? " The war has so far cost the country nothing it did not choose to spend, and the autumn's stocks are lower than the staff had hoped." : "") +
             (flags.nb39 === "neutral" ? " The country has declared itself neutral, and both sets of ships have been asked to respect the word." : "") +
             (flags.hardMode ? " The Duce reads the coal figures himself, and does not like the sum." : ""),
@@ -120,7 +120,7 @@
           historicalRecord: true,
           situation:
             "Ribbentrop has been in Rome, and Hitler has asked to see the Duce. The two men meet in a train at the Brenner Pass on 18 March, on the frontier that their countries share since the Anschluss. Hitler talks for most of the meeting and Mussolini, who has not been told of the German plans for Norway or of the date of the attack in the west, listens. Italy has been out of the war for seven months. The Duce has said more than once that Italy cannot stay out for ever. Hitler wants to know where Italy will stand, and would be glad to have British and French forces tied down in the Mediterranean. The question that the Comando Supremo will have to answer afterwards is what, if anything, the Duce said at the Brenner that the army will have to keep." +
-            (flags.coal40 === "german" ? " The coal that is arriving through the pass is on the table, and so is what it will cost." : "") +
+            (flags.coal40 === "german" ? " The coal now coming through the pass will be discussed, along with what it will cost." : "") +
             (flags.coal40 === "london" ? " The approach to London is known in Berlin, and Hitler is not a man who forgets who was asked for what." : "") +
             (flags.hardMode ? " The Duce will be judged by his people on whether he came back from the Brenner as an ally or as a client." : ""),
           choices: [
@@ -169,7 +169,7 @@
           title: "The Memorandum",
           historicalRecord: true,
           situation:
-            "Mussolini has written a memorandum to the King, to Ciano and to the chiefs of the armed forces, dated 31 March. It says that Italy cannot stay out of the war to the end without giving up its place as a great power. And it describes the war Italy is to fight: a war of its own, in the Mediterranean and in Africa, parallel to Germany's, with the army on the defensive in the Alps. It does not give a date. The Comando Supremo has to answer it. Badoglio has the estimates of the service chiefs on his desk, and they are those of a country that has had a winter to prepare and is not much readier than it was. The Duce is not asking whether Italy should fight. He is asking what he is to be told when the day comes." +
+            "Mussolini has written a memorandum to the King, to Ciano and to the chiefs of the armed forces, dated 31 March. It says that Italy cannot stay out of the war to the end without giving up its place as a great power. And it describes the war Italy is to fight, a war of its own in the Mediterranean and in Africa, parallel to Germany's, with the army on the defensive in the Alps. It does not give a date. The Comando Supremo has to answer it. Badoglio has the estimates of the service chiefs on his desk, and they are those of a country that has had a winter to prepare and is not much readier than it was. The Duce is not asking whether Italy should fight. He is asking what he is to be told when the day comes." +
             (flags.brenner40 === "promise" ? " The promise made at the Brenner a fortnight ago is on the record, and Berlin will expect it to be kept." : "") +
             (flags.brenner40 === "vague" ? " Nothing was promised at the Brenner, and the memorandum is the first statement in writing that Italy will fight." : "") +
             (flags.hardMode ? " An answer that sounds like a refusal will be read in the Palazzo Venezia as one." : ""),
@@ -182,7 +182,7 @@
               impact: { manpower: 0, fuel: -1, initiative: 1 },
               next: "nonBelligerence40",
               outcome:
-                "What happened. The memorandum set the pattern that the war was fought on: a guerra parallela, with Italy fighting Britain in the Mediterranean and Africa for aims of its own, and with the Alps held on the defensive. It did not say how the army that lacked guns, vehicles and fuel was to take Egypt, or how the fleet was to command a sea that the British could close at both ends. The Comando Supremo wrote its plans to the order and the Duce chose the day.",
+                "What happened. The memorandum set the pattern the war was fought on, a guerra parallela, with Italy fighting Britain in the Mediterranean and Africa for aims of its own and holding the Alps on the defensive. It did not say how the army that lacked guns, vehicles and fuel was to take Egypt, or how the fleet was to command a sea that the British could close at both ends. The Comando Supremo wrote its plans to the order and the Duce chose the day.",
             },
             {
               label: "Answer that the armed forces cannot fight before 1942 and ask for a longer horizon",
@@ -219,15 +219,15 @@
           title: "The Parallel War",
           historicalRecord: true,
           situation:
-            "France is collapsing faster than anyone in Rome expected, and Mussolini has a decision that was supposed to have more time attached to it. Italy declared 'non-belligerence' (not neutrality, a deliberately temporary word) in September 1939, and the standing plan always assumed a longer war would eventually force a choice. It hasn't come to that. Germany looks likely to win outright within weeks, and the fear driving every argument in the Palazzo Venezia today is not that Italy might lose a war it joins now, but that it might win nothing at all from a war it sat out entirely. Badoglio, running the armed forces day to day, has a blunter number for the room: the army is short something like a third of the rifles and most of the reserve artillery its own mobilisation tables call for, and none of that gets fixed by a declaration of war." +
-            (flags.nb39 === "neutral" ? " Italy has been called neutral since September, a word the Duce has never liked, and the choice in front of the room is the more serious for it." : "") +
+            "France is collapsing faster than anyone in Rome expected, and Mussolini has a decision that was supposed to have more time attached to it. Italy declared 'non-belligerence' (not neutrality, a deliberately temporary word) in September 1939, and the standing plan always assumed a longer war would eventually force a choice. It hasn't come to that. Germany looks likely to win outright within weeks, and the fear driving every argument in the Palazzo Venezia today is not that Italy might lose a war it joins now, but that it might win nothing at all from a war it sat out entirely. Badoglio, running the armed forces day to day, has a blunter number for the meeting. The army is short something like a third of the rifles and most of the reserve artillery its own mobilisation tables call for, and none of that gets fixed by a declaration of war." +
+            (flags.nb39 === "neutral" ? " Italy has been called neutral since September, a word the Duce has never liked, and the choice he now faces is the more serious for it." : "") +
             (flags.coal40 === "german" ? " The coal that keeps the factories open comes through the Brenner, and the people who send it know what it is worth." : "") +
             (flags.coal40 === "london" ? " The approach to London over coal is remembered in Berlin, and it is remembered here." : "") +
             (flags.brenner40 === "promise" ? " The Duce told Hitler at the Brenner that Italy would come in, and Berlin has not forgotten the words." : "") +
             (flags.brenner40 === "vague" ? " The Duce gave Hitler no promise at the Brenner, and Berlin has noticed." : "") +
-            (flags.memo40 === "parallel" ? " The plans of the Comando Supremo are drawn to the memorandum of 31 March: a defence in the Alps and a war of Italy's own elsewhere." : "") +
+            (flags.memo40 === "parallel" ? " The plans of the Comando Supremo are drawn to the memorandum of 31 March, a defence in the Alps and a war of Italy's own elsewhere." : "") +
             (flags.memo40 === "later" ? " The chiefs of staff told the Duce on 31 March that the armed forces could not be ready before 1942, and he has not forgotten that either." : "") +
-            (flags.hardMode ? " Nobody in the room can say what the Duce has already decided." : ""),
+            (flags.hardMode ? " Nobody at the meeting can say what the Duce has already decided." : ""),
           choices: [
             {
               label: "Declare war now: France is already beaten, and the peace table seats only belligerents",
@@ -237,7 +237,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 1 },
               next: "alpsFront40",
               outcome:
-                "What happened: Italy declared war on France and Britain on June 10, 1940, four days before Paris fell. The peace table access it bought turned out to be worth less than advertised: France's armistice terms were dictated overwhelmingly by Berlin, and Italy's own war, launched to share in a victory already mostly won, still had to be fought from where the army's own readiness stood, not where the timing suggested it might.",
+                "What happened. Italy declared war on France and Britain on 10 June 1940, four days before Paris fell. The seat at the peace table it bought turned out to be worth less than advertised. Berlin dictated almost all of France's armistice terms, and Italy's own war, launched to share in a victory already mostly won, still had to be fought from where the army's readiness really stood, not where the timing suggested.",
             },
             {
               label: "Hold non-belligerence a while longer: rebuild stocks before committing to a shooting war",
@@ -247,7 +247,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "extendedHoldout40",
               outcome:
-                "The road Mussolini himself never seriously entertained, whatever his generals privately wished for: France's collapse is happening regardless of Rome's timetable, and the peace conference forming in its wake will seat whoever is a belligerent when it convenes. Holding out a few more weeks costs the one asset the 'parallel war' concept was built on, being present at the finish, in exchange for readiness numbers the standing mobilisation plan says the army still needs.",
+                "Mussolini himself never seriously considered this road, whatever his generals privately wished. France is collapsing whatever Rome's timetable, and the peace conference forming in its wake will seat whoever is a belligerent when it meets. Holding out a few more weeks costs the one asset the 'parallel war' concept was built on, being present at the finish, in exchange for readiness numbers the standing mobilisation plan says the army still needs.",
             },
           ],
         };
@@ -267,7 +267,7 @@
           title: "The Window Closes Without Rome",
           historicalRecord: false,
           situation:
-            "The extra weeks this command argued for have arrived at their actual cost: Germany and France are finalizing armistice terms this week at Compiègne, a negotiation Italy has no seat at because Italy has not yet declared war on anyone. The 'parallel war' doctrine's entire premise, being present as a belligerent when the peace table forms, is about to expire with France still fighting nobody but Germany. Badoglio's readiness numbers have improved only marginally in a month; Mussolini's patience for improving them further has not.",
+            "The extra weeks this command argued for have arrived at their actual cost. Germany and France are finalising armistice terms this week at Compiègne, a negotiation Italy has no seat at because Italy has not yet declared war on anyone. The 'parallel war' doctrine's entire premise, being present as a belligerent when the peace table forms, is about to expire with France still fighting nobody but Germany. Badoglio's readiness numbers have improved only marginally in a month; Mussolini's patience for improving them further has not.",
           choices: [
             {
               label: "Declare now, even at the eleventh hour: a late entry is still an entry",
@@ -277,7 +277,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "alpsFront40",
               outcome:
-                "Rome declares days before Compiègne closes the question: technically still a belligerent when France's armistice is signed, though with even less of a war fought to justify the claim than the historical June 10 declaration managed. The peace-table logic the whole doctrine was built on survives in name only: presence without participation.",
+                "Rome declares war days before Compiègne settles the matter. Italy is technically a belligerent when France's armistice is signed, though with even less fighting behind the claim than the real declaration of 10 June managed. The peace-table logic the whole doctrine was built on survives in name only, as presence without participation.",
             },
             {
               label: "Let the window close: France settles its own armistice without Italy ever entering against it",
@@ -287,7 +287,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "britainAloneQuestion40",
               outcome:
-                "For the first time since Mussolini began arguing for a 'parallel war' a decade of doctrine assumed would always be there to join, Rome watches a European power's collapse happen entirely without Italian participation. France signs its armistice with Germany as a belligerent Italy is not, forfeiting whatever claim on French territory or colonies the peace table might otherwise have allowed. What remains open, with France now out of it, is a narrower and stranger question: whether there is still a war worth entering at all.",
+                "For the first time since Mussolini began arguing for a 'parallel war' a decade of doctrine assumed would always be there to join, Rome watches a European power's collapse happen entirely without Italian participation. France signs its armistice with Germany as a belligerent Italy is not, forfeiting whatever claim on French territory or colonies the peace table might otherwise have allowed. With France out of it, the questions still open are narrower and stranger. Is there still a war worth entering at all?",
             },
           ],
         };
@@ -298,7 +298,7 @@
           title: "A War Only Half Joined",
           historicalRecord: false,
           situation:
-            "France is out, and Italy sat out its fall: a fact no amount of after-the-event diplomacy can undo, whatever the peace conference in Paris ultimately looks like. Britain, alone now among the major powers still fighting Germany, has refused every overture toward a negotiated peace and is bracing for whatever comes out of the air campaign already building over the Channel. The Mediterranean ambitions this staff has argued over for years (Malta, Egypt, Suez) were never contingent on France; they are a British problem, not a French one. What is different this month is that entering the war now would mean entering it against Britain alone, for reasons that would have to stand on their own rather than ride the peace-table logic that justified the historical June declaration.",
+            "France is out, and Italy sat out its fall. No later diplomacy can undo that, whatever the peace conference in Paris finally looks like. Britain, alone now among the major powers still fighting Germany, has refused every overture towards a negotiated peace and is bracing for whatever comes out of the air campaign already building over the Channel. The Mediterranean ambitions this staff has argued over for years (Malta, Egypt, Suez) were never contingent on France; they are a British problem, not a French one. What is different this month is that entering the war now would mean entering it against Britain alone, for reasons that would have to stand on their own rather than ride the peace-table logic that justified the historical June declaration.",
           choices: [
             {
               label: "Declare war on Britain alone: the Mediterranean fight was always a British one, not a French one",
@@ -308,7 +308,7 @@
               impact: { manpower: 0, fuel: -1, initiative: 1 },
               next: "medStrategy40",
               outcome:
-                "A declaration built on a different premise than the historical one, not a rush to claim a seat at a peace conference that no longer needs seating, but a direct wager on the Mediterranean prize itself. Italy enters a war it never fought in the Alps and never fought against France at all, funnelling straight into the Malta and Egypt argument that was always the more consequential theatre regardless of how the war started.",
+                "This declaration rests on a different idea from the real one. It is not a rush for a seat at a peace conference that no longer needs filling, but a direct bid for the Mediterranean prize itself. Italy enters a war it never fought in the Alps and never fought against France at all, funnelling straight into the Malta and Egypt argument that was always the more consequential theatre regardless of how the war started.",
             },
             {
               label: "Hold non-belligerence indefinitely: Rome stays out of the wider war entirely",
@@ -318,7 +318,7 @@
               impact: { manpower: 1, fuel: 1, initiative: -1 },
               next: "enduringNeutrality40",
               outcome:
-                "This is a road essentially no Italian government under Mussolini ever seriously entertained past the planning-document stage, marked plainly for what it is: a genuine counterfactual, run forward on its own terms rather than folded back into the war that happened. Rome stays out, not neutral in the legal sense the regime always insisted was different from non-belligerence, but functionally the same thing the word was invented to avoid admitting.",
+                "No Italian government under Mussolini ever seriously considered this road beyond a planning paper, and it is treated as what it is, a counterfactual played forward on its own terms and not folded back into the war that happened. Rome stays out, not neutral in the legal sense the regime always insisted was different from non-belligerence, but functionally the same thing the word was invented to avoid admitting.",
             },
           ],
         };
@@ -330,18 +330,18 @@
           historicalRecord: false,
           speculative: true,
           situation:
-            "Marked plainly, up front: nothing from here reflects a policy any Italian government under Mussolini's regime pursued past a planning document's margin notes: it is a counterfactual, run forward on its own terms rather than folded quietly back into the history that happened. Sustained non-belligerence is a stranger position for this regime to hold than it sounds: the entire domestic case for Fascism rested on martial prestige, and a country that sits out a war Germany appears to be winning is a government handing its own opposition, what little of it survives, the one argument it never had before. Berlin, meanwhile, has said nothing formal yet. Hitler's attention this autumn is elsewhere, but an Axis partnership that exists on paper without an Italian war to show for it is not a position anyone in this room expects Berlin to leave unexamined indefinitely.",
+            "Speculative. No Italian government under Mussolini pursued this policy beyond the margins of a planning paper, and from here it is played forward on its own terms, without being folded back into what actually happened. Lasting non-belligerence is a stranger position for this regime than it sounds. The whole domestic case for Fascism rested on martial prestige, and a government that sits out a war Germany seems to be winning hands its opponents, what few survive, the one argument they never had before. Berlin has said nothing formal yet. Hitler's attention is elsewhere this autumn, but nobody here expects Berlin to leave an Axis partnership with no Italian war to show for it unexamined for ever.",
           choices: [
             {
               label: "Hold firm publicly: declare non-belligerence a settled, permanent state policy",
-              advisor: { name: "Mussolini", position: "He would rather stake the government's legitimacy on having judged the war correctly than on having joined it, though history rewards the second far less often than his generals assume." },
+              advisor: { name: "Mussolini", position: "He would rather rest the government's legitimacy on having judged the war correctly than on having joined it, since joining is rewarded far less often than his generals assume." },
               checkLabel: "Initiative",
               disabledReason: (meters.initiative || 0) >= -3 ? undefined : "too little standing left in the regime's own propaganda apparatus to sell indefinite non-belligerence as strength rather than weakness",
               setFlags: { neutralItaly40: "declared" },
               impact: { manpower: 1, fuel: 1, initiative: -1 },
               next: "germanPressure41",
               outcome:
-                "A public, formal commitment: non-belligerence recast in the regime's own propaganda as judgment rather than absence, a harder sell domestically than a declaration of war would have been, but a real one. What it does not settle, and cannot settle unilaterally, is what Berlin eventually decides to do about an ally that never fought.",
+                "This is a public, formal commitment. The regime's propaganda presents non-belligerence as a judgment and not an absence, which is harder to sell at home than a declaration of war would have been, but it is still a commitment. What it does not settle, and cannot settle unilaterally, is what Berlin eventually decides to do about an ally that never fought.",
             },
             {
               label: "Stay non-belligerent but quietly hedge: maintain contingency plans in case Berlin's patience runs out",
@@ -351,7 +351,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "germanPressure41",
               outcome:
-                "A quieter posture: non-belligerence in public, contingency planning in private, in case the regime's wager on Berlin's patience turns out to be wrong. It costs nothing today and buys, at most, a head start on a crisis this command hopes never arrives.",
+                "A more careful stance. Italy is non-belligerent in public and plans for contingencies in private, in case the regime has misjudged Berlin's patience. It costs nothing today and buys, at most, a head start on a crisis this command hopes never arrives.",
             },
           ],
         };
@@ -365,7 +365,7 @@
           situation:
             "A year into a European war Italy has still not entered on either side, Berlin's attention through most of 1941 is consumed by a campaign in the Soviet Union that dwarfs anything the Mediterranean could offer, which has, so far, worked in Rome's favour more than any Italian diplomacy has. But an ally that contributes nothing militarily while occupying strategically significant territory on Germany's southern flank is not a standing arrangement Berlin's own planners are likely to leave unexamined forever, particularly once the Eastern campaign's own demands make every spare division and every secure supply route worth having elsewhere. What this command controls is not whether the question gets asked, only how it answers when it does." +
             (flags.neutralItaly40 === "hedge"
-              ? " The contingency planning kept quiet since last autumn has not gone entirely unnoticed: German liaison officers have asked more questions about Italian mobilisation readiness than a purely neutral posture would explain."
+              ? " The contingency planning kept quiet since last autumn has not gone entirely unnoticed. German liaison officers have asked more questions about Italian mobilisation readiness than a purely neutral posture would explain."
               : ""),
           choices: [
             {
@@ -383,7 +383,7 @@
                   setFlags: { neutralItalyPressure: "tolerated" },
                   impact: { manpower: 1, fuel: 0, initiative: 1 },
                   outcome:
-                    "Eastern-front demands keep absorbing everything Berlin has to spare for the rest of the war, and a non-belligerent Italy quietly paying its way in raw materials and transit access turns out to cost Germany less attention than compelling compliance would. The arrangement holds, uneasily but completely, for the duration: a country that spends the entire European war neither fighting nor fully sovereign, and never once fires a shot in it.",
+                    "The Eastern Front goes on absorbing everything Berlin can spare for the rest of the war, and a non-belligerent Italy that pays its way in raw materials and transit rights turns out to cost Germany less attention than forcing it into line would. The arrangement holds, uneasily but completely, for the duration. Italy spends the whole European war neither fighting nor fully sovereign, and never once fires a shot in it.",
                 },
                 {
                   weight: 100 - modWeight(55, meters.initiative),
@@ -392,12 +392,12 @@
                   impact: { manpower: -1, fuel: -1, initiative: -1 },
                   next: "neutralItalyOccupied42",
                   outcome:
-                    "What the concessions bought turns out to be measured in months, not years: useful cover while Berlin was occupied elsewhere, not a durable settlement. By late 1942, with the strategic picture shifting and Rome's usefulness as a compliant-but-uncommitted neighbour no longer outweighing the risk of leaving it that way, Berlin moves.",
+                    "What the concessions bought turns out to be measured in months, not years. It was useful cover while Berlin was busy elsewhere, not a lasting settlement. By late 1942, with the strategic picture shifting and Rome's usefulness as a compliant-but-uncommitted neighbour no longer outweighing the risk of leaving it that way, Berlin moves.",
                 },
               ],
             },
             {
-              label: "Refuse all concessions: stake this government's remaining legitimacy on  unconditional independence",
+              label: "Refuse all concessions: stake this government's remaining legitimacy on unconditional independence",
               advisor: { name: "Mussolini", position: "A neutrality that pays tribute to be tolerated is not neutrality, and he would rather find out directly what the alliance was worth to Berlin than spend it slowly, concession by concession, finding out the same thing." },
               setFlags: { neutralItalyResponse41: "refuse" },
               impact: { manpower: 0, fuel: 1, initiative: 1 },
@@ -409,7 +409,7 @@
                   setFlags: { neutralItalyPressure: "tolerated" },
                   impact: { manpower: 1, fuel: 1, initiative: 2 },
                   outcome:
-                    "The gamble pays off, against odds this staff's own assessment gave it: whatever irritation Rome's refusal generates in Berlin, it never translates into action, because the resources compelling it would require are resources the Eastern Front will not release for the rest of the war. Italy holds an independent, unconditional non-belligerence through to the end of a European war it never once entered: the wager Mussolini staked his government's legitimacy on, vindicated in full.",
+                    "Against the odds this staff gave it, the policy holds. Whatever irritation Rome's refusal causes in Berlin never turns into action, because the forces needed to compel Italy are forces the Eastern Front will not release for the rest of the war. Italy stays an independent non-belligerent, on no one's conditions, to the end of a European war it never entered. Mussolini staked his government's standing on that, and he is proved right.",
                 },
                 {
                   weight: 100 - modWeight(35, meters.initiative),
@@ -418,7 +418,7 @@
                   impact: { manpower: -2, fuel: -1, initiative: -1 },
                   next: "neutralItalyOccupied42",
                   outcome:
-                    "The refusal is answered, not ignored: German formations already stationed in southern France and the Balkans begin repositioning towards the Italian frontier within weeks, a pressure campaign considerably blunter than the concessions path's slower squeeze. Whatever independence this wager was staked on is about to be tested directly rather than merely asserted.",
+                    "The refusal does not go unanswered. German formations already stationed in southern France and the Balkans begin moving towards the Italian frontier within weeks, a much blunter form of pressure than the slow squeeze of the concessions path. Whatever independence this policy rested on is about to be tested directly instead of merely asserted.",
                 },
               ],
             },
@@ -432,7 +432,7 @@
           historicalRecord: false,
           speculative: true,
           situation:
-            "What arrives is not an invasion in the conventional sense: Berlin has neither the spare divisions nor, this deep into the Eastern campaign, the appetite for conquering a nominal ally outright. What arrives instead is closer to the arrangement Germany imposed on Vichy France's unoccupied zone the same season, when Allied landings in North Africa made a fully neutral southern France an intolerable risk: German formations moving to occupy strategic points (ports, airfields, the Alpine passes) while offering Rome a choice dressed as a formality. Accept German 'protection' and effective occupation without further resistance, or refuse it and find out directly what a German military response to an ally's refusal looks like.",
+            "What arrives is not an invasion in the usual sense. Berlin has neither the divisions to spare nor, this deep into the Eastern campaign, the appetite for conquering a nominal ally outright. It is closer to what Germany imposed on Vichy France's unoccupied zone the same season, when Allied landings in North Africa made a neutral southern France an intolerable risk. German formations move to occupy strategic points, the ports, the airfields and the Alpine passes, while offering Rome a choice dressed up as a formality. Accept German 'protection' and effective occupation without further resistance, or refuse it and find out directly what a German military response to an ally's refusal looks like.",
           choices: [
             {
               label: "Submit: accept German terms rather than resist a war this command spent two years avoiding",
@@ -442,11 +442,11 @@
               impact: { manpower: 1, fuel: -1, initiative: -1 },
               next: "END",
               outcome:
-                "The arrangement Mussolini's regime spent two years and considerable domestic credibility avoiding arrives anyway, just later and by a quieter road than the war it sidestepped would have taken: German garrisons at the ports and passes, an occupied-in-practice status dressed in whatever language the propaganda ministry can still manage, and a country that never fired a shot in this war ending up dominated by the same power its non-belligerence was supposed to keep at arm's length.",
+                "What Mussolini's regime spent two years and much of its credibility at home avoiding arrives anyway, only later and by a quieter road than the war it sidestepped would have taken. There are German garrisons at the ports and passes, an occupation in all but name dressed in whatever language the propaganda ministry can still manage, and a country that never fired a shot in this war ends up dominated by the same power its non-belligerence was meant to keep at arm's length.",
             },
             {
               label: "Resist: refuse the ultimatum and find out what a German response to an ally's defiance costs",
-              advisor: { name: "Ciano", position: "Italy refused to fight for Berlin for two years, and he would like the government's last act to be refusing again, and not simply being absorbed without a shot fired either way." },
+              advisor: { name: "Ciano", position: "Italy refused to fight for Berlin for two years, and he would like the government's last act to be another refusal, not simply being absorbed without a shot fired." },
               checkLabel: "Manpower",
               disabledReason: (meters.manpower || 0) >= -3 ? undefined : "too depleted a standing army left to make a refusal credible rather than merely symbolic",
               setFlags: { neutralItalyEnd: "resist" },
@@ -459,7 +459,7 @@
                   setFlags: { neutralItalyResistResult: "held" },
                   impact: { manpower: -1, fuel: 0, initiative: 1 },
                   outcome:
-                    "Against most of this staff's own private assessment, the refusal is not immediately tested further: an occupation Berlin cannot fully resource on top of the Eastern Front's own demands turns out to be a threat with less follow-through behind it than the ultimatum implied. Italy ends the year still formally independent, at a cost measured in reserves spent readying for a fight that, for now, doesn't come.",
+                    "Against most of this staff's private expectations, the refusal is not tested further for now. An occupation Berlin cannot fully resource on top of the Eastern Front's demands turns out to be a threat with less behind it than the ultimatum implied. Italy ends the year still formally independent, at a cost measured in reserves spent readying for a fight that, for now, doesn't come.",
                 },
                 {
                   weight: 100 - modWeight(30, meters.initiative),
@@ -481,7 +481,7 @@
           historicalRecord: false,
           speculative: true,
           situation:
-            "The war in Europe ends without this command ever having fought it: no declaration against France, no desert campaign, no Greek winter, no armistice split into two rival governments. What the documented record's own Italy paid in casualties, occupied territory, and a fractured postwar reckoning between north and south, this Italy simply never billed. What it also never has is a place at whichever peace conference now assembles: a non-belligerent for six years running is not a power anyone at that table is likely to consult about how Europe gets redrawn.",
+            "The war in Europe ends without this command ever having fought it. There was no declaration against France, no desert campaign, no Greek winter, and no armistice splitting the country between two rival governments. What the documented record's own Italy paid in casualties, occupied territory, and a fractured post-war reckoning between north and south, this Italy simply never billed. Nor does it have a place at whatever peace conference now assembles. A country that stayed out for six years is not a power anyone there is likely to consult about redrawing Europe.",
           choices: [
             {
               label: "Treat the outcome as vindication: the regime judged the war correctly, and history should say so",
@@ -490,7 +490,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 1 },
               next: "END",
               outcome:
-                "A verdict this command is, in fairness, better positioned to argue than almost any other in this war: the army is intact, the cities are unbombed, and the casualty lists of the real war don't exist here. What it costs is harder to put a number on: a seat at the table where the postwar order gets decided, forfeited the moment this government chose not to be a belligerent on either side of it.",
+                "A verdict this command is, in fairness, better positioned to argue than almost any other in this war. The army is intact, the cities are unbombed, and the casualty lists of the real war don't exist here. What it costs is harder to put a number on. Italy gave up a seat where the post-war order gets decided the moment this government chose not to fight on either side.",
             },
             {
               label: "Acknowledge the cost plainly: surviving a catastrophe is not the same as having answered for it",
@@ -500,7 +500,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "END",
               outcome:
-                "The more honest closing note available to this command: a country that spent six years neither fighting fascism's war nor answering for having built the regime that might have joined one, left to decide for itself, in a Europe it had no hand in remaking, what, if anything, that avoidance cost it.",
+                "That leaves a country that spent six years neither fighting fascism's war nor answering for having built the regime that might have joined one. In a Europe it had no hand in remaking, it must decide for itself what, if anything, that avoidance cost it.",
             },
           ],
         };
@@ -513,11 +513,11 @@
           situation:
             "France's collapse in the north leaves a strange, almost beside-the-point front open in the Alps. The French Army of the Alps is heavily outnumbered and already ordered to prepare a withdrawal. But it is dug into permanent fortifications that the Italian army's prewar planning never expected to assault this soon, with this little time to prepare. Army Group West's staff work was rushed together in days, not the months a mountain offensive against fortified positions would normally get." +
             (flags.italyEntry === "declare"
-              ? " This is the readiness gap Badoglio warned the declaration itself would produce: a rifle shortage and a rushed staff plan, arriving on schedule."
+              ? " This is the gap in readiness Badoglio warned the declaration would expose, a shortage of rifles and a rushed staff plan, arriving on schedule."
               : flags.italyEntry === "wait"
               ? " The extra weeks this command spent arguing for before declaring bought a marginally less threadbare mobilisation than the historical timetable had, though not enough to turn a rushed mountain offensive into a properly planned one."
               : flags.italyEntry === "lateDeclare"
-              ? " This command held out nearly to the armistice itself before declaring: the readiness gap Badoglio warned about is smaller than the historical one, but the window to use it against a French army already collapsing is smaller still."
+              ? " This command held out almost until the armistice before declaring. The gap in readiness Badoglio warned about is smaller than in the real war, but the window to use it against a French army already collapsing is smaller still."
               : "") +
             " The armistice clock is also running, France and Germany are already talking terms, which means whatever ground gets taken has to get taken fast to count for anything at the table at all.",
           choices: [
@@ -550,7 +550,7 @@
                 id: "alps40",
                 title: "Order of Battle: The Little St Bernard",
                 flavor:
-                  "The directive of 7 June said to stay on the defensive; the order of the third week of June says attack. Army Group West has some three hundred thousand men facing perhaps eighty-five thousand French in prepared positions, on passes that are still snowed in near the top. The French have blown the bridges on the Little St Bernard road and hold the old Redoute Ruinée above it, and a good part of the Italian artillery is Austro-Hungarian, captured in 1918. What's decided here is the weight behind the Fourth Army's main thrust: how much goes to the Alpini and infantry who have to climb, to the guns that must range across the valleys, to the aircraft that Italian staffs cannot easily call on, and to the mule trails and the road that carry everything the army uses.",
+                  "The directive of 7 June said to stay on the defensive; the order of the third week of June says attack. Army Group West has some three hundred thousand men facing perhaps eighty-five thousand French in prepared positions, on passes that are still snowed in near the top. The French have blown the bridges on the Little St Bernard road and hold the old Redoute Ruinée above it, and a good part of the Italian artillery is Austro-Hungarian, captured in 1918. The Fourth Army's main thrust has to be weighted between the Alpini and infantry who have to climb, the guns that must range across the valleys, the aircraft that Italian staffs cannot easily call on, and the mule trails and the road that carry everything the army uses.",
                 categories: [
                   { id: "assault", name: "Alpini & Infantry Assault", meter: "manpower" },
                   { id: "artillery", name: "Corps Artillery", meter: "fuel", strand: "ammo" },
@@ -597,7 +597,7 @@
                   },
                 },
                 // Round 23: orders from above in the campaign's hard mode (modeled, not documented).
-                hardRule: { text: "Mussolini's order stands: attack along the whole front at once.", lockApproach: "wholeFront" },
+                hardRule: { text: "Mussolini's order stands. The attack goes in along the whole front at once.", lockApproach: "wholeFront" },
                 // Round 22. Verified 2026-10-05 (Wikipedia, Italian invasion of France): the offensive cost the
                 // Italian army 2,151 frostbite casualties in four days, and the passes (the Little St Bernard is
                 // above 2,000 metres) were still under snow.
@@ -735,7 +735,7 @@
                   setFlags: { alps40Result: "forced" },
                   impact: { manpower: 0, fuel: 0, initiative: 1 },
                   outcome:
-                    "The minority projection, which the plan on paper allowed for and the mountain gave almost no one: the road is mended, the Alpini climb above the French posts and the attack on the Little St Bernard gets over the pass before the armistice stops it. It is still a few valleys and a coastal town, nowhere near Nice or Savoy, but enough that Rome argues for its claims from a map and not from a wish.",
+                    "This is the less likely result, which the plan allowed for and the mountain gave almost no one. The road is mended, the Alpini climb above the French posts and the attack on the Little St Bernard gets over the pass before the armistice stops it. It is still a few valleys and a coastal town, nowhere near Nice or Savoy, but enough that Rome argues for its claims from a map and not from a wish.",
                 },
                 {
                   weight: 100 - modWeight(25, meters.initiative),
@@ -743,7 +743,7 @@
                   setFlags: { alps40Result: "stalled" },
                   impact: { manpower: -1, fuel: 0, initiative: 1 },
                   outcome:
-                    "The rushed offensive gains almost nothing: French fortified positions at Mont Cenis and along the frontier hold through the war's final week against an attack thrown together too fast to properly support, and casualties run into the low thousands for a few villages' worth of ground. Mussolini's own later verdict on this episode was blunter than any staff assessment: he called the campaign an embarrassment he'd rather not have run at all. The territory claimed at the armistice table comes from the negotiation, not from what the offensive seized.",
+                    "The rushed offensive gains almost nothing. French fortified positions at Mont Cenis and along the frontier hold through the last week of the war in France against an attack put together too fast to be properly supported, and casualties run into the low thousands for a few villages' worth of ground. Mussolini's own later verdict on this episode was blunter than any staff assessment. He called the campaign an embarrassment he would rather not have fought at all. The territory claimed at the armistice table comes from the negotiation, not from what the offensive seized.",
                 },
               ],
             },
@@ -755,7 +755,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "medStrategy40",
               outcome:
-                "The historical judgment on the offensive that was launched applies here too, just without the casualties spent proving it: this front was never going to decide anything the armistice terms didn't already decide first. Restraint costs nothing tangible and saves several thousand men a rushed, under-prepared assault would otherwise have spent on fortified ground for symbolic returns, but it also leaves nothing on the record for the propaganda ministry to point to, in a war whose entire premise was arriving at the table with something to show.",
+                "The historical judgment on the offensive that was launched applies here too, just without the casualties spent proving it. This front was never going to decide anything the armistice terms didn't already decide first. Restraint costs nothing tangible and saves several thousand men a rushed, under-prepared assault would otherwise have spent on fortified ground for symbolic returns, but it also leaves nothing on the record for the propaganda ministry to point to, in a war whose entire premise was arriving at the table with something to show.",
             },
           ],
         };
@@ -766,7 +766,7 @@
           title: "The Mediterranean Question",
           historicalRecord: false,
           situation:
-            "With France out of the war, the Mediterranean question that Italian naval and colonial planners have argued for years is suddenly live rather than theoretical: Britain's presence in the sea Italian doctrine calls 'Mare Nostrum' now rests on exactly two pillars, Malta and Egypt, and taking either seriously would require committing resources the standing plans for both were never funded to the level their advocates wanted. Malta sits astride every convoy route to Libya, weakly garrisoned in the war's opening weeks and, by the fleet staff's own admission, vulnerable to a properly resourced invasion before British reinforcement catches up. Egypt and the Suez Canal are the larger prize, defended by a British force in Libya's neighbouring desert that outnumbers nothing Italian in the theatre except manpower on paper. Rome has never had to choose between these two objectives for real, because until this month there was always a war in France absorbing the argument instead." +
+            "With France out of the war, the Mediterranean question that Italian naval and colonial planners have argued over for years is suddenly real. Britain's presence in the sea Italian doctrine calls 'Mare Nostrum' now rests on two pillars, Malta and Egypt, and a serious attempt on either would need resources that the standing plans for both were never given. Malta sits astride every convoy route to Libya, weakly garrisoned in the war's opening weeks and, by the fleet staff's own admission, vulnerable to a properly resourced invasion before British reinforcement catches up. Egypt and the Suez Canal are the larger prize, defended by a British force in the desert next door that the Italians outnumber in men and in little else. Rome has never had to choose between these two objectives for real, because until this month there was always a war in France absorbing the argument instead." +
             // Round 21 (Alps echo): only when the player ordered the push and fought the battle.
             (flags.alpsFront40 === "push"
               ? (flags.alps40Result === "forced" ? " The army that forced the Little St Bernard is in better spirits than the staff expected." : "") + keyBattleEcho("alps40", flags)
@@ -779,7 +779,7 @@
               impact: { manpower: -1, fuel: -1, initiative: 1 },
               next: "greeceDecision40",
               outcome:
-                "The invasion the fleet staff argued for and the historical Comando Supremo never ordered: attempted here in earnest, this early, against a garrison still reinforcing and defences still being built rather than the hardened position a later assault would face. It is a real gamble on a real window: every assessment this staff has says Malta will not stay this vulnerable for long.",
+                "The fleet staff argued for this invasion and the real Comando Supremo never ordered it. Here it is tried in earnest, this early, against a garrison that is still being reinforced and defences still being built, not the hardened position a later assault would meet. The risk is real and so is the opportunity, and every assessment this staff has says Malta will not stay this vulnerable for long.",
               uncertain: [
                 {
                   weight: modWeight(45, meters.initiative),
@@ -787,7 +787,7 @@
                   setFlags: { malta40: "fell", herculesResult: "fell" },
                   impact: { manpower: -1, fuel: 0, initiative: 1 },
                   outcome:
-                    "The gamble the historical Comando Supremo never took pays off: an amphibious and airborne assault mounted while Malta's garrison is still a fraction of what British reinforcement will eventually make it takes the island within days, not the extended siege a later, hardened assault would need. The convoy war to Libya is rewritten from this point forward: there is no year-long argument left to have about an Operation Hercules, because there is no island left across the shipping lanes to invade. What this early a commitment costs is Egypt's own timetable, spent on a target the record says really was there for the taking.",
+                    "The invasion the real Comando Supremo never risked succeeds. An amphibious and airborne assault, mounted while Malta's garrison is still a fraction of what British reinforcement will make it, takes the island within days, instead of the long siege a later assault on a hardened island would need. The convoy war to Libya is rewritten from this point forward. There is no year-long argument left to have about an Operation Hercules, because there is no island left across the shipping lanes to invade. What this early a commitment costs is Egypt's own timetable, spent on a target the record says really was there for the taking.",
                 },
                 {
                   weight: 100 - modWeight(45, meters.initiative),
@@ -795,7 +795,7 @@
                   setFlags: { malta40: "held" },
                   impact: { manpower: -2, fuel: -1, initiative: -1 },
                   outcome:
-                    "The general staff's optimism about a still-reinforcing garrison turns out to have been optimism and nothing more precise than that: the assault stalls against defences thinner than they will become but not thin enough, and the attempt is called off at a real cost in landing craft and paratroopers Italy cannot easily replace. Malta survives to harden, and the argument this choice was meant to end for good is instead still there to have again in a year, on worse terms.",
+                    "The general staff's optimism about a still-reinforcing garrison turns out to have been optimism and nothing more precise than that. The assault stalls against defences thinner than they will become but not thin enough, and the attempt is called off at a real cost in landing craft and paratroopers Italy cannot easily replace. Malta survives to harden, and the argument this choice was meant to end for good is instead still there to have again in a year, on worse terms.",
                 },
               ],
             },
@@ -807,16 +807,16 @@
               impact: { manpower: 0, fuel: 0, initiative: 1 },
               next: "greeceDecision40",
               outcome:
-                "What happened, eventually and hesitantly: the Tenth Army's advance into Egypt didn't begin until September, and even then stopped at Sidi Barrani, sixty miles short of the nearest serious British position, digging in rather than pressing on. The paper numbers Mussolini cites were real; what they didn't capture was a logistics train built for colonial policing, not a mechanized desert offensive, and a British Western Desert Force that would spend the intervening months training for the counterattack this hesitation buys it time to prepare.",
+                "What happened, late and with hesitation. The Tenth Army's advance into Egypt did not begin until September, and even then it stopped at Sidi Barrani, sixty miles short of the nearest serious British position, and dug in instead of pressing on. The paper numbers Mussolini cites were real; what they didn't capture was a logistics train built for colonial policing, not a mechanised desert offensive, and a British Western Desert Force that would spend the intervening months training for the counterattack this hesitation buys it time to prepare.",
             },
             {
               label: "Reach past both: press Berlin and Madrid for an Italian seat in closing Gibraltar",
-              advisor: { name: "Ciano", position: "Malta and Egypt are the sea's own doors and Gibraltar is the lock on the whole house, and if it is opened without Rome in the room the rest of the war is spent being handed small change while Berlin and Madrid divide the estate." },
+              advisor: { name: "Ciano", position: "Malta and Egypt are the doors of the sea and Gibraltar is the lock on the whole house, and if it is opened without Rome at the table, the rest of the war will be spent being handed small change while Berlin and Madrid divide the estate." },
               setFlags: { medStrategy: "gibraltar" },
               impact: { manpower: 0, fuel: -1, initiative: 1 },
               next: "gibraltarGambit40",
               outcome:
-                "The boldest reading of the Mediterranean question, and the one the actual Ciano (vain, ambitious, and privately contemptuous of how little Rome was consulted on anything Berlin considered its own diplomacy) would plausibly have argued for, given the chance: rather than contest the sea's two internal doors, press for a role in closing its western mouth entirely. Rome has never had a real seat at this particular table; whether pulling one up changes anything is a question this command is now committed to finding out.",
+                "This is the boldest answer to the Mediterranean question, and the real Ciano might well have argued for it, given the chance. He was vain, ambitious, and privately contemptuous of how little Rome was consulted on anything Berlin considered its own diplomacy. Instead of contesting the sea's two inner doors, Italy presses for a part in closing its western mouth altogether. Rome has never had a real seat at this particular table; whether pulling one up changes anything is a question this command is now committed to finding out.",
             },
           ],
         };
@@ -827,7 +827,7 @@
           title: "A Third Claimant at the Table",
           historicalRecord: false,
           situation:
-            "Ciano's overture to Madrid runs immediately into the arithmetic that will, in the war's actual record, sink Franco and Hitler's own Hendaye meeting in October without Rome's help: Franco's price for entering the war is not applause, it is territory (French Morocco, the Oran district, weapons and grain Spain cannot feed itself without) and every acre of French North Africa promised to Madrid is an acre a rival claimant government in Rome has its own long-standing designs on. Italian colonial planning has eyed Tunisia, bordering Spanish-administered Morocco, for years; a Spain rewarded generously enough to move against Gibraltar is a Spain whose new North African border sits closer to Italian ambitions than Comando Supremo has ever had to plan around. The choice in front of Ciano is not whether Franco's price is real, the historical record already answers that, it is whether Rome is willing to grease that price with its own claims to get a result Berlin alone never quite bought.",
+            "Ciano's overture to Madrid runs at once into the same problem of supply that will, in the real war, sink Franco and Hitler's own meeting at Hendaye in October without Rome's help. Franco's price for entering the war is not applause, it is territory (French Morocco, the Oran district, weapons and grain Spain cannot feed itself without) and every acre of French North Africa promised to Madrid is an acre a rival claimant government in Rome has its own long-standing designs on. Italian colonial planning has eyed Tunisia, bordering Spanish-administered Morocco, for years; a Spain rewarded generously enough to move against Gibraltar is a Spain whose new North African border sits closer to Italian ambitions than Comando Supremo has ever had to plan around. The choice in front of Ciano is not whether Franco's price is real, the historical record already answers that, it is whether Rome is willing to grease that price with its own claims to get a result Berlin alone never quite bought.",
           choices: [
             {
               label: "Back Franco's price in full, in exchange for German guarantees on Italy's own claims elsewhere",
@@ -836,7 +836,7 @@
               impact: { manpower: 0, fuel: -1, initiative: 1 },
               next: "gibraltarResolution40",
               outcome:
-                "A real diplomatic wager, and an uncomfortable one for a government that has its own list of French territory it wants at the eventual peace table: sweetening Franco's price with Italian consent, rather than Italian silence, is the one lever the historical Hendaye meeting never had available to it. What it buys, if it buys anything, is untested: nothing in the documented record says Franco's caution was only ever about the price on offer.",
+                "This is a real diplomatic risk, and an uncomfortable one for a government with its own list of French territory it wants at the peace table. Sweetening Franco's price with Italian consent, and not just Italian silence, is the one lever the real meeting at Hendaye never had. What it gains, if anything, is untried. Nothing in the record says Franco's caution was only ever about the price on offer.",
             },
             {
               label: "Hold back: let Madrid name its price to Berlin alone, and keep Rome's own claims out of the bargaining",
@@ -845,7 +845,7 @@
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "greeceDecision40",
               outcome:
-                "The cautious reading, and very much in character for the real Ciano's own private assessment of overreaching Spanish and German diplomacy he had no confidence in: Rome steps back from a negotiation it never controlled the terms of, at the cost of whatever this attempt might have won. Hendaye happens, or doesn't, entirely without an Italian hand on it, and does so as the documented history already records, for the reasons that history already gives.",
+                "Very much in keeping with the real Ciano's private view of Spanish and German diplomacy that he thought overreached and did not trust. Rome steps back from a negotiation whose terms it never controlled, and gives up whatever this attempt might have won. Hendaye happens or does not happen without an Italian hand in it, exactly as the record has it and for the reasons the record gives.",
             },
           ],
         };
@@ -856,18 +856,18 @@
           title: "Hendaye, With Rome in the Room",
           historicalRecord: false,
           situation:
-            "The meeting the documented history records (Hitler's train halted at the French-Spanish border town of Hendaye, nine hours of negotiation that end with Franco's price unmet and Spain still out of the war) runs this time with an Italian delegation present and Rome's guarantees on the table alongside Berlin's. It changes the shape of the argument without changing its hardest constraint: Franco's Spain, three years out of its own civil war, cannot feed itself without grain shipments only Germany and Italy can realistically promise, and cannot fight without weapons neither power can spare from fronts already open. Rome's guarantees on Tunisia and Nice sweeten what Franco is offered without touching the actual bottleneck: food and matériel this command's own fuel and manpower ledger will have to answer for, on top of everything already committed to Libya and Greece.",
+            "The meeting the record describes still takes place. Hitler's train halts at the border town of Hendaye, and nine hours of negotiation end with Franco's price unmet and Spain still out of the war. This time an Italian delegation is present, with Rome's guarantees offered alongside Berlin's. That changes the shape of the argument without touching its hardest limit. Franco's Spain, three years out of its own civil war, cannot feed itself without grain that only Germany and Italy could realistically promise, and cannot fight without weapons neither power can spare from fronts already open. Rome's guarantees on Tunisia and Nice sweeten Franco's offer without touching the real bottleneck, the food and equipment that would have to come out of this command's own fuel and manpower, on top of everything already committed to Libya and Greece.",
           choices: [
             {
               label: "Commit real Italian grain and fuel shipments to Spain: make the price affordable, not just politically sweeter",
-              advisor: { name: "Cavallero", position: "Guarantees on paper cost this command nothing and bought nothing at Hendaye, while ships full of grain cost a great deal and might buy something, so spend the fuel and find out rather than keep the promise cheap and watch it fail the same way." },
+              advisor: { name: "Cavallero", position: "Written guarantees cost this command nothing and bought nothing at Hendaye, while ships full of grain cost a great deal and might buy something, so spend the fuel and find out instead of keeping the promise cheap and watching it fail the same way." },
               checkLabel: "Matériel",
               disabledReason: meters.fuel <= -3 ? "no fuel reserve left to commit to shipments Spain would need to move" : undefined,
               setFlags: { gibraltarCommitment: "shipments" },
               impact: { manpower: 0, fuel: -2, initiative: 1 },
               next: "greeceDecision40",
               outcome:
-                "The one variable the historical Hendaye meeting never tested: real matériel, not just guarantees, against Franco's stated price. Whether it was ever enough is the honest uncertainty every serious postwar account of this negotiation still argues over: Franco's caution ran deeper than any single shipment, rooted in a Spain that had just spent three years destroying itself and had no illusions left about what a second war would cost a country that hadn't finished burying the first one.",
+                "The meeting at Hendaye in the real war never tested one thing, matériel and not just guarantees, set against Franco's stated price. Whether it was ever enough is still argued in every serious post-war account of the negotiation. Franco's caution ran deeper than any single shipment. His Spain had just spent three years destroying itself and had no illusions left about what a second war would cost a country that had not finished burying the dead of the first.",
               uncertain: [
                 {
                   weight: modWeight(30, meters.initiative),
@@ -875,7 +875,7 @@
                   setFlags: { gibraltarTaken: "success" },
                   impact: { manpower: -1, fuel: -1, initiative: 2 },
                   outcome:
-                    "The documented failure of Hendaye turns out not to have been inevitable after all: a properly resourced offer, backed by Italian shipments Berlin alone never put forward, gives Franco's own war cabinet the material argument its more cautious members were missing. Spanish and German forces move on Gibraltar in early 1941, and the Mediterranean's western mouth closes: Force H, the Gibraltar-based squadron that has spent a year raiding Italian convoys and escorting everything bound for Malta, no longer has a home port to sail from. Every convoy calculation this command has made since June 1940 is due for revision.",
+                    "The failure at Hendaye turns out not to have been inevitable after all. A properly resourced offer, backed by Italian shipments that Berlin alone never put forward, gives Franco's war cabinet the material argument its more cautious members were missing. Spanish and German forces move on Gibraltar in early 1941, and the western mouth of the Mediterranean closes. Force H, the Gibraltar squadron that has spent a year raiding Italian convoys and escorting everything bound for Malta, no longer has a home port to sail from. Every convoy calculation this command has made since June 1940 is due for revision.",
                 },
                 {
                   weight: 100 - modWeight(30, meters.initiative),
@@ -883,18 +883,18 @@
                   setFlags: { gibraltarTaken: "failed" },
                   impact: { manpower: 0, fuel: -1, initiative: -1 },
                   outcome:
-                    "The costlier and, on the weight of the actual historical evidence, likelier answer: Franco's reluctance was never only a price to be met, and a Spain still counting its own civil war's dead declines a second one regardless of what Rome adds to Berlin's offer. The shipments are spent, the guarantees on Tunisia and Nice stand unused for now, and Gibraltar remains the British fortress it has always been: the documented history reasserting itself despite a materially different attempt to bend it.",
+                    "Close to what happened, and on the evidence the likelier answer, though the costlier one. Franco's reluctance was never only a price to be met, and a Spain still counting the dead of its civil war declines a second war whatever Rome adds to Berlin's offer. The shipments are spent, the guarantees on Tunisia and Nice stand unused for now, and Gibraltar remains the British fortress it has always been. The real history reasserts itself despite a materially different attempt to bend it.",
                 },
               ],
             },
             {
               label: "Guarantees only: Rome's claims are worth putting in writing, but not worth spending its own fuel reserve on Spain's war",
-              advisor: { name: "Ciano", position: "He did not come to Hendaye to hand Franco Italy's fuel reserve on the strength of a wager, and Berlin can spend what Berlin is willing to spend, since his signature costs nothing the command cannot afford to lose." },
+              advisor: { name: "Ciano", position: "He did not come to Hendaye to hand Franco Italy's fuel reserve on the strength of a hope, and Berlin can spend what Berlin is willing to spend, since his signature costs nothing the command cannot afford to lose." },
               setFlags: { gibraltarCommitment: "guaranteesOnly" },
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "greeceDecision40",
               outcome:
-                "The lower-risk reading of the same table: Rome's territorial guarantees are offered but nothing material backs them, which is close enough to what happened at the real Hendaye meeting that the result tracks the documented record: Franco stays out, Gibraltar stays British, and the only difference from history is a promise on Tunisia and Nice that Berlin has now made twice, to two different governments, and will eventually have to reconcile.",
+                "The safer version. Rome's territorial guarantees are offered but nothing material backs them, which is close enough to the real meeting at Hendaye that the result follows the record. Franco stays out and Gibraltar stays British. The only difference from history is a promise on Tunisia and Nice that has now been made twice, to two different governments, and will one day have to be squared.",
             },
           ],
         };
@@ -905,18 +905,18 @@
           title: "The Greek Question",
           historicalRecord: true,
           situation:
-            "Hitler's unannounced occupation of Romania's oilfields in early October, a move made without so much as a courtesy cable to Rome, has left Mussolini furious about being treated as a junior partner informed after the fact rather than consulted before it. His answer, forming now, is to hand Berlin the same treatment in return: invade Greece, on Italy's own initiative, on a timeline nobody outside a small circle has been told about. The plan itself is thin: barely two weeks of preparation, and an army in Albania sized for a garrison rather than an invasion. The timetable falls in the rainy season, and the general staff's own commander in Albania has quietly warned that it is close to the worst month to attack across mountains with no roads built to support it." +
+            "Hitler occupied Romania's oilfields in early October without so much as a courtesy cable to Rome, and Mussolini is furious at being treated as a junior partner told afterwards instead of consulted beforehand. His answer, now forming, is to treat Berlin the same way. Italy will invade Greece on its own initiative, on a timetable that nobody outside a small circle has been told. The plan is thin. It has had barely two weeks of preparation, and the army in Albania is the size of a garrison, not an invasion force. The timetable falls in the rainy season, and the general staff's own commander in Albania has warned privately that this is close to the worst month to attack across mountains with no roads to support it." +
             (flags.italyEntry === "declare"
-              ? " Four months into a war entered on a peace-table deadline rather than a readiness one, the rifle and artillery shortfall Badoglio warned about in June has never closed: it has simply moved theatres, from the Alps to Albania."
+              ? " Four months into a war entered on a peace-table deadline rather than a readiness one, the rifle and artillery shortfall Badoglio warned about in June has never closed. It has simply moved theatres, from the Alps to Albania."
               : flags.italyEntry === "wait"
-              ? " Whatever the extra weeks bought back in June, they bought nothing here: Albania's own garrison-scale army was never going to be an invasion force on two weeks' notice regardless of how the war started."
+              ? " Whatever the extra weeks bought in June, they bought nothing here. The army in Albania was a garrison, never going to be an invasion force on two weeks' notice, however the war started."
               : flags.italyEntry === "lateDeclare"
-              ? " A declaration made days before France's own armistice closed the question is, four months on, still finding out what it bought: Albania's garrison-scale army was never an invasion force on short notice, whenever the war it belongs to happened to start."
+              ? " A declaration made days before France's own armistice ended the matter is, four months on, still finding out what it bought. Albania's garrison-scale army was never an invasion force on short notice, whenever the war it belongs to happened to start."
               : flags.italyEntry === "britainOnly"
-              ? " This command entered a war against Britain alone, never against France: Albania's own thin garrison inherits an invasion timetable set by Berlin's Balkans anger regardless, on an army built for defence rather than offence in either version of this war."
+              ? " This command entered a war against Britain alone, never against France. Even so, Albania's thin garrison inherits an invasion timetable set by Mussolini's anger at Berlin's moves in the Balkans, with an army built for defence and not attack in either version of this war."
               : "") +
             (flags.forkGreeceResistance
-              ? " One report complicates the timetable further: frontier units along the Greek side are said to be standing firmer than any prewar assessment expected, well before the invasion has even crossed the border in strength."
+              ? " One report complicates the timetable further. Greek frontier units are said to be standing firmer than any pre-war assessment expected, even before the invasion has crossed the border in strength."
               : "") +
             " The case for delay is entirely military. The case against delay is that Mussolini has already decided, and has said so to people who are not in this room.",
           choices: [
@@ -930,7 +930,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 1 },
               next: "tarantoDoctrine40",
               outcome:
-                "What happened: the invasion launched from Albania on October 28, 1940, into weather every planning assumption had bet against, with an army roughly a third the size later staff studies concluded the terrain and Greek resistance required. It would be Comando Supremo's clearest unforced disaster of the war's early years, and everything that follows this decision (the winter reversal, the humiliating request for German rescue, Badoglio's resignation) traces back to this single date being chosen for reasons that had nothing to do with military readiness.",
+                "What happened. The invasion was launched from Albania on 28 October 1940, into weather every plan had assumed would not come, with an army about a third the size that later staff studies said the terrain and the Greek resistance required. It would be Comando Supremo's clearest unforced disaster of the war's early years, and everything that follows this decision (the winter reversal, the humiliating request for German rescue, Badoglio's resignation) traces back to this single date being chosen for reasons that had nothing to do with military readiness.",
             },
             {
               label: "Argue for delay: build the Albania force properly before committing to an invasion",
@@ -941,7 +941,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "tarantoDoctrine40",
               outcome:
-                "The argument every honest postwar account of this campaign says should have won, and in the actual October 1940 meeting did not: a properly resourced Albania force, given road-building time and a dry-season start, addresses most of what made the historical invasion a rolling catastrophe. What it doesn't address is the political motive driving the date in the first place, Mussolini's need to answer Romania quickly rather than well, which this command spends outright rather than satisfies.",
+                "Most post-war accounts of the campaign say this argument should have won, and at the real meeting in October 1940 it did not. A properly supplied force in Albania, given time to build roads and a start in the dry season, removes most of what made the real invasion a rolling catastrophe. What it doesn't address is the political motive driving the date in the first place, Mussolini's need to answer Romania quickly rather than well, which this command spends outright rather than satisfies.",
             },
           ],
         };
@@ -952,9 +952,9 @@
           title: "The Taranto Shock",
           historicalRecord: true,
           situation:
-            "Twenty-one ageing Fairey Swordfish biplanes, launched from a single British carrier on the night of November 11, have done in one attack what years of naval planning assumed would take a battleship action. Torpedo nets that were budgeted, ordered and never delivered to Taranto's harbour matter more than any decision made that night. Three of the six battleships anchored there are sunk or crippled at their moorings, for the loss of two attacking aircraft. Half the Regia Marina's battle line is out of the war in a single evening none of the fleet's own doctrine had modelled as a live threat. Cavagnari, who signed off on Taranto's air defences without the nets those defences assumed, is finished as naval chief within weeks regardless of what happens next. The question that survives him is what doctrine the surviving fleet fights under from here." +
+            "Twenty-one ageing Fairey Swordfish biplanes, launched from a single British carrier on the night of 11 November, have done in one attack what years of naval planning assumed would take a battleship action. Torpedo nets that were budgeted, ordered and never delivered to Taranto's harbour matter more than any decision made that night. Three of the six battleships anchored there are sunk or crippled at their moorings, for the loss of two attacking aircraft. Half the Regia Marina's battle line is out of the war in a single evening none of the fleet's own doctrine had modelled as a live threat. Cavagnari, who signed off on Taranto's air defences without the nets those defences assumed, is finished as naval chief within weeks regardless of what happens next. The question that survives him is what doctrine the surviving fleet fights under from here." +
             (flags.forkFleetFast
-              ? " One piece of unusually good news reaches the naval yards ahead of the doctrine debate itself: work on the crippled battleships is running ahead of the engineers' own initial projections, though nobody in Rome is yet prepared to make a public estimate of when the ships rejoin the battle line."
+              ? " One piece of unusually good news reaches the naval yards ahead of the argument over doctrine. Work on the damaged battleships is running ahead of the engineers' own first estimates, though nobody in Rome is yet willing to say in public when the ships will rejoin the battle line."
               : ""),
           choices: [
             {
@@ -965,7 +965,7 @@
               impact: { manpower: 0, fuel: 1, initiative: 0 },
               next: "greeceWinter40",
               outcome:
-                "The doctrine that governed the surviving fleet for most of the war: after Taranto, the battle line puts to sea rarely and cautiously, tying down a Royal Navy Mediterranean squadron that has to plan around it without the fleet itself risking the encounters that could settle anything. Critics, then and since, call this a navy that spent the war as a threat rather than a weapon: its defenders point out that a threat the enemy has to respect to is not nothing, and that Taranto had just demonstrated what happens when the fleet is caught unprepared.",
+                "Largely what happened. After Taranto the battle line puts to sea rarely and cautiously, tying down a Royal Navy squadron in the Mediterranean that has to plan around it, without the fleet itself risking the encounters that could settle anything. Critics, then and since, call this a navy that spent the war as a threat instead of a weapon. Its defenders point out that a threat the enemy has to respect is not nothing, and that Taranto had just shown what happens when the fleet is caught unprepared.",
             },
             {
               label: "Commit to aggressive convoy escort: the Libya supply line needs the fleet exposed, not preserved",
@@ -974,7 +974,7 @@
               impact: { manpower: 0, fuel: -1, initiative: 1 },
               next: "greeceWinter40",
               outcome:
-                "The road not taken at scale: committing the diminished battle line to active convoy protection rather than harbour caution means more African-bound supply gets through, at the cost of surface actions the weakened fleet, still short the ships Taranto took, is not favoured to win outright. What this buys North Africa in fuel and equipment, it risks against a Royal Navy Mediterranean squadron that outnumbers what Taranto left standing, in the kind of open-water encounter the preservation doctrine was built to avoid.",
+                "This is the course not taken in the real war, at least not on this scale. Putting the reduced battle fleet to work protecting convoys, instead of keeping it cautiously in harbour, gets more supply through to Africa, at the cost of surface actions that the weakened fleet, still without the ships lost at Taranto, is not expected to win outright. What this buys North Africa in fuel and equipment, it risks against a Royal Navy Mediterranean squadron that outnumbers what Taranto left standing, in the kind of open-water encounter the preservation doctrine was built to avoid.",
             },
           ],
         };
@@ -987,7 +987,7 @@
           situation:
             "The invasion that was supposed to be over before Athens noticed has overturned every planning assumption. The Greek army mobilised faster and fought harder than any prewar estimate allowed, and within two weeks it is the Italian force that is retreating back across the Albanian frontier it started from. Winter in the Pindus mountains is arriving on schedule, whatever the general staff wanted. The chance of winning closed in November. The choice in front of Comando Supremo now is how much further the line may give before reinforcement and a defensible position stop the bleeding." +
             (flags.forkGreeceResistance
-              ? " The frontier report from October wasn't noise after all: the same firmness Albania's command flagged before a shot was fired has held for four straight months now, longer and more completely than this general staff's worst prewar case ever modelled."
+              ? " The frontier report from October was not noise after all. The firmness the command in Albania flagged before a shot was fired has held for four months now, longer and more completely than the general staff's worst pre-war case ever allowed for."
               : ""),
           choices: [
             {
@@ -1000,7 +1000,7 @@
               keyBattleSubgame: {
                 id: "epirus40",
                 title: "Order of Battle: The Pindus Winter",
-                flavor: "The Greek army has crossed the frontier and taken Korçë, and Comando Supremo's answer is the reserve: every division that can be shipped across the Adriatic to Valona and Durazzo is to be thrown into a front that has almost no roads and a winter coming. Cavallero has taken personal command in Albania, the Alpini of the Julia Division are in the Pindus, and the ports behind them cannot land all that the front needs. What is decided here is where the reserve goes: how much to the divisions arriving from Italy, how much to the Alpini and mountain troops who know this ground, how much to the air force flying from Albanian fields, and how much to the ports and the mountain tracks that feed all of them.",
+                flavor: "The Greek army has crossed the frontier and taken Korçë, and Comando Supremo answers with the reserve. Every division that can be shipped across the Adriatic to Valona and Durazzo is to be thrown into a front that has almost no roads and a winter coming. Cavallero has taken personal command in Albania, the Alpini of the Julia Division are in the Pindus, and the ports behind them cannot land all that the front needs. The reserve is shared between the divisions arriving from Italy, the Alpini and mountain troops who know this ground, the air force flying from Albanian fields, and the ports and mountain tracks that feed all of them.",
                 categories: [
                   { id: "reserves", name: "Reserve Divisions from Italy", meter: "manpower" },
                   { id: "alpini", name: "Alpini & Mountain Troops", meter: "manpower" },
@@ -1123,13 +1123,13 @@
                     real: "The supply lines through Valona and Durazzo proved inadequate.",
                   },
                 },
-                hardRule: { text: "Rome's order is that no more ground is to be given in Albania: the line may not fall back.", noGiveGround: true },
+                hardRule: { text: "Rome's order is that no more ground is to be given in Albania. The line may not fall back.", noGiveGround: true },
                 decisions: [
                   {
                     id: "theSpringOffensive",
                     time: "1700",
                     title: "The spring offensive",
-                    prompt: "It is March, and Mussolini has come to Albania to see a great offensive before the Germans arrive in the Balkans. The army is worn, the Greeks are worn too, and the question is how to use the day: a narrow attack behind a heavy bombardment, a patient defence of the line, or a withdrawal to the shorter line behind the passes.",
+                    prompt: "It is March, and Mussolini has come to Albania to see a great offensive before the Germans arrive in the Balkans. Both armies are worn. The day can go to a narrow attack behind a heavy bombardment, a patient defence of the line, or a withdrawal to the shorter line behind the passes.",
                     options: [
                       {
                         id: "narrowAttack",
@@ -1170,7 +1170,7 @@
                   setFlags: { greeceWinterResult: "held" },
                   impact: { manpower: -1, fuel: 0, initiative: 0 },
                   outcome:
-                    "Cavallero's personally-commanded reserve commitment does what the historical one did: stops the retreat somewhere inside Albania rather than at the frontier, at a cost in casualties the mountain fighting extracts from both sides in roughly equal, brutal measure through the winter. It is not a victory by any definition Rome would like printed, but it is a front that no longer moves, which by December 1940's standard counts as one.",
+                    "The reserves Cavallero commits and commands himself do what the real ones did. They stop the retreat somewhere inside Albania instead of at the frontier, at a cost in casualties that the mountain fighting takes from both sides in roughly equal, brutal measure through the winter. It is not a victory by any definition Rome would like printed, but it is a front that no longer moves, which by December 1940's standard counts as one.",
                 },
                 {
                   weight: 100 - modWeight(50, meters.manpower),
@@ -1178,7 +1178,7 @@
                   setFlags: { greeceWinterResult: "worse" },
                   impact: { manpower: -1, fuel: 0, initiative: -1 },
                   outcome:
-                    "The dice on this one land against the historical outcome: reinforcement that should have stabilised the front arrives piecemeal into a collapse already past the point where it helps, and the Greek counteroffensive pushes further into Albanian territory than the real campaign ever allowed. The German rescue that is coming will have a deeper hole to climb out of when it comes.",
+                    "This time it goes worse than in the real war. Reinforcements that should have steadied the front arrive piecemeal into a collapse already past helping, and the Greek counter-offensive pushes further into Albania than the real campaign ever allowed. The German rescue that is coming will have a deeper hole to climb out of when it comes.",
                 },
               ],
             },
@@ -1190,7 +1190,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "compass40",
               outcome:
-                "The historical Badoglio resigned on December 4, 1940 rather than preside over this front any further: a real act, even if it changed nothing about the men still fighting in it. A deliberate, organised withdrawal to shorter interior lines costs less blood per mile given up than the historical reserve-feeding approach did, and produces a more defensible position by the time winter fully sets in: at the price of ceding ground a propaganda ministry already struggling to explain this campaign has no good way to spin as anything but retreat.",
+                "In the real war Badoglio resigned on 4 December 1940 instead of presiding over this front any longer. It was a genuine act, even if it changed nothing for the men still fighting there. A deliberate, organised withdrawal to shorter interior lines costs less blood per mile given up than feeding in reserves did in the real war, and leaves a more defensible position by the time winter sets in. The price is ground that a propaganda ministry already struggling to explain this campaign cannot present as anything but retreat.",
             },
           ],
         };
@@ -1203,7 +1203,7 @@
           situation:
             "While Albania absorbs every headline, a British Western Desert Force roughly a third the size of the Tenth Army it is about to attack launches what its own planners initially conceived as a five-day raid against the string of fortified camps Graziani's advance stopped at back in September. There has been no serious effort to link those camps into a continuous defensive line, and the gap between them is wide enough for an armoured force to drive through and roll the whole position up from behind rather than through the front anyone fortified." +
             (flags.forkDesertGap
-              ? " Conflicting reports complicate the picture further: engineers attached to the western camps claim real, if incomplete, progress narrowing that gap, though Rome's own intelligence, already dismissing this as a five-day raid not worth the reserve, has no interest in revising its estimate on the strength of an engineer's unverified claim."
+              ? " Conflicting reports complicate the picture further. Engineers attached to the western camps claim real if incomplete progress in narrowing that gap, but Rome's own intelligence has already dismissed this as a five-day raid not worth the reserve, and has no interest in revising its estimate on the strength of an engineer's unchecked claim."
               : "") +
             (flags.greeceWinter === "reserve" ? keyBattleEcho("epirus40", flags) : ""),
           choices: [
@@ -1215,7 +1215,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "germanRescue41",
               outcome:
-                "The retreat Graziani never ordered in time, historically: his real hesitation, waiting on a clearer picture before committing to the humiliation of giving up ground just claimed in September, is a documented part of why the historical collapse was as total as it was. An earlier, deliberate withdrawal here costs less in prisoners and equipment than the historical rout, though it still concedes essentially everything Compass was launched to take, since the operation's actual scale caught every Italian assumption about British strength equally wrong.",
+                "In the real war Graziani never ordered this retreat in time. His hesitation, waiting for a clearer picture before accepting the humiliation of giving up ground claimed only in September, is a documented part of why the real collapse was so complete. An earlier, deliberate withdrawal here costs fewer prisoners and less equipment than the real rout, though it still gives up almost everything Compass was launched to take, because the true scale of the operation proved every Italian assumption about British strength wrong.",
             },
             {
               label: "Hold the fortified camps and trust the line to absorb what is assumed to be a limited raid",
@@ -1225,7 +1225,7 @@
               impact: { manpower: -1, fuel: -1, initiative: -1 },
               next: "germanRescue41",
               outcome:
-                "What happened: the 'five-day raid' becomes a two-month rout that destroys the Tenth Army as a fighting force and takes some 130,000 Italian prisoners, for fewer than 2,000 British and Commonwealth casualties. It advances 500 miles into Libya before outrunning its own supply line near El Agheila. Nothing about the intelligence estimate that called this a limited raid survives contact with what it was.",
+                "What happened. The 'five-day raid' becomes a two-month rout that destroys the Tenth Army as a fighting force and takes some 130,000 Italian prisoners, for fewer than 2,000 British and Commonwealth casualties. It advances 500 miles into Libya before outrunning its own supply line near El Agheila. Nothing about the intelligence estimate that called this a limited raid survives contact with what it was.",
             },
           ],
         };
@@ -1238,7 +1238,7 @@
           situation:
             "Two fronts are collapsing at once, and neither collapse can be solved with what Comando Supremo has left to send. Greece has stabilised, barely, but only by pulling in everything the reserve could spare; Libya's western desert has no reserve left at all after Compass, and the road to Tripoli itself is now fully open if the British pursuit doesn't stop on its own. The request Rome has spent months avoiding, asking the ally it went to war partly to avoid looking dependent on for direct military rescue, is now the only option left that isn't losing both colonies and the Balkans campaign inside the same winter." +
             (flags.forkDesertGap
-              ? " The engineers' claim about the gap west of Sidi Barrani, whatever it was worth, is academic now: the position it described is gone along with the army that held it, and no amount of partial linkage would have mattered against a defeat this total."
+              ? " The engineers' claim about the gap west of Sidi Barrani, whatever it was worth, is academic now. The position it described is gone along with the army that held it, and no amount of partial linkage would have mattered against a defeat this total."
               : ""),
           choices: [
             {
@@ -1250,7 +1250,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "matapan41",
               outcome:
-                "What happened: a German expeditionary force under Erwin Rommel begins landing at Tripoli in February 1941, and the Twelfth Army moves into Greece and Yugoslavia in April to finish what the Italian invasion couldn't. Both interventions work, militarily: Rommel's Afrika Korps recaptures most of Cyrenaica within weeks, and the Balkans campaign is over in three weeks flat once German mechanised forces are committed. What they cost is any pretence that this remains an independent Italian war rather than a theatre increasingly run at Berlin's convenience, on Berlin's timetable, with Italian formations answering to it.",
+                "What happened. A German expeditionary force under Erwin Rommel begins landing at Tripoli in February 1941, and the Twelfth Army moves into Greece and Yugoslavia in April to finish what the Italian invasion could not. Both interventions work as military operations. Rommel's Afrika Korps retakes most of Cyrenaica within weeks, and the Balkan campaign is over in three weeks once German mechanised forces are committed. What they cost is any pretence that this remains an independent Italian war rather than a theatre increasingly run at Berlin's convenience, on Berlin's timetable, with Italian formations answering to it.",
             },
             {
               label: "Request Libya rescue only: hold Greece with what remains of the Italian reserve alone",
@@ -1261,7 +1261,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "matapan41",
               outcome:
-                "A narrower request preserves more of the fiction that this is still Italy's own war in at least one theatre, but it bets the Epirus front's continued stability entirely on a reserve already stretched thin holding the line described in the winter's fighting. Libya recovers on roughly the same German timetable either way; what changes is whether Greece is still an Italian-run campaign when Yugoslavia's own collapse in April makes the question moot regardless of which choice was made here.",
+                "A narrower request preserves more of the fiction that this is still Italy's own war in at least one theatre, but it leaves the Epirus front's stability resting entirely on a reserve already stretched thin, holding the line the winter's fighting left. Libya recovers on roughly the same German timetable whatever is decided. What changes is whether Greece is still an Italian-run campaign when Yugoslavia's collapse in April makes the point moot anyway.",
             },
           ],
         };
@@ -1284,7 +1284,7 @@
               keyBattleSubgame: {
                 id: "matapan41",
                 title: "Order of Battle: Cape Matapan",
-                flavor: "The fleet is at sea without radar and with little help from the air, and the British are reading its signals. The first battle is fought from the air, by carrier aircraft that will attack through the day; the second will come in the dark, if the fleet can be brought home without it. What is decided here is how the sortie's strength is weighed: how much into the battle fleet and Vittorio Veneto, how much into the cruiser divisions that screen it, how much into the air cover and reconnaissance the fleet can get, and how much into the signals and night-fighting practice that a navy which never planned to fight in the dark has never had.",
+                flavor: "The fleet is at sea without radar and with little help from the air, and the British are reading its signals. The first battle is fought from the air, by carrier aircraft that will attack through the day; the second will come in the dark, if the fleet can be brought home without it. The sortie's strength is weighed between the battle fleet and Vittorio Veneto, the cruiser divisions that screen it, the air cover and reconnaissance the fleet can get, and the signals and night-fighting practice that a navy which never planned to fight in the dark has never had.",
                 categories: [
                   { id: "battle", name: "The Battle Fleet", meter: "fuel", strand: "oil" },
                   { id: "cruisers", name: "The Cruiser Divisions", meter: "manpower" },
@@ -1401,7 +1401,7 @@
                       "Italian air units, which gave the fleet little cover",
                       "Luftwaffe reconnaissance aircraft working with the Italians",
                     ],
-                    real: "Albacores from Formidable made three attacks on 28 March: at 09:38, at about 15:09, and between 19:36 and 19:50.",
+                    real: "Albacores from Formidable attacked three times on 28 March, at 09:38, at about 15:09, and between 19:36 and 19:50.",
                   },
                   signals: {
                     units: [
@@ -1412,7 +1412,7 @@
                   },
                 },
                 hardRule: {
-                  text: "The German naval liaison presses Supermarina to keep the fleet at sea and fighting: there is to be no breaking off for home.",
+                  text: "The German naval liaison presses Supermarina to keep the fleet at sea and fighting, with no breaking off for home.",
                   noGiveGround: true,
                 },
                 decisions: [
@@ -1461,7 +1461,7 @@
                   setFlags: { matapan41Result: "home" },
                   impact: { manpower: 0, fuel: -1, initiative: 0 },
                   outcome:
-                    "The minority projection, which the sea allowed more easily than the night did: Pola's crew is taken off and the cruisers are kept with the fleet, and the night passes without a gun being fired at the Italian ships. The fleet reaches Taranto with its damaged battleship and its cruisers whole, and Matapan becomes the story of a sortie that failed to find a convoy and cost nothing else.",
+                    "The less likely result, which the sea allowed more easily than the night did. Pola's crew is taken off and the cruisers are kept with the fleet, and the night passes without a gun being fired at the Italian ships. The fleet reaches Taranto with its damaged battleship and its cruisers whole, and Matapan becomes the story of a sortie that failed to find a convoy and cost nothing else.",
                 },
                 {
                   weight: 100 - modWeight(25, meters.initiative),
@@ -1480,7 +1480,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 0 },
               next: "yugoslaviaBalkans41",
               outcome:
-                "Pressing on with a damaged flagship and a night-fighting deficiency the fleet doesn't yet know it has invites a worse version of the same night action: the cruisers that historically went back in the dark to stand by the crippled Pola are, in this war, still screening an active sortie when the British radar-equipped force finds them, and the losses run higher than the historical night's already severe toll. The convoy the sortie was launched to intercept is never found either way.",
+                "Pressing on with a damaged flagship, and a weakness at night fighting the fleet does not yet know it has, invites a worse version of the same night action. The cruisers that went back in the dark to stand by the crippled Pola in the real war are here still screening an active sortie when the British force, with its radar, finds them, and the losses run higher than the real night's already severe toll. The convoy the sortie was launched to intercept is never found.",
             },
           ],
         };
@@ -1491,7 +1491,7 @@
           title: "The Balkans, Divided",
           historicalRecord: true,
           situation:
-            "German mechanised divisions do in eleven days what the Italian army alone could not do to Greece in five months: Yugoslavia is overrun and Greece's mainland army surrenders by the end of April, and Italy's own contribution to a campaign it originally started is now a supporting role in someone else's rapid, overwhelming victory. What remains for Rome to decide is not whether the Balkans fall, that outcome is already settled by German timetables, but how large a piece of the resulting occupation and annexation map Italy claims for itself." +
+            "German mechanised divisions do in eleven days what the Italian army alone could not do to Greece in five months. Yugoslavia is overrun and Greece's mainland army surrenders by the end of April, and Italy's own contribution to a campaign it originally started is now a supporting role in someone else's rapid, overwhelming victory. Rome no longer decides whether the Balkans fall, since German timetables have settled that. It decides how large a share of the occupied and annexed territory Italy claims for itself." +
             (flags.matapan41 === "withdraw"
               ? (flags.matapan41Result === "home" ? " The fleet's cruisers came home from Matapan, which is more than anyone in Rome had expected." : "") + keyBattleEcho("matapan41", flags)
               : ""),
@@ -1505,7 +1505,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 1 },
               next: "eastAfrica41",
               outcome:
-                "Roughly what happened: Italy annexes Dalmatia outright, installs a protectorate over Montenegro, and takes occupation responsibility for a substantial share of mainland Greece and the Ionian Islands. The territory looks impressive on the map the propaganda ministry prints: what it is, within months, is a garrison commitment against a Yugoslav resistance movement that will tie down more divisions than the annexation was ever worth, in a foretaste of the occupation-versus-partisan arithmetic the whole war keeps returning to.",
+                "Roughly what happened. Italy annexes Dalmatia outright, sets up a protectorate over Montenegro, and takes on the occupation of a large part of mainland Greece and the Ionian Islands. The territory looks impressive on the propaganda ministry's maps. Within months it is a garrison commitment against a Yugoslav resistance movement that will tie down more divisions than the annexation was ever worth, an early taste of the struggle between occupiers and partisans that the whole war keeps coming back to.",
             },
             {
               label: "Claim a smaller, more defensible zone: fewer garrison obligations, less occupied territory to hold",
@@ -1516,7 +1516,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "eastAfrica41",
               outcome:
-                "A smaller occupation footprint costs Rome standing at the table: Ciano's read on how these things get divided when Berlin is setting the pace turns out to be correct, and a share of the annexation goes to German or Ustaše administration instead. What it buys is fewer divisions tied down chasing an insurgency across mountainous coastline over the following two years, freeing at least some of that manpower for the theatre that will need it.",
+                "A smaller occupation costs Rome standing in the division. Ciano's reading of how these things get shared out when Berlin sets the pace turns out to be right, and part of what Italy would have annexed goes to German or Ustaše administration instead. What it buys is fewer divisions tied down chasing an insurgency across mountainous coastline over the following two years, freeing at least some of that manpower for the theatre that will need it.",
             },
           ],
         };
@@ -1527,9 +1527,9 @@
           title: "The Fall of Italian East Africa",
           historicalRecord: true,
           situation:
-            "Italian East Africa has been cut off from resupply since Italy entered the war, and is outnumbered several times over by Commonwealth forces advancing from Kenya, Sudan and British Somaliland at once. Ethiopia, Eritrea and Italian Somaliland, five years after the conquest that made Mussolini's imperial reputation, have been shrinking for months towards their last defensible position: Amba Alagi, a mountain fortress the Duke of Aosta's remaining garrison has held past the point any relief could plausibly reach it. The question left is not whether the empire falls, every supply line to it has been severed since June 1940, but on what terms the men holding out at Amba Alagi surrender, and what, if anything, is worth doing with the guerrilla option some officers are proposing instead." +
+            "Italian East Africa has been cut off from resupply since Italy entered the war, and is outnumbered several times over by Commonwealth forces advancing from Kenya, Sudan and British Somaliland at once. Five years after the conquest that made Mussolini's imperial name, Ethiopia, Eritrea and Italian Somaliland have been shrinking for months towards their last defensible position. It is Amba Alagi, a mountain fortress the Duke of Aosta's remaining garrison has held past the point any relief could reach it. The question left is not whether the empire falls, every supply line to it has been severed since June 1940, but on what terms the men holding out at Amba Alagi surrender, and what, if anything, is worth doing with the guerrilla option some officers are proposing instead." +
             (flags.forkEastAfricaSlow
-              ? " The converging Commonwealth columns are, by every report reaching this desk, behind their own schedule: supply trouble across Kenya and Sudan, apparently, though nobody here can confirm why. Amba Alagi's position hasn't changed. What might be worth doing with the extra time is a genuinely open question."
+              ? " By every report reaching this desk, the converging Commonwealth columns are behind their own schedule. It seems to be supply trouble across Kenya and the Sudan, though nobody here can confirm why. Amba Alagi's position hasn't changed. What might be worth doing with the extra time is a genuinely open question."
               : ""),
           choices: [
             {
@@ -1540,7 +1540,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 0 },
               next: "convoyWarMalta41",
               outcome:
-                "What happened: Amba Alagi surrenders on May 19, 1941, after a defence the British commander accepting it publicly praised, and the Duke of Aosta is granted the formal honours of war, allowed to keep his sword, in recognition of a stand that outlasted every reasonable estimate of how long it could hold. Italy's colonial empire, conquered in 1936, is entirely gone within a year of the wider war reaching it, and the Duke himself dies in British captivity in Kenya the following March, of tuberculosis and exhaustion.",
+                "What happened. Amba Alagi surrenders on 19 May 1941, after a defence the British commander accepting it publicly praised, and the Duke of Aosta is granted the formal honours of war, allowed to keep his sword, in recognition of a stand that outlasted every reasonable estimate of how long it could hold. Italy's colonial empire, conquered in 1936, is entirely gone within a year of the wider war reaching it, and the Duke himself dies in British captivity in Kenya the following March, of tuberculosis and exhaustion.",
             },
             {
               label: "Order remaining forces to scatter and fight on as guerrillas rather than surrender the position",
@@ -1561,7 +1561,7 @@
                   setFlags: { eastAfricaGuerrilla: "traction" },
                   impact: { manpower: -2, fuel: 0, initiative: 1 },
                   outcome:
-                    "Closer to the small-scale version some Italian officers did pursue historically, but organised rather than left to isolated initiative: scattered units link up into a genuine holdout campaign in Ethiopia's highlands, tying down a Commonwealth garrison commitment large enough that London notices it on a theatre balance sheet, even if never large enough to matter to North Africa or Europe.",
+                    "This is close to the small-scale resistance some Italian officers really did attempt, but organised and not left to isolated initiative. Scattered units link up into a real holdout campaign in the Ethiopian highlands, tying down a Commonwealth garrison big enough for London to notice, though never big enough to matter to North Africa or Europe.",
                 },
                 {
                   weight: 100 - (modWeight(35, meters.initiative) + (flags.forkEastAfricaSlow ? 20 : 0)),
@@ -1569,7 +1569,7 @@
                   setFlags: { eastAfricaGuerrilla: "fizzle" },
                   impact: { manpower: -2, fuel: 0, initiative: 0 },
                   outcome:
-                    "What the order produces without the coordination a real guerrilla campaign needs: isolated bands hunted down piecemeal over the following months, at a cost in men the formal surrender this course was meant to avoid ends up paying anyway, in smaller instalments and without even the honours of war Amba Alagi's actual garrison received. The theatre Britain would need to reinforce to answer a real threat here is one it can spare troops in far more easily than North Africa or Europe regardless of how this played out.",
+                    "Without the coordination a real guerrilla campaign needs, the order produces isolated bands, hunted down one by one over the following months. This course was meant to avoid a formal surrender, and it pays the cost in men anyway, in smaller instalments and without even the honours of war that the real garrison of Amba Alagi received. The theatre Britain would need to reinforce to answer a real threat here is one it can spare troops in far more easily than North Africa or Europe regardless of how this played out.",
                 },
               ],
             },
@@ -1583,22 +1583,22 @@
           historicalRecord: true,
           situation:
             (flags.malta40 === "fell"
-              ? "Malta itself is not this planning season's question: the island fell to the 1940 invasion and has been an Italian garrison and forward base for a year now. Every division Rommel and the Italian formations alongside him need in Libya crosses a sea that base, not a hostile one, now sits astride, and the convoy losses that once ran as high as a third of everything shipped have fallen with it. What is still live is what a year of holding a captured island, rather than merely reducing one, is for."
-              : "Every division Rommel and the Italian formations alongside him need in Libya has to cross a sea Malta sits in the middle of, within easy range of British air and submarine forces the island keeps supplied and rearmed specifically to interdict that traffic. Convoy losses are running so high that in some months barely half the fuel and equipment shipped reaches North Africa. The question facing Comando Supremo's planners is where to spend the escorts and aircraft they have: on protecting the convoys directly, or on the Malta invasion that would remove the problem at its source (Operation Hercules, on the planning table since 1940 and never yet ordered).") +
+              ? "Malta itself is not this planning season's question. The island fell to the 1940 invasion and has been an Italian garrison and forward base for a year now. Every division Rommel and the Italian formations alongside him need in Libya crosses a sea that base, not a hostile one, now sits astride, and the convoy losses that once ran as high as a third of everything shipped have fallen with it. What is still live is what a year of holding a captured island, rather than merely reducing one, is for."
+              : "Every division Rommel and the Italian formations alongside him need in Libya has to cross a sea Malta sits in the middle of, within easy range of British air and submarine forces the island keeps supplied and rearmed specifically to interdict that traffic. Convoy losses are running so high that in some months barely half the fuel and equipment shipped reaches North Africa. Comando Supremo's planners have to decide where to spend the escorts and aircraft they have. They can protect the convoys directly, or invade Malta and remove the problem at its source with Operation Hercules, which has been in the plans since 1940 and never yet ordered.") +
             (flags.malta40 === "held"
-              ? " This is the same argument this staff already had in 1940: the attempted invasion that autumn was thrown back, and a year of hardening on the island since is the cost of a gamble that didn't pay off."
+              ? " This staff had the same argument in 1940. The invasion attempted that autumn was thrown back, and the year the island has had to dig in since is the price of an attempt that failed."
               : flags.medStrategy === "egypt"
-              ? " Egypt was named the priority back in 1940, over this exact island: a choice this month's convoy losses are the running bill for."
+              ? " Egypt was named the priority in 1940, ahead of this same island, and this month's convoy losses are the running bill for that choice."
               : "") +
             (flags.eastAfrica === "guerrilla" ? (flags.eastAfricaGuerrilla === "traction" ? " Italian East Africa's last defenders are still tying down a Commonwealth garrison commitment in the highlands, a fact this planning has to account for even if only at the margins." : " Italian East Africa's last defenders scattered into the highlands rather than surrender outright, a decision this planning doesn't need to account for one way or the other.") : " Italian East Africa's last defenders have already surrendered on terms, the empire entirely gone before this season's Mediterranean planning even begins.") +
             (flags.forkMaltaWeak
-              ? " Convoy losses this month are, unusually, running below every recent estimate: escort commanders report unusually light interference from the island's air and submarine forces, though naval staff aren't yet prepared to call it durable."
+              ? " Convoy losses this month are running below every recent estimate. Escort commanders report unusually light interference from the island's aircraft and submarines, though the naval staff are not yet ready to call it lasting."
               : "") +
             (flags.forkFleetFast
               ? " The battle line Taranto crippled is back in service faster than the historical repair schedule ever managed, and the extra hulls available for escort duty are one more reason this quarter's convoy numbers look better than the historical record."
               : "") +
             (flags.gibraltarTaken === "success"
-              ? " One change dwarfs everything else in this quarter's convoy report: with Gibraltar closed and Force H gone from the equation entirely, the western Mediterranean is no longer a British-patrolled sea at all, and losses to Libya-bound shipping are a fraction of what any prewar staff estimate assumed this war would cost."
+              ? " One change outweighs everything else in this quarter's convoy report. With Gibraltar closed and Force H gone altogether, the western Mediterranean is no longer a sea the British patrol at all, and losses on the Libya run are a fraction of what any pre-war staff estimate expected this war to cost."
               : ""),
           choices: [
             {
@@ -1613,12 +1613,12 @@
               impact: { manpower: 0, fuel: 1, initiative: 0 },
               next: flags.malta40 === "fell" ? "maltaRetake41" : "rommelAdvance41",
               outcome: flags.malta40 === "fell"
-                ? "With Malta already Italian, this is simply the dividend of the 1940 gamble collected in full: escort losses that a year ago ran as high as a third of everything shipped are, with the island's air and submarine forces no longer contesting the route, a fraction of that: Rommel's army fights this season better supplied than at any point in the historical campaign."
-                : "The choice that was, in effect, made by default historically: Hercules was planned, argued over, and repeatedly deferred until the strategic moment for it had passed, while escort commitments absorbed whatever resources were available. Convoy losses stay severe but Libya-bound tonnage improves somewhat over the campaign's worst months, at the cost of Malta remaining the persistent, self-renewing problem this choice was meant to manage rather than solve.",
+                ? "With Malta already Italian, the convoys simply collect what the 1940 invasion bought. A year ago escort losses ran as high as a third of everything shipped. With the island's aircraft and submarines no longer fighting for the route, they are a fraction of that, and Rommel's army fights this season better supplied than at any point in the real campaign."
+                : "In the real war this choice was made by default. Hercules was planned, argued over, and repeatedly deferred until the strategic moment for it had passed, while escort commitments absorbed whatever resources were available. Convoy losses stay severe but Libya-bound tonnage improves somewhat over the campaign's worst months, at the cost of Malta remaining the persistent, self-renewing problem this choice was meant to manage rather than solve.",
             },
             {
               label: flags.malta40 === "fell"
-                ? "Garrison and fortify Malta against a British attempt to retake it, rather than banking on the convoy gains alone"
+                ? "Garrison and fortify Malta against a British attempt to retake it, instead of relying on the convoy gains alone"
                 : "Push to finally execute the Malta invasion: remove the base rather than keep escorting around it",
               advisor: flags.malta40 === "fell"
                 ? { name: "Cavallero", position: "Malta is held because it was taken when weak, the Royal Navy has spent a year deciding whether taking it back is worth the fleet action, and it is better not to be unready when it decides." }
@@ -1627,8 +1627,8 @@
               impact: { manpower: -2, fuel: -2, initiative: 1 },
               next: flags.malta40 === "fell" ? "maltaRetake41" : "herculesExecution41",
               outcome: flags.malta40 === "fell"
-                ? "A real commitment of manpower and material to a garrison and fortification effort the historical war never had reason to build, because the historical war never held the island this long. What it buys is insurance against the one thing that could undo 1940's gamble a year later: a Royal Navy and RAF effort to take the island back outright, rather than merely raid around it."
-                : "The operation historians have argued about ever since: Hercules required German airborne forces, landing craft, and air cover Italy could not generate alone, and every serious postwar wargame of the plan splits on whether it would have succeeded even fully resourced, given Malta's defences and the British fleet still able to contest the crossing. Attempting it here draws resources directly away from Rommel's own offensive timetable in the same season, a trade the North African front will notice regardless of how the invasion itself turns out.",
+                ? "A real commitment of manpower and material to a garrison and fortification effort the historical war never had reason to build, because the historical war never held the island this long. What it buys is insurance against the one thing that could undo the 1940 invasion a year later, a Royal Navy and RAF effort to take the island back outright instead of merely raiding round it."
+                : "Historians have argued about this operation ever since. Hercules needed German airborne forces, landing craft and air cover that Italy could not provide alone, and post-war studies of the plan divide on whether it would have succeeded even with all of that, given Malta's defences and a British fleet still able to contest the crossing. Attempting it here draws resources directly away from Rommel's own offensive timetable in the same season, a trade the North African front will notice regardless of how the invasion itself turns out.",
             },
           ],
         };
@@ -1639,9 +1639,9 @@
           title: "The Plan Without the Parts It Needs",
           historicalRecord: false,
           situation:
-            "Authorisation is not the same thing as an army. Comando Supremo's own planning staff, ordered to turn Hercules from a paper option into a landing date, runs immediately into the arithmetic the operation has never solved: a Malta assault needs a parachute and glider lift considerably larger than anything the Regia Aeronautica can generate on its own, landing craft the navy has never built in the numbers required, and air cover to suppress an island garrison that has spent a year hardening against this. Berlin's own airborne assets and transport aircraft, the pieces that make the plan theoretically workable, are, this autumn, entirely committed to an eastern campaign that has just reached the gates of Moscow, with nothing to spare for a Mediterranean island regardless of what Rome has authorised on its own initiative." +
+            "Authorisation is not an army. Comando Supremo's planning staff, ordered to turn Hercules from a paper option into a landing date, meets at once the problem the operation has never solved. An assault on Malta needs a much bigger lift of paratroops and gliders than the Regia Aeronautica can provide on its own, landing craft the navy has never built in the numbers needed, and air cover to suppress a garrison that has spent a year preparing for exactly this. Berlin's airborne troops and transport aircraft, the pieces that would make the plan workable, are all committed this autumn to an eastern campaign that has just reached the gates of Moscow. There is nothing to spare for a Mediterranean island, whatever Rome has authorised on its own initiative." +
             (flags.forkMaltaWeak
-              ? " Whatever eased the convoy losses a season ago hasn't changed this arithmetic in the slightest: Hercules still needs an army it doesn't have, regardless of how the shipping numbers looked at the time."
+              ? " Whatever eased the convoy losses a season ago has changed none of this. Hercules still needs an army it does not have, whatever the shipping figures looked like at the time."
               : ""),
           choices: [
             {
@@ -1653,7 +1653,7 @@
               impact: { manpower: -2, fuel: -2, initiative: 0 },
               next: "rommelAdvance41",
               outcome:
-                "A scaled-down Hercules, run without the German lift the original plan assumed, is close to the worst version of the wargame's own pessimistic branch: an undersized airborne element against a garrison hardened for this scenario, and a naval escort exposed to a Royal Navy and RAF Malta hasn't stopped resupplying all year. What was attempted here at real cost in men and shipping was, in the actual historical planning record, precisely the version Italian staff officers themselves argued against. This run gets to find out firsthand rather than read the postwar verdict.",
+                "A scaled-down Hercules, run without the German lift the original plan assumed, comes close to the worst case of the pessimists. An undersized airborne force goes in against a garrison hardened for exactly this, and the naval escort is exposed to a Royal Navy that has kept Malta supplied all year. What was attempted here at real cost in men and shipping was, in the real planning record, the very version that Italian staff officers argued against. This run gets to find out firsthand rather than read the post-war verdict.",
               uncertain: [
                 {
                   weight: modWeight(25, meters.fuel),
@@ -1662,7 +1662,7 @@
                   impact: { manpower: -2, fuel: 1, initiative: 1 },
                   next: "maltaRetake41",
                   outcome:
-                    "The wargame's own pessimistic consensus turns out not to be destiny: the undersized lift and a garrison spread thinner than the year's hardening suggested combine into a result the postwar analysts who studied this exact scenario mostly didn't credit: Malta falls to an assault fully half the historical Herkules plan's own minimum requirement. The convoy war to Libya transforms overnight, at a paratrooper and landing-craft cost this scaled-down force feels considerably more than the joint German-Italian version would have.",
+                    "The pessimism of the war games is not fate. The lift is too small, but the garrison is spread thinner than a year of preparation suggested, and the result is one that most post-war analysts of the scenario did not allow for. Malta falls to an assault force half the size of the minimum the real Herkules plan called for. The convoy war to Libya changes overnight, though the losses in paratroops and landing craft fall much harder on this smaller force than they would have on the joint German and Italian one.",
                 },
                 {
                   weight: 100 - modWeight(25, meters.fuel),
@@ -1670,7 +1670,7 @@
                   setFlags: { herculesResult: "held" },
                   impact: { manpower: -2, fuel: -2, initiative: -1 },
                   outcome:
-                    "The likelier and, on the numbers alone, always the more probable outcome: an undersized airborne element with no realistic prospect of overwhelming a garrison hardened for this scenario, thrown back at a cost in men and shipping that buys nothing strategically. Malta's garrison spends the aftermath as it spent every other reprieve this war offered it: hardening further, and continuing to cost the Africa-bound convoys everything the escort-first choice was always going to cost them regardless.",
+                    "On the numbers alone, this was always the likelier outcome. An undersized airborne force with no real prospect of overwhelming a garrison hardened for exactly this is thrown back, at a cost in men and shipping that buys nothing. Malta's garrison spends the aftermath as it spent every other reprieve this war gave it, digging in further and costing the convoys to Africa everything the escort-first choice was always going to cost them.",
                 },
               ],
             },
@@ -1682,7 +1682,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "rommelAdvance41",
               outcome:
-                "The honest, if deflating, answer: Hercules stands down for a second time, for the same reason it stood down the first: the plan was never Italy's to execute alone, and the ally whose assets it depends on has its own, larger war absorbing every spare transport aircraft and glider this particular autumn. Malta's garrison spends the reprieve as it spent every other one this war offered it: hardening further, and continuing to cost the Africa-bound convoys everything the escort-first choice was ever going to cost them regardless.",
+                "Hercules is stood down a second time, for the same reason as the first. Italy could never carry out the plan alone, and the ally whose transport aircraft and gliders it depends on is using every one of them this autumn in its own, larger war. Malta's garrison uses the reprieve as it has used every other one this war gave it. It digs in further, and it keeps costing the convoys to Africa what the escort-first choice was always going to cost them.",
             },
           ],
         };
@@ -1693,13 +1693,13 @@
           title: "The Island Britain Won't Write Off",
           historicalRecord: false,
           situation:
-            "The scale of what the documented war record shows Britain spending to keep Malta merely supplied, never mind holding it outright, is the baseline this command's own intelligence staff keeps returning to: Pedestal-scale relief convoys run at appalling cost, entire submarine flotillas and fighter squadrons committed to one island, a George Cross awarded to its population for enduring a siege the Admiralty never seriously considered simply conceding. That was the response to a Malta merely being starved. A Malta lost is, by every reading this staff can produce, a different order of British problem entirely, and Force H, the Mediterranean Fleet, and whatever carrier air power London can free up are the obvious instruments of getting it back." +
+            "This command's intelligence staff keep coming back to what Britain spent in the real war just to keep Malta supplied, let alone to hold it. Relief convoys on the scale of Pedestal were run at appalling cost, whole submarine flotillas and fighter squadrons were committed to one island, and its people were awarded the George Cross for enduring a siege the Admiralty never seriously thought of giving up. That was the response to a Malta merely being starved. A Malta lost is, by every reading this staff can produce, a different order of British problem entirely, and Force H, the Mediterranean Fleet, and whatever carrier air power London can free up are the obvious instruments of getting it back." +
             (flags.maltaQuestion === "garrison"
               ? " A year of deliberate fortification, the choice made when this staff first took the island, means the defences being tested now are not the ones Britain's own planners would have assumed when they last held it."
               : flags.maltaQuestion === "escort"
-              ? " The defences now being tested are close to whatever was captured intact in 1940: this command spent the intervening year on the convoy war instead of the garrison, and that choice is about to be billed."
+              ? " The defences now being tested are close to whatever was captured intact in 1940. This command spent the year since on the convoy war instead of the garrison, and that choice is about to be paid for."
               : "") +
-            " The question is not whether Britain tries. It is how much of this command's own fleet and air strength gets committed to making sure the attempt fails.",
+            " Whether Britain will try is not in doubt. It is how much of this command's own fleet and air strength gets committed to making sure the attempt fails.",
           choices: [
             {
               label: "Reinforce the garrison and air defences now, at the fleet's continued expense: hold what was taken",
@@ -1708,7 +1708,7 @@
               impact: { manpower: -1, fuel: -2, initiative: 1 },
               next: "rommelAdvance41",
               outcome:
-                "A real, continuing commitment rather than a one-time cost: fighter squadrons, coastal artillery, and the shipping to keep both supplied are held back from the desert war specifically to answer a British effort this staff is confident is coming, whatever it ends up costing Rommel's own timetable in the meantime.",
+                "It is a continuing commitment, not a one-off cost. Fighter squadrons, coastal artillery and the shipping to keep both supplied are held back from the desert war to meet a British effort this staff is sure is coming, whatever that costs Rommel's timetable in the meantime.",
               uncertain: [
                 {
                   weight: modWeight(
@@ -1719,7 +1719,7 @@
                   setFlags: { maltaRetaken: false },
                   impact: { manpower: -1, fuel: -1, initiative: 1 },
                   outcome:
-                    "Whatever Britain commits to this, and the documented pattern of effort spent on a Malta it never even lost suggests it is substantial, the reinforced defences hold. The convoy war to Libya stays rewritten in Rome's favour, and this command has now twice done what the historical war never once required of it: taken the island, and then kept it.",
+                    "Whatever Britain commits to this, and the documented pattern of effort spent on a Malta it never even lost suggests it is substantial, the reinforced defences hold. The convoy war to Libya stays in Rome's favour, and this command has now done twice what the real war never once asked of it, taking the island and then keeping it.",
                 },
                 {
                   weight: 100 - modWeight(
@@ -1730,7 +1730,7 @@
                   setFlags: { maltaRetaken: true },
                   impact: { manpower: -2, fuel: -2, initiative: -1 },
                   outcome:
-                    "The documented war's own verdict on how much Britain will spend to control this particular island reasserts itself: a combined Force H and Mediterranean Fleet operation, backed by carrier air power this command's own reinforcements can't match, retakes Malta in a hard-fought amphibious and naval campaign. Everything the 1940 gamble bought is spent retrieving it back for Britain: the convoy war to Libya reverts to the same submarine- and air-harassed arithmetic the historical campaign never escaped, on a supply line now additionally strained by whatever this defence cost outright.",
+                    "The real war showed how much Britain would spend to hold this island, and it shows again. A combined operation by Force H and the Mediterranean Fleet, with carrier aircraft that this command's reinforcements cannot match, retakes Malta in a hard amphibious and naval campaign. Everything the 1940 invasion gained is spent and lost again. The convoy war to Libya goes back to the same harassment by submarines and aircraft that the real campaign never escaped, on a supply line now strained further by whatever the defence cost.",
                 },
               ],
             },
@@ -1741,7 +1741,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "rommelAdvance41",
               outcome:
-                "The cheaper bet, and the more exposed one: whatever garrison and air strength is already on the island is what answers a British effort, with nothing further diverted from the desert war to reinforce it. What this saves Rommel's own supply picture this season, it risks on the island itself.",
+                "It is the cheaper choice, and the more exposed one. Whatever garrison and air strength is already on the island meets the British effort, with nothing more diverted from the desert war to reinforce it. What this saves Rommel's own supply picture this season, it risks on the island itself.",
               uncertain: [
                 {
                   weight: modWeight(
@@ -1752,7 +1752,7 @@
                   setFlags: { maltaRetaken: false },
                   impact: { manpower: -1, fuel: 0, initiative: 0 },
                   outcome:
-                    "The minimal-investment bet pays off, against a real risk this staff knew it was running: whatever was already on the island in 1940 or 1941 proves enough, this time, to see off a British effort that, by every reading of how much London historically spent chasing far smaller Mediterranean objectives, was unlikely to be a token one.",
+                    "The minimal commitment works, against a real risk this staff knew it was running. Whatever was already on the island in 1940 or 1941 proves enough, this time, to see off a British effort that, by every reading of how much London historically spent chasing far smaller Mediterranean objectives, was unlikely to be a token one.",
                 },
                 {
                   weight: 100 - modWeight(
@@ -1763,7 +1763,7 @@
                   setFlags: { maltaRetaken: true },
                   impact: { manpower: -1, fuel: -1, initiative: -1 },
                   outcome:
-                    "The cheaper bet fails the way the odds always said it might: a garrison never reinforced past what 1940 or 1941 originally left there gives a determined Force H and Mediterranean Fleet operation the opening the documented British commitment to this island suggests it would take. Malta reverts to Britain, and the desert war's convoy arithmetic reverts with it: the fleet and fuel saved by not reinforcing the island are, in the event, saved for nothing this command can still spend.",
+                    "The cheaper choice fails as the odds always said it might. A garrison never reinforced beyond what was left there in 1940 or 1941 gives a determined operation by Force H and the Mediterranean Fleet the opening that Britain's real commitment to the island suggests it would take. Malta goes back to Britain, and the convoys to the desert go back to their old losses. The ships and fuel saved by not reinforcing the island turn out to have been saved for nothing this command can still use.",
                 },
               ],
             },
@@ -1776,9 +1776,9 @@
           title: "Command in the Desert",
           historicalRecord: true,
           situation:
-            "The British Crusader offensive in November pushed Rommel's German-Italian force out of Cyrenaica as decisively as Compass did a year earlier. Just as quickly, a resupplied and reorganised Axis force under Rommel has counterattacked in January and retaken most of the same ground: a seesaw that has now swung twice in thirteen months. What sits underneath the territorial back-and-forth is a command relationship that has never been cleanly settled: Rommel, technically subordinate to Italian theatre command under Bastico, in practice makes operational decisions on his own initiative and informs Rome or Bastico's headquarters after the fact more often than before it." +
+            "The British Crusader offensive in November pushed Rommel's German-Italian force out of Cyrenaica as decisively as Compass did a year earlier. Just as quickly, a resupplied and reorganised Axis force under Rommel has counter-attacked in January and retaken most of the same ground. The seesaw has now swung twice in thirteen months. Under the back-and-forth over ground lies a command relationship that has never been cleanly settled. Rommel, formally subordinate to the Italian theatre command under Bastico, makes operational decisions on his own and more often tells Rome or Bastico's headquarters afterwards than before." +
             (flags.forkEastAfricaSlow
-              ? " One quiet side effect of East Africa's longer holdout is on this desk too: the Commonwealth divisions it kept occupied through the autumn are, by every order-of-battle estimate Comando Supremo can get its hands on, still not among the reinforcements this front has had to face this round."
+              ? " One quiet side effect of East Africa's longer holdout is on this desk too. The Commonwealth divisions it kept occupied through the autumn are, by every order-of-battle estimate Comando Supremo can get its hands on, still not among the reinforcements this front has had to face this round."
               : ""),
           choices: [
             {
@@ -1790,18 +1790,18 @@
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "tobruk42",
               outcome:
-                "An assertion of the nominal chain of command slows Rommel's characteristic speed of decision, the trait that produced both his biggest gains and his worst overextensions, in exchange for operations that at least nominally answer to Rome rather than to a German field marshal's own read of the map. Whether this produces a more sustainable campaign or simply a slower one that still runs out of fuel at the same rate is a question this front's supply arithmetic, not its chain of command, will ultimately answer.",
+                "Holding Rommel to the formal chain of command slows the quick decisions that produced both his biggest gains and his worst overreaches, and in return operations at least formally answer to Rome and not to a German field marshal's own reading of the map. Whether that makes a more sustainable campaign, or only a slower one that still runs out of fuel just as fast, will be settled by the supply line, not the chain of command.",
             },
             {
               label: "Accept the de facto arrangement: Rommel's operational initiative has produced results Italian command alone hadn't",
-              advisor: { name: "Cavallero", position: "However irregular the arrangement looks on paper, Rommel has retaken Cyrenaica twice as fast as the staff planning projected, and a working method will not be interrupted to enforce a formality." },
+              advisor: { name: "Cavallero", position: "However irregular the arrangement looks, Rommel has retaken Cyrenaica twice as fast as the staff planned, and a method that works will not be interrupted to enforce a formality." },
               historical: true,
               setFlags: { desertCommand: "defer", trust: (flags.trust || 0) + (1) },
               trustDelta: 1,
               impact: { manpower: 0, fuel: 0, initiative: 1 },
               next: "tobruk42",
               outcome:
-                "What happened, more or less: Bastico's nominal authority over Rommel was real on paper and only intermittently exercised in practice, a friction historians of the campaign return to repeatedly as an example of an alliance winning battles while never quite resolving who was in charge of winning them. The desert campaign's tempo stays fast; the cost of that tempo, in fuel this theater's supply line can never quite deliver enough of, keeps compounding underneath every gain either army books on the map.",
+                "More or less what happened. Bastico's authority over Rommel was formal and only now and then used. Historians of the campaign keep coming back to it as the case of an alliance that won battles without ever settling who was in charge of winning them. The desert campaign stays fast. The cost of that speed, in fuel this theatre's supply line can never quite deliver, keeps mounting under every gain either army marks on the map.",
             },
           ],
         };
@@ -1812,11 +1812,11 @@
           title: "The Fall of Tobruk",
           historicalRecord: true,
           situation:
-            "Tobruk withstood an eight-month siege in 1941 and became, in the process, something close to a symbol of Commonwealth resistance in the desert war. This time the garrison (mostly South African, reinforced hastily) falls in a single day's assault, June 21, 1942, yielding over 30,000 prisoners and, more consequentially for the Axis supply picture, enormous captured stocks of fuel and vehicles the desert campaign has never once had enough of. Rommel, newly promoted to Field Marshal on the strength of this single battle, wants to press the advantage immediately into Egypt rather than pause at the Libyan frontier the original campaign plan called a stopping point." +
+            "Tobruk withstood an eight-month siege in 1941 and became, in the process, something close to a symbol of Commonwealth resistance in the desert war. This time the garrison (mostly South African, reinforced hastily) falls in a single day's assault, 21 June 1942, yielding over 30,000 prisoners and, more consequentially for the Axis supply picture, enormous captured stocks of fuel and vehicles the desert campaign has never once had enough of. Rommel, newly promoted to Field Marshal on the strength of this single battle, wants to press the advantage immediately into Egypt rather than pause at the Libyan frontier the original campaign plan called a stopping point." +
             (flags.herculesResult === "fell" && !flags.maltaRetaken
-              ? " Whatever this pursuit spends, it spends against a supply line no longer bled by Malta: the convoys behind Tobruk are the fullest this desert war has seen."
+              ? " Whatever this pursuit spends, it spends with a supply line no longer bled by Malta, and the convoys behind Tobruk are the fullest this desert war has seen."
               : flags.maltaRetaken
-              ? " Whatever this pursuit spends, it spends against a supply line bled by Malta all over again: the island Rome once held and then lost back to Britain is as much of a problem for this desert war as it was before 1940's gamble was ever attempted, on top of everything spent taking and then losing it."
+              ? " Whatever this pursuit spends, it spends against a supply line bled by Malta all over again. The island Rome once held and then lost back to Britain is as much of a problem for this desert war as it was before the invasion of 1940, on top of everything spent taking it and losing it."
               : ""),
           choices: [
             {
@@ -1829,11 +1829,11 @@
               uncertain: [
                 {
                   weight: modWeight(55, meters.fuel),
-                  title: "Tobruk's stocks stretch exactly as far as the bet needs them to",
+                  title: "Tobruk's stocks stretch exactly as far as they need to",
                   setFlags: { tobrukPursuitResult: "reached" },
                   impact: { manpower: 0, fuel: 1, initiative: 1 },
                   outcome:
-                    "What happened: Rommel presses on past the planned stopping point, over the Egyptian frontier, and reaches El Alamein by early July: the deepest Axis advance of the North African campaign. It is also where his logistics, stretched a thousand miles from the nearest working port, run out of the margin that Tobruk's captured stocks had briefly hidden.",
+                    "What happened. Rommel pressed on past the planned stopping point, over the Egyptian frontier, and reached El Alamein in early July, the deepest Axis advance of the North African campaign. It was also where his supply lines, stretched a thousand miles from the nearest working port, ran out of the margin that the stocks captured at Tobruk had hidden for a while.",
                 },
                 {
                   weight: 100 - modWeight(55, meters.fuel),
@@ -1841,19 +1841,19 @@
                   setFlags: { tobrukPursuitResult: "stalled" },
                   impact: { manpower: -1, fuel: -1, initiative: 0 },
                   outcome:
-                    "The bet on captured fuel doesn't cover the distance this time. The spearhead outruns what Tobruk's stocks and the thousand-mile supply line behind them can deliver, well short of the historical high-water mark. A hurried, partial consolidation short of Alamein costs momentum without buying the deeper advance the momentum was spent chasing.",
+                    "Captured fuel does not cover the distance this time. The spearhead outruns what Tobruk's stocks and the thousand-mile supply line behind them can deliver, well short of the historical high-water mark. A hurried, partial consolidation short of Alamein costs momentum without buying the deeper advance the momentum was spent chasing.",
                 },
               ],
             },
             {
               label: "Halt at the Libya-Egypt frontier and consolidate before any further advance",
-              advisor: { name: "Bastico", position: "The plan agreed called this the stopping point for a reason that has not changed just because Tobruk fell faster than expected, so consolidate the supply line before spending the momentum on a deeper gamble." },
+              advisor: { name: "Bastico", position: "The agreed plan called this the stopping point for a reason that has not changed just because Tobruk fell faster than expected, so consolidate the supply line before spending the momentum on a deeper and riskier advance." },
               setFlags: { tobrukAftermath: "consolidate" },
               favor: 1,
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "alamein42",
               outcome:
-                "The cautious option Rommel's own superiors argued for and were overruled on, historically. A consolidated position at the original planned line preserves more of Tobruk's captured supplies for an eventual offensive rather than burning them on an immediate pursuit: at the cost of the operational momentum that, however unsustainably, carried the historical advance to within seventy miles of Alexandria before it finally stalled on its own exhausted logistics anyway.",
+                "The cautious option Rommel's own superiors argued for and were overruled on, historically. Consolidating on the original planned line keeps more of the supplies captured at Tobruk for a later offensive instead of burning them on an immediate pursuit. The cost is the momentum that, however unsustainably, carried the real advance to within seventy miles of Alexandria before it stalled on its own exhausted supply lines anyway.",
             },
           ],
         };
@@ -1864,14 +1864,14 @@
           title: "El Alamein",
           historicalRecord: true,
           situation:
-            "The Axis advance stopped for good in July at a narrow, sixty-kilometre gap between the Mediterranean coast and the impassable Qattara Depression: the one stretch of desert too narrow for the usual open-flank manoeuvre either side has relied on for two years of seesaw campaigning. Montgomery's Eighth Army has spent three months building a materiel advantage in tanks, aircraft, and above all fuel that Rommel's own supply line" +
+            "The Axis advance stopped for good in July in a gap some sixty kilometres wide between the Mediterranean coast and the impassable Qattara Depression. It is the one stretch of desert too narrow for the open-flank manoeuvre both sides have relied on through two years of seesaw campaigning. Montgomery's Eighth Army has spent three months building a materiel advantage in tanks, aircraft, and above all fuel that Rommel's own supply line" +
             (flags.herculesResult === "fell" && !flags.maltaRetaken
               ? ", running a thousand miles from the nearest working port but no longer bled by a Malta this command neutralised a year ago,"
               : flags.maltaRetaken
-              ? ", running a thousand miles from the nearest working port and bled by a Malta Britain fought hard to take back: the 1940 gamble's dividend spent almost as soon as it was collected,"
+              ? ", running a thousand miles from the nearest working port and bled again by a Malta that Britain fought hard to take back, the gains of the 1940 invasion spent almost as soon as they were won,"
               : ", still running the same thousand-mile gauntlet past Malta's aircraft and submarines,") +
-            " has no way to match. The battle about to be fought here is not one either theatre command has much room left to shape tactically; it is a battle the two sides' respective supply arithmetic has already substantially decided in advance." +
-            (flags.tobrukAftermath === "pursue" ? (flags.tobrukPursuitResult === "stalled" ? " This is the army whose pursuit past Tobruk ran out of captured fuel before reaching this line: it arrives here already thinner for it." : " This is the same army that spent Tobruk's captured fuel chasing this frontier back in June.") : " This is the army that chose to consolidate rather than chase Tobruk's momentum back in June."),
+            " has no way to match. Neither theatre command has much room left to shape the battle about to be fought here. The supply position of each side has very largely decided it already." +
+            (flags.tobrukAftermath === "pursue" ? (flags.tobrukPursuitResult === "stalled" ? " This is the army whose pursuit past Tobruk ran out of captured fuel before reaching this line. It arrives here already thinner for it." : " This is the same army that spent Tobruk's captured fuel chasing this frontier back in June.") : " This is the army that chose to consolidate rather than chase Tobruk's momentum back in June."),
           choices: [
             {
               label: "Fight the defensive battle as planned: trust the Alamein line's fortifications to absorb the assault",
@@ -1881,7 +1881,7 @@
               impact: { manpower: -1, fuel: -1, initiative: 0 },
               next: "torchTunisia42",
               outcome:
-                "What happened: twelve days of attritional fighting break the Axis line by early November. A headlong retreat of 1,500 miles follows, across Libya and into Tunisia. It is the beginning of the end in North Africa, decided as much by the fuel convoys that never arrived as by the fighting.",
+                "What happened. Twelve days of attrition break the Axis line by early November. A headlong retreat of 1,500 miles follows, across Libya and into Tunisia. It is the beginning of the end in North Africa, decided as much by the fuel convoys that never arrived as by the fighting.",
             },
             {
               label: "Order a fighting withdrawal before the line is fully committed: preserve the army rather than the ground",
@@ -1891,7 +1891,7 @@
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "torchTunisia42",
               outcome:
-                "A deliberate early withdrawal concedes the same ground the historical battle eventually lost anyway, without first spending twelve days of attritional casualties defending a line the fuel arithmetic never gave it a real chance to hold. What it preserves is a somewhat more intact force reaching Tunisia: the same eventual destination the historical retreat also reached, just with fewer of the men and less of the equipment burned proving the line couldn't be held.",
+                "A deliberate early withdrawal gives up the same ground the real battle lost anyway, without first spending twelve days of casualties defending a line that the fuel position never gave a real chance of holding. What it keeps is a somewhat more intact force reaching Tunisia. The real retreat ended there too, but this one gets there having burned fewer men and less equipment proving the line could not be held.",
             },
           ],
         };
@@ -1902,11 +1902,11 @@
           title: "Torch and the Race for Tunisia",
           historicalRecord: true,
           situation:
-            "Anglo-American landings across French North Africa on November 8 have opened an entirely new front behind the retreating Axis army at the moment it can least afford one: Vichy French forces in Algeria and Morocco largely stop resisting within days, and the picture in the Mediterranean has turned over. Rommel's army is no longer retreating towards safety. It is squeezed between Montgomery's pursuit from the east and a fresh Allied army landing to the west, and only Tunisia's mountains offer a pocket that might be defended." +
+            "Anglo-American landings across French North Africa on 8 November have opened a whole new front behind the retreating Axis army just when it can least afford one. Vichy French forces in Algeria and Morocco largely stop resisting within days, and the picture in the Mediterranean has turned over. Rommel's army is no longer retreating towards safety. It is squeezed between Montgomery's pursuit from the east and a fresh Allied army landing to the west, and only Tunisia's mountains offer a pocket that might be defended." +
             (flags.herculesResult === "fell" && !flags.maltaRetaken
-              ? " One thing this crossing has that the historical Sicilian Strait run never did: Malta, sitting directly across the shortest route to Tunisia, is this command's own base rather than a British one: every convoy runs it without the air and submarine interdiction that historically made this exact crossing as costly as it was."
+              ? " This crossing has one thing the real run across the Sicilian Strait never had. Malta lies right across the shortest route to Tunisia, and it is this command's own base, not a British one, so every convoy makes the passage without the air and submarine attacks that made this crossing so costly in the real war."
               : flags.maltaRetaken
-              ? " The Sicilian Strait crossing runs past a Malta this command once held and then lost back to Britain: interdiction from the island is, if anything, sharper than the historical baseline, the garrison there fighting a war it has personal cause to make expensive."
+              ? " The crossing of the Sicilian Strait runs past a Malta this command once held and then lost back to Britain. Attacks from the island are, if anything, sharper than in the real war, since the garrison there has personal cause to make this war expensive."
               : "") +
             // Round 15 (battle #4 echo): the Alam Halfa key battle's own detail, not a fork —
             // this node's own framing (a retreating army squeezed from both sides) is the fixed
@@ -1930,8 +1930,8 @@
                   setFlags: { tunisiaCrossing: "held" },
                   impact: { manpower: 1, fuel: -1, initiative: 0 },
                   outcome: flags.herculesResult === "fell" && !flags.maltaRetaken
-                    ? "An Italian-held Malta makes the difference the historical crossing never had: without the island's air and submarine forces contesting the Strait, reinforcement, including Messe's newly formed First Italian Army, arrives close to complete, building a defensive position in Tunisia's mountains considerably stronger than the historical buildup managed on a route it never controlled at both ends."
-                    : "What happened: a substantial Axis reinforcement, including Messe's newly formed First Italian Army, does establish a real defensive position in Tunisia's mountains through the winter, holding out considerably longer than the immediate post-Torch panic in Rome and Berlin expected. What this buildup does not do is change where the campaign ends, since every reinforced division shipped into Tunisia is a division that will also be captured there when the position finally, inevitably, collapses.",
+                    ? "An Italian-held Malta makes the difference the real crossing never had. With no air or submarine forces on the island to contest the Strait, the reinforcements, Messe's newly formed First Italian Army among them, arrive nearly complete and build a defensive position in Tunisia's mountains much stronger than the real build-up managed on a route it never controlled at both ends."
+                    : "What happened. A large Axis reinforcement, including Messe's newly formed First Italian Army, does hold a real defensive position in the Tunisian mountains through the winter, and lasts much longer than Rome and Berlin expected in their panic just after Torch. What this build-up does not do is change where the campaign ends, since every division shipped into Tunisia is a division that will also be captured there when the position finally collapses, as it must.",
                 },
                 {
                   weight: 100 - modWeight(flags.herculesResult === "fell" && !flags.maltaRetaken ? 80 : 60, meters.fuel),
@@ -1940,7 +1940,7 @@
                   impact: { manpower: -1, fuel: -1, initiative: -1 },
                   outcome: flags.maltaRetaken
                     ? "Even an Italian-held Malta once, and a bitterly recaptured British one now, doesn't spare this crossing, if anything a garrison that fought to retake the island interdicts this convoy run harder than the historical baseline ever did, and the bridgehead gets built at a heavier toll than the historical buildup paid for it."
-                    : "The bridgehead gets built, at a heavier toll than the historical buildup paid. Convoys running the narrow Sicilian Strait lose a larger share of their men and matériel to an interdiction that has only grown more effective as the campaign wears on. The mountain position this reinforcement was meant to make defensible holds for a shorter, thinner winter than the real six-month defence managed: the same collapse in the end, with less to show for the men spent reaching it.",
+                    : "The bridgehead gets built, at a heavier toll than the historical buildup paid. Convoys running the narrow Sicilian Strait lose a larger share of their men and matériel to an interdiction that has only grown more effective as the campaign wears on. The mountain position this reinforcement was meant to make defensible holds for a shorter, thinner winter than the real six-month defence. The collapse comes all the same, with less to show for the men spent reaching it.",
                 },
               ],
             },
@@ -1952,7 +1952,7 @@
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "tunisiaCollapse43",
               outcome:
-                "A colder, more clear-eyed read of a position the historical buildup never fully escaped: reinforcing Tunisia bought roughly six months of delay at the cost of the men and equipment doing the buying, all of which was still eventually lost when the position collapsed regardless. Limiting the commitment and prioritising evacuation trades some of that delay for veteran units preserved to defend Italy itself, when the war's geography turns to face it directly within the year.",
+                "It is a colder, clearer view of a position the real build-up never escaped. Reinforcing Tunisia bought about six months of delay at the cost of the men and equipment that paid for it, all of which were lost anyway when the position collapsed. Limiting the commitment and prioritising evacuation trades some of that delay for veteran units preserved to defend Italy itself, when the war's geography turns to face it directly within the year.",
             },
           ],
         };
@@ -1974,7 +1974,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 0 },
               next: "homeFrontBombing43",
               outcome:
-                "What happened: the last organised Axis resistance in Tunisia surrenders on May 13, 1943. Hours before, Messe, the last Axis commander still fighting, is promoted to Field Marshal by radio, largely so that he need not surrender at a rank junior to the German commander beside him. Some 275,000 Axis troops go into captivity, a loss in prisoners alone that rivals Stalingrad's, and North Africa is entirely lost.",
+                "What happened. The last organised Axis resistance in Tunisia surrenders on 13 May 1943. Hours before, Messe, the last Axis commander still fighting, is promoted to Field Marshal by radio, largely so that he need not surrender at a rank junior to the German commander beside him. Some 275,000 Axis troops go into captivity, a loss in prisoners alone that rivals Stalingrad's, and North Africa is entirely lost.",
             },
             {
               label: "Negotiate surrender terms as soon as the position is clearly hopeless, to reduce further casualties",
@@ -1984,7 +1984,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "homeFrontBombing43",
               outcome:
-                "An earlier surrender spares some of the final week's casualties without changing the campaign's outcome in any respect that matters strategically: the same roughly 275,000 men go into Allied captivity either way, on a timeline that differs by days rather than weeks. What it does preserve, marginally, is a slightly larger share of those men returning home able-bodied whenever their captivity eventually ends.",
+                "An earlier surrender spares some of the last week's casualties without changing the result of the campaign in any way that matters strategically. The same 275,000 or so men go into Allied captivity, only days earlier. What it does preserve, marginally, is a slightly larger share of those men returning home able-bodied whenever their captivity eventually ends.",
             },
           ],
         };
@@ -1995,17 +1995,17 @@
           title: "The Home Front Under the Bombs",
           historicalRecord: true,
           situation:
-            "With North Africa lost and an Allied invasion of Sicily or the mainland clearly the next move, Allied strategic bombing of Italian cities has escalated sharply: Naples, Palermo, and industrial centres in the north are being hit with a regularity and weight the Italian air defence network, thin from three years of war and stretched further defending convoy routes, cannot meaningfully contest. Public morale, already strained by years of rationing and casualty lists, is fraying in ways the propaganda ministry's usual instruments (controlled news, patriotic radio programming) are visibly struggling to manage." +
+            "With North Africa lost and an Allied invasion of Sicily or the mainland plainly next, the Allied bombing of Italian cities has sharply escalated. Naples, Palermo and the industrial centres of the north are being hit with a regularity and weight that the Italian air defences, thin after three years of war and stretched further by defending the convoy routes, cannot seriously contest. Public morale, already strained by years of rationing and casualty lists, is fraying in ways the propaganda ministry's usual instruments (controlled news, patriotic radio programming) are visibly struggling to manage." +
             (flags.italyEntry === "declare"
-              ? " Three years ago this war was sold as a few thousand dead bought against a peace table already mostly decided: the gap between that promise and what the home front is living through under these raids is the gap this ministry's controlled news has to keep papering over."
+              ? " Three years ago this war was sold as a few thousand dead in exchange for a seat at a peace table already mostly decided. The gap between that promise and what the home front is living through under these raids is what the ministry's controlled news has to keep papering over."
               : flags.italyEntry === "wait"
               ? " Even the more reluctant version of this war's opening, a declaration argued for on readiness rather than opportunity, bought nothing the propaganda ministry can point to now; three years on, the bombs don't distinguish why the war started."
               : flags.italyEntry === "lateDeclare"
-              ? " A declaration made in the war's last days before France's armistice bought this command no readiness advantage worth mentioning by now: three years on, the bombs don't distinguish a late entry from an early one."
+              ? " A declaration made in the last days before France's armistice has bought this command no advantage in readiness worth mentioning by now. Three years on, the bombs do not distinguish a late entry from an early one."
               : flags.italyEntry === "britainOnly"
               ? " This war was never sold on a peace-table deadline at all, it was fought for Malta and Egypt from its first declared day, and three years of raids have made that distinction no easier to explain to a home front under the same bombs regardless."
               : "") +
-            " The question in front of Comando Supremo is less military than it is political: what, if anything, changes about how the war is presented and resourced at home, with an invasion of Italian soil now a matter of when rather than if.",
+            " What faces Comando Supremo is less a military matter than a political one. What, if anything, should change in how the war is presented and resourced at home, now that an invasion of Italian soil is a matter of when and not if?",
           choices: [
             {
               label: "Prioritise air defence reinforcement for the home cities over further North African-adjacent commitments",
@@ -2017,7 +2017,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "sicilyHusky43",
               outcome:
-                "Concentrating the depleted air defence network over the home cities reduces bombing losses somewhat in the weeks before the invasion lands (a real, if partial, mercy for the civilians under the raids) without changing the strategic picture in any respect that matters: the fighters and guns pulled home are also fighters and guns not defending whatever beach the Allies choose next, and that choice is coming regardless of where air defence is currently concentrated.",
+                "Concentrating the depleted air defences over the home cities reduces bombing losses somewhat in the weeks before the invasion lands, a real if partial mercy for the civilians under the raids, without changing the strategic picture in any way that matters. The fighters and guns pulled home are not defending whatever beach the Allies choose next, and that choice is coming wherever the air defences stand.",
               uncertain: [
                 {
                   weight: modWeight(55, meters.fuel),
@@ -2025,7 +2025,7 @@
                   setFlags: { homeFront43Result: "held" },
                   impact: { manpower: 0, fuel: 0, initiative: 0 },
                   outcome:
-                    "The concentrated squadrons manage, a handful of times, what the thin dispersed network never could: turning a raid back short of its target rather than merely counting the damage afterwards. It's a small mercy, and Rome notices it exists at all.",
+                    "A handful of times, the concentrated squadrons manage what the thin, scattered network never could, turning a raid back short of its target instead of just counting the damage afterwards. It's a small mercy, and Rome notices it exists at all.",
                 },
                 {
                   weight: 100 - modWeight(55, meters.fuel),
@@ -2033,7 +2033,7 @@
                   setFlags: { homeFront43Result: "overwhelmed" },
                   impact: { manpower: 0, fuel: -1, initiative: 0 },
                   outcome:
-                    "Concentration helps at the margins and not where it counts: the raids keep arriving in a weight three years of attrition left no real Italian air defence able to contest, wherever the remaining squadrons happen to be standing.",
+                    "Concentration helps at the margins and not where it counts. The raids keep coming in a weight that, after three years of attrition, no Italian air defence can contest, wherever the remaining squadrons happen to be.",
                 },
               ],
             },
@@ -2045,7 +2045,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "sicilyHusky43",
               outcome:
-                "Roughly what happened: home air defence stayed thin and dispersed through the summer of 1943, and the civilian toll from Allied bombing kept climbing largely unanswered. What the regime's propaganda instruments could not manage, whatever Mussolini's own read of the problem, was the accumulating gap between what the war's official narrative promised and what people watching their own cities burn could plainly see for themselves: a gap that would matter directly within weeks.",
+                "Roughly what happened. Home air defence stayed thin and scattered through the summer of 1943, and civilian deaths from Allied bombing went on climbing with little answer. Whatever Mussolini made of the problem, the regime's propaganda could not manage the growing gap between what the official story of the war promised and what people watching their cities burn could plainly see. Within weeks that gap would matter directly.",
             },
           ],
         };
@@ -2056,9 +2056,9 @@
           title: "The Invasion of Sicily",
           historicalRecord: true,
           situation:
-            "The largest amphibious invasion of the war to date lands on Sicily's southern coast on July 9-10, and the island's defence, a mix of static Italian coastal divisions of uneven quality and two mobile German divisions held in reserve, is overwhelmed within days rather than weeks. For the first time in the war, an Allied army is fighting on Italian soil, and the political shock in Rome is arriving faster than the military one. The Fascist Grand Council, dormant since 1939, is about to be convened, and everyone in Comando Supremo can read what that probably means." +
+            "The largest amphibious invasion of the war to date lands on Sicily's southern coast on 9 July-10, and the island's defence, a mix of static Italian coastal divisions of uneven quality and two mobile German divisions held in reserve, is overwhelmed within days rather than weeks. For the first time in the war, an Allied army is fighting on Italian soil, and the political shock in Rome is arriving faster than the military one. The Fascist Grand Council, dormant since 1939, is about to be convened, and everyone in Comando Supremo can read what that probably means." +
             (flags.homeFront43Result === "held"
-              ? " Whatever mercy the reinforced air defence bought the home cities last month, it bought nothing here: Sicily's own defences were never the beneficiary of squadrons kept over Naples and Palermo."
+              ? " Whatever mercy the reinforced air defence bought the home cities last month, it bought nothing here. The beaches of Sicily gained nothing from squadrons kept over the cities of Naples and Palermo."
               : ""),
           choices: [
             {
@@ -2070,7 +2070,7 @@
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "mussoliniCoup43",
               outcome:
-                "Close to what happened: roughly 100,000 Axis troops and much of their heavy equipment cross the Strait of Messina in the first half of August, largely unmolested by an Allied pursuit more intent on racing to Messina than on sealing the strait. From the Allied side it is one of the costlier missed chances of the Mediterranean campaign; from the Italian side, a real if modest mercy.",
+                "Close to what happened. About 100,000 Axis troops and much of their heavy equipment cross the Strait of Messina in the first half of August, largely unhindered by an Allied pursuit more intent on the race to Messina than on closing the strait. From the Allied side it is one of the costlier missed chances of the Mediterranean campaign; from the Italian side, a real if modest mercy.",
             },
             {
               label: "Order the garrison to hold Sicily as long as possible: a defence-in-place rather than an early withdrawal",
@@ -2087,7 +2087,7 @@
                   setFlags: { sicilyHoldResult: "delay" },
                   impact: { manpower: -2, fuel: 0, initiative: 1 },
                   outcome:
-                    "A rarer outcome than the garrison's own commanders expected going in: the extended defence-in-place costs the men and equipment it was always going to cost, but this time buys a  if modest, stretch of extra weeks that mainland defensive preparations put to real use before the Allied army that finally clears Sicily can turn its attention north.",
+                    "This is a rarer result than the garrison's own commanders expected going in. The longer stand costs the men and equipment it was always going to cost, but this time it buys a real, if modest, stretch of extra weeks, which the defences on the mainland put to good use before the Allied army that finally clears Sicily can turn north.",
                 },
                 {
                   weight: 100 - modWeight(30, meters.initiative),
@@ -2095,7 +2095,7 @@
                   setFlags: { sicilyHoldResult: "wasted" },
                   impact: { manpower: -2, fuel: 0, initiative: 0 },
                   outcome:
-                    "Holding in place longer costs more men and equipment against an Allied force with total air and naval superiority over the island: the same eventual loss of Sicily happens regardless, just with fewer veteran troops surviving to defend the mainland afterwards, and a political cost of its own: a defeat that arrives visibly slower does not read, to a Grand Council already assembling its case, as a defeat that arrives any less certainly.",
+                    "Holding on longer costs more men and equipment against an Allied force with complete command of the air and sea round the island. Sicily is lost just the same, with fewer veterans left to defend the mainland afterwards. There is a political cost as well. To a Grand Council already preparing its case, a defeat that comes more slowly is no less of a defeat.",
                 },
               ],
             },
@@ -2108,7 +2108,7 @@
           title: "The Grand Council",
           historicalRecord: true,
           situation:
-            "The Fascist Grand Council meets for the first time since the war began, summoned by Mussolini himself to reassert his authority by having the regime's own institutions endorse it. It is a gamble that misreads how far confidence in him has collapsed among the very men he has called together. After a session running past two in the morning, the Council votes 19 to 7 to restore full constitutional authority to King Victor Emmanuel III, effectively a vote of no confidence dressed in procedural language. Mussolini treats the vote as advisory, not binding, and goes to the Palazzo the next afternoon expecting to continue governing regardless. He is wrong about that, in a way nothing in the Council's own vote determines: the King, not the Council, holds the only power that matters here, and has already decided independently to act." +
+            "The Fascist Grand Council meets for the first time since the war began, summoned by Mussolini himself to reassert his authority by having the regime's own institutions endorse it. It is a risk that misjudges how far confidence in him has collapsed among the very men he has called together. After a session running past two in the morning, the Council votes 19 to 7 to restore full constitutional authority to King Victor Emmanuel III, effectively a vote of no confidence dressed in procedural language. Mussolini treats the vote as advisory, not binding, and goes to the Palazzo the next afternoon expecting to continue governing regardless. He is wrong about that, in a way the Council's vote does not decide. The King, not the Council, holds the only power that matters here, and he has already decided on his own to act." +
             (flags.sicily43 === "hold" ? (flags.sicilyHoldResult === "delay" ? " The officer corps gathering for this vote just finished an island defence that, unusually, bought real time for the mainland rather than nothing at all." : " The officer corps gathering for this vote just finished bleeding for an island defended in place rather than evacuated.") : " The officer corps gathering for this vote just finished pulling Sicily's garrison back across the Strait rather than losing it on the beaches."),
           choices: [
             {
@@ -2120,7 +2120,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "armisticeNegotiation43",
               outcome:
-                "What happened: the King informs Mussolini after their audience on July 25 that he is dismissed and Badoglio will form a new government; Mussolini is arrested by Carabinieri in the palace courtyard on the way to his car, and the news is announced by radio that evening to a country that reacts with more relief than shock. Comando Supremo's institutional continuity survives the transition essentially intact: the same officer corps, reporting now to Badoglio instead of Mussolini, with the actual question of what to do about the war itself still entirely unresolved.",
+                "What happened. After their audience on 25 July the King told Mussolini that he was dismissed and that Badoglio would form a new government. Mussolini was arrested by Carabinieri in the courtyard on the way to his car, and the news was announced by radio that evening to a country that reacted with more relief than shock. Comando Supremo came through the change almost untouched. The same officer corps now reported to Badoglio instead of Mussolini, and what to do about the war itself was still entirely undecided.",
             },
             {
               label: "Comando Supremo's officer corps rallies to Mussolini against the King's move: a speculative counterfactual",
@@ -2130,7 +2130,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 1 },
               next: "romeStandoff43",
               outcome:
-                "The road essentially no one took: in the real July 1943, the officer corps' loyalty to the constitutional monarchy proved deeper than its loyalty to Mussolini personally, and the transition happened with no meaningful resistance from the military. What this file now follows instead is marked plainly for what it is: a minority, counterfactual branch with almost no footing in the documented record, run forward on its own terms rather than folded quietly back into the history that happened.",
+                "Almost nobody took this road. In the real July 1943 the officer corps proved more loyal to the constitutional monarchy than to Mussolini himself, and the change of government met no real resistance from the military. From here the story follows a counterfactual with almost no footing in the record, and it is played forward on its own terms, not folded back into what actually happened.",
             },
           ],
         };
@@ -2142,7 +2142,7 @@
           historicalRecord: false,
           speculative: true,
           situation:
-            "Marked plainly, up front: everything from here follows a road essentially no one in the real July 1943 took, and it is labelled as such rather than folded quietly back into the historical record. In the hours after Mussolini's audience with the King, word reaches the small circle of officers who consider their loyalty personal rather than constitutional, and rather than accept the dismissal as settled, they move. Carabinieri units already positioned around the Quirinale and key ministries answer to the Crown by training and by oath; whatever 'loyalist' divisions exist here answer to a Duce whose actual authority to command them, this afternoon, is a question the Italian constitution has never had to answer, because in the documented history it was never asked.",
+            "Almost nobody in the real July 1943 took the road that follows, and it is treated here as the counterfactual it is. In the hours after Mussolini's audience with the King, word reaches the small circle of officers whose loyalty is to the man and not the constitution, and instead of accepting the dismissal they act. The Carabinieri units already posted round the Quirinale and the main ministries answer to the Crown by training and by oath. Whatever 'loyalist' divisions exist answer to a Duce whose authority to command them this afternoon is a question the Italian constitution has never had to answer, because in the real war nobody asked it.",
           choices: [
             {
               label: "Order loyalist divisions to move on the Quirinale and secure the ministries outright",
@@ -2153,7 +2153,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 1 },
               next: "factionSplit43",
               outcome:
-                "A direct move on the Quirinale is the boldest version of a scenario the documented history never came close to producing: the Carabinieri units posted around the palace that afternoon were there specifically because the King and Badoglio expected this possibility and prepared for it, which this speculative branch's own loyalist officers now discover the hard way, in a standoff that is more confusion and shouted orders than the clean coup the plan assumed.",
+                "A direct move on the Quirinale is the boldest form of something the real war never came close to producing. The Carabinieri posted around the palace that afternoon were there because the King and Badoglio had expected this and prepared for it, as the loyalist officers now find out the hard way, in a standoff that is more confusion and shouted orders than the clean coup the plan assumed.",
             },
             {
               label: "Seek a negotiated, face-saving arrangement rather than open confrontation in the capital",
@@ -2163,7 +2163,7 @@
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "factionSplit43",
               outcome:
-                "A quieter opening move: an attempt to extract some formal concession from the King's new government (a delayed transition, a role preserved for Mussolini, anything short of the clean dismissal that happened) without first forcing the question at gunpoint. It buys a few days of ambiguity rather than an immediate crisis, at the cost of the momentum a direct move might have carried, however briefly, into the vacuum left the moment the King's own intentions became public.",
+                "This is a gentler first move, an attempt to extract some formal concession from the King's new government (a delayed handover, a role kept for Mussolini, anything short of the clean dismissal that happened) without first forcing the issue at gunpoint. It buys a few days of ambiguity rather than an immediate crisis, at the cost of the momentum a direct move might have carried, however briefly, into the vacuum left the moment the King's own intentions became public.",
             },
           ],
         };
@@ -2175,7 +2175,7 @@
           historicalRecord: false,
           speculative: true,
           situation:
-            "This is still speculation beyond anything the documented record supports, and the honest scholarly baseline governs the odds here as much as it did at the palace gates: the officer corps' loyalty to the constitutional monarchy, in the war that happened, ran deep enough that no meaningful military faction ever rallied behind Mussolini against it. What this file is testing is the minority argument: that a determined, well-placed push in the crisis's first hours could have found enough personal loyalists to fracture that unity rather than simply fail against it. The answer coming back is not encouraging for the loyalists: most garrison and field commands, reached by radio and rumour rather than clear orders from either side, are declaring for the King within days, leaving Mussolini's remaining backers a shrinking island of committed units rather than the army the coup's own premise required.",
+            "This is still speculation beyond anything the record supports, and the historians' baseline governs the odds here as it did at the palace gates. In the real war the officer corps was loyal enough to the monarchy that no military faction of any size ever rallied to Mussolini against it. What is being tested now is the minority argument, that a determined push by well-placed men in the first hours of the crisis could have found enough personal loyalists to split that unity instead of failing against it. The answer is not encouraging for the loyalists. Most garrisons and field commands, reached by radio and rumour instead of clear orders from either side, are declaring for the King within days. Mussolini's remaining backers are a shrinking island of committed units, not the army the coup needed.",
           choices: [
             {
               label: "Move against wavering and defecting commanders: treat the split as a discipline problem to be enforced",
@@ -2206,7 +2206,7 @@
           historicalRecord: false,
           speculative: true,
           situation:
-            "One fact does carry over intact from the documented record into this speculative branch: Hitler's own headquarters, distrustful of Rome's intentions from the moment the Grand Council's vote became known, had contingency plans for occupying Italy drawn up well before the historical armistice ever made them necessary. In the war that happened, those plans (Achse, Alarich) activated in September against a government that had already, quietly, negotiated terms with the Allies. Here, they activate a month earlier, against a country visibly fighting itself, and German formations already moving south through the Brenner Pass arrive with a pretext the historical timeline never handed them this early: not liberation, not alliance, but 'stabilisation' of an ally that can no longer stabilise itself.",
+            "One fact carries over unchanged from the real war. Hitler's headquarters had distrusted Rome for months, and its plans for occupying Italy were drawn up well before the real armistice made them necessary. In the war that happened, those plans, Achse and Alarich, went into effect in September against a government that had already negotiated terms with the Allies in secret. Here they go into effect a month earlier, against a country plainly fighting itself, and German formations already moving south through the Brenner Pass arrive with a pretext the real war never gave them so early. The word they use is 'stabilisation', of an ally that can no longer stabilise itself.",
           choices: [
             {
               label: "Refuse German reinforcement of Rome: insist this remains an internal Italian question",
@@ -2217,7 +2217,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 1 },
               next: "civilConflictEnd43",
               outcome:
-                "Refusing the German offer preserves, for whatever it is still worth, the claim that this remains an Italian argument rather than a German occupation dressed as one: a distinction that matters considerably more to the men making it than to Berlin, which has wanted direct control of the peninsula's defence since Sicily fell regardless of which Italian faction happens to be nominally in charge of Rome this particular month.",
+                "Refusing the German offer keeps, for whatever it is still worth, the claim that this is still an Italian argument and not a German occupation dressed as one. That distinction matters far more to the men making it than to Berlin, which has wanted direct control of the peninsula's defence since Sicily fell, whichever Italian faction happens to hold Rome this month.",
             },
             {
               label: "Accept German troops into Rome to help suppress the King's loyalists",
@@ -2228,7 +2228,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "civilConflictEnd43",
               outcome:
-                "Accepting German troops settles the immediate military question and produces, a month earlier than the documented history's own armistice-triggered occupation, the same underlying fact the historical Republic of Salò spent twenty months unable to escape: a government that survives in the capital only because a German garrison, not its own army, holds it.",
+                "Accepting German troops settles the immediate military question, and a month earlier than the occupation the real armistice set off, it produces the fact the real Republic of Salò spent twenty months unable to escape. The government survives in the capital only because a German garrison, not its own army, holds it.",
             },
           ],
         };
@@ -2240,7 +2240,7 @@
           historicalRecord: false,
           speculative: true,
           situation:
-            "This is the last page of a road essentially no one in the real July and August of 1943 took, and the honest verdict is the same one the original choice's own outcome text warned about from the start: the deeper problem underneath every hour of this counterfactual crisis (a losing war, a country that has wanted out of it since Compass, an army whose actual documented loyalty never wavered from the Crown) was never a question this internal Italian conflict could resolve, whichever faction happened to hold the Quirinale by the calendar's end. Six weeks that the historical transition of power settled in an afternoon have instead been spent fighting a question the war's own arithmetic had already answered.",
+            "This is the last page of a road that almost nobody took in the real July and August of 1943, and it ends where it was always likely to end. Under every hour of this crisis lay a war being lost, a country that had wanted out of it since Compass, and an army whose documented loyalty never moved from the Crown. No struggle inside Italy could settle that, whichever faction held the Quirinale at the end. A transfer of power that history settled in an afternoon has instead taken six weeks of fighting over a question the war itself had already answered.",
           choices: [
             {
               label: "Let the loyalist movement dissolve rather than spend more of the army proving a point already lost",
@@ -2249,16 +2249,16 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "END",
               outcome:
-                "The loyalist faction dissolves not through defeat in the field but through the same exhaustion that decides everything else: a losing war does not become winnable because the argument over who runs it changes shape. What remains, by the counterfactual autumn this war closes on, looks less like a restored Fascist state than like the King's government arrived at anyway, six bloodier weeks and several thousand more Italian casualties later, having spent an army the historical transition never had to spend at all.",
+                "The loyalist faction dissolves through the same exhaustion that decides everything else, not through defeat in the field. A losing war does not become winnable because the argument over who runs it changes shape. By the autumn this war closes on, what is left looks less like a restored Fascist state than like the King's government reached anyway, six bloodier weeks and several thousand more Italian casualties later, after spending an army the real transition never had to spend.",
             },
             {
               label: "Formalise the arrangement with Berlin: a client relationship, however this movement chooses to describe it",
-              advisor: { name: "Kesselring", position: "Call it whatever the propaganda ministry prefers, since what it is is settled: Rome answers to German command now, a month earlier and more openly than the arrangement later histories describe." },
+              advisor: { name: "Kesselring", position: "Call it whatever the propaganda ministry likes, since what it is has been settled. Rome answers to German command now, a month earlier and more openly than it otherwise would have." },
               setFlags: { loyalistEnd: "absorbed" },
               impact: { manpower: 0, fuel: -1, initiative: 0 },
               next: "END",
               outcome:
-                "What this counterfactual arrives at, stripped of whichever banner it started under, is recognisably the same client-state arrangement the documented history's Republic of Salò settled into two months later and considerably more visibly: a government that exists in the capital because a German garrison allows it to, fighting a war it was never going to win under a flag that was never the question this war's own internal argument was fought over.",
+                "Stripped of whichever banner it started under, this counterfactual ends in much the same client-state arrangement that the real Republic of Salò settled into two months later, and far more visibly. A government exists in the capital because a German garrison allows it to, fighting a war it was never going to win under a flag that was never what this war's internal argument was about.",
             },
           ],
         };
@@ -2269,7 +2269,7 @@
           title: "Secret Talks",
           historicalRecord: true,
           situation:
-            "Badoglio's new government, installed three weeks ago when Comando Supremo recognized the King's constitutional authority instead of contesting it, has publicly declared 'the war continues alongside our German ally,' a line almost nobody in Comando Supremo's senior ranks believes. Meanwhile General Castellano is sent under deep cover to Lisbon, and then to Sicily, to negotiate surrender terms with the Allies. The talks are fraught on both sides: the Allies want unconditional surrender and are suspicious, not without reason, that Rome is stalling for time to prepare its own defenses; Rome wants Allied airborne forces to help secure the capital against the German garrison already reinforcing in and around it before any armistice is announced publicly, a request the Allies, burned by how little military value they now place on Italian cooperation, are unwilling to fully commit to.",
+            "Badoglio's new government, installed three weeks ago when Comando Supremo recognised the King's constitutional authority instead of contesting it, has publicly declared 'the war continues alongside our German ally,' a line almost nobody in Comando Supremo's senior ranks believes. Meanwhile General Castellano is sent under deep cover to Lisbon, and then to Sicily, to negotiate surrender terms with the Allies. The talks are fraught on both sides. The Allies want unconditional surrender and are suspicious, not without reason, that Rome is stalling for time to prepare its own defences; Rome wants Allied airborne forces to help secure the capital against the German garrison already reinforcing in and around it before any armistice is announced publicly, a request the Allies, burned by how little military value they now place on Italian cooperation, are unwilling to fully commit to.",
           choices: [
             {
               label: "Press for firm Allied guarantees on defending Rome before agreeing to any armistice terms",
@@ -2280,7 +2280,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "armisticeAnnounce43",
               outcome:
-                "Historically, Castellano's negotiating position did push for this, and the Allies did tentatively agree to an airborne operation, Giant II, to help secure Rome's airfields ahead of the announcement. What the negotiating table could promise and what arrived were two different things. The operation was cancelled at the last moment, once Allied planners concluded that German strength around Rome had grown too great for a lightly armed airborne force to secure the city, whatever the terms said on paper.",
+                "Historically, Castellano's negotiating position did push for this, and the Allies did tentatively agree to an airborne operation, Giant II, to help secure Rome's airfields ahead of the announcement. What the negotiating table could promise and what arrived were two different things. The operation was cancelled at the last moment, once Allied planners concluded that German strength around Rome had grown too great for a lightly armed airborne force to secure the city, whatever the terms said.",
             },
             {
               label: "Accept the Allied terms without conditions, to avoid losing the diplomatic opening entirely",
@@ -2300,7 +2300,7 @@
           title: "The Announcement",
           historicalRecord: true,
           situation:
-            "Eisenhower announces the armistice on Allied radio at 6:30 PM, forcing Badoglio's government to confirm it that same evening: earlier than Rome had wanted, before its own military had been given clear, prepared instructions for what happens next. What follows in the following seventy-two hours is chaos by design failure rather than by German initiative alone: Comando Supremo issues no clear general order to the roughly 1.5 million Italian troops scattered across Italy, the Balkans and France. Unit commanders are left to decide for themselves whether to resist German forces that begin disarming them within hours, under a contingency plan, Operation Achse, that Berlin, unlike Rome, had finished writing.",
+            "Eisenhower announces the armistice on Allied radio at 6.30 in the evening, and Badoglio's government has to confirm it the same night, earlier than Rome wanted and before its own forces have been given clear, prepared instructions. The next seventy-two hours are chaos, caused as much by Italian failures as by the Germans. Comando Supremo issues no clear general order to the 1.5 million or so Italian troops spread across Italy, the Balkans and France. Each unit commander has to decide alone whether to resist the German forces that begin disarming them within hours, under Operation Achse, a contingency plan that Berlin, unlike Rome, had finished writing.",
           choices: [
             {
               label: "Execute the armistice as planned: evacuate the government south, leave garrison orders to local commanders",
@@ -2310,7 +2310,7 @@
               impact: { manpower: -1, fuel: 0, initiative: -1 },
               next: "twoItalies43",
               outcome:
-                "What happened: the King and Badoglio's government flee Rome for Allied-held Brindisi in the early hours of September 9, most of the fleet escapes to Allied ports per the armistice terms, and the army, without orders, disintegrates almost everywhere at once. Some units resist Operation Achse's disarmament attempts (the garrison on Cephalonia fights for days before its survivors are massacred after surrendering); most simply hand over their weapons; roughly 600,000 Italian soldiers are deported to Germany as forced labor in the weeks that follow. Rome itself is left essentially undefended and falls under German control within days.",
+                "What happened. The King and Badoglio's government flee Rome for Allied-held Brindisi in the early hours of 9 September, most of the fleet escapes to Allied ports under the armistice terms, and the army, without orders, falls apart almost everywhere at once. Some units resist Operation Achse's disarmament attempts (the garrison on Cephalonia fights for days before its survivors are massacred after surrendering); most simply hand over their weapons; roughly 600,000 Italian soldiers are deported to Germany as forced labour in the weeks that follow. Rome itself is left almost undefended and falls under German control within days.",
             },
             {
               label: "Delay the public announcement and attempt to concentrate scattered units around Rome first",
@@ -2330,7 +2330,7 @@
                   setFlags: { romeDefenseResult: "stood" },
                   impact: { manpower: -1, fuel: 0, initiative: 1 },
                   outcome:
-                    "The gamble pays off in the narrow military sense: Italian divisions around Rome, given two additional days to concentrate and coordinate, mount a defence of the city's approaches before German reinforcements arrive in overwhelming strength: a stand the historical, unplanned scattering never managed. Eisenhower's own broadcast schedule cannot be held back on Rome's account for long, and the city falls within the week regardless, but not without a fight this timeline's chaos denied the historical defenders any chance to mount.",
+                    "In the narrow military sense it works. Given two more days to concentrate and coordinate, the Italian divisions round Rome defend the approaches to the city before German reinforcements arrive in overwhelming strength, a stand the real, unplanned scattering never managed. Eisenhower's broadcast cannot be held back for Rome's sake for long, and the city falls within the week all the same, but not before a fight that the real chaos never gave its defenders the chance to make.",
                 },
                 {
                   weight: 100 - modWeight(40, meters.manpower),
@@ -2338,7 +2338,7 @@
                   setFlags: { romeDefenseResult: "worse" },
                   impact: { manpower: -2, fuel: 0, initiative: -1 },
                   outcome:
-                    "The dice on this one land against the gamble: German intelligence, already suspicious of the negotiating silence, uses the extra days to reinforce the Rome garrison faster than Italian units can concentrate, and Operation Achse executes even more completely than its historical version: the delay bought nothing except two additional days under a German occupation that arrives, in the end, just as total.",
+                    "The dice go against the delay. German intelligence, already suspicious of the silence from Rome, uses the extra days to reinforce the garrison round Rome faster than Italian units can concentrate, and Operation Achse is carried out even more completely than it was historically. The delay gains nothing but two more days before a German occupation that is just as complete.",
                 },
               ],
             },
@@ -2351,17 +2351,17 @@
           title: "Two Italies",
           historicalRecord: true,
           situation:
-            "Within weeks of the armistice, Italy is no longer one country fighting one war: it is two, each claiming to be the legitimate Italian state, each commanding a fraction of the officer corps and army that existed a month earlier. German commandos free Mussolini from his mountaintop prison at Gran Sasso on September 12 and install him as head of a new Italian Social Republic, the Republic of Salò, governing the German-occupied north as a client state in every respect but name. In the south, the King and Badoglio's government, protected by Allied lines, declares war on Germany on October 13 and is recognized by the Allies as a 'co-belligerent,' a status short of full alliance but a formal break with the Axis all the same. Every officer, every unit, every remaining piece of what used to be Comando Supremo's single chain of command now has to decide, individually, which of the two Italys it answers to, and the rest of the war follows that choice to its end. The government in the south exists to be followed at all only because this desk recognized the King's authority over Mussolini's back in July; that choice didn't decide which Italy wins this argument, but it decided which one gets to make the case.",
+            "Within weeks of the armistice, Italy is no longer one country fighting one war. It is two, each claiming to be the legitimate Italian state, each commanding a fraction of the officer corps and army that existed a month earlier. German commandos free Mussolini from his mountaintop prison at Gran Sasso on 12 September and install him as head of a new Italian Social Republic, the Republic of Salò, governing the German-occupied north as a client state in every respect but name. In the south, the King and Badoglio's government, protected by Allied lines, declares war on Germany on 13 October and is recognised by the Allies as a 'co-belligerent,' a status short of full alliance but a formal break with the Axis all the same. Every officer, every unit, every remaining piece of what used to be Comando Supremo's single chain of command now has to decide, individually, which of the two Italys it answers to, and the rest of the war follows that choice to its end. The government in the south exists to be followed at all only because this desk recognised the King's authority over Mussolini's back in July; that choice didn't decide which Italy wins this argument, but it decided which one gets to make the case.",
           choices: [
             {
               label: "Follow the King south: recognise Badoglio's government and fight on as an Allied co-belligerent",
-              advisor: { name: "Victor Emmanuel III", position: "The crown's legitimacy did not go north with the men who freed a prisoner from a mountain, but is here, with the government that broke from Berlin honestly, in the open, and answered for it." },
+              advisor: { name: "Victor Emmanuel III", position: "The crown's legitimacy did not go north with the men who freed a prisoner from a mountain. It is here, with the government that broke with Berlin openly and answered for it." },
               historical: true,
               setFlags: { italyPath: "coBelligerent" },
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "salernoAvalanche43",
               outcome:
-                "The choice roughly three-quarters of the surviving regular officer corps made in fact. The monarchy's continuity was compromised by three years of losing war and by the King's long silence about Fascism's excesses. It still commanded more loyalty than a republic installed by German paratroopers around a leader the room had just watched his own system depose. What follows is a war fought as a junior partner in someone else's coalition, on Italian soil, against other Italians.",
+                "The choice roughly three-quarters of the surviving regular officer corps made in fact. The monarchy's continuity was compromised by three years of losing war and by the King's long silence about Fascism's excesses. It still commanded more loyalty than a republic installed by German paratroopers around a leader whom his own system had just deposed. From here the war is fought as a junior partner in someone else's coalition, on Italian soil, against other Italians.",
             },
             {
               label: "Answer Mussolini's recall: serve the Italian Social Republic in the German-occupied north",
@@ -2370,7 +2370,7 @@
               impact: { manpower: 0, fuel: -1, initiative: 0 },
               next: "saloRepublic43",
               outcome:
-                "The choice a real minority did make: some 25 divisions' worth of RSI military manpower over the war's remaining nineteen months, drawn from genuine Fascist conviction, from units simply caught in the north when the armistice broke, and from conscription the Republic enforced with a brutality the historical record documents in detail. This command answers to a government that is, by any accounting, a German client state fighting the war's final phase on the losing side of it: a fact no amount of the Republic's own propaganda ever successfully obscured from the people living under it.",
+                "A real minority made this choice. Over the last nineteen months of the war the RSI raised some 25 divisions' worth of military manpower, from genuine Fascist conviction, from units simply caught in the north when the armistice broke, and from conscription the Republic enforced with a brutality that is well documented. This command answers to a government that is by any measure a German client state, fighting the last phase of the war on the losing side. No amount of the Republic's propaganda ever hid that from the people living under it.",
             },
           ],
         };
@@ -2381,7 +2381,7 @@
           title: "Salerno, and What the Co-Belligerent Army Actually Is",
           historicalRecord: true,
           situation:
-            "Allied forces land at Salerno the same week the armistice is announced, opening the mainland invasion into a German defence that very nearly throws the landing back into the sea before reinforcement stabilises the beachhead. What remains of the Italian regular army under Badoglio's government is the part of the old Comando Supremo that chose co-belligerence over Salò when the two Italys split. In these first weeks it is more a question mark to Allied planners than an asset: disarmed in many sectors by the armistice's own chaos, distrusted after three years as an enemy, and offered for now much less than full partnership. That means labour units, garrison duties, and a first small combat formation built from what didn't scatter. The choice facing what remains of Comando Supremo's southern rump is how hard to push for a larger, meaningfully combat-capable role rather than accept the auxiliary status the Allies' initial caution has assigned it.",
+            "Allied forces land at Salerno in the week the armistice is announced. The invasion of the mainland meets a German defence that very nearly throws the landing back into the sea before reinforcements secure the beachhead. What is left of the Italian regular army under Badoglio's government is the part of the old Comando Supremo that chose co-belligerence over Salò when Italy split in two. In these first weeks Allied planners see it more as a question than an asset. It has been disarmed in many sectors in the chaos of the armistice, it is distrusted after three years as an enemy, and for now it is offered much less than a full partnership. That means labour units, garrison duties and one small combat formation built from the units that did not scatter. The southern remnant of Comando Supremo must decide how hard to push for a larger fighting role instead of the auxiliary status the Allies' early caution has given it.",
           choices: [
             {
               label: "Push hard for an expanded combat role: offer whatever intact formations remain for the front line",
@@ -2391,7 +2391,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 1 },
               next: "imiCrisis43",
               outcome:
-                "Closer to the more ambitious end of what happened: an Italian Co-Belligerent Army does grow over the following months from a handful of scratch units into a force of several divisions serving alongside Allied formations, though Allied command remains cautious about committing it to the heaviest fighting for most of the campaign. Pressing the case early accelerates that trust-building process, at the cost of committing scarce, still-reorganising formations to combat sooner than a more patient approach would.",
+                "Close to the more ambitious end of what happened. The Italian Co-Belligerent Army grows over the following months from a handful of scratch units into a force of several divisions serving alongside Allied formations, though Allied command stays wary of committing it to the heaviest fighting for most of the campaign. Pressing the case early accelerates that trust-building process, at the cost of committing scarce, still-reorganising formations to combat sooner than a more patient approach would.",
             },
             {
               label: "Accept the auxiliary role for now: rebuild strength and credibility gradually",
@@ -2401,7 +2401,7 @@
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "imiCrisis43",
               outcome:
-                "What happened, largely: the Co-Belligerent Army's expansion was gradual and cautious on both sides, with Allied command slow to extend real combat trust and Rome largely accepting that caution rather than fighting it. The relationship this builds is a more durable one, but it also means the army's first opportunities to demonstrate what it can do arrive later and smaller than the more assertive approach would have produced.",
+                "Largely what happened. The Co-Belligerent Army grew slowly and cautiously on both sides, with Allied command slow to extend real trust in combat and Rome mostly accepting that caution instead of fighting it. The relationship this builds is a more durable one, but it also means the army's first opportunities to demonstrate what it can do arrive later and smaller than the more assertive approach would have produced.",
             },
           ],
         };
@@ -2412,7 +2412,7 @@
           title: "Six Hundred Thousand Men Germany Won't Call Prisoners",
           historicalRecord: true,
           situation:
-            "Of the roughly 600,000 Italian soldiers disarmed across Italy, the Balkans, and France in the days after the armistice and shipped to Germany, almost none are treated as prisoners of war, not because Berlin disputes that they were soldiers, but because Hitler has personally ordered otherwise. A new classification, invented for this purpose, calls them 'Italian Military Internees': a status with no standing under the Geneva Convention, which means no guaranteed Red Cross inspection rights, no protected correspondence, and no legal floor under how they can be worked or fed. Most are put to forced labour in German factories, mines, and farms. The new government in Brindisi is recognised by the Allies but has no standing to negotiate with Berlin, and almost no leverage over any of it: co-belligerence bought Allied recognition, not a hearing in Berlin. Nobody on Comando Supremo's diplomatic staff believes these men can be freed. The question in front of them is whether anything at all is worth attempting on their behalf.",
+            "Of the roughly 600,000 Italian soldiers disarmed across Italy, the Balkans, and France in the days after the armistice and shipped to Germany, almost none are treated as prisoners of war, not because Berlin disputes that they were soldiers, but because Hitler has personally ordered otherwise. A new classification, invented for the purpose, calls them 'Italian Military Internees'. The status has no standing under the Geneva Convention, which means no guaranteed Red Cross inspections, no protected mail, and no legal floor under how they can be worked or fed. Most are put to forced labour in German factories, mines, and farms. The new government in Brindisi is recognised by the Allies but has no standing to negotiate with Berlin and almost no leverage over any of it. Co-belligerence bought Allied recognition, not a hearing in Berlin. Nobody on Comando Supremo's diplomatic staff believes these men can be freed. The question in front of them is whether anything at all is worth attempting on their behalf.",
           choices: [
             {
               label: "Press the Allies to raise IMI treatment directly with Germany through neutral channels",
@@ -2423,16 +2423,16 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "monteLungo43",
               outcome:
-                "Roughly what the Badoglio government attempted: repeated appeals routed through the Allies and neutral intermediaries, none of which Berlin had any real obligation to answer and few of which it did. The IMI status was never rescinded for the great majority of the men held under it. What these appeals mostly achieved was to keep the issue visible. Given the leverage available, the record suggests that was close to the most that could be achieved at all.",
+                "Roughly what the Badoglio government attempted. It made repeated appeals through the Allies and neutral intermediaries, none of which Berlin was obliged to answer, and it answered few of them. The IMI status was never rescinded for the great majority of the men held under it. What these appeals mostly achieved was to keep the issue visible. Given the leverage available, the record suggests that was close to the most that could be achieved at all.",
             },
             {
               label: "Concentrate the government's limited diplomatic capital on the war effort instead: the IMI question has no near-term leverage regardless",
-              advisor: { name: "Ambrosio", position: "He says it plainly though not without cost: Italy has almost nothing Berlin wants on this question, and spending what little standing it has chasing it leaves none for anything the war still requires." },
+              advisor: { name: "Ambrosio", position: "He says it plainly though not without cost. Italy has almost nothing Berlin wants on this question, and spending what little standing it has chasing it leaves none for anything the war still requires." },
               setFlags: { imiCrisis43: "deprioritize" },
               impact: { manpower: 0, fuel: 0, initiative: 1 },
               next: "monteLungo43",
               outcome:
-                "A colder accounting of a plainly weak hand: this government's actual leverage over how Germany treats the men it is holding was, in fact, close to nothing, and this choice simply says so out loud rather than spending effort on appeals unlikely to move Berlin regardless. What it does not change is what those men are living through in the meantime, which this choice does nothing to improve and does not claim to.",
+                "It is a colder view of a plainly weak hand. This government's real leverage over how Germany treats the men it holds was close to nothing, and this choice simply says so instead of spending effort on appeals unlikely to move Berlin. What it does not change is what those men are living through in the meantime, which this choice does nothing to improve and does not claim to.",
             },
           ],
         };
@@ -2453,7 +2453,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "imiOutcome44",
               outcome:
-                "Close to the documented pattern: Vatican channels, operating from inside German-occupied Rome, did manage some informal relief work on individual internees' behalf: outside any recognised inspection mandate, since Germany's 'Military Internee' classification was constructed specifically to keep the International Red Cross's normal prisoner-of-war access rights from ever applying. What that channel could not do, however hard it worked, was change the legal status that kept roughly six hundred thousand men outside Geneva's protection. That status was a deliberate German policy, and no Vatican diplomacy could reverse a decision Berlin had no intention of revisiting.",
+                "Close to what happened. Vatican channels, working from inside German-occupied Rome, managed some informal relief for individual internees. It was done outside any recognised inspection mandate, because Germany's 'Military Internee' category was designed to keep the International Red Cross from the access it normally had to prisoners of war. What that channel could not do, however hard it worked, was change the legal status that kept roughly six hundred thousand men outside Geneva's protection. That status was a deliberate German policy, and no Vatican diplomacy could reverse a decision Berlin had no intention of revisiting.",
             },
             {
               label: "Rely on informal contacts rather than a formal request that German authorities might read as provocation",
@@ -2463,7 +2463,7 @@
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "imiOutcome44",
               outcome:
-                "A quieter approach avoids handing German authorities a public grievance to react against, at the cost of the modest additional pressure a formal request might have applied: in practice, a difference more of method than of outcome, since informal Vatican channels were, by most accounts, already operating near the limits of what Berlin's own policy allowed regardless of how loudly Rome asked.",
+                "A quieter approach avoids handing the German authorities a public grievance to react against, at the cost of the little extra pressure a formal request might have applied. The difference is one of method more than result, since informal Vatican channels were, by most accounts, already working near the limits of what Berlin's policy allowed, however loudly Rome asked.",
             },
           ],
         };
@@ -2474,7 +2474,7 @@
           title: "What Six Hundred Thousand Men Were Actually Offered",
           historicalRecord: true,
           situation:
-            "Germany's own answer to the IMI question, when one finally comes, is not clemency: it is an offer. Men willing to renounce their internee status and either join the Republic of Salò's rebuilding military or 'volunteer' for German war industry as free civilian labour are promised better food, better pay, and an end to the legal limbo built specifically to deny them those things in the first place. A significant majority, the documented estimate runs above eighty per cent, refuse, choosing to remain classified as internees under objectively worse material conditions rather than put on a German or RSI uniform, or its civilian-labour equivalent, in exchange for relief the Reich itself is dangling as leverage rather than offering unconditionally.",
+            "Germany's own answer to the IMI question, when one finally comes, is not clemency. It is an offer. Men willing to renounce their internee status and either join the Republic of Salò's rebuilding military or 'volunteer' for German war industry as free civilian labour are promised better food, better pay, and an end to the legal limbo built specifically to deny them those things in the first place. A significant majority, the documented estimate runs above eighty per cent, refuse, choosing to remain classified as internees under objectively worse material conditions rather than put on a German or RSI uniform, or its civilian-labour equivalent, in exchange for relief the Reich itself is dangling as leverage rather than offering unconditionally.",
           choices: [
             {
               label: "Publicly honour the men who refused the offer, regardless of the cost that refusal is still costing them",
@@ -2485,7 +2485,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 1 },
               next: "monteCassino44",
               outcome:
-                "What the postwar Italian state did in the end, if much later than this choice attempts it: it recognised the IMIs' collective refusal as a quiet, widespread act of resistance. Men with no weapons, no chain of command and no promise of rescue chose worse conditions over collaboration, roughly eight times in ten, on their own judgment. The men still in the camps themselves see none of the practical benefit of that recognition before the war ends.",
+                "This is what the post-war Italian state eventually did, if much later than this choice attempts it. It recognised the IMIs' collective refusal as a quiet, widespread act of resistance. Men with no weapons, no chain of command and no promise of rescue chose worse conditions over collaboration, roughly eight times in ten, on their own judgment. The men still in the camps themselves see none of the practical benefit of that recognition before the war ends.",
             },
             {
               label: "Keep the government's public messaging focused on the war effort rather than a story it cannot yet resolve",
@@ -2494,7 +2494,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "monteCassino44",
               outcome:
-                "A more cautious read of the same facts: the refusal happened regardless of whether Rome publicised it, and staying quiet costs the men who made that choice a measure of the recognition the more vocal path offers, without changing anything material about the camps they are refusing to leave under better terms.",
+                "The same facts can be read more cautiously. The refusal happened whether or not Rome publicised it, and staying silent denies the men who made that choice some of the recognition a louder course would give them, without changing anything material about the camps they are refusing to leave on better terms.",
             },
           ],
         };
@@ -2505,7 +2505,7 @@
           title: "The Gustav Line",
           historicalRecord: true,
           situation:
-            "The Allied advance up the peninsula has been stalled for months at Monte Cassino, the anchor of the Gustav Line: a medieval abbey on commanding high ground. Four successive offensives, American, British, New Zealand and Indian, and Polish, will be needed to break it, at a combined cost of more than 50,000 Allied casualties before it falls in May. The Co-Belligerent Army's combat formations are still small, and still earning the trust that Salerno's aftermath left in question. They are offered a part in the supporting operations, not the assault on the abbey itself. The decision is partly about readiness and partly about how far Allied command trusts a very recent enemy with a battle this costly." +
+            "The Allied advance up the peninsula has been stalled for months at Monte Cassino, the anchor of the Gustav Line, under a medieval abbey on commanding high ground. Four successive offensives, American, British, New Zealand and Indian, and Polish, will be needed to break it, at a combined cost of more than 50,000 Allied casualties before it falls in May. The Co-Belligerent Army's combat formations are still small, and still earning the trust that Salerno's aftermath left in question. They are offered a part in the supporting operations, not the assault on the abbey itself. The decision is partly about readiness and partly about how far Allied command trusts a very recent enemy with a battle this costly." +
             (flags.monteLungoResult === "firstTry"
               ? " The Group that took Monte Lungo on the first morning in December, without needing a second attempt, is the one being offered the supporting role."
               : flags.monteLungo43 === "attack"
@@ -2529,7 +2529,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "romeLiberation44",
               outcome:
-                "Roughly what happened: Italian Co-Belligerent formations serve in supporting and flank operations around the Gustav Line's collapse rather than in the abbey assault's main effort, a role that costs fewer casualties than the direct assaults absorbed but also builds trust more slowly than a larger role would have. By the time Rome falls, the army's combat record is real but modest: the kind of foundation later, larger commitments in the northern campaign can be built on rather than a dramatic single moment that changes Allied minds outright.",
+                "Roughly what happened. Italian Co-Belligerent formations serve in supporting and flank operations as the Gustav Line collapses, not in the main assault on the abbey. The role costs fewer casualties than the direct assaults did, but it also builds trust more slowly than a larger role would have. By the time Rome falls, the army's combat record is real but modest. It is a foundation that later, larger commitments in the northern campaign can be built on, not a single dramatic moment that changes Allied minds outright.",
             },
             {
               label: "Push for direct participation in the main assault, whatever the cost, to force the trust question",
@@ -2572,7 +2572,7 @@
                 id: "monteCassino44",
                 title: "Order of Battle: Monte Marrone",
                 flavor:
-                  "Not the abbey: this army's own share of the Cassino winter is a mountain fifteen miles east of it, 1,805 meters up in the Mainarde range, held by German troops who don't yet know an attack is coming. Taking it by surprise, at night, on foot, is the plan; holding it against whatever comes up the mountain afterward, with Anglo-Polish guns as the only support that can reach this ground, is the part that will decide whether anyone outside this army's own ranks remembers it did either. What's decided here is how much of the assault force leads the climb, how much of the elite Nembo paratroop element goes in beside it, what the attached artillery is asked to range in on, and how much gets held back on the mule trails that are this mountain's only supply line.",
+                  "This army's share of the Cassino winter is not the abbey but a mountain fifteen miles east of it, 1,805 metres up in the Mainarde range, held by German troops who do not yet know an attack is coming. The plan is to take it by surprise, at night and on foot. Holding it afterwards against whatever comes up the mountain, with Anglo-Polish guns as the only support that can reach this ground, will decide whether anyone outside this army remembers that it did either. The order sets how much of the assault force leads the climb, how much of the elite Nembo paratroop element goes in beside it, what the attached artillery ranges on, and how much is held back on the mule trails that are the mountain's only supply line.",
                 categories: [
                   { id: "assault", name: "Alpine & Bersaglieri Assault", meter: "manpower" },
                   { id: "paratroops", name: "Nembo Paratroops", meter: "manpower" },
@@ -2659,7 +2659,7 @@
                 ],
                 categoryContext: {
                   assault:
-                    "The Piemonte battalion and both Bersaglieri battalions form the assault force: roughly five thousand men against perhaps three thousand Germans dug in on the peak. Dapino notes that surprise and night attack favour the numbers more than daylight calculations suggest.",
+                    "The Piemonte battalion and both Bersaglieri battalions form the assault force, roughly five thousand men against perhaps three thousand Germans dug in on the peak. Dapino notes that surprise and night attack favour the numbers more than daylight calculations suggest.",
                   paratroops:
                     "The 185th's Arditi paratroopers are smaller in number but the most aggressive troops in the force. Placed beside the assault battalions instead of held in reserve, they're the difference between taking a position and taking it quickly.",
                   artillery:
@@ -2746,7 +2746,7 @@
                   favor: 1,
                   impact: { manpower: -2, fuel: 0, initiative: 1 },
                   outcome:
-                    "The riskier bet pays off close to what Utili was arguing for: Monte Marrone falls by surprise at night, holds against the Gebirgsjäger counterattack that follows, and produces a faster, more visible answer to the trust question Salerno's aftermath left open, at a casualty cost the still-rebuilding Co-Belligerent Army feels but survives. The historical fourth and final assault on the abbey itself fell to Polish forces specifically, at a cost their own government spent decades ensuring was remembered; here, a documented Italian victory next door earns enough of a share of that same recognition to matter to how Allied command treats this army afterward.",
+                    "The riskier course works much as Utili argued it would. Monte Marrone falls to a surprise attack at night and holds against the Gebirgsjäger counter-attack that follows, and it answers the question of trust left open after Salerno faster and more visibly, at a cost in casualties that the Co-Belligerent Army, still rebuilding, feels but survives. The historical fourth and final assault on the abbey itself fell to Polish forces specifically, at a cost their own government spent decades ensuring was remembered; here, a documented Italian victory next door earns enough of a share of that same recognition to matter to how Allied command treats this army afterwards.",
                 },
                 {
                   weight: 100 - modWeight(45, meters.initiative),
@@ -2754,7 +2754,7 @@
                   setFlags: { cassinoDirectResult: "unrecognized" },
                   impact: { manpower: -3, fuel: 0, initiative: 0 },
                   outcome:
-                    "The casualties this gambit risked arrive in full, and the trust question it was meant to force stays open regardless: a mountain taken and held at real cost, fifteen miles from a battle already being fought by Polish, British, American, Indian, and New Zealand formations at a scale hard to distinguish from the outside, doesn't reach the ears it needed to reach: the discrete, rememberable moment Utili was betting on.",
+                    "The casualties this attack risked come in full, and the question of trust it was meant to settle stays open. A mountain is taken and held at real cost, fifteen miles from a battle already being fought by Polish, British, American, Indian and New Zealand formations on a scale that makes it hard to pick out from outside. It never reaches the people it needed to reach. Utili had counted on a clear moment that would be remembered, and this is not it.",
                 },
               ],
             },
@@ -2767,7 +2767,7 @@
           title: "Rome, Open and Then Free",
           historicalRecord: true,
           situation:
-            "Rome falls to the Allies on June 4, 1944. Two days later the Normandy landings turn it into a footnote in most of the world's newspapers. The timing irritates Clark's Fifth Army command, whose costly campaigns at Anzio and on the Gustav Line to reach the capital are about to be all but eclipsed by an invasion elsewhere. The government now moving north from Brindisi to reoccupy the capital descends from the choice Comando Supremo made nearly a year ago, for the King's authority over Mussolini's. Its question now is political: what kind of state is rebuilt in the city the war has just returned to Italian civil administration." +
+            "Rome falls to the Allies on 4 June 1944. Two days later the Normandy landings turn it into a footnote in most of the world's newspapers. The timing irritates Clark's Fifth Army command, whose costly campaigns at Anzio and on the Gustav Line to reach the capital are about to be all but eclipsed by an invasion elsewhere. The government now moving north from Brindisi to reoccupy the capital descends from the choice Comando Supremo made nearly a year ago, for the King's authority over Mussolini's. Its question now is political. What kind of state is rebuilt in the city the war has just returned to Italian civil administration." +
             (flags.cassino44 === "direct" ? (flags.cassinoDirectResult === "recognized" ? " The army marching in with this government spent the Gustav Line proving a point at the abbey's foothills, and this time, the point landed." : " The army marching in with this government spent the Gustav Line proving a point at the abbey's foothills that mostly went unnoticed.") : " The army marching in with this government built its Gustav Line record the patient way, in the supporting line rather than the headline assault.") +
             // Round 15 (battle #5 echo): Monte Marrone's own detail, not a fork — the recognized/
             // unrecognized split above already carries the branch this node's text turns on.
@@ -2782,7 +2782,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "adriaticRoad44",
               outcome:
-                "What happened: Badoglio resigns as prime minister within days of Rome's liberation, and a new government takes office under Ivanoe Bonomi, drawn from the anti-Fascist parties of the Committee of National Liberation. It widens the government's base beyond the monarchy's wartime circle, and lays down some of the legitimacy the postwar republic will build on.",
+                "What happened. Badoglio resigns as prime minister within days of the liberation of Rome, and a new government takes office under Ivanoe Bonomi, drawn from the anti-Fascist parties of the Committee of National Liberation. It widens the government's base beyond the monarchy's wartime circle, and lays down some of the legitimacy the post-war republic will build on.",
             },
             {
               label: "Maintain continuity under the existing wartime government rather than reorganise during an active campaign",
@@ -2791,7 +2791,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 1 },
               next: "adriaticRoad44",
               outcome:
-                "Continuity keeps the wartime administrative machinery running without the disruption a government reorganisation brings during an active campaign: at the cost of a broader political legitimacy question left unresolved for longer, one the eventual peace and the 1946 referendum on the monarchy's own future will still have to answer regardless of how long this course defers it.",
+                "Continuity keeps the wartime administration running without the disruption a reorganised government brings in the middle of a campaign. The cost is a wider question of legitimacy left open for longer, which the peace and the 1946 referendum on the monarchy will still have to answer, however long this course puts it off.",
             },
           ],
         };
@@ -2802,7 +2802,7 @@
           title: "The War the South Can Only Fund, Not Fight",
           historicalRecord: true,
           situation:
-            "North of the Gothic Line, the Committee of National Liberation for Northern Italy: CLNAI, drawing together Communist, Socialist, Catholic, Liberal, and Action Party resistance formations that agree on almost nothing except opposing the German occupation and the Salò Republic both: has grown from scattered bands into an irregular army tying down German and RSI garrison forces across the mountains and industrial cities alike. The government now reconstituted in Rome has no soldiers to offer this movement: the Gothic Line stalemate has none to spare. It can offer money, arms shipped through clandestine channels, and formal recognition of a resistance the south had no hand in organising and little ability to direct." +
+            "North of the Gothic Line, the Committee of National Liberation for Northern Italy, the CLNAI, brings together Communist, Socialist, Catholic, Liberal and Action Party resistance groups that agree on almost nothing except their opposition to the German occupation and the Salò Republic. It has grown from scattered bands into an irregular army that ties down German and RSI garrisons across the mountains and the industrial cities alike. The government now re-formed in Rome has no soldiers to offer it, because the stalemate on the Gothic Line leaves none to spare. It can offer money, arms sent by secret routes, and formal recognition of a resistance that the south did nothing to organise and can do little to direct." +
             // Round 25 (Filottrano echo): only when the Corps actually fought for the town.
             (flags.adriaticRoad44 === "lead" ? keyBattleEcho("adriaticRoad44", flags) : ""),
           choices: [
@@ -2824,7 +2824,7 @@
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "gothicLine44",
               outcome:
-                "A more conservative accounting of a thin supply picture: formal recognition costs the government nothing it doesn't already have to give, while material support is left mostly to Allied channels operating independently of Rome's own priorities. The CLNAI grows and fights regardless, largely on its own organisational strength, with or without this government's own gold behind it.",
+                "It is a cautious choice, given how thin the supplies are. Formal recognition costs the government nothing it does not already have to give, and material support is left mostly to Allied channels that work independently of Rome's priorities. The CLNAI grows and fights regardless, largely on its own organisational strength, with or without this government's own gold behind it.",
             },
           ],
         };
@@ -2845,7 +2845,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 1 },
               next: "combatGroups44",
               outcome:
-                "The fuller commitment this course represents mirrors the actual expansion of Italian combat groups into the Gothic Line fighting through late 1944: formations that by the campaign's final phase are integrated into Allied corps structure as front-line units rather than auxiliary support. The offensive still stalls for the winter regardless of how committed any single army's sector is, since the halt is a resourcing and weather problem the whole Allied front shares, not a question any one formation's effort could individually solve.",
+                "The fuller commitment follows the real expansion of the Italian combat groups into the Gothic Line fighting through late 1944. By the final phase of the campaign they are built into Allied corps as front-line units, not auxiliary support. The offensive still stalls for the winter regardless of how committed any single army's sector is, since the halt is a resourcing and weather problem the whole Allied front shares, not a question any one formation's effort could individually solve.",
             },
             {
               label: "Commit more cautiously: preserve the army's strength for the final spring offensive rather than the winter grind",
@@ -2855,7 +2855,7 @@
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "combatGroups44",
               outcome:
-                "A more conservative commitment through the winter's stalemate preserves the Co-Belligerent Army's strength for the spring 1945 offensive that will finally break the Gothic Line and end the Italian campaign: at the cost of a slightly less complete combat record built up through 1944's fighting, a trade between what this army demonstrably did and what it demonstrably still has left when the decisive push finally comes.",
+                "A more cautious commitment through the winter stalemate keeps the Co-Belligerent Army's strength for the spring offensive of 1945 that will finally break the Gothic Line and end the Italian campaign. The cost is a slightly thinner combat record from the fighting of 1944, a trade between what this army is seen to have done and what it still has left when the decisive push comes.",
             },
           ],
         };
@@ -2878,13 +2878,13 @@
           title: "The First Italian Attack",
           historicalRecord: true,
           situation:
-            "Eight weeks after the declaration of war on Germany, the Co-Belligerent Army has one formation it can put in the line. The 1st Motorised Group is about 5,000 men under General Dapino, built around the 67th Infantry Regiment, a battalion of Bersaglieri cadets and the 11th Artillery Regiment, and put together in Puglia that autumn from what survived the armistice. General Clark's Fifth Army is working up the Mignano gap towards the Gustav Line through the German Bernhardt Line, whose anchors are the hills of Monte Lungo and Monte Sammucro, held by the 15th Panzergrenadier Division. II Corps offers the Group a place in its attack on Monte Lungo on December 8, in the morning mist, beside American infantry. For Brindisi it is the first chance to show the Allies, and the Italian army itself, that a unit that wore the other uniform in September will fight in this one. The Group has not trained with the guns that will support it, and none of its men has seen a German prepared position." +
+            "Eight weeks after the declaration of war on Germany, the Co-Belligerent Army has one formation it can put in the line. The 1st Motorised Group is about 5,000 men under General Dapino, built around the 67th Infantry Regiment, a battalion of Bersaglieri cadets and the 11th Artillery Regiment, and put together in Puglia that autumn from what survived the armistice. General Clark's Fifth Army is working up the Mignano gap towards the Gustav Line through the German Bernhardt Line, whose anchors are the hills of Monte Lungo and Monte Sammucro, held by the 15th Panzergrenadier Division. II Corps offers the Group a place in its attack on Monte Lungo on 8 December, in the morning mist, beside American infantry. For Brindisi it is the first chance to show the Allies, and the Italian army itself, that a unit that wore the other uniform in September will fight in this one. The Group has not trained with the guns that will support it, and none of its men has seen a German prepared position." +
             (flags.coBelligerentRole === "expand"
               ? " The larger combat role pressed for after Salerno is being tested here, on the first hill it is offered."
               : " The auxiliary role accepted after Salerno has bought the Group a quiet autumn, and the first hill it is offered is not a quiet one."),
           choices: [
             {
-              label: "Accept the American plan: attack on December 8, in the morning mist, beside II Corps",
+              label: "Accept the American plan: attack on 8 December, in the morning mist, beside II Corps",
               advisor: { name: "Messe", position: "An army that is never seen fighting is never equipped to fight, and the Group goes in on the day it is asked to, with the guns it is given." },
               historical: true,
               setFlags: { monteLungo43: "attack" },
@@ -2908,7 +2908,7 @@
                 id: "monteLungo43",
                 title: "Order of Battle: Monte Lungo",
                 flavor:
-                  "The first hill the army has been asked to take. Monte Lungo is the low ridge beside San Pietro Infine in the Mignano gap, held by German Panzergrenadiers on the Bernhardt Line, and II Corps wants it taken on the morning its own 36th Division attacks the village. The Group goes up in the mist at first light, on a plan made in haste, behind guns it has not trained with and against an enemy none of its men has fought in a prepared position. What's decided here is how the Group's effort is placed: how much into the infantry of the 67th Regiment, how much into the Bersaglieri cadets, how much to the guns and mortars that have to suppress a line nobody has seen, and how much to the patrols and observers who have until the mist lifts to find it.",
+                  "The first hill the army has been asked to take. Monte Lungo is the low ridge beside San Pietro Infine in the Mignano gap, held by German Panzergrenadiers on the Bernhardt Line, and II Corps wants it taken on the morning its own 36th Division attacks the village. The Group goes up in the mist at first light, on a plan made in haste, behind guns it has not trained with and against an enemy none of its men has fought in a prepared position. The Group's effort has to be placed between the infantry of the 67th Regiment, the Bersaglieri cadets, the guns and mortars that have to suppress a line nobody has seen, and the patrols and observers who have until the mist lifts to find it.",
                 categories: [
                   { id: "infantry", name: "67th Infantry Regiment", meter: "manpower" },
                   { id: "bersaglieri", name: "Bersaglieri Cadets", meter: "manpower" },
@@ -2949,7 +2949,7 @@
                   },
                 },
                 // Round 23: orders from above in the campaign's hard mode (modeled, not documented).
-                hardRule: { text: "II Corps has fixed the plan: the Group goes in at first light, in the mist, beside the American attack on San Pietro, and the Italian staff may not delay it.", lockApproach: "underTheMist" },
+                hardRule: { text: "II Corps has fixed the plan. The Group goes in at first light, in the mist, beside the American attack on San Pietro, and the Italian staff may not delay it.", lockApproach: "underTheMist" },
                 conditions: "Mist on the slopes at first light, thinning with the sun, over open ground that gives no cover once it lifts, in front of a Bernhardt Line position the Germans have had weeks to prepare.",
                 terrainModifiers: { guns: 0.9, recon: 0.9 },
                 terrainNotes: { guns: "fire called blind in the mist", recon: "no view of the slopes until the mist lifts" },
@@ -3082,7 +3082,7 @@
                   setFlags: { monteLungoResult: "firstTry" },
                   impact: { manpower: 0, fuel: 0, initiative: 2 },
                   outcome:
-                    "Speculative. The mist holds a little longer, the patrols have found enough of the German line for the guns to keep it down, and the Group is on the crest of Monte Lungo before the Germans have settled their fire on the slope. It is the Royal Army's first battle on the Allied side, and it is won on the first morning, with fewer dead than the real attack cost on December 8. The Allied staffs that had wondered whether the Italians would fight are told the same afternoon that they will. What is lost is nothing the Group would have wanted to keep: the story of an attack that failed and went back up a week later.",
+                    "Speculative. The mist holds a little longer, the patrols have found enough of the German line for the guns to keep it down, and the Group is on the crest of Monte Lungo before the Germans have settled their fire on the slope. It is the Royal Army's first battle on the Allied side, and it is won on the first morning, with fewer dead than the real attack cost on 8 December. The Allied staffs that had wondered whether the Italians would fight are told the same afternoon that they will. Nothing is lost that the Group would have wanted to keep, only the story of an attack that failed and went back up a week later.",
                 },
                 {
                   weight: 100 - modWeight(30, meters.initiative),
@@ -3090,7 +3090,7 @@
                   setFlags: { monteLungoResult: "retaken" },
                   impact: { manpower: -1, fuel: 0, initiative: 1 },
                   outcome:
-                    "What happened. On December 8 the Group went up Monte Lungo beside American infantry under the morning mist. When the mist lifted the Italians were on open slopes under fire from German positions the hurried plan had not found, and the attack failed, with about fifty dead and more than a hundred wounded. It was the first action of the Royal Army on the Allied side. It was repeated on December 16 with a heavy artillery preparation and American infantry beside it, and this time the hill was taken. General Clark wrote to congratulate the Group on its determination to free Italy from German domination: the Allies had watched the Italian army fight twice, and win the second time.",
+                    "What happened. On 8 December the Group went up Monte Lungo beside American infantry under the morning mist. When the mist lifted the Italians were on open slopes under fire from German positions the hurried plan had not found, and the attack failed, with about fifty dead and more than a hundred wounded. It was the first action of the Royal Army on the Allied side. It was repeated on 16 December with a heavy artillery preparation and American infantry beside it, and this time the hill was taken. General Clark wrote to congratulate the Group on its determination to free Italy from German domination. The Allies had watched the Italian army fight twice, and win the second time.",
                 },
               ],
             },
@@ -3108,7 +3108,7 @@
                   setFlags: { monteLungoResult: "prepared" },
                   impact: { manpower: -1, fuel: 0, initiative: 1 },
                   outcome:
-                    "Speculative. Clark's staff agrees, and the Group spends a week in the valley rehearsing with the guns that will fire for it and the American infantry that will go up beside it. It attacks on December 16 with a full artillery preparation, as the real second attack did, and takes the hill without having paid for the first. The Italian army's first battle against the Germans is won with fewer dead than the real one cost it. What is lost is the story the Allies remembered: a Group that failed on the 8th and went back up on the 16th.",
+                    "Speculative. Clark's staff agrees, and the Group spends a week in the valley rehearsing with the guns that will fire for it and the American infantry that will go up beside it. It attacks on 16 December with a full artillery preparation, as the real second attack did, and takes the hill without having paid for the first. The Italian army's first battle against the Germans is won with fewer dead than the real one cost it. What is lost is the story the Allies remembered, of a Group that failed on the 8th and went back up on the 16th.",
                 },
                 {
                   weight: 100 - modWeight(60, meters.initiative),
@@ -3116,7 +3116,7 @@
                   setFlags: { monteLungoResult: "sidelined" },
                   impact: { manpower: 0, fuel: 0, initiative: -1 },
                   outcome:
-                    "Speculative. The offensive has a timetable, and the Americans cannot hold an assault on a mountain for a week for a Group that has not yet fought. The Group is dropped from the attack of the 8th and put in reserve, takes part in the second attack only on the margin, and comes out of the battle with the status Allied planners had already given it: an Italian unit that is not yet ready. Asking for a week to prepare for a battle that was already being fought is remembered at II Corps longer than the week would have been.",
+                    "Speculative. The offensive has a timetable, and the Americans cannot hold an assault on a mountain for a week for a Group that has not yet fought. The Group is dropped from the attack of the 8th and put in reserve, takes part in the second attack only on the margin, and comes out of the battle with the status Allied planners had already given it, an Italian unit not yet ready. Asking for a week to prepare for a battle that was already being fought is remembered at II Corps longer than the week would have been.",
                 },
               ],
             },
@@ -3138,7 +3138,7 @@
           title: "The Adriatic Road",
           historicalRecord: true,
           situation:
-            "From the middle of June the Eighth Army's weight is on the Adriatic side, and its objective is Ancona, a seaport closer to the fighting that will shorten supply lines which still run back to Pescara and Anzio. The task is given to General Anders's Polish II Corps, about 50,000 men. Under its command since May 27 is the Italian Liberation Corps that Utili has led since April: the old 1st Motorised Group, now some 16,000 men, joined on May 26 by about 6,000 paratroopers of the Nembo Division from Sardinia. The Germans, elements of the 71st Infantry Division and the 1st Parachute Division among them, are falling back by stages towards the Gothic Line, and the hill town of Filottrano, inland from Ancona, commands the road. What Comando Supremo has to settle is what part its best formation should play in a battle whose command, language and supplies are all someone else's." +
+            "From the middle of June the Eighth Army's weight is on the Adriatic side, and its objective is Ancona, a seaport closer to the fighting that will shorten supply lines which still run back to Pescara and Anzio. The task is given to General Anders's Polish II Corps, about 50,000 men. Under its command since 27 May is the Italian Liberation Corps that Utili has led since April. It is the old 1st Motorised Group, now some 16,000 men, joined on 26 May by about 6,000 paratroopers of the Nembo Division from Sardinia. The Germans, elements of the 71st Infantry Division and the 1st Parachute Division among them, are falling back by stages towards the Gothic Line, and the hill town of Filottrano, inland from Ancona, commands the road. What Comando Supremo has to settle is what part its best formation should play in a battle whose command, language and supplies are all someone else's." +
             (flags.monteLungoResult === "firstTry"
               ? " The Group that took Monte Lungo on the first morning has been believed since, and the Polish staff know the name."
               : flags.monteLungoResult === "prepared"
@@ -3178,7 +3178,7 @@
                 id: "adriaticRoad44",
                 title: "Order of Battle: Filottrano",
                 flavor:
-                  "The Germans have chosen to hold the road to Ancona along the ridges from Cingoli through Filottrano and Osimo to Castelfidardo, and the Polish corps wants the road open. The Italian Liberation Corps has come north behind the advance with fewer trucks than the Poles have tanks, and has been offered the town. The paratroopers of the Nembo are the best infantry the army has. The armour, the guns and most of the trucks are someone else's. What's decided here is how the Corps' effort is placed: how much into the Nembo's assault on the hills, how much into the Polish tanks that follow it, how much to the corps artillery, and how much to the trucks and pack trains that have to keep the paratroopers fed and supplied with ammunition on the way.",
+                  "The Germans have chosen to hold the road to Ancona along the ridges from Cingoli through Filottrano and Osimo to Castelfidardo, and the Polish corps wants the road open. The Italian Liberation Corps has come north behind the advance with fewer trucks than the Poles have tanks, and has been offered the town. The paratroopers of the Nembo are the best infantry the army has. The armour, the guns and most of the trucks are someone else's. The Corps has to divide its effort between the Nembo's assault on the hills, the Polish tanks that follow it, the corps artillery, and the trucks and pack trains that keep the paratroopers fed and supplied with ammunition on the way.",
                 categories: [
                   { id: "nembo", name: "Nembo Paratroops", meter: "manpower" },
                   { id: "armour", name: "Polish Armour", meter: "fuel", strand: "steel" },
@@ -3219,7 +3219,7 @@
                   },
                 },
                 // Round 23: orders from above in the campaign's hard mode (modeled, not documented).
-                hardRule: { text: "The Polish corps staff has fixed the order of the advance: the armour is held on the road until the hills are cleared, and the Italians go in first.", lockApproach: "nemboLeads" },
+                hardRule: { text: "The Polish corps staff has fixed the order of the advance. The armour is held on the road until the hills are cleared, and the Italians go in first.", lockApproach: "nemboLeads" },
                 conditions: "Hill country in high summer, with a German line running along the ridges from Cingoli to Castelfidardo and the road to Ancona below it.",
                 terrainModifiers: { armour: 0.85 },
                 terrainNotes: { armour: "tanks held to the roads between the ridges" },
@@ -3352,7 +3352,7 @@
                   setFlags: { adriaticResult44: "taken" },
                   impact: { manpower: -1, fuel: 0, initiative: 1 },
                   outcome:
-                    "What happened. The Nembo's paratroopers fought for Filottrano through the first days of July and the town was liberated on July 9, opening the road to Ancona; two of the division's regiments were decorated for it. The Poles entered Ancona on July 18 at half past two in the afternoon, and the Eighth Army had its port. Allied losses across the whole battle, which began on June 16, were about 500 killed, 1,800 wounded and 140 missing, against some 800 Germans killed and 2,500 taken. The Italian Liberation Corps came out of Ancona with a battle honour of its own, won on ground that was never going to be easy for anyone.",
+                    "What happened. The Nembo's paratroopers fought for Filottrano through the first days of July and the town was liberated on 9 July, opening the road to Ancona; two of the division's regiments were decorated for it. The Poles entered Ancona on 18 July at half past two in the afternoon, and the Eighth Army had its port. Allied losses across the whole battle, which began on 16 June, were about 500 killed, 1,800 wounded and 140 missing, against some 800 Germans killed and 2,500 taken. The Italian Liberation Corps came out of Ancona with a battle honour of its own, won on ground that was never going to be easy for anyone.",
                 },
                 {
                   weight: 100 - Math.min(90, modWeight(72, meters.initiative)),
@@ -3371,7 +3371,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "clnLiaison44",
               outcome:
-                "Speculative. The Poles take Filottrano with their own armour and artillery, a day or two later than they might have with the Italian paratroopers in front, and Ancona falls on July 18 as it did. The Corps screens the flank and moves up behind the advance, losing few men and earning few lines in the communiqués. It comes out of the Adriatic summer intact, and as what it already was: a formation the Allies have used where it was convenient, and not yet one they have asked for.",
+                "Speculative. The Poles take Filottrano with their own armour and artillery, a day or two later than they might have with the Italian paratroopers in front, and Ancona falls on 18 July as it did. The Corps screens the flank and moves up behind the advance, losing few men and earning few lines in the communiqués. It comes out of the Adriatic summer intact, and still what it was before, a formation the Allies have used where it suited them, and not yet one they have asked for.",
             },
           ],
         };
@@ -3382,7 +3382,7 @@
           title: "Six Groups, and Everyone Else",
           historicalRecord: true,
           situation:
-            "On September 24 the Italian Liberation Corps is disbanded, and its men are used to raise the first of the Combat Groups. The Allied offer is specific. The Italian General Staff may set up two Groups at once, named for the Cremona and Friuli divisions, and four more a few weeks later: Folgore, Legnano, Piceno and Mantova. Each will have some 9,000 men, in British battledress and with British weapons (116 field guns, 170 mortars, over 500 light machine guns, nearly 1,300 vehicles) and will be attached to an Allied corps. Every other Italian formation south of the front, between 150,000 and 190,000 men, stays as auxiliary troops: labour, guards, supply, the men who keep the Allied armies moving. The case for a larger army is the obvious one: an army of six divisions is a token army, in a war the Italian army has spent a year trying to enter. The British position is that there is no equipment for more, and that Italian formations must prove themselves before they get it." +
+            "On 24 September the Italian Liberation Corps is disbanded, and its men are used to raise the first of the Combat Groups. The Allied offer is specific. The Italian General Staff may set up two Groups at once, named for the Cremona and Friuli divisions, and four more a few weeks later, Folgore, Legnano, Piceno and Mantova. Each will have some 9,000 men, in British battledress and with British weapons (116 field guns, 170 mortars, over 500 light machine guns, nearly 1,300 vehicles) and will be attached to an Allied corps. Every other Italian formation south of the front, between 150,000 and 190,000 men, stays as auxiliary troops, the labourers, guards and supply men who keep the Allied armies moving. The case for a larger army is obvious. Six divisions are a token army, in a war the Italian army has spent a year trying to enter. The British position is that there is no equipment for more, and that Italian formations must prove themselves before they get it." +
             (flags.adriaticRoad44 === "lead" && flags.adriaticResult44 === "taken"
               ? " The Corps that has just been broken up to make the first Groups is the one that took Filottrano, and no one at Allied headquarters needs to be reminded of it."
               : flags.adriaticRoad44 === "lead"
@@ -3415,7 +3415,7 @@
                   setFlags: { combatGroupsExtra44: true },
                   impact: { manpower: 0, fuel: -1, initiative: 1 },
                   outcome:
-                    "Speculative. The British agree to equip two more Groups beyond the six, on a lighter scale: Italian small arms, mules for the heavy weapons and British artillery only. The Co-Belligerent Army puts more infantry in the line than it did historically, and spends part of the winter explaining to the Allied supply officers why its Groups do not fit their tables. The Allies' doubts about reliability do not go away; they are answered, for the moment, by numbers.",
+                    "Speculative. The British agree to equip two more Groups beyond the six, on a lighter scale, with Italian small arms, mules for the heavy weapons and British artillery only. The Co-Belligerent Army puts more infantry in the line than it did historically, and spends part of the winter explaining to the Allied supply officers why its Groups do not fit their tables. The Allies' doubts about reliability do not go away; they are answered, for the moment, by numbers.",
                 },
                 {
                   weight: 100 - modWeight(35, meters.initiative),
@@ -3435,7 +3435,7 @@
           title: "The Stand-Down",
           historicalRecord: true,
           situation:
-            "On November 13 General Alexander broadcasts to the partisans of the north over Radio Italia Combatte. The summer offensive is over; they are to lay down their arms, save their ammunition and wait for further orders. They had been told in the summer to rise and fight, and most accounts say the proclamation reached them with despair, with the winter coming and the German and Fascist sweeps of the autumn behind them. In Rome the Bonomi government, drawn from the same anti-Fascist parties as the committee in the north, wants the northern resistance under its authority, and since August General Raffaele Cadorna has been in Milan, sent north to command the Corps of Volunteers of Freedom. A CLNAI delegation is now in Rome to bargain with the Allied command: recognition and money in exchange for obedience. The Italian High Command has to say where it stands." +
+            "On 13 November General Alexander broadcasts to the partisans of the north over Radio Italia Combatte. The summer offensive is over; they are to lay down their arms, save their ammunition and wait for further orders. They had been told in the summer to rise and fight, and most accounts say the proclamation reached them with despair, with the winter coming and the German and Fascist sweeps of the autumn behind them. In Rome the Bonomi government, drawn from the same anti-Fascist parties as the committee in the north, wants the northern resistance under its authority, and since August General Raffaele Cadorna has been in Milan, sent north to command the Corps of Volunteers of Freedom. A CLNAI delegation is now in Rome to bargain with the Allied command, recognition and money in exchange for obedience. The Italian High Command has to say where it stands." +
             (flags.clnLiaison44 === "arm"
               ? " The arms and gold sent in the summer are in the mountains, and those who carry them will want to know whether they were sent for the winter or for the spring."
               : " What was sent in the summer was recognition, not rifles, and the men in the mountains are aware of the difference."),
@@ -3448,7 +3448,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "groupsCommand45",
               outcome:
-                "What happened. The Rome Protocols were signed on December 7: the CLNAI agreed to take its orders from the Allied command, to recognise the Bonomi government and to keep order in the north until an Allied occupation could be organised, and the Allies agreed to pay it 160 million lire a month. Alexander's proclamation had already told the partisans to wait; the winter that followed was the hardest the movement faced. By April the movement that rose in the northern cities was the one that had been recognised in December, and it did not need to be told when.",
+                "What happened. The Rome Protocols were signed on 7 December. The CLNAI agreed to take its orders from the Allied command, to recognise the Bonomi government and to keep order in the north until an Allied occupation could be organised, and the Allies agreed to pay it 160 million lire a month. Alexander's proclamation had already told the partisans to wait; the winter that followed was the hardest the movement faced. By April the movement that rose in the northern cities was the one that had been recognised in December, and it did not need to be told when.",
             },
             {
               label: "Refuse to endorse the stand-down: press the Allies to keep arming and supplying the partisans through the winter",
@@ -3464,7 +3464,7 @@
                   setFlags: { partisanResult44: "supplied" },
                   impact: { manpower: 0, fuel: -1, initiative: 2 },
                   outcome:
-                    "Speculative. Allied command, which had meant the proclamation as an economy of ammunition and not as a verdict on the partisans, accepts that the north cannot be left to the winter: the air drops continue through December and January, at a cost in aircraft the Allied air forces have other uses for. The bands that would have scattered stay in the hills and keep tying down garrisons that might otherwise have been sent to the front. The movement that rises in April is bigger and better armed than the one the proclamation would have left, and it knows who kept it supplied.",
+                    "Speculative. Allied command, which had meant the proclamation as an economy of ammunition and not as a verdict on the partisans, accepts that the north cannot be left to the winter. The air drops continue through December and January, at a cost in aircraft the Allied air forces have other uses for. The bands that would have scattered stay in the hills and keep tying down garrisons that might otherwise have been sent to the front. The movement that rises in April is bigger and better armed than the one the proclamation would have left, and it knows who kept it supplied.",
                 },
                 {
                   weight: 100 - modWeight(30, meters.initiative),
@@ -3485,7 +3485,7 @@
           title: "Who Commands the Groups",
           historicalRecord: true,
           situation:
-            "By January the first Combat Groups are ready, and where they fight is a political question as much as a military one. Cremona is the first into the line, on January 12, with the British V Corps, on the stretch between the Ravenna–Alfonsine railway and the sea; each of the others will be attached to a different Allied corps, Friuli to X Corps and Folgore to XIII Corps. The Italian staff would rather they fought together under an Italian corps headquarters, as the army of a nation instead of as spare divisions of other men's corps. The Allies, who have the supplies, the artillery and the corps staffs, see no reason to build a new headquarters for four small divisions in the middle of a winter." +
+            "By January the first Combat Groups are ready, and where they fight is a political question as much as a military one. Cremona is the first into the line, on 12 January, with the British V Corps, on the stretch between the Ravenna–Alfonsine railway and the sea; each of the others will be attached to a different Allied corps, Friuli to X Corps and Folgore to XIII Corps. The Italian staff would rather they fought together under an Italian corps headquarters, as the army of a nation instead of as spare divisions of other men's corps. The Allies, who have the supplies, the artillery and the corps staffs, see no reason to build a new headquarters for four small divisions in the middle of a winter." +
             (flags.combatGroupsExtra44
               ? " Eight Groups are on the books on this timeline, not six, the last two on a lighter scale than the British will give the first, and an argument for a headquarters of their own is, for once, an argument about a corps."
               : "") +
@@ -3501,7 +3501,7 @@
               impact: { manpower: 0, fuel: 1, initiative: 0 },
               next: "springOffensive45",
               outcome:
-                "What happened. Cremona entered the line on January 12 with the British V Corps, Friuli went to X Corps and Folgore to XIII Corps, and each fought where it was sent. Each was one more division in someone else's corps, supplied from someone else's stocks. It was not a national army, and it never had the chance to look like one. It did have the shells.",
+                "What happened. Cremona entered the line on 12 January with the British V Corps, Friuli went to X Corps and Folgore to XIII Corps, and each fought where it was sent. Each was one more division in someone else's corps, supplied from someone else's stocks. It was not a national army, and it never had the chance to look like one. It did have the shells.",
             },
             {
               label: "Press for an Italian corps headquarters to command the Groups together: one army, one flag, one sector",
@@ -3524,7 +3524,7 @@
                   title: "The Allies decline",
                   impact: { manpower: 0, fuel: 0, initiative: -1 },
                   outcome:
-                    "Speculative. The Allied answer is courteous and short: there are no headquarters to spare, and no time to train one before the spring. The Groups go to the corps they were always going to go to. What the request costs is a little goodwill at the corps staffs, which are asked to take on divisions whose own command would rather they were somewhere else.",
+                    "Speculative. The Allied answer is courteous and short. There are no headquarters to spare, and no time to train one before the spring. The Groups go to the corps they were always going to go to. What the request costs is a little goodwill at the corps staffs, which are asked to take on divisions whose own command would rather they were somewhere else.",
                 },
               ],
             },
@@ -3546,7 +3546,7 @@
           title: "The Last Offensive",
           historicalRecord: true,
           situation:
-            "On April 6 the Allied offensive in Italy opens. The Eighth Army attacks across the Senio on the 9th, the Fifth Army's Apennine attack follows, and the German armies in Italy, short of everything and told to hold, are about to be cut in two. Behind the German line the CLNAI has been told to prepare an insurrection in the northern cities, and the signal will come on April 25. The Combat Groups are in the line: Cremona with V Corps in front of the Senio at Alfonsine, Friuli and Folgore in the hills in front of Bologna. What the Italian command has to decide is how much to ask for, and how much of its small army to spend on the last month of a war that is already decided." +
+            "On 6 April the Allied offensive in Italy opens. The Eighth Army attacks across the Senio on the 9th, the Fifth Army's Apennine attack follows, and the German armies in Italy, short of everything and told to hold, are about to be cut in two. Behind the German line the CLNAI has been told to prepare an insurrection in the northern cities, and the signal will come on 25 April. The Combat Groups are in the line, Cremona with V Corps facing the Senio at Alfonsine, and Friuli and Folgore in the hills in front of Bologna. What the Italian command has to decide is how much to ask for, and how much of its small army to spend on the last month of a war that is already decided." +
             (flags.partisanWinter44 === "standDown"
               ? " The partisans who were told to wait through the winter are ready, and have been told when."
               : flags.partisanWinter44 === "keepFighting" && flags.partisanResult44 === "supplied"
@@ -3581,7 +3581,7 @@
                 id: "springOffensive45",
                 title: "Order of Battle: The Senio at Alfonsine",
                 flavor:
-                  "The Senio is a small river between two high earth banks, and the Germans have spent the winter living in the one on their side. After four months of stalemate the Eighth Army is to cross it on the evening of the ninth behind a fire plan of heavy bombers and massed guns, and the Cremona Group, which has sat in the line since January with British guns and British uniforms, has asked to cross with it. The Group is about nine thousand men. The fire, the flame-throwers and the bridging stores belong to V Corps, and so do the hours. What's decided here is how the Group's effort is placed: how much into its own infantry, how much into the flame-throwers and tanks V Corps will lend, how much into the bombers and guns that go ahead of it, and how much into the engineers who have to put a bridge across for the men who follow.",
+                  "The Senio is a small river between two high earth banks, and the Germans have spent the winter living in the one on their side. After four months of stalemate the Eighth Army is to cross it on the evening of the ninth behind a fire plan of heavy bombers and massed guns, and the Cremona Group, which has sat in the line since January with British guns and British uniforms, has asked to cross with it. The Group is about nine thousand men. The fire, the flame-throwers, the bridging stores and the timetable all belong to V Corps. The Group's own effort is split between its infantry, the flame-throwers and tanks V Corps will lend, the bombers and guns that go ahead of it, and the engineers who have to put a bridge across for the men who follow.",
                 categories: [
                   { id: "assault", name: "Cremona Infantry", meter: "manpower" },
                   { id: "flame", name: "Flame-throwers & Tanks", meter: "fuel", strand: "steel" },
@@ -3622,7 +3622,7 @@
                   },
                 },
                 // Round 23: orders from above in the campaign's hard mode (modeled, not documented).
-                hardRule: { text: "V Corps has fixed the fire plan: the Cremona crosses when the barrage lifts and not before, and its staff may not change the hour.", lockApproach: "barrageFirst" },
+                hardRule: { text: "V Corps has fixed the fire plan. The Cremona crosses when the barrage lifts and not before, and its staff may not change the hour.", lockApproach: "barrageFirst" },
                 conditions: "Dry spring weather over flat, ploughed country cut by flood banks. The Senio runs between two high earth banks, and the Germans hold the inner face of theirs in dug-in posts.",
                 terrainModifiers: { assault: 0.9 },
                 terrainNotes: { assault: "men crossing a river between high banks under fire" },
@@ -3669,7 +3669,7 @@
                 ],
                 categoryContext: {
                   assault:
-                    "The Cremona's two regiments are the Group's own weight, and they are green: the Group has been in the line since January and has not yet attacked. Each commitment here puts more of them into the crossing at first light.",
+                    "The Cremona's two regiments are the Group's own weight, and they are green. The Group has been in the line since January and has not yet attacked. Each commitment here puts more of them into the crossing at first light.",
                   flame:
                     "The Crocodiles and Wasps belong to the British, and a few are lent to the Group's front. They burn the dug-in posts that fire cannot reach. Each commitment here asks V Corps for more of them, and for tanks to go over behind the infantry.",
                   fire:
@@ -3755,7 +3755,7 @@
                   setFlags: { springResult45: "decisive" },
                   impact: { manpower: 0, fuel: 0, initiative: 2 },
                   outcome:
-                    "What happened. At dawn on April 10 Cremona crossed the Senio at Alfonsine and took the town that day, crossed the Santerno, and went north through Cavarzere, Chioggia and Mestre to Venice, which it reached at the end of the month. In the hills, Friuli and Folgore took Case Grizzano and Casalecchio de' Conti on April 19, where the Nembo's second battalion drove off the German 1st Parachute Division five times in hand-to-hand fighting, and on the morning of April 21 Friuli entered Bologna beside the Polish 3rd Carpathian Division. The German armies in Italy surrendered at Caserta on April 29, effective on May 2. The Italian divisions had been in the line for three months, and for the last three weeks of the war some of them were at the front of it.",
+                    "What happened. At dawn on 10 April Cremona crossed the Senio at Alfonsine and took the town that day, crossed the Santerno, and went north through Cavarzere, Chioggia and Mestre to Venice, which it reached at the end of the month. In the hills, Friuli and Folgore took Case Grizzano and Casalecchio de' Conti on 19 April, where the Nembo's second battalion drove off the German 1st Parachute Division five times in hand-to-hand fighting, and on the morning of 21 April Friuli entered Bologna beside the Polish 3rd Carpathian Division. The German armies in Italy surrendered at Caserta on 29 April, effective on 2 May. The Italian divisions had been in the line for three months, and for the last three weeks of the war some of them were at the front of it.",
                 },
                 {
                   weight: 100 - lead,
@@ -3763,18 +3763,18 @@
                   setFlags: { springResult45: "costly" },
                   impact: { manpower: -2, fuel: 0, initiative: 0 },
                   outcome:
-                    "Speculative. The Groups' first assault on a prepared river line is stopped on the first day by an enemy who is short of everything and has been told not to give ground. What the Italian divisions take, they take two days late, at a price a small army can ill afford. The offensive goes on around them: the Allied armies break through on other sectors, and the Groups follow up in the pursuit. They are in the line for the German collapse, and they have paid more than their share of the cost of it.",
+                    "Speculative. The Groups' first assault on a prepared river line is stopped on the first day by an enemy who is short of everything and has been told not to give ground. What the Italian divisions take, they take two days late, at a price a small army can ill afford. The offensive goes on around them. The Allied armies break through in other sectors, and the Groups join the pursuit. They are in the line for the German collapse, and they have paid more than their share of the cost of it.",
                 },
               ],
             },
             {
               label: "Keep the Groups to supporting roles (flanks, follow-up and the occupation) and hold them whole for the peace",
-              advisor: { name: "Messe", position: "An army that comes out of the last month whole has something to put on the table at the peace, while one that has bled for a river crossing has a casualty list." },
+              advisor: { name: "Messe", position: "An army that comes out of the last month whole has something to bargain with at the peace, while one that has bled for a river crossing has a casualty list." },
               setFlags: { springOffensive45: "support" },
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "coBelligerentEnding45",
               outcome:
-                "Speculative. The Groups cover flanks, take over ground the Allied armies have passed, and move up behind the breakthrough, entering Bologna and Venice as part of an occupation and not at the head of an attack. They come out of the war with few of their men lost and a good many of the Allied commanders who might have written about them unable to say what they did in April. The Co-Belligerent Army arrives at the end intact, as what it was in the beginning: an army that the Allies used and did not rely on.",
+                "Speculative. The Groups cover flanks, take over ground the Allied armies have passed, and move up behind the breakthrough, entering Bologna and Venice as part of an occupation and not at the head of an attack. They come out of the war with few of their men lost and a good many of the Allied commanders who might have written about them unable to say what they did in April. The Co-Belligerent Army reaches the end intact and still what it was at the beginning, an army the Allies used and did not rely on.",
             },
           ],
         };
@@ -3785,7 +3785,7 @@
           title: "The War's End, From the South",
           historicalRecord: true,
           situation:
-            "The final Allied offensive breaks the Gothic Line in April 1945, and what remains of German Army Group C in Italy surrenders unconditionally on May 2, five days before the war in Europe ends. It closes nineteen months in which what used to be a single Comando Supremo fought its final act as a junior partner in someone else's coalition, on its own soil, against Italians who had worn the same uniform a year and a half before. The reckoning this ending leaves behind is not primarily military: it is the question of what Italy's own war record, split as it was between two governments and an army that fought on both sides of the final line, amounts to when the guns finally stop." +
+            "The final Allied offensive breaks the Gothic Line in April 1945, and what is left of German Army Group C in Italy surrenders unconditionally on 2 May, less than a week before the war in Europe ends. It closes nineteen months in which what used to be a single Comando Supremo fought its final act as a junior partner in someone else's coalition, on its own soil, against Italians who had worn the same uniform a year and a half before. The reckoning this ending leaves behind is not primarily military. It is the question of what Italy's own war record, split as it was between two governments and an army that fought on both sides of the final line, amounts to when the guns finally stop." +
             " The army that fought on the Allied side put some 50,000 combat troops in the line by the end; the navy that sailed to Allied ports in September 1943 brought nine cruisers and thirty-three destroyers, and the air force flew more than 4,000 missions between September 1943 and May 1945." +
             (flags.springOffensive45 === "lead" && flags.springResult45 === "decisive"
               ? " The Combat Groups spent the last weeks of the war at the head of the Allied offensive, from the Senio to Bologna and Venice, and that is a fact the peace table will find easier to ignore than to dispute."
@@ -3798,13 +3798,13 @@
             (flags.springOffensive45 === "lead" ? keyBattleEcho("springOffensive45", flags) : ""),
           choices: [
             {
-              label: "Press for full recognition of the Co-Belligerent Army's contribution in the postwar settlement",
-              advisor: { name: "Ambrosio", position: "Nineteen months were fought on the correct side of the war's final chapter, and that record deserves to be argued for at whatever table decides Italy's postwar status and not simply assumed." },
+              label: "Press for full recognition of the Co-Belligerent Army's contribution in the post-war settlement",
+              advisor: { name: "Ambrosio", position: "Nineteen months were fought on the correct side of the war's final chapter, and that record deserves to be argued for at whatever table decides Italy's post-war status and not simply assumed." },
               setFlags: { postwarRecognition: "press" },
               impact: { manpower: 0, fuel: 0, initiative: 1 },
               next: "END",
               outcome:
-                "What the historical record shows is a partial, contested answer: the Co-Belligerent Army's combat record was real, but Italy's postwar treatment at the peace conference (loss of colonies, war reparations, territorial concessions to Yugoslavia) reflected its status as a defeated former Axis power considerably more than its status as a co-belligerent ally, whatever the campaign's final nineteen months had cost in Italian lives fighting Germans. The distinction mattered less at the peace table than the men who fought this campaign's final year, on the correct side of it, might reasonably have hoped.",
+                "The real record gives a partial, disputed answer. The Co-Belligerent Army's combat record was real, but Italy's treatment at the peace conference, with the loss of its colonies, war reparations and territory given up to Yugoslavia, reflected its status as a defeated Axis power far more than its standing as a co-belligerent, whatever the last nineteen months of the campaign had cost in Italian lives spent fighting Germans. The distinction mattered less at the peace table than the men who fought this campaign's final year, on the correct side of it, might reasonably have hoped.",
             },
             {
               label: "Accept the settlement quietly and focus on the republic's own reconstruction instead",
@@ -3815,7 +3815,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "END",
               outcome:
-                "The course closer to how Italy's postwar politics unfolded, in substance if not always in tone. The peace treaty's harsh terms were accepted rather than fought at length, and the country's energy went overwhelmingly into reconstruction and, within a year, the referendum that abolished the monarchy. Victor Emmanuel III abdicated just before it. Comando Supremo, in any form resembling what it was in 1940, does not survive the war's end: its wartime institutions, and the monarchy some of them served, are replaced rather than restored.",
+                "The course closer to how Italy's post-war politics unfolded, in substance if not always in tone. The peace treaty's harsh terms were accepted rather than fought at length, and the country's energy went overwhelmingly into reconstruction and, within a year, the referendum that abolished the monarchy. Victor Emmanuel III abdicated just before it. Comando Supremo, in any form resembling what it was in 1940, does not survive the end of the war. Its wartime institutions, and the monarchy some of them served, are replaced instead of restored.",
             },
           ],
         };
@@ -3826,7 +3826,7 @@
           title: "Founding the Republic",
           historicalRecord: true,
           situation:
-            "Freed from his mountaintop prison by German commandos and installed as head of a new Italian Social Republic governing the German-occupied north (the north this command chose to answer to, when Comando Supremo split, rather than follow the King south) Mussolini is, by any honest reading available to the men now serving under him, less a restored leader than a managed asset: the RSI's ministries are headquartered in small towns around Lake Garda rather than Rome, its army answers in practice to German operational command whenever the two disagree, and its territory shrinks by the month as the Allied advance and the front both press north. The republic's founding proclamation promises a return to the movement's original, more radical 1919 programme: a rhetorical move Pavolini and the party's hardliners push hard, aimed at recapturing something of Fascism's early energy rather than defending the compromises the regime made with the monarchy and industry over two decades in power.",
+            "German commandos have freed Mussolini from his mountain-top prison and installed him at the head of a new Italian Social Republic governing the German-occupied north, the north this command chose to serve when Comando Supremo split instead of following the King south. To the men now serving under him he is plainly less a restored leader than a managed asset. The RSI's ministries sit in small towns round Lake Garda, not in Rome. Its army answers to German operational command whenever the two disagree, and its territory shrinks month by month as the Allied advance pushes north. The republic's founding proclamation promises a return to the movement's original and more radical programme of 1919. Pavolini and the party's hardliners push hard for it, hoping to recover some of Fascism's early energy instead of defending the compromises the regime made with the monarchy and industry over twenty years in power.",
           choices: [
             {
               label: "Build a genuine RSI military, conscripted and organised, to hold a real front line alongside the Wehrmacht",
@@ -3836,7 +3836,7 @@
               impact: { manpower: 0, fuel: -1, initiative: 0 },
               next: "alpenvorlandQuestion43",
               outcome:
-                "What Graziani, as the RSI's Minister of Defence, attempted: a conscription law that summoned roughly 300,000 men to the colours, of whom perhaps half reported–draft evasion into the mountains, often straight into the arms of the partisan bands it was meant to fight, undercut the programme from the start. What did materialise were several properly trained divisions, some formed and equipped in Germany itself, that fought on the front line alongside the Wehrmacht through the campaign's final phase: a real military, just never the reliable mass mobilisation its planners on paper had projected.",
+                "This is what Graziani, as the RSI's Minister of Defence, attempted. A conscription law called up about 300,000 men, perhaps half of whom reported. Draft evasion into the mountains, often straight into the partisan bands the conscripts were meant to fight, undermined the programme from the start. What did come of it was several properly trained divisions, some formed and equipped in Germany itself, that fought in the line beside the Wehrmacht through the last phase of the campaign. It was a real army, but never the dependable mass levy its planners had counted on.",
             },
             {
               label: "Keep the RSI's military footprint deliberately small: rely on German forces for the front, Italian units for internal order only",
@@ -3846,7 +3846,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "alpenvorlandQuestion43",
               outcome:
-                "A minimal-conscription approach avoids feeding the draft-evasion pipeline that historically swelled partisan ranks with reluctant conscripts fleeing induction, and spares a meaningful number of young men from being spent, one way or another, on a war whose outcome by this point in the conflict is not seriously in doubt among the officers running it. What it costs the Republic is the thing Graziani's larger buildup was meant to provide: any real claim to being more than an administrative appendage of the German occupation, defended by someone else's army.",
+                "A minimal-conscription approach avoids feeding the draft-evasion pipeline that historically swelled partisan ranks with reluctant conscripts fleeing induction, and spares a meaningful number of young men from being spent, one way or another, on a war whose outcome by this point in the conflict is not seriously in doubt among the officers running it. It costs the Republic what Graziani's larger build-up was meant to provide, any real claim to be more than an administrative appendage of the German occupation, defended by someone else's army.",
             },
           ],
         };
@@ -3857,7 +3857,7 @@
           title: "The Provinces Salò Never Actually Governed",
           historicalRecord: true,
           situation:
-            "Within days of the armistice, German administrative decree quietly removes two entire border regions from whatever authority the new Republic claims to hold: the Alpine provinces around Bolzano and Trento are folded into an 'Operational Zone Alpine Foothills' under direct German civil administration, and the northeastern provinces around Trieste and Udine into a matching 'Operational Zone Adriatic Littoral': both run by German Gauleiters, both a hedge, unmistakable to anyone reading the paperwork, against the kind of German territorial claims on former Habsburg and Italian-Austrian borderlands that outlasted the empire that first drew them. The Republic's founding proclamation speaks of restoring Italian sovereignty in full; this decree, issued by the same patrons who freed Mussolini at Gran Sasso, quietly removes a meaningful share of that sovereignty before the Republic has even finished being founded.",
+            "Within days of the armistice a German decree takes two whole border regions out of whatever authority the new Republic claims. The Alpine provinces round Bolzano and Trento become the 'Operational Zone of the Alpine Foothills', under direct German civil administration, and the north-eastern provinces round Trieste and Udine become a matching 'Operational Zone of the Adriatic Littoral'. Both are run by German Gauleiters, and anyone who reads the papers can see they are a first step towards German claims on lands that once belonged to the Habsburg empire. The Republic's founding proclamation speaks of restoring Italian sovereignty in full. This decree, issued by the same patrons who freed Mussolini at Gran Sasso, takes a good part of that sovereignty away before the Republic has finished being founded.",
           choices: [
             {
               label: "Formally protest the annexation to Berlin: insist the operational zones are provisional, not permanent",
@@ -3868,7 +3868,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 1 },
               next: "verona44",
               outcome:
-                "The protest is heard and, in every practical sense, ignored: both operational zones remain under direct German civil administration for the entirety of the war, run by their own Gauleiters answering to Berlin rather than to any office in Salò, a fact the Republic's own propaganda apparatus finds no honest way to describe as anything other than what it plainly is.",
+                "The protest is heard and, for all practical purposes, ignored. Both operational zones stay under direct German civil administration for the rest of the war, run by their own Gauleiters answering to Berlin and not to any office in Salò, and the Republic's propaganda can find no way to describe this as anything other than what it plainly is.",
             },
             {
               label: "Accept the arrangement quietly: preserve the relationship with Berlin rather than contest a decision already made",
@@ -3879,7 +3879,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "verona44",
               outcome:
-                "Roughly what happened: the Republic never seriously contested either zone's removal from its authority for the whole of its twenty-month existence, an acceptance that costs it nothing further to admit and that changes nothing about a fact every officer in this chain of command can read for themselves on any map issued after October 1943: this Republic's sovereignty was conditional, partial, and set by someone else's decree from its very first weeks.",
+                "Roughly what happened. In the twenty months it existed the Republic never seriously disputed the loss of either zone. Accepting it costs nothing more, and it changes nothing about a fact any officer in this chain of command can read on any map printed after October 1943. This Republic's sovereignty was conditional and partial, and from its first weeks someone else's decree set its limits.",
             },
           ],
         };
@@ -3941,7 +3941,7 @@
           title: "The War Behind the Front",
           historicalRecord: true,
           situation:
-            "Partisan resistance in the RSI-controlled north has grown from scattered, poorly armed bands into an irregular army: tens of thousands of fighters across a political spectrum from Communist to Catholic to purely apolitical draft-evaders, tying down German and RSI garrison forces across the mountains and industrial cities alike. Pavolini's Black Brigades, the Republic's own paramilitary anti-partisan force, are conducting reprisal operations with a brutality that has, if anything, deepened rather than suppressed the resistance they're meant to be fighting: a dynamic every occupation in this war's European theatres has produced in some form, and one this republic's own remaining legitimacy is being spent on regardless of which side of the argument the men running it privately believe." +
+            "Partisan resistance in the RSI-held north has grown from scattered, poorly armed bands into an irregular army. Tens of thousands of fighters, from Communists to Catholics to draft-dodgers with no politics at all, tie down German and RSI garrisons across the mountains and in the industrial cities alike. Pavolini's Black Brigades, the Republic's own paramilitary force against the partisans, are carrying out reprisals with a brutality that has, if anything, deepened the resistance instead of suppressing it. Every occupation in Europe in this war has produced the same pattern in some form, and what legitimacy the Republic has left is being spent on it, whatever the men running it privately believe." +
             (flags.verona44Result === "commuted"
               ? " The army asked for De Bono's life at Verona and got it, and some officers who had stayed away have reported to the Republic's divisions since."
               : flags.verona44Result === "refused"
@@ -3956,7 +3956,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 1 },
               next: "gothicLineRSI44",
               outcome:
-                "What happened across large stretches of the RSI's territory: a campaign of mass reprisal killings (Marzabotto, where roughly 770 civilians were killed by German and RSI forces in a matter of days, is the single worst but far from the only example) that suppressed partisan activity in some areas temporarily while entrenching a level of hatred toward the Republic and its forces that made any postwar reconciliation, for the men who carried these operations out personally, essentially impossible. The military effectiveness of the approach, measured strictly, is genuinely disputed by postwar historians; its political and moral cost is not.",
+                "This is what happened across large parts of the RSI's territory. A campaign of mass reprisal killings, of which Marzabotto, where about 770 civilians were killed by German and RSI forces in a matter of days, is the worst but far from the only example, suppressed partisan activity in some areas for a time. It also fixed a hatred of the Republic and its forces that made any post-war reconciliation all but impossible for the men who carried out these operations themselves. The military effectiveness of the approach, measured strictly, is genuinely disputed by post-war historians; its political and moral cost is not.",
               uncertain: [
                 {
                   weight: modWeight(35, meters.initiative),
@@ -3964,7 +3964,7 @@
                   setFlags: { partisanWar44Result: "suppressed" },
                   impact: { manpower: -1, fuel: 0, initiative: 1 },
                   outcome:
-                    "In the districts hit hardest, partisan activity does drop for weeks afterwards: the military logic Pavolini argued for is not simply propaganda, in these specific sectors. What it buys the Republic in the same districts, longer term, is a hatred no garrison report is honest enough to put a number on.",
+                    "In the districts hit hardest, partisan activity does drop for weeks afterwards. The military logic Pavolini argued for is not simply propaganda, in these specific sectors. What it buys the Republic in the same districts, in the longer term, is a hatred no garrison report dares put a number on.",
                 },
                 {
                   weight: 100 - modWeight(35, meters.initiative),
@@ -3972,7 +3972,7 @@
                   setFlags: { partisanWar44Result: "backfired" },
                   impact: { manpower: -1, fuel: 0, initiative: -1 },
                   outcome:
-                    "The likelier reading, and the one most postwar assessments of this exact tactic reach: each reprisal operation drives recruits into the partisan bands faster than it suppresses them, the mountains fill rather than empty, and the Black Brigades spend a campaign season discovering that a policy built on fear works only on people who had somewhere else to go.",
+                    "This is the likelier result, and most post-war studies of the tactic reach it. Every reprisal drives recruits into the partisan bands faster than it suppresses them, and the mountains fill up instead of emptying. The Black Brigades spend a whole season learning that a policy built on fear works only on people who had somewhere else to go.",
                 },
               ],
             },
@@ -3984,7 +3984,7 @@
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "gothicLineRSI44",
               outcome:
-                "A real, if narrow, distinction some RSI military officers did draw in practice: declining to personally lead the harshest reprisal operations while still serving a government whose German patrons conducted them regardless, with or without Italian participation. It spares RSI forces some of the direct authorship of the war's ugliest chapter in the north without meaningfully changing the campaign's outcome or sparing the civilians those German-led operations were still visited upon.",
+                "Some RSI officers did draw this real, if narrow, distinction. They declined to lead the harshest reprisals themselves while still serving a government whose German patrons carried them out anyway, with or without Italians. It spares RSI forces some of the direct authorship of the war's ugliest chapter in the north without meaningfully changing the campaign's outcome or sparing the civilians those German-led operations were still visited upon.",
             },
           ],
         };
@@ -3995,11 +3995,11 @@
           title: "The Republic's Front",
           historicalRecord: true,
           situation:
-            "RSI divisions (the ones Graziani's conscription programme produced, several trained and equipped in Germany) hold sectors of the Gothic Line alongside Wehrmacht formations as the Allied autumn offensive grinds to a halt in the northern Apennines' winter weather, the same stalemate the campaign's southern, co-belligerent counterpart is experiencing on the other side of the same line. What is different here is what holding this front is for: not liberation, but the postponement of a defeat every officer in this chain of command can read as clearly as anyone in Rome can." +
+            "RSI divisions (the ones Graziani's conscription programme produced, several trained and equipped in Germany) hold sectors of the Gothic Line alongside Wehrmacht formations as the Allied autumn offensive grinds to a halt in the northern Apennines' winter weather, the same stalemate the campaign's southern, co-belligerent counterpart is experiencing on the other side of the same line. What is different here is what holding this front is for. It is not liberation, only the postponement of a defeat every officer in this chain of command can see as clearly as anyone in Rome." +
             (flags.partisanWar44Result === "backfired"
-              ? " The mountains behind this line are fuller of armed partisans than they were a season ago, a direct dividend of the reprisal campaign, and every division holding the Gothic Line is a division that can also feel it has an enemy at its back now, not only in front."
+              ? " The mountains behind this line hold more armed partisans than they did a season ago, a direct result of the reprisal campaign, and every division on the Gothic Line now feels it has an enemy at its back as well as in front."
               : flags.partisanWar44Result === "suppressed"
-              ? " The rear areas behind this stretch of the line are, for now, quieter than the reprisal campaign's critics predicted: a fact this command is careful not to mistake for a verdict on the policy as a whole."
+              ? " For now, the rear areas behind this stretch of the line are quieter than the critics of the reprisal campaign predicted, and this command is careful not to mistake that for a verdict on the policy as a whole."
               : ""),
           choices: [
             {
@@ -4010,7 +4010,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 0 },
               next: "rsiCollapse45",
               outcome:
-                "The RSI's military did, in fact, fight with a determination that surprised some Allied assessments of a client-state army's likely reliability: several units held their sectors through the winter stalemate as capably as the German formations alongside them. What this commitment could not do, any more than the equivalent commitment on the co-belligerent side of the line could reverse Germany's wider strategic collapse, is change where this front, and the government it serves, ultimately ends, within months, regardless of how well any single winter's defence was fought.",
+                "The RSI's forces did fight with a determination that surprised some Allied assessments of how reliable a client-state army was likely to be. Several units held their sectors through the winter stalemate as capably as the German formations beside them. This commitment could not change where this front, and the government it serves, ends within months, however well any single winter's defence was fought, any more than the same commitment on the co-belligerent side of the line could reverse Germany's wider collapse.",
             },
             {
               label: "Preserve forces where possible, quietly deprioritising the hardest-held sectors",
@@ -4031,7 +4031,7 @@
           title: "The Republic's Last Address",
           historicalRecord: true,
           situation:
-            "The Gothic Line finally breaks in April, and the Republic's territory, already reduced to a strip of the Po valley and the Alpine foothills, collapses within weeks. Mussolini, in Milan, is weighing options that have narrowed to essentially none: a last, symbolic stand in the Valtellina mountains that a handful of loyalists still argue for and that has no realistic military basis; negotiated surrender terms with the resistance, which Cardinal Schuster is attempting to broker in Milan even as the front dissolves; or flight toward the Swiss border, in the company of whichever RSI officials and family choose to go with him. Partisan forces, coordinated with the advancing Allied armies, are converging on every road out of the city.",
+            "The Gothic Line finally breaks in April, and the Republic's territory, already reduced to a strip of the Po valley and the Alpine foothills, collapses within weeks. Mussolini, in Milan, has almost no choices left. A handful of loyalists still argue for a last, symbolic stand in the mountains of the Valtellina, which has no realistic military basis. Cardinal Schuster is trying to broker terms of surrender with the resistance in Milan even as the front dissolves. Or there is flight towards the Swiss border, with whichever RSI officials and family choose to go with him. Partisan forces, coordinated with the advancing Allied armies, are converging on every road out of the city.",
           choices: [
             {
               label: "Attempt to negotiate surrender terms through Cardinal Schuster's mediation before the city falls",
@@ -4040,7 +4040,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "END",
               outcome:
-                "Graziani's own historical instinct: he did in fact favour negotiation through Schuster's channel, and eventually surrendered the RSI's remaining forces to Allied command directly on April 29, a full accounting of the choice that saved him, uniquely among the Republic's senior figures, from summary execution. Mussolini himself never accepted this course: he left the negotiation meeting on April 25 and fled north the same night, a decision this choice does nothing to change, since the negotiation was always Graziani's initiative and Mussolini's alone to reject.",
+                "This was Graziani's own instinct. He did favour negotiating through Cardinal Schuster, and on 29 April he surrendered the RSI's remaining forces directly to Allied command, a choice that spared him the summary execution that met Mussolini and many of the Republic's leaders. Mussolini himself never accepted this course. He walked out of the negotiations on 25 April and fled north the same night, and this choice does nothing to change that, since the negotiation was always Graziani's initiative and only Mussolini could reject it.",
             },
             {
               label: "Attempt to flee towards Switzerland with the government's remaining officials",
@@ -4050,7 +4050,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 0 },
               next: "END",
               outcome:
-                "What happened: Mussolini's convoy, attempting to reach the Swiss border disguised among retreating German troops, is stopped by Communist partisans near the village of Dongo on April 27. Recognised despite the disguise, he is shot the following day along with his mistress Clara Petacci and several other captured RSI officials, Pavolini among them, on partisan orders, without trial. Their bodies are transported to Milan and hung by the feet in the Piazzale Loreto the next morning, on the same square where partisan bodies had been displayed by Fascist authorities the previous August, a circularity the crowd gathering to see it does not need explained to them. The Republic of Salò, twenty months after its founding at Gran Sasso, ends here, and this war, whichever of its two governments this chain of command ultimately served, ends with it.",
+                "What happened. Mussolini, trying to reach the Swiss border disguised among retreating German troops, is stopped by Communist partisans near the village of Dongo on 27 April. Recognised despite the disguise, he is shot the following day along with his mistress Clara Petacci and several other captured RSI officials, Pavolini among them, on partisan orders, without trial. Their bodies are transported to Milan and hung by the feet in the Piazzale Loreto the next morning, on the same square where partisan bodies had been displayed by Fascist authorities the previous August, a circularity the crowd gathering to see it does not need explained to them. The Republic of Salò ends here, twenty months after its founding at Gran Sasso, and this war ends with it, whichever of its two governments this chain of command ended up serving.",
             },
           ],
         };
@@ -4130,22 +4130,22 @@
       // entirely speculative, September 1943 terminal node, so it gets its own case here rather
       // than falling through to the "incomplete record" default meant for runs that stop early.
       if (flags.coupResponse === "backMussolini")
-        return { stamp: "SEPTEMBER 1943: SPECULATIVE", prose: "September 1943", exact: false };
+        return { stamp: "SEPTEMBER 1943 (SPECULATIVE)", prose: "September 1943", exact: false };
       // Round 19: the extended non-belligerence branch never reaches the armistice fork either —
       // it closes on its own dates, same reasoning as the backMussolini case immediately above.
       if (flags.italyEntry === "neutral" && flags.neutralItalyEnd)
-        return { stamp: "LATE 1942: SPECULATIVE", prose: "late 1942", exact: false };
+        return { stamp: "LATE 1942 (SPECULATIVE)", prose: "late 1942", exact: false };
       if (flags.italyEntry === "neutral" && flags.neutralItalyPressure === "tolerated")
-        return { stamp: "1945: SPECULATIVE", prose: "1945", exact: false };
+        return { stamp: "1945 (SPECULATIVE)", prose: "1945", exact: false };
       if (flags.italyPath === "rsi") {
         if (flags.rsiEnd === "flee")
-          return { stamp: "APRIL 28, 1945", prose: "April 28, 1945", exact: true };
+          return { stamp: "APRIL 28, 1945", prose: "28 April 1945", exact: true };
         if (flags.rsiEnd === "negotiate")
-          return { stamp: "APRIL 29, 1945", prose: "April 29, 1945", exact: true };
+          return { stamp: "APRIL 29, 1945", prose: "29 April 1945", exact: true };
         return { stamp: "APRIL 1945", prose: "April 1945", exact: false };
       }
       if (flags.italyPath === "coBelligerent")
-        return { stamp: "MAY 2, 1945", prose: "May 2, 1945", exact: true };
+        return { stamp: "MAY 2, 1945", prose: "2 May 1945", exact: true };
       return { stamp: "1943 (INCOMPLETE)", prose: "1943", exact: false };
     },
     positionLabel(flags, meters) {
@@ -4210,8 +4210,8 @@
     epilogue(flags, meters) {
       if (flags.superseded) {
         return (
-          "This campaign ends here, and not on any battlefield. Under Axis Mode, German Trust tracked every choice that read to Berlin as Rome acting on its own judgment rather than deferring to the senior partner's, and it has run out well before the September that brought the historical armistice. There is no dramatic arrest, no summons to the Palazzo Venezia. Case Achse: the real contingency plan the Wehrmacht kept updated for this scenario throughout the war, the one executed within hours of the historical armistice announcement in September 1943: is simply triggered early, against a command Berlin has already stopped trusting to be told the date in advance. German formations already stationed on Italian soil for 'joint defence' move on their own authority to disarm the formations nominally still commanding them. Comando Supremo does not resign. It is no longer the office anyone in Berlin, or increasingly in Rome, is bothering to call. " +
-          "What this command spent, choice by choice, wasn't manpower or fuel: it was the one resource this junior partnership was always going to be measured in, and every act of independent judgment, the bolder and more Italian answer, was also, without exception, a withdrawal against it. The war continues without this file's author in the room where it gets decided. It was never Rome's war to run alone, only Rome's war to be seen running."
+          "This campaign ends here, and not on any battlefield. Under Axis Mode, German Trust tracked every choice that read to Berlin as Rome acting on its own judgment rather than deferring to the senior partner's, and it has run out well before the September that brought the historical armistice. There is no dramatic arrest, no summons to the Palazzo Venezia. Case Achse, the contingency plan the Wehrmacht kept up to date for this situation all through the war and carried out within hours of the real armistice announcement in September 1943, is simply set off early, against a command Berlin has stopped trusting with the date. German formations already stationed on Italian soil for 'joint defence' move on their own authority to disarm the formations nominally still commanding them. Comando Supremo does not resign. It is no longer the office anyone in Berlin, or increasingly in Rome, is bothering to call. " +
+          "What this command spent, choice by choice, was not manpower or fuel. It was German Trust, the one thing this junior partnership was always going to be measured by, and every act of independent judgement, every bolder and more Italian answer, drew it down without exception. The war goes on, and the decisions about it are made without you. It was never Rome's war to run alone, only Rome's war to be seen running."
         );
       }
       const end = this.projectedEnd(flags, meters);
@@ -4220,171 +4220,171 @@
       let dateClause;
       if (flags.coupResponse === "backMussolini") {
         dateClause =
-          `This file closes on ${end.prose}, a speculative branch's own ending rather than a date the documented record recognises: six weeks of an Italian army fighting itself that the actual, bloodless transition of July 1943 never had to spend.`;
+          `This war closes in ${end.prose}, a speculative ending and not a date the real record knows. It cost six weeks of an Italian army fighting itself, which the real and bloodless change of government in July 1943 was spared.`;
       } else if (flags.italyPath === "rsi") {
         dateClause =
-          `The Italian Social Republic ends on ${end.prose}, twenty months after Mussolini's rescue from Gran Sasso installed it as a German client state in the occupied north.`;
+          `The Italian Social Republic ends ${end.exact ? "on" : "in"} ${end.prose}, twenty months after Mussolini's rescue from Gran Sasso installed it as a German client state in the occupied north.`;
       } else if (flags.italyPath === "coBelligerent") {
         dateClause =
-          `Army Group C surrenders in Italy on ${end.prose}, five days before the wider European war ends: the close of nineteen months fighting as a junior Allied partner on Italian soil.`;
+          `Army Group C surrenders in Italy on ${end.prose}, less than a week before the war in Europe ends. It closes nineteen months of fighting as a junior Allied partner on Italian soil.`;
       } else if (flags.italyEntry === "neutral" && flags.neutralItalyEnd === "resist") {
         dateClause =
-          `This file closes on ${end.prose}, speculative throughout: a non-belligerent Italy that held out for two years, then fought a war after all, just against the ally its whole policy was built to accommodate rather than for it.`;
+          `This war closes in ${end.prose} and is speculative throughout. A non-belligerent Italy held out for two years and then fought a war after all, against the ally its whole policy was built to accommodate instead of for it.`;
       } else if (flags.italyEntry === "neutral" && flags.neutralItalyEnd === "submit") {
         dateClause =
-          `This file closes on ${end.prose}, speculative throughout: a non-belligerent Italy occupied in practice, without ever having fought a war on either side of it.`;
+          `This war closes in ${end.prose} and is speculative throughout. A non-belligerent Italy ends up occupied without ever having fought a war on either side.`;
       } else if (flags.italyEntry === "neutral") {
         dateClause =
-          `This file closes on ${end.prose}, speculative throughout: the war in Europe ends with this command never having entered it, on either side.`;
+          `This war closes in ${end.prose} and is speculative throughout. The war in Europe ends with this command never having entered it on either side.`;
       } else {
-        dateClause = "This file ends before the armistice fork that defines the rest of this campaign: an incomplete record.";
+        dateClause = "This command's record ends before the armistice that divides the rest of this campaign, so it is incomplete.";
       }
 
       let costClause;
       if (flags.italyEntry === "neutral" && flags.neutralItalyEnd === "resist") {
         costClause =
-          " The human cost of this war is real but not comparable to the documented record's roughly 300,000 Italian dead: a short, localised conflict against a former ally, fought years into a war this command otherwise avoided entirely.";
+          " The human cost of this war is real, but not comparable to the nearly half a million Italian dead of the real war. It was a short, local conflict against a former ally, fought years into a war this command otherwise stayed out of altogether.";
       } else if (flags.italyEntry === "neutral" && flags.neutralItalyEnd === "submit") {
         costClause =
-          " The human cost of this war is the lowest of any: an occupation absorbed without armed resistance, paid for in sovereignty rather than in the roughly 300,000 dead the documented war cost Italy.";
+          " The human cost of this war is the lowest of any. An occupation was absorbed without armed resistance and paid for in sovereignty, not in the nearly half a million dead the real war cost Italy.";
       } else if (flags.italyEntry === "neutral") {
         costClause =
-          " The human cost of this war is the lowest of any: a European war that, here alone, was never fought.";
+          " The human cost of this war is the lowest of any, because here alone the European war was never fought.";
       } else if ((meters.manpower || 0) >= 3) {
         costClause =
-          " The forces under this command's authority came through both the North African collapse and the armistice split more intact than the historical record: fewer of them spent proving points the war's arithmetic had already settled.";
+          " The forces under this command came through both the collapse in North Africa and the split at the armistice more intact than they did historically, with fewer of them spent proving points the war had already settled.";
       } else if ((meters.manpower || 0) <= -3) {
         costClause =
-          " The human cost of this war runs higher than the historical one at nearly every hinge point: Italy's own wartime dead, roughly 300,000 military and civilian combined split across two governments and a country fought over twice, were already among the higher tolls of any Axis power relative to population.";
+          " The human cost of this war runs higher than the real one at nearly every turning point. Italy's real wartime dead, nearly half a million soldiers and civilians, divided between two governments in a country fought over twice, were already a heavy toll.";
       } else {
         costClause =
-          " The human cost of this war lands close to the historical record: a war that cost Italy its colonial empire, its monarchy within a year of the peace, and a divided memory of who fought whom in its final nineteen months.";
+          " The human cost of this war comes close to the real one. The war cost Italy its colonial empire, its monarchy within a year of the peace, and a divided memory of who fought whom in its last nineteen months.";
       }
 
       const notes = [];
       const add = (w, t) => notes.push({ w, t });
       if (flags.italyEntry === "wait")
-        add(7, "Non-belligerence was held past the historical June 10 declaration: a delay that cost the peace-table access Mussolini's actual gamble was built to secure, in exchange for readiness numbers the standing mobilisation plan still needed.");
+        add(7, "Non-belligerence was kept beyond the real declaration of 10 June. The delay cost Italy the place at the peace table that Mussolini's real decision was meant to secure, and in return gave the standing mobilisation plan the readiness it still needed.");
       if (flags.italyEntry === "lateDeclare")
-        add(8, "War was declared only in the war's last days before France's own armistice: a real entry, but with almost none of the peace-table logic the historical June 10 declaration was built around still intact by the time it happened.");
+        add(8, "War was declared only in the last days before France's armistice. It was a real entry, but by then almost none of the peace-table logic behind the real declaration of 10 June was left.");
       if (flags.italyEntry === "britainOnly")
-        add(9, "War was declared on Britain alone, months after France had already settled its own armistice without Italian participation: a different opening than the historical one, fought for the Mediterranean prize directly rather than for a seat at a peace table that no longer existed to claim.");
+        add(9, "War was declared on Britain alone, months after France had settled its armistice without Italy. It was a different opening from the real one, fought for the Mediterranean prize itself instead of for a seat at a peace table that no longer existed.");
       if (flags.italyEntry === "neutral")
         add(10, "Non-belligerence was held past every deadline the historical 'parallel war' doctrine assumed would force a choice (France's fall, Britain's survival, Barbarossa's launch) a counterfactual with almost no footing in what any Italian government under this regime considered.");
       if (flags.neutralItalyResponse41 === "refuse")
-        add(7, "Berlin's 1941 pressure was met with an outright refusal to offer any concessions at all, a wager staked directly on this government's own remaining legitimacy rather than on a negotiated accommodation.");
+        add(7, "Berlin's pressure in 1941 was met with a flat refusal to offer any concessions at all, a stand that rested on this government's remaining legitimacy and not on a negotiated accommodation.");
       if (flags.neutralItalyResponse41 === "concede")
-        add(6, "Berlin's 1941 pressure was answered with economic concessions short of alliance: raw materials and transit access offered to keep the arrangement tolerable without joining the war.");
+        add(6, "Berlin's pressure in 1941 was answered with economic concessions short of alliance, raw materials and transit rights offered to keep the arrangement tolerable without joining the war.");
       if (flags.neutralItalyResistResult === "held")
-        add(7, "The refusal to submit to Berlin's 1942 ultimatum held: an occupation Germany could not fully resource on top of the Eastern Front's own demands never materialised past the threat of it.");
+        add(7, "The refusal to submit to Berlin's ultimatum of 1942 held. An occupation Germany could not fully resource on top of the Eastern Front never went beyond a threat.");
       else if (flags.neutralItalyResistResult === "fought")
-        add(8, "The refusal to submit to Berlin's 1942 ultimatum was pressed, and answered directly: a real, if small and strange, war fought against the ally this command spent two years avoiding fighting for.");
+        add(8, "The refusal to submit to Berlin's ultimatum of 1942 was pressed and answered directly, in a real if small and strange war against the ally this command had spent two years avoiding fighting for.");
       if (flags.neutralItalyRetrospect === "vindicated")
-        add(6, "This command's own closing verdict on six years of non-belligerence was vindication: a judgment defended on the strength of an army that survived intact and cities that were never bombed, whatever it cost at the peace table this government never had a seat at.");
+        add(6, "This command's closing verdict on six years of non-belligerence was that it had been proved right. It defended that judgement on the strength of an army that survived intact and cities that were never bombed, whatever it cost at a peace table where this government never had a seat.");
       else if (flags.neutralItalyRetrospect === "unresolved")
-        add(6, "This command's own closing verdict on six years of non-belligerence declined to claim vindication: survival, it argued, is not the same thing as having answered for the choice not to fight.");
+        add(6, "This command's closing verdict on six years of non-belligerence declined to claim it had been proved right. Survival, it argued, is not the same as having answered for the choice not to fight.");
       if (flags.malta40 === "fell" && flags.maltaRetaken)
-        add(6, "Malta was taken in an actual 1940 invasion, while the garrison was still weak, then lost back to a determined British counter-effort over the following winter, the documented British commitment to the island reasserting itself even against an early and successful Italian gamble.");
+        add(6, "Malta was taken in a real invasion in 1940, while the garrison was still weak, and lost again to a determined British effort over the following winter, Britain's documented commitment to the island asserting itself even against an early and successful Italian stroke.");
       else if (flags.malta40 === "fell")
-        add(9, "The Mediterranean question was answered with an actual 1940 invasion of Malta, while the garrison was still weak: the operation the historical Comando Supremo only ever planned as Operation Hercules a year too late, attempted, won, and then held against Britain's own attempt to take it back.");
+        add(9, "In 1940 the Mediterranean question was answered with a real invasion of Malta, while the garrison was still weak. The real Comando Supremo only ever planned it, as Operation Hercules, too late, and here it was attempted, won, and then held against Britain's attempt to take the island back.");
       else if (flags.herculesResult === "fell" && flags.maltaRetaken)
         add(6, "Operation Hercules was finally executed and won in 1941, then lost back to Britain within a season, the historical Comando Supremo's own caution about the island's real cost vindicated even by a late and successful invasion.");
       else if (flags.medStrategy === "malta")
-        add(7, "The Mediterranean question was answered with Malta named the priority in 1940: an early invasion attempt was thrown back, and the base survived to become the same year-long argument over Operation Hercules the historical Comando Supremo also never resourced in time.");
+        add(7, "In 1940 the Mediterranean question was answered by making Malta the priority. An early invasion attempt was thrown back, and the base survived to become the same long argument over Operation Hercules that the real Comando Supremo also never resourced in time.");
       else if (flags.medStrategy === "gibraltar")
         add(
           flags.gibraltarTaken === "success" ? 10 : 7,
           flags.gibraltarTaken === "success"
-            ? "Rome reached past both Malta and Egypt for the whole sea's western lock: Italian shipments to Madrid succeeded where the real Hitler-Franco meeting at Hendaye failed, and Gibraltar's fall took Force H off the board entirely, a strategic reversal with no equivalent anywhere else in the documented Mediterranean war."
-            : "Rome pressed Berlin and Madrid for a seat in the Gibraltar question rather than settling for Malta or Egypt alone: a diplomatic wager the documented record never records Italy attempting, win or lose at Hendaye's actual table."
+            ? "Rome reached past Malta and Egypt for the lock on the western end of the sea. Italian shipments to Madrid succeeded where the real meeting between Hitler and Franco at Hendaye failed, and the fall of Gibraltar took Force H out of the fight, a reversal with no equal anywhere else in the Mediterranean war."
+            : "Rome pressed Berlin and Madrid for a seat in the Gibraltar question instead of settling for Malta or Egypt alone. No record shows Italy ever trying this at the real meeting at Hendaye, and it was a diplomatic risk whatever came of it."
         );
       // Round 19: gibraltarGambit and gibraltarCommitment were flagged write-only by the audit —
       // set at gibraltarGambit40/gibraltarResolution40, but previously only ever read indirectly
       // through the derived gibraltarTaken flag above. These give the player's actual choice at
       // each of those two nodes its own narrative line, independent of how the roll landed.
       if (flags.gibraltarGambit === "backFranco")
-        add(5, "Rome pressed its own seat at the Gibraltar question rather than let Berlin negotiate it alone: a real diplomatic stake taken up even before the fuel-and-shipments question that followed it was decided.");
+        add(5, "Rome claimed its own seat in the Gibraltar negotiations instead of letting Berlin handle them alone, taking a real diplomatic stake even before the matter of fuel and shipments that followed was decided.");
       else if (flags.gibraltarGambit === "abstain")
         add(5, "Rome floated a seat at the Gibraltar question and then abandoned it, closer to the documented Hendaye meeting's actual absence of an Italian delegate than the alternative the same report offered.");
       if (flags.gibraltarCommitment === "guaranteesOnly")
-        add(5, "Franco's price at Hendaye was met with paper guarantees on Tunisia and Nice rather than real Italian shipments: a wager this command declined to make, leaving Gibraltar the fortress the documented meeting also failed to close.");
+        add(5, "Franco's price at Hendaye was met with paper guarantees on Tunisia and Nice, not real Italian shipments. This command chose not to go further, and Gibraltar stayed the fortress the real meeting also failed to close.");
       if (flags.maltaDefense41 === "reinforce")
-        add(5, "Malta's garrison was reinforced from the fleet's own continuing budget rather than left to what was already there: an ongoing commitment against a British effort this command judged certain to come, whatever it cost the desert war's own timetable.");
+        add(5, "Malta's garrison was reinforced from the fleet's own continuing allowance instead of being left with what was already there. It was a lasting commitment against a British effort this command judged certain to come, whatever it cost the desert war's timetable.");
       else if (flags.maltaDefense41 === "minimal")
-        add(5, "Malta was defended with whatever was already on the island, nothing further diverted from the desert war to reinforce it: the cheaper bet, and the more exposed one, whichever way the British effort against it went.");
+        add(5, "Malta was defended with whatever was already on the island, with nothing more diverted from the desert war to reinforce it. It was the cheaper choice and the more exposed one, whichever way the British effort against it went.");
       if (flags.greeceDecision === "delay")
-        add(8, "Mussolini's answer to Romania was delayed rather than rushed: the single change every honest account of the Greek campaign says should have been made, and in this war, was.");
+        add(8, "Mussolini's answer to Romania was delayed instead of rushed, the one change every serious account of the Greek campaign says should have been made, and in this war it was.");
       if (flags.tarantoDoctrine === "escort")
-        add(6, "The diminished battle fleet was committed to active convoy escort after Taranto rather than preserved in harbour: more fuel and equipment reaching Libya, at a risk the historical 'fleet in being' doctrine was built specifically to avoid.");
+        add(6, "After Taranto the reduced battle fleet was committed to active convoy escort instead of being kept in harbour. More fuel and equipment reached Libya, at a risk the real doctrine of a 'fleet in being' was built to avoid.");
       if (flags.compass40 === "withdraw")
-        add(8, "Graziani ordered the withdrawal from the fortified camps before Compass's flanking attack landed, rather than holding as the historical delay did: sparing the Tenth Army the worst of a rout that historically cost some 130,000 men taken prisoner.");
+        add(8, "Graziani ordered the withdrawal from the fortified camps before Compass's flanking attack fell, instead of holding on as he did in the real war. It spared the Tenth Army the worst of a rout that in reality cost some 130,000 men taken prisoner.");
       if (flags.germanRescue === "libyaOnly")
-        add(6, "The request to Berlin was narrowed to Libya alone: preserving, for one more season, the fiction that Greece remained an Italian-run campaign, right up until Yugoslavia's collapse made the question moot regardless.");
+        add(6, "The request to Berlin was narrowed to Libya alone, keeping up for one more season the fiction that Greece was still an Italian-run campaign, until Yugoslavia's collapse made the point moot anyway.");
       if (flags.balkansAnnex === "limited")
-        add(6, "The Balkans annexation was kept deliberately small: fewer divisions tied down chasing a Yugoslav insurgency across occupied coastline over the following two years, at the cost of standing at Berlin's table.");
+        add(6, "The annexation in the Balkans was kept deliberately small. Fewer divisions were tied down chasing a Yugoslav insurgency along the occupied coast over the following two years, at the cost of standing with Berlin.");
       if (flags.eastAfrica === "guerrilla")
-        add(5, "East Africa's last garrison was ordered to scatter and fight on rather than surrender at Amba Alagi: a real option a handful of officers pursued historically at small scale, ordered here at a cost in the campaign's final week that bought no lasting diversion.");
+        add(5, "East Africa's last garrison was ordered to scatter and fight on instead of surrendering at Amba Alagi. A handful of officers really did this on a small scale, and ordering it here cost men in the campaign's last week without buying any lasting diversion.");
       if (flags.maltaQuestion === "invade")
-        add(7, "Operation Hercules was finally pushed to execution after a year of deferred planning: the invasion historians still argue would or wouldn't have worked, attempted here at direct cost to Rommel's own offensive timetable in the same season.");
+        add(7, "Operation Hercules was finally pushed to execution after a year of deferred planning. The invasion historians still argue would or wouldn't have worked, attempted here at direct cost to Rommel's own offensive timetable in the same season.");
       if (flags.desertCommand === "assert")
-        add(6, "Italian theatre command's nominal authority over Rommel was enforced rather than left informal: slowing the desert war's characteristic speed of decision in exchange for operations that answered, on paper and in practice, to Rome.");
+        add(6, "Italian theatre command's formal authority over Rommel was enforced instead of being left vague. It slowed the quick decisions of the desert war, and in return operations answered to Rome in practice as well as in name.");
       if (flags.tobrukAftermath === "consolidate")
-        add(6, "The advance halted at the planned Libya-Egypt line after Tobruk's fall rather than pressing on towards Alamein: preserving more of the captured supplies for a later offensive at the cost of the momentum the historical pursuit spent instead.");
+        add(6, "After Tobruk fell, the advance halted at the planned line on the Egyptian frontier instead of pressing on towards Alamein. More of the captured supplies were kept for a later offensive, at the cost of the momentum the real pursuit spent instead.");
       if (flags.alamein42 === "withdraw")
         add(7, "A deliberate early withdrawal from the Alamein line concedes the same ground the historical twelve-day battle eventually lost anyway, without first spending the attritional casualties a fuel-starved defence was never favoured to hold.");
       if (flags.tunisiaBuildup === "evacuate")
-        add(6, "The Tunisia commitment was limited in favour of evacuating veteran cadres back to Italy: trading roughly six months of delay the historical buildup bought for units preserved to defend the home front the war's geography was about to turn to face directly.");
+        add(6, "The commitment to Tunisia was limited so that veteran cadres could be brought back to Italy. It gave up the six months or so of delay the real build-up bought, in exchange for units kept to defend the home front the war was about to reach.");
       if (flags.homeFront43 === "airDefense")
-        add(5, "Air defence was concentrated over the home cities in the weeks before Sicily fell: a partial mercy for the civilians under the summer 1943 bombing campaign, though it changed nothing about which beach the Allies chose to land on next.");
+        add(5, "Air defence was concentrated over the home cities in the weeks before Sicily fell. It was a partial mercy for civilians under the bombing of summer 1943, though it changed nothing about which beach the Allies chose next.");
       if (flags.coupResponse === "backMussolini")
-        add(9, "A speculative path with almost no historical footing: the officer corps' actual loyalty to the constitutional monarchy in July 1943 proved deeper than any loyalty to Mussolini personally. What this file records instead is a counterfactual crisis of legitimacy inside the regime's own institutions: one the losing war underneath it would have overtaken regardless of who signed the orders.");
+        add(9, "Speculative, with almost no footing in the real war. In July 1943 the officer corps' loyalty to the constitutional monarchy proved deeper than any loyalty to Mussolini himself. What happened here instead was a counterfactual crisis of legitimacy inside the regime's own institutions, and the losing war beneath it would have overtaken that crisis whoever signed the orders.");
       if (flags.romeStandoff43 === "seize")
-        add(8, "The loyalist movement tried to seize the Quirinale and the capital's ministries outright rather than negotiate: a direct test of an authority the real King's Carabinieri were, historically, already positioned to defend against this scenario.");
+        add(8, "The loyalist movement tried to seize the Quirinale and the ministries in the capital outright instead of negotiating. It was a direct test of an authority the King's Carabinieri were already in place to defend, as they were in the real war.");
       if (flags.factionSplit43 === "enforce")
-        add(8, "Wavering and defecting commanders were arrested rather than allowed to declare for the King quietly: Italian units turned on each other in a way the actual, largely bloodless transition of power never required.");
+        add(8, "Wavering commanders and those who changed sides were arrested instead of being allowed to declare for the King without a fuss, and Italian units turned on each other in a way the real, mostly bloodless change of government never required.");
       if (flags.germanExploitation43 === "accept")
-        add(7, "German troops were invited into Rome to help suppress the King's loyalists a full month before the historical armistice ever gave Berlin a comparable opening: the same client-state arrangement the real Republic of Salò reached in September, reached here in August instead.");
+        add(7, "German troops were invited into Rome to help put down the King's loyalists a full month before the real armistice gave Berlin a comparable opening. The client-state arrangement the real Republic of Salò reached in September was reached here in August.");
       if (flags.imiCrisis43 === "press")
-        add(6, "The government pressed the Allies to raise the roughly 600,000 Italian Military Internees' treatment directly with Berlin: close to what Badoglio's government attempted, against a German policy choice no amount of appeal was ever positioned to reverse.");
+        add(6, "The government pressed the Allies to raise the treatment of the roughly 600,000 Italian Military Internees directly with Berlin. That was close to what Badoglio's government attempted, against a German policy that no appeal was ever going to reverse.");
       if (flags.imiOutcome44 === "honor")
-        add(6, "The government publicly honoured the documented majority of IMIs who refused Germany's offer of better conditions in exchange for a German or RSI uniform: recognition the postwar Italian state did eventually extend, though not in time to change what those men were living through.");
+        add(6, "The government publicly honoured the majority of IMIs who refused Germany's offer of better conditions in exchange for a German or RSI uniform. The post-war Italian state did eventually give that recognition, though not in time to change what those men were living through.");
       if (flags.alpenvorlandQuestion43 === "protest")
-        add(6, "The Republic formally protested Berlin's removal of the Alpine and Adriatic border provinces from its own authority: a protest the historical record shows went nowhere, since both operational zones stayed under direct German civil administration for the RSI's entire existence.");
+        add(6, "The Republic formally protested Berlin's removal of the Alpine and Adriatic border provinces from its authority. In the real war the protest went nowhere, and both operational zones stayed under direct German civil administration for as long as the RSI existed.");
       if (flags.clnLiaison44 === "arm")
-        add(6, "The government in the south committed arms and gold to the CLNAI partisans fighting north of the Gothic Line, at real cost to its own front-line supply: a material commitment the resistance that helped liberate Milan and Turin in April 1945 partly depended on.");
+        add(6, "The government in the south committed arms and gold to the CLNAI partisans fighting north of the Gothic Line, at real cost to its own front-line supply. The resistance that helped liberate Milan and Turin in April 1945 partly depended on that support.");
       if (flags.herculesExecution41 === "launch")
-        add(5, "Operation Hercules was attempted with Italian assets alone once German transport aircraft proved unavailable: a scaled-down version of the plan Italian staff officers themselves argued against, run here instead of left on paper.");
+        add(5, "Operation Hercules was attempted with Italian forces alone once German transport aircraft proved unavailable. It was a scaled-down version of the plan that Italian staff officers themselves argued against, run here instead of being shelved.");
       if (flags.armisticeExecution === "delay" && flags.romeDefenseResult === "stood")
-        add(9, "The armistice announcement was delayed long enough to concentrate a real defence around Rome: a stand the historical chaos of September 8-9, 1943 never gave the scattered garrison any chance to mount, even though the city still fell within the week regardless.");
+        add(9, "The armistice announcement was delayed long enough to gather a real defence around Rome. The chaos of 8–9 September 1943 never gave the scattered garrison any chance to make such a stand in the real war, though here the city still fell within the week.");
       if (flags.armisticeExecution === "delay" && flags.romeDefenseResult === "worse")
-        add(8, "The delay meant to buy Rome a coordinated defence instead bought German intelligence two additional days to reinforce the garrison: Operation Achse executed even more completely than its historical version.");
+        add(8, "The delay meant to buy Rome a coordinated defence instead gave the Germans two more days to reinforce, and Operation Achse was carried out even more completely than in the real war.");
       if (flags.greeceWinterResult === "worse")
-        add(6, "The Epirus winter reserve arrived too late to stop the bleeding: the Greek counteroffensive pushed further into Albanian territory than the historical campaign ever allowed, a deeper hole for the German rescue that follows to climb out of.");
+        add(6, "The Epirus winter reserve arrived too late to stop the losses. The Greek counter-offensive pushed further into Albania than it did in the real campaign, and left the German rescue that followed a deeper hole to climb out of.");
       if (flags.greeceWinterResult === "held")
         add(5, "The Epirus front's winter reserve held the line inside Albania, roughly where the historical campaign's own costly stabilisation managed to hold it.");
       if (flags.italyPath === "coBelligerent" && flags.coBelligerentRole === "expand")
-        add(6, "The Co-Belligerent Army pushed hard and early for an expanded combat role after Salerno rather than accepting the auxiliary status Allied caution first assigned it: accelerating the trust-building the historical, more gradual approach spent over a year completing.");
+        add(6, "After Salerno the Co-Belligerent Army pushed hard and early for a larger combat role instead of accepting the auxiliary status that Allied caution first gave it. That sped up the building of trust that took more than a year in the real war.");
       if (flags.italyPath === "coBelligerent" && flags.cassino44 === "direct")
-        add(6, "Italian formations pushed for direct participation in the Cassino assault itself rather than the supporting role history assigned them: a faster answer to the trust question, at a cost the still-rebuilding army could less easily absorb than the campaign's larger Allied formations.");
+        add(6, "Italian formations pushed to take part in the Cassino assault itself instead of the supporting role they had in the real war. It answered the question of trust faster, at a cost the army, still rebuilding, could absorb less easily than the larger Allied formations around it.");
       if (flags.italyPath === "rsi" && flags.rsiMilitary === "minimal")
-        add(6, "The Republic's conscription was kept deliberately small: sparing a real number of young men the draft-evasion pipeline that historically fed conscripts straight into partisan ranks, at the cost of any claim to being more than an administered zone defended by someone else's army.");
+        add(6, "The Republic kept its conscription deliberately small. That spared a good number of young men the draft, which in the real war drove many of those called up straight into the partisan bands. The cost was any claim to be more than an administered zone defended by someone else's army.");
       if (flags.italyPath === "rsi" && flags.partisanWar44 === "limited")
-        add(7, "RSI forces were kept to defensive garrison duty rather than committed to the reprisal operations German command favoured: a real distinction some officers drew historically, sparing this command's forces the direct authorship of the north's worst chapter, without changing what German-led units still visited on the same villages regardless.");
+        add(7, "RSI forces were kept to garrison duty instead of being committed to the reprisal operations German command favoured. Some officers drew the same line in the real war. It kept this command's own men out of the worst of what happened in the north, but did not change what German-led units still did to the same villages.");
       // Round 24: what the co-belligerent army's own war left behind.
       if (flags.italyPath === "coBelligerent" && flags.monteLungo43 === "attack" && flags.monteLungoResult !== "firstTry")
-        add(6, "The first Italian attack on Monte Lungo went in on December 8, 1943, as the Americans had planned it, and failed; the second, on the 16th, did not. The Allies had watched the Italian army fight twice.");
+        add(6, "The first Italian attack on Monte Lungo went in on 8 December 1943, as the Americans had planned it, and failed; the second, on the 16th, did not. The Allies had watched the Italian army fight twice.");
       if (flags.italyPath === "coBelligerent" && flags.monteLungoResult === "firstTry")
-        add(7, "Monte Lungo was taken on the first morning, December 8, 1943: the Royal Army's first battle on the Allied side, won at the first attempt, without the story of an attack that failed and went back up a week later.");
+        add(7, "Monte Lungo was taken on the first morning, 8 December 1943. The Royal Army's first battle on the Allied side was won at the first attempt, without the story of an attack that failed and went back up a week later.");
       if (flags.italyPath === "coBelligerent" && flags.monteLungoResult === "prepared")
-        add(6, "Monte Lungo was taken on the second date, the 16th, after a week of rehearsal with the guns, and without the first attack's dead: a first battle won, and without the story of the one that had been lost.");
+        add(6, "Monte Lungo was taken on the second date, the 16th, after a week of rehearsal with the guns and without the first attack's dead. It was a first battle won, without the story of one that had been lost.");
       if (flags.italyPath === "coBelligerent" && flags.monteLungoResult === "sidelined")
         add(5, "The request for a week to prepare for Monte Lungo was refused and the Group was put in reserve for the first battle the Italian army was offered, a lost opportunity that took the rest of the year to recover.");
       if (flags.italyPath === "coBelligerent" && flags.monteLungo43 === "decline")
         add(5, "The 1st Motorised Group was kept out of Monte Lungo and its first test put off to the spring, and the Allied staffs that had wondered whether Italians would fight were given more time to wonder.");
       if (flags.italyPath === "coBelligerent" && flags.adriaticRoad44 === "lead" && flags.adriaticResult44 === "taken")
-        add(7, "The Nembo paratroopers led at Filottrano, which fell on July 9, 1944, and two of the division's regiments were decorated for it: the battle honour the Italian Liberation Corps wanted, won under Polish command.");
+        add(7, "The Nembo paratroopers led at Filottrano, which fell on 9 July 1944, and two of the division's regiments were decorated for it. It was the battle honour the Italian Liberation Corps wanted, won under Polish command.");
       if (flags.italyPath === "coBelligerent" && flags.adriaticResult44 === "stopped")
-        add(6, "The first assault on Filottrano was stopped, and the Polish armour had to be brought up to take the town: the best formation the army had, found to be brave and not yet a corps.");
+        add(6, "The first assault on Filottrano was stopped, and the Polish armour had to be brought up to take the town. The best formation the army had was found to be brave, and not yet a corps.");
       if (flags.italyPath === "coBelligerent" && flags.adriaticRoad44 === "flank")
         add(5, "The Italian Liberation Corps screened a flank under the Poles at Ancona rather than leading at Filottrano, and came out of the Adriatic summer intact and unnoticed.");
       if (flags.italyPath === "coBelligerent" && flags.combatGroups44 === "six")
@@ -4392,23 +4392,23 @@
       if (flags.italyPath === "coBelligerent" && flags.combatGroups44 === "wide" && flags.combatGroupsExtra44)
         add(7, "The Allies agreed to equip two Groups beyond the six on a lighter scale, a larger combat army than the one the real record gave Italy, and a supply problem that went with it.");
       if (flags.italyPath === "coBelligerent" && flags.combatGroups44 === "wide" && !flags.combatGroupsExtra44)
-        add(5, "A larger combat army was asked for on a lighter scale of equipment and refused: six Groups were raised as offered, and the request was remembered.");
+        add(5, "A larger combat army on a lighter scale of equipment was asked for and refused. Six Groups were raised as offered, and the request was remembered.");
       if (flags.italyPath === "coBelligerent" && flags.partisanWinter44 === "standDown")
-        add(6, "Alexander's proclamation of November 13, 1944 was backed and the Rome Protocols signed on December 7: the partisans waited out the winter on Allied orders, paid 160 million lire a month, and rose in April on the signal.");
+        add(6, "Alexander's proclamation of 13 November 1944 was backed and the Rome Protocols were signed on 7 December. The partisans waited out the winter on Allied orders, paid 160 million lire a month, and rose in April on the signal.");
       if (flags.italyPath === "coBelligerent" && flags.partisanResult44 === "supplied")
         add(8, "The air drops to the northern partisans were kept up through the winter of 1944 against the proclamation's advice, and the movement that rose in April was larger and better armed for it.");
       if (flags.italyPath === "coBelligerent" && flags.partisanResult44 === "refused")
         add(6, "The refusal to endorse the winter stand-down was overruled at theatre level, and the northern resistance spent part of the winter divided over whom to obey.");
       if (flags.italyPath === "coBelligerent" && flags.groupsCommand45 === "attached")
-        add(5, "The Combat Groups fought under Allied corps, as they did, each one more division in someone else's corps: supplied from someone else's stocks, and with the shells.");
+        add(5, "The Combat Groups fought under Allied corps, as they did in the real war, each one another division in someone else's corps. They were supplied from someone else's stocks, and they had the shells.");
       if (flags.italyPath === "coBelligerent" && flags.groupsCorps45)
-        add(8, "An Italian corps headquarters was allowed to command the Combat Groups together in the spring of 1945, which the Allies in the real record never allowed: an army that fought, for once, as one.");
+        add(8, "An Italian corps headquarters was allowed to command the Combat Groups together in the spring of 1945, which the Allies never allowed in the real war. For once the army fought as one.");
       if (flags.italyPath === "coBelligerent" && flags.groupsCommand45 === "corps" && !flags.groupsCorps45)
         add(5, "A request for an Italian corps headquarters to command the Combat Groups was made and declined, and the Groups went to the corps they were always going to go to.");
       if (flags.italyPath === "coBelligerent" && flags.springOffensive45 === "lead" && flags.springResult45 === "decisive")
-        add(8, "Cremona crossed the Senio at Alfonsine on April 10, 1945 and went on to Venice; Friuli entered Bologna on the 21st beside the Poles; the Nembo's second battalion drove off the German 1st Parachute Division five times at Case Grizzano.");
+        add(8, "Cremona crossed the Senio at Alfonsine on 10 April 1945 and went on to Venice; Friuli entered Bologna on the 21st beside the Poles; the Nembo's second battalion drove off the German 1st Parachute Division five times at Case Grizzano.");
       if (flags.italyPath === "coBelligerent" && flags.springResult45 === "costly")
-        add(7, "The Combat Groups asked for the assault roles in April 1945 and paid more than their share of the cost: a small army, in at the German collapse, with its casualties to show for it.");
+        add(7, "The Combat Groups asked for the assault roles in April 1945 and paid more than their share of the cost. A small army was in at the German collapse, with its casualties to show for it.");
       if (flags.italyPath === "coBelligerent" && flags.springOffensive45 === "support")
         add(6, "The Combat Groups were held to supporting roles in the last offensive and came out of the war whole, as an army the Allies had used and not relied on.");
       notes.sort((a, b) => b.w - a.w);
@@ -4424,8 +4424,8 @@
         " " +
         [
           "Italy's defeat was never a variable this command's decisions controlled, only which of two governments it answered to when the choice was finally forced, and what that choice cost the men who made it with it.",
-          "No version of this war avoids the armistice; the war that follows it was already decided by an arithmetic no single command, on either side of the line, could overturn.",
-          "What this file records is not whether Italy's war was lost, that was settled well before September 1943, but which of two answers to losing it this command chose to give.",
+          "No version of this war avoids the armistice, and the war that follows it was already decided by a balance no single command, on either side of the line, could overturn.",
+          "The record here is not about whether Italy's war was lost, which was settled well before September 1943, but about which of two answers to losing it this command chose to give.",
         ][Math.abs((meters.initiative || 0) + (meters.manpower || 0) + h.matched) % 3]
       );
     },
@@ -4436,14 +4436,14 @@
     // that follows it, including what "a year later" even means for this file.
     oneYearLater(flags, meters) {
       if (flags.superseded) {
-        return "A year past a supersession that was never announced as one, Italy's war is still being fought: by German formations using whatever Italian units didn't disarm or scatter when Case Achse triggered, on a timetable this file's author had no further say in. Badoglio's actual armistice, when it comes on whatever this timeline's own delayed schedule allows, finds a country already split in practice, if not yet on paper, between an occupied north and a south the Allies are fighting their way up. Whoever ends up signing that document, and whoever ends up governing what's left of the Fascist state in the meantime, it is not this command: German Trust ran out before either question was this desk's to answer.";
+        return "A year after this command was replaced, though it was never announced as such, Italy's war is still being fought. German formations fight it, using whatever Italian units did not disarm or scatter when Case Achse began, on a timetable this command no longer had any say in. When Badoglio's armistice comes, on whatever delayed timetable this war allows, it finds a country already divided in fact, if not yet in law, between an occupied north and a south the Allies are fighting their way up. Whoever signs that document, and whoever governs what is left of the Fascist state in the meantime, it is not this command. German Trust ran out before either question was this desk's to answer.";
       }
       if (flags.coupResponse === "backMussolini") {
         const aftermath =
           flags.loyalistEnd === "absorbed"
-            ? "the loyalist movement formalised its dependence on Berlin barely a month after the crisis began, reaching in August what the documented history's Republic of Salò reached in September: a client state whichever banner happens to fly over it"
+            ? "the loyalist movement formalised its dependence on Berlin barely a month after the crisis began, and reached in August the client-state arrangement that the real Republic of Salò reached in September, whichever banner flew over it"
             : "the loyalist movement dissolved under its own exhaustion rather than in battle, arriving by autumn at something close to the King's government anyway, several bloodier weeks and several thousand more Italian casualties later than the transition that happened";
-        return `SPECULATIVE: a year past a crisis of legitimacy inside the regime's own institutions rather than the historical, quieter transfer of power to Badoglio, the losing war underneath either choice runs on the same schedule regardless: ${aftermath}. Whatever this file's counterfactual palace politics produced, it did not produce a different arithmetic for the war Italy could no longer win.`;
+        return `Speculative. A year after a crisis of legitimacy inside the regime's own institutions, in place of the real and quieter transfer of power to Badoglio, the losing war underneath runs on the same schedule whatever was chosen. Here ${aftermath}. Whatever the palace politics produced, they did not change the balance of a war Italy could no longer win.`;
       }
       if (flags.italyPath === "rsi") {
         const memory =
@@ -4452,24 +4452,24 @@
             : flags.rsiEnd === "negotiate"
             ? "the handover was negotiated rather than fled from, and the year that follows argues, more than most, over whether that distinction changed anything about what the Republic was"
             : "the Republic dissolves into occupied and then liberated territory, and the year that follows is Italy's first real reckoning with having fought a war against itself";
-        return `A year past the Salò government's collapse, Italy is holding a referendum, June 1946, on whether it keeps its monarchy at all. The House of Savoy's wartime record, including the same King who dismissed Mussolini in 1943 and then largely vanished from the war his signature had co-authored since 1940, does not survive that vote: Italy becomes a republic within roughly a year of this file's own close. Partisan tribunals and formal courts are, in the same year, working through a case list this command's own RSI choices did a great deal to lengthen: reprisal operations, conscription policy, who cooperated and how much, argued case by case in a country that fought itself for nineteen months and has not agreed, a year on, what that argument was about. And ${memory}.`;
+        return `A year after the Salò government's collapse, Italy holds a referendum, in June 1946, on whether to keep its monarchy at all. The monarchy does not survive the vote. The House of Savoy's wartime record counts against it, including the King who dismissed Mussolini in 1943 and then largely vanished from the war he had signed in 1940, and Italy becomes a republic about a year after this war's end. In the same year, partisan tribunals and formal courts are working through a list of cases that this command's RSI choices did a great deal to lengthen, covering reprisal operations, conscription policy, and who cooperated and how much. They are argued case by case in a country that fought itself for nineteen months and has not agreed, a year on, what that fight was about. And ${memory}.`;
       }
       if (flags.italyPath === "coBelligerent") {
         const standing =
           flags.postwarRecognition === "press"
             ? "the harder diplomatic push for recognised co-belligerent standing has, within the year, produced language in the peace negotiations that a purely passive record never would have earned, not equal treatment, but not the flattest possible defeated-power terms either"
             : "the more gradual, Allied-paced path to recognition means the peace negotiations opening within the year still treat Italy substantially as a defeated Axis power, whatever combat record the Co-Belligerent Army built";
-        return `A year past Army Group C's surrender in Italy, the same June 1946 referendum that follows the RSI's collapse follows this war too: the monarchy that declared war in 1940 does not survive a popular vote a year after the fighting stops, whichever road reaches that vote. What differs in this war is the country's negotiating position going in: ${standing}. Either way, the peace conference that opens within the year will cost Italy its colonial empire outright and leave the Trieste border an open dispute: an argument this command's wartime choices never reached.`;
+        return `A year after Army Group C's surrender in Italy, the same referendum of June 1946 follows this war too, and the monarchy that declared war in 1940 does not survive a popular vote a year after the fighting stops. What differs in this war is the country's negotiating position going in. Here ${standing}. Whatever that position, the peace conference that opens within the year will cost Italy its colonial empire outright and leave the Trieste border in dispute, an argument this command's wartime choices never reached.`;
       }
       if (flags.italyEntry === "neutral") {
         if (flags.neutralItalyEnd === "resist") {
-          return "SPECULATIVE: a year past a short, strange war against the ally this command spent two years avoiding, Italy is not the country the documented June 1946 referendum found: Mussolini's regime, having staked its legitimacy on judgment rather than combat, faces a domestic reckoning of its own, though not the same one: a public asked to weigh a government that kept the country largely out of Europe's catastrophe against one that ultimately fought anyway, on nobody's side but its own, against the power it spent two years trying not to provoke.";
+          return "Speculative. A year after a short, strange war against the ally this command spent two years avoiding, Italy is not the country the real referendum of June 1946 found. Mussolini's regime staked its standing on judgment instead of combat, and it faces a reckoning of its own, though not the same one. The public has to judge a government that kept the country out of most of Europe's catastrophe and then fought anyway, on nobody's side but its own, against the power it had spent two years trying not to provoke.";
         }
         if (flags.neutralItalyEnd === "submit") {
-          return "SPECULATIVE: a year past an occupation absorbed rather than resisted, Italy exists in a strange diplomatic limbo the documented postwar order has no real category for: neither a defeated Axis power nor a liberated Allied one, a country whose army never fired a shot in Europe's war now administered, in practice, by the ally it spent two years trying to avoid antagonising.";
+          return "Speculative. A year after an occupation that was accepted and not resisted, Italy sits in a diplomatic limbo that the real post-war order has no category for. It is neither a defeated Axis power nor a liberated Allied one, a country whose army never fired a shot in Europe's war, now run in all but name by the ally it spent two years trying not to provoke.";
         }
-        return "SPECULATIVE: a year past a European war this command never entered on either side, Italy faces a postwar order it had no hand in shaping and no casualty list to bring to the table. Mussolini's regime, whatever it argued about vindicated judgment, is a government that sat out the defining catastrophe of its own generation: a fact history is likely to remember differently than this file's own closing choice framed it.";
+        return "SPECULATIVE: a year past a European war this command never entered on either side, Italy faces a post-war order it had no hand in shaping and no casualty list to bring to the table. Whatever it said about its judgment being proved right, Mussolini's regime is a government that sat out the defining catastrophe of its generation, and history is likely to remember that differently from the way this command's last choice framed it.";
       }
-      return "This file closes before the armistice fork that defines what 'a year later' would even mean for the rest of this campaign: an incomplete record with no later chapter to project.";
+      return "This command's record closes before the armistice that decides what 'a year later' would even mean for the rest of this campaign. It is incomplete, with no later chapter to imagine.";
     },
   },

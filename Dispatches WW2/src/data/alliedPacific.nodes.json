@@ -3,7 +3,7 @@
     "date": "LATE 1941 – 1943",
     "title": "A War Fought Without the United States",
     "historicalRecord": false,
-    "situation": "Speculative: Pearl Harbor never happens. Without the attack that united American opinion overnight in the real war, Congress stays as divided as before the embargo: isolationists argue that a Pacific war is Britain's and China's problem, and interventionists cannot force a declaration for a country nobody has attacked. Japan's Southern Operation goes ahead anyway, taking Malaya, the Indies and the Philippines, an American territory now under occupation, without American entry into the war. China's war, already four years old, goes on as brutally as before with no American ally committed to ending it.",
+    "situation": "Speculative. Pearl Harbor never happens. Without the attack that united American opinion overnight in the real war, Congress stays as divided as it was before the embargo. Isolationists argue that a Pacific war is Britain's and China's problem, and interventionists cannot force a declaration for a country nobody has attacked. Japan's Southern Operation goes ahead anyway, taking Malaya, the Indies and the Philippines, an American territory now under occupation, without American entry into the war. China's war, already four years old, goes on as brutally as before with no American ally committed to ending it.",
     "choices": [
       {
         "label": "Press for a declaration of war regardless: the occupation of American territory in the Philippines is provocation enough",
@@ -20,7 +20,7 @@
           "initiative": 1
         },
         "next": "theSlowerDeclaration42",
-        "outcome": "A harder argument than Stimson had to make in the real war, since the emotional unity Pearl Harbor gave overnight is not available. The occupation of the Philippines is a casus belli on paper, American territory under foreign military occupation, but turning it into a declaration against a Congress still having the same argument as in November is a slower and more contested fight."
+        "outcome": "A harder argument than Stimson had to make in the real war, since the emotional unity Pearl Harbor gave overnight is not available. The occupation of the Philippines, American territory under foreign military occupation, is a cause for war in law. Turning it into a declaration, with Congress still having the argument it was having in November, is a slower and harder fight."
       },
       {
         "label": "Accept the standoff: focus entirely on the war against Germany, leave the Pacific to Britain, China, and the Dutch",
@@ -45,7 +45,7 @@
     "date": "EARLY 1942",
     "title": "Five Weeks in 1917, and No Guarantee of the Same Now",
     "historicalRecord": false,
-    "situation": "Speculative. The precedent for how quickly outrage turns into a declaration is the Zimmermann Telegram: published on March 1, 1917, confirmed by Zimmermann himself two days later, and still five weeks before Congress declared war, over a threat that reached towards the American mainland. The occupation of the Philippines is real, but it lacks the instant clarity Pearl Harbor supplied and the direct threat to the mainland that the 1917 case had. Congress has to be walked to war, not shocked into it, and walking takes a case built one senator at a time.",
+    "situation": "Speculative. The precedent for how quickly outrage turns into a declaration is the Zimmermann Telegram. It was published on 1 March 1917 and confirmed by Zimmermann himself two days later, and it was still five weeks before Congress declared war, over a threat that reached towards the American mainland. The occupation of the Philippines is real, but it lacks the instant clarity Pearl Harbor supplied and the direct threat to the mainland that the 1917 case had. Congress has to be walked to war, not shocked into it, and walking takes a case built one senator at a time.",
     "choices": [
       {
         "label": "Build the case methodically: hearings, documented atrocity reports from the occupied Philippines, a slow accumulation of pressure",
@@ -99,7 +99,7 @@
               "initiative": -2
             },
             "next": "chinasWarAlone43",
-            "outcome": "The likelier outcome. The vote fails, and forcing it early costs the case its momentum. Congress does not return to where it was: a failed declaration is a signal in itself, and isolationists treat it as confirmation and not as a setback."
+            "outcome": "The likelier outcome. The vote fails, and forcing it early costs the case its momentum. Congress does not go back to where it was. A failed declaration is a signal in itself, and isolationists treat it as confirmation, not as a setback."
           }
         ],
         "outcome": "A modelled alternative. Forcing an early vote risks losing the argument permanently instead of winning it more slowly, on the theory that Japan's consolidation of the Philippines is a clock this Congress cannot ignore while it deliberates.",
@@ -118,7 +118,7 @@
         "label": "Close the file here: the declaration itself was the question worth asking",
         "advisor": {
           "name": "Marshall",
-          "position": "The question was whether Congress could be walked to a war it was not shocked into, and it could, and what that war looks like is a different question from the one this file was opened to answer."
+          "position": "Congress could be brought to a war it was not shocked into, which was the point at issue. What that war would look like is another matter."
         },
         "impact": {
           "manpower": 0,
@@ -126,7 +126,7 @@
           "initiative": 0
         },
         "next": "END",
-        "outcome": "Speculative. A stopping point: the declaration, and how differently it arrives without Pearl Harbor, is the counterfactual this thread set out to test. What the war itself looks like against a Japan that had months or years to consolidate is open."
+        "outcome": "Speculative. This line stops here, with the declaration and the different way it comes about without Pearl Harbor. What the war itself looks like against a Japan that had months or years to consolidate is open."
       },
       {
         "label": "Follow it forward: build the war this declaration produces, not just the declaration itself",
@@ -151,10 +151,10 @@
     "date": "1943",
     "title": "The Tide's High-Water Mark",
     "historicalRecord": false,
-    "situation": "Speculative. Intelligence reaching Washington, thin and secondhand for want of any American combat presence in the theatre, describes an argument inside Imperial General Headquarters over whether to press further, linking a push through Burma towards India with a renewed southern advance, or to consolidate. The debate is real. So are the constraints that limited Japan's reach in the real war: an oil-dependent economy, a merchant fleet already strained supplying the empire, and the cost of partisan resistance in Malaya, the Philippines and China. Whether an unopposed Japan has room to expand or is meeting the same logistics ceiling as in the real war, Washington has almost no way to verify.",
+    "situation": "Speculative. Intelligence reaching Washington, thin and second-hand for want of any American combat presence in the theatre, describes an argument inside Imperial General Headquarters over whether to press further, linking a push through Burma towards India with a renewed southern advance, or to consolidate. The debate is real. So are the constraints that limited Japan's reach in the real war: an oil-dependent economy, a merchant fleet already strained supplying the empire, and the cost of partisan resistance in Malaya, the Philippines and China. Whether an unopposed Japan has room to expand or is meeting the same logistics ceiling as in the real war, Washington has almost no way to verify.",
     "choices": [
       {
-        "label": "Treat the expansionist reports as the more credible reading: an unopposed Japan probably does have room to press further",
+        "label": "Treat the expansionist reports as more credible: an unopposed Japan probably does have room to press further",
         "advisor": {
           "name": "Marshall",
           "position": "An enemy with no one shooting at it has room its logistics do not obviously deny it yet, and it is better to plan for that room being real than to assume Japan's restraint where no American forces are in place to test it."
@@ -171,7 +171,7 @@
         "outcome": "Speculative. Washington reads Japan's internal debate as evidence of capability and not only ambition, and plans around an empire that may still be expanding. It is an anxious posture, and the intelligence gap cannot resolve it from here."
       },
       {
-        "label": "Treat the logistics constraints as the more credible reading: an unopposed Japan is likely finding its own ceiling regardless",
+        "label": "Treat the logistics constraints as more credible: an unopposed Japan is probably reaching its own limits anyway",
         "advisor": {
           "name": "King",
           "position": "Nobody's oil reserves grow because nobody is shooting at their tankers, and the absence of an American fleet does not change what Japan can fuel."
@@ -186,7 +186,7 @@
           "initiative": 1
         },
         "next": "chinaCivilWarShadow43",
-        "outcome": "Speculative. The sceptical reading, and the better grounded: Japan's real economy strained under its conquests even with an American war degrading it, and there is no reason an unopposed empire's oil and shipping arithmetic should work out better. It cannot be tested from here, because the forces that would confirm it are not in the theatre."
+        "outcome": "Speculative. This is the sceptical view, and the better grounded. Japan's economy was strained by its conquests in the real war, and there is no reason why an unopposed empire's oil and shipping should have worked out much better. It cannot be tested from here, because the forces that would confirm it are not in the theatre."
       }
     ]
   },
@@ -194,10 +194,10 @@
     "date": "1945",
     "title": "Manchuria, Not Hiroshima",
     "historicalRecord": false,
-    "situation": "Speculative. Germany is defeated on about the real calendar, perhaps a little early, given two years of Lend-Lease that never had to share its weight with a Pacific war. Stalin's commitment at Yalta to enter the Pacific war within months of Germany's fall was motivated by Soviet claims on Manchuria, southern Sakhalin and the Kurils and not by any obligation to Washington, so it holds. The Red Army crosses into Manchuria and collapses the Kwantung Army in about a week, as in the real war. No atomic bomb is used: the Manhattan Project went ahead, but a bomb built against Germany has no Japanese city to fall on when America is not at war with Japan. Japan's government, watching its strongest field army collapse in days, must find its own way forward without the shock that ended the argument in its war cabinet in the real war. Washington watches from as far outside as the standoff has kept it from the start.",
+    "situation": "Speculative. Germany is defeated on about the real calendar, perhaps a little early, given two years of Lend-Lease that never had to share its weight with a Pacific war. Stalin's commitment at Yalta to enter the Pacific war within months of Germany's fall was motivated by Soviet claims on Manchuria, southern Sakhalin and the Kurils and not by any obligation to Washington, so it holds. The Red Army crosses into Manchuria and collapses the Kwantung Army in about a week, as in the real war. No atomic bomb is used. The Manhattan Project goes ahead, but a bomb built against Germany has no Japanese city to fall on when America is not at war with Japan. Japan's government, watching its strongest field army collapse in days, must find its own way forward without the shock that ended the argument in its war cabinet in the real war. Washington watches from as far outside as the standoff has kept it from the start.",
     "choices": [
       {
-        "label": "Maintain the standoff to its logical end: let Britain, the Soviet Union, China, and the Dutch settle Japan's fate and the postwar Pacific without an American voice in the room",
+        "label": "Maintain the standoff to the end: let Britain, the Soviet Union, China and the Dutch settle Japan's fate and the post-war Pacific without an American voice",
         "advisor": {
           "name": "Marshall",
           "position": "The position was chosen four years ago, its becoming uncomfortable is no reason to abandon it now, and if the principle was worth holding in 1941 it is worth holding at the finish."
@@ -212,10 +212,10 @@
           "initiative": -2
         },
         "next": "END",
-        "outcome": "Speculative. A position held for four years is held to the end: no declaration, no aid beyond the choices made in this war, and no American voice in the settlement that the Soviet Union, Britain, China and the Dutch reach over a defeated Japan. The cost is a postwar Pacific order shaped entirely by the powers that fought for a say in it, while the country that chose not to fight has little claim to one."
+        "outcome": "Speculative. A position held for four years is held to the end. There is no declaration, no aid beyond what has already been chosen in this war, and no American voice in the settlement the Soviet Union, Britain, China and the Dutch reach over a defeated Japan. The cost is a post-war Pacific order shaped entirely by the powers that fought for a say in it, and the country that chose not to fight has little claim to one."
       },
       {
-        "label": "Break the standoff at the finish: engage diplomatically now, before a postwar settlement gets decided entirely without American input",
+        "label": "Break the standoff at the finish: engage diplomatically now, before a post-war settlement is decided entirely without American input",
         "advisor": {
           "name": "Hull",
           "position": "The principle held for four years is worth keeping, but not through the one conversation that decides what the Pacific looks like for the next fifty years, because consistency is different from a country talking itself out of a seat at its own century."
@@ -229,7 +229,7 @@
           "initiative": 2
         },
         "next": "END",
-        "outcome": "Speculative. A late reversal, inconsistent with four years of non-engagement: Washington re-enters the conversation at the moment it stops being free and becomes consequential. Whether four years of absence earned any credibility, or whether a seat at the table has to be won by the fighting this country chose not to do, is a question the postwar settlement answers."
+        "outcome": "Speculative. It is a late reversal after four years of staying out. Washington rejoins the discussion at the moment when doing so stops being free and starts to matter. The post-war settlement will show whether four years of absence earned any credibility, or whether a seat at the table has to be won by the fighting this country chose not to do."
       }
     ]
   },
@@ -272,7 +272,7 @@
           "initiative": -1
         },
         "next": "stilwellInChungking42",
-        "outcome": "A modelled alternative: the position Justice Department officials held and lost. Individual review of specific, credible suspicions, and not of an entire ethnic population regardless of citizenship, was an option in early 1942, and it is how German and Italian nationals in the United States were mostly handled. It spares the injustice the real order caused. It does not remove the wartime anxiety DeWitt's command was responding to."
+        "outcome": "A modelled alternative. This was the position Justice Department officials held, and lost. Individual review of specific, credible suspicions, and not of an entire ethnic population regardless of citizenship, was an option in early 1942, and it is how German and Italian nationals in the United States were mostly handled. It spares the injustice the real order caused. It does not remove the wartime anxiety DeWitt's command was responding to."
       },
       {
         "label": "Restrict the order to Issei non-citizens only, exempting American-born Nisei citizens from removal",
@@ -289,13 +289,13 @@
           "initiative": 0
         },
         "next": "stilwellInChungking42",
-        "outcome": "A modelled alternative on the distinction the Alien Enemies Act draws between non-citizens and citizens by birth, which DeWitt's order did not honour. It still removes and detains a large population under wartime enemy-alien authority, on firmer legal ground, and spares the two-thirds who were American citizens. It resolves the order's clearest constitutional problem and not the anxiety behind it."
+        "outcome": "A modelled alternative. It rests on the distinction the Alien Enemies Act draws between non-citizens and citizens by birth, which DeWitt's order ignored. It still removes and detains a large population under wartime enemy-alien authority, on firmer legal ground, and spares the two-thirds who were American citizens. It resolves the order's clearest constitutional problem and not the anxiety behind it."
       }
     ]
   },
   "doolittleRaidAllied42": {
     "date": "APRIL 1942",
-    "title": "Doolittle's Gamble",
+    "title": "Doolittle's Early Launch",
     "historicalRecord": true,
     "situation": "Sixteen Army B-25s under Lieutenant Colonel Doolittle are aboard Hornet, escorted by Enterprise, closing on Japan for the first strike of the war on the home islands. The margin is thin. The bombers can't land back aboard the carriers, so the plan depends on launching close enough to reach airfields in China after the raid, but not so close that Hornet is spotted first. A Japanese picket boat has just sighted the task force roughly two hundred miles further out than the plan called for, radioing a warning before it's sunk. Doolittle's crews now have fuel for the bombing run itself, but not for the airfields in China the original plan assumed.",
     "choices": [
@@ -315,7 +315,7 @@
           "initiative": 3
         },
         "next": "carrierRequest42",
-        "outcome": "All sixteen aircraft reach Japan, but none reaches the intended Chinese airfields: most crews bail out or crash-land along the Chinese coast, eight are captured by the Japanese, three are executed and one dies in captivity, and the raid kills few people and destroys little. The effect on morale is out of proportion to the damage: after four months of unbroken defeats the American public has its first good headline, and in Imperial Headquarters the raid silences the Naval General Staff's remaining doubts about Midway. It also triggers a Japanese reprisal campaign through Zhejiang and Jiangxi, the provinces that sheltered the raid's other crews, which kills Chinese civilians in numbers never precisely counted, estimated from tens of thousands to several hundred thousand."
+        "outcome": "All sixteen aircraft reach Japan, but none reaches the intended Chinese airfields. Most crews bail out or crash-land along the Chinese coast. Eight men are captured by the Japanese, of whom three are executed and one dies in captivity. The raid kills few people and destroys little. The effect on morale is out of all proportion to the damage. After four months of unbroken defeats the American public has its first good headline, and in Tokyo the raid silences the Naval General Staff's remaining doubts about Midway. It also triggers a Japanese reprisal campaign through Zhejiang and Jiangxi, the provinces that sheltered the raid's other crews, which kills Chinese civilians in numbers never counted exactly, with estimates from tens of thousands to several hundred thousand."
       },
       {
         "label": "Abort the mission: the fuel margin no longer supports it, preserve the aircrews and the carriers",
@@ -332,7 +332,7 @@
           "initiative": -3
         },
         "next": "carrierRequest42",
-        "outcome": "A modelled alternative: aborting, which Doolittle and Halsey had the authority to choose and did not. Cancelling preserves the aircrews and denies Japan the embarrassment that hardened the case for Midway, but it also denies a tired home front its first good news of the Pacific war. Whether Midway happens on the same schedule without the raid's shock is answered on the Japan side. The choice also avoids the reprisal campaign against the Chinese provinces that sheltered the crews, a civilian death toll never precisely counted."
+        "outcome": "A modelled alternative. Doolittle and Halsey had the authority to abort, and did not. Cancelling preserves the aircrews and denies Japan the embarrassment that hardened the case for Midway, but it also denies a tired home front its first good news of the Pacific war. Whether Midway happens on the same schedule without the raid's shock is answered on the Japan side. The choice also avoids the reprisals against the Chinese provinces that sheltered the crews, in which the civilian dead were never counted exactly."
       }
     ]
   },
@@ -340,13 +340,13 @@
     "date": "MAY 1943",
     "title": "Project X-Ray: A Dentist's Idea, Sixteen Months Later",
     "historicalRecord": true,
-    "situation": "The proposal reached Roosevelt's desk in January 1942: a letter from a Pennsylvania dentist, Lytle Adams, about bats, incendiaries and Japan's wooden cities, forwarded to the War Department with a note in the President's hand, 'this man is not a nut.' Sixteen months of funded Army development later, the idea has data behind it. A standard incendiary load starts an estimated 167 to 400 fires, and the same weight in bat-carried incendiaries, released before dawn so the animals roost in attics and eaves, is projected at 3,600 to 4,700. The programme has also burned down part of an Army airfield in New Mexico, when armed bats escaped a test enclosure and roosted under a fuel tank. The programme needs a decision: push it towards combat readiness, or put the resources elsewhere.",
+    "situation": "The proposal reached Roosevelt's desk in January 1942. It was a letter from a Pennsylvania dentist, Lytle Adams, about bats, incendiaries and Japan's wooden cities, and the President passed it on with a note in his own hand, 'this man is not a nut.' Sixteen months of funded Army development later, the idea has data behind it. A standard incendiary load starts an estimated 167 to 400 fires, and the same weight in bat-carried incendiaries, released before dawn so the animals roost in attics and eaves, is projected at 3,600 to 4,700. The programme has also burned down part of an Army airfield in New Mexico, when armed bats escaped a test enclosure and roosted under a fuel tank. The programme now needs a decision, either to push it towards combat readiness or to put the resources elsewhere.",
     "choices": [
       {
-        "label": "Push it towards combat manpower: transfer the programme to the Navy, fund it at the scale its own fire-efficiency numbers justify",
+        "label": "Push it towards combat readiness: transfer the programme to the Navy, fund it at the scale its own fire-efficiency numbers justify",
         "advisor": {
           "name": "King",
-          "position": "On paper the bat bomb is a better weapon than what is being dropped now, and the transfer is authorised on that basis alone and not out of confidence that bats are a serious instrument of war."
+          "position": "By the test figures the bat bomb is a better weapon than what is being dropped now. The transfer is authorised on that basis alone, not out of any confidence that bats are a serious instrument of war."
         },
         "historical": true,
         "impact": {
@@ -361,7 +361,7 @@
         "label": "Redirect the resources now: the fire-efficiency numbers are real, but this staff has higher-confidence programmes competing for the same funding",
         "advisor": {
           "name": "Nimitz",
-          "position": "The numbers are not doubted on paper, but a weapon built from live animals that must be captured, refrigerated and kept cold enough to stay dormant carries a great deal of operational fragility for a fire-efficiency advantage."
+          "position": "Nobody doubts the numbers, but a weapon built from live animals that must be caught, refrigerated and kept cold enough to stay dormant is fragile in operation, and the fire-efficiency advantage does not make up for that."
         },
         "impact": {
           "manpower": 0,
@@ -369,7 +369,7 @@
           "initiative": -1
         },
         "next": "tehransPromise43",
-        "outcome": "A modelled alternative. The redirection comes about a year earlier than the real cancellation, on the logic King later used himself: a weapon made of live, hibernating, individually caged animals is harder to schedule than the fire-efficiency numbers suggest. About two million dollars stay unspent on a project that produced impressive test results and no combat use."
+        "outcome": "A modelled alternative. The redirection comes about a year earlier than the real cancellation, and for the reason King later gave himself. A weapon made of live, hibernating, individually caged animals is harder to schedule than the fire-efficiency numbers suggest. About two million dollars stay unspent on a project that produced impressive test results and no combat use."
       }
     ]
   },
@@ -395,7 +395,7 @@
           "initiative": 1
         },
         "next": "yamamotoIntercept43",
-        "outcome": "Every transport and half the destroyer escort are sunk, and roughly 3,000 Japanese soldiers die, most before ever reaching New Guinea, in what becomes one of the most lopsided air-versus-naval engagements of the entire war. Japan effectively stops attempting daylight convoy reinforcement of New Guinea by sea afterwards, a doctrine shift as consequential as the battle's own casualty count: the skip-bombing tactics developed against this kind of target close off an entire category of resupply for the rest of the campaign."
+        "outcome": "Every transport and half the destroyer escort are sunk, and roughly 3,000 Japanese soldiers die, most before ever reaching New Guinea, in what becomes one of the most lopsided air-versus-naval engagements of the entire war. Afterwards Japan stops trying to reinforce New Guinea by daylight convoy, a change that matters as much as the battle's casualties. The skip-bombing tactics developed against this kind of target close off a whole method of resupply for the rest of the campaign."
       },
       {
         "label": "Hold back part of the strike force in reserve, in case a larger or more critical target appears later",
@@ -420,7 +420,7 @@
     "date": "SUMMER 1943",
     "historicalRecord": false,
     "title": "Yamamoto's Silence",
-    "situation": "Speculative. Yamamoto is still alive and commanding Combined Fleet, and by every signal fleet intelligence can read he still holds the position he has held since before Pearl Harbor: Japan's only chance was a war fast enough to end before American production caught up, and the window is closing. Fleet intelligence has just shown that it can identify one officer's flight plan to the minute, and that the source survives a decision not to use it. Nimitz's staff has to decide whether that restraint was the right lesson or only the safe one.",
+    "situation": "Speculative. Yamamoto is still alive and commanding the Combined Fleet, and every signal fleet intelligence can read says he still holds the view he has held since before Pearl Harbor. Japan's only chance was a war short enough to end before American production caught up, and that chance is running out. Fleet intelligence has just shown that it can identify one officer's flight plan to the minute, and that the source survives a decision not to use it. Nimitz's staff has to decide whether that restraint was the right lesson or only the safe one.",
     "choices": [
       {
         "label": "Keep the same discipline: treat the decrypts as too valuable to spend on tactical opportunities, however good",
@@ -438,7 +438,7 @@
           "initiative": -1
         },
         "next": "tehransPromise43",
-        "outcome": "Speculative. A policy and not a single decision: the decrypts stay reserved for strategic warning, convoy routing and fleet movements, and not for individual officers, for the rest of the war. Whatever tactical chances that discipline leaves behind are never counted, because a target never struck appears in no after-action report. The source itself is never seriously endangered by this fleet's use of it."
+        "outcome": "Speculative. This is a policy, not a single decision. For the rest of the war the decrypts are kept for strategic warning, convoy routing and fleet movements, and never used to target individual officers. Whatever tactical chances that discipline leaves behind are never counted, because a target never struck appears in no after-action report. The source itself is never seriously endangered by this fleet's use of it."
       },
       {
         "label": "Loosen the restriction: this fleet just proved the source can survive being used. Use it again when it matters",
@@ -457,7 +457,7 @@
         "uncertain": [
           {
             "weight": 65,
-            "title": "The looser standard pays off without costing the source",
+            "title": "The looser standard works without costing the source",
             "setFlags": {
               "magicResult": "clean"
             },
@@ -466,7 +466,7 @@
               "fuel": 0,
               "initiative": 1
             },
-            "outcome": "Speculative. The gamble that held once holds again: intelligence is used more freely against real opportunities through the rest of 1943, and Japan's communications discipline does not improve in response. The fear in the fleet's intelligence staff turns out to have been the more cautious reading of a risk that never materialised."
+            "outcome": "Speculative. What worked once works again. Intelligence is used more freely against real opportunities through the rest of 1943, and Japan's communications discipline does not improve in response. The intelligence staff's fears turn out to have been too cautious, about a risk that never materialised."
           },
           {
             "weight": 35,
@@ -483,7 +483,7 @@
           }
         ],
         "next": "tehransPromise43",
-        "outcome": "Speculative. The fleet treats the source as resilient and not fragile, betting that April's restraint was a caution this war cannot afford twice.",
+        "outcome": "Speculative. The fleet treats the source as robust, not fragile, judging that April's restraint was a caution this war cannot afford twice.",
         "rollMeter": "initiative"
       }
     ]
@@ -492,7 +492,7 @@
     "date": "LATE 1943",
     "title": "The Tarawa Question",
     "historicalRecord": true,
-    "situation": "Word of Tarawa's cost reaches Washington before the smoke has cleared: more than a thousand Marines dead in seventy-six hours on an island smaller than Central Park, with photographs of bodies in the surf released to the press. Congress wants to know whether every atoll between here and Tokyo will cost the same, and the direct-assault doctrine that produced Tarawa is on trial, whether or not anyone in the room says so.",
+    "situation": "Word of Tarawa's cost reaches Washington before the smoke has cleared. More than a thousand Marines died in seventy-six hours on an island smaller than Central Park, and photographs of bodies in the surf have been released to the press. Congress wants to know whether every atoll between here and Tokyo will cost the same, and the direct-assault doctrine that produced Tarawa is on trial, whether or not anyone says so.",
     "choices": [
       {
         "label": "Defend the doctrine publicly: argue that bypassing costs more blood in the long run than paying it up front",
@@ -538,7 +538,7 @@
             "outcome": "Speculative, and the rarer outcome. Political pressure over Tarawa's casualties forces a formal review that ties the theatre command's hands on future direct assaults, whatever Holland Smith or the Joint Chiefs judge militarily. Every later island campaign is fought under a bombardment requirement imposed by politics and not tactics."
           }
         ],
-        "outcome": "A defence on the tactical logic Holland Smith and other advocates of direct assault held: a bypassed fortress is a fortress you fight later, on its terms, with less warning. Whether that survives a Congress looking at casualty photographs is open.",
+        "outcome": "The defence rests on the argument made by advocates of direct assault, that a bypassed fortress is one you fight later, on its terms and with less warning. Whether that survives a Congress looking at casualty photographs is open.",
         "rollMeter": "manpower"
       },
       {
@@ -582,7 +582,7 @@
           "initiative": 0
         },
         "next": "philippineSeaAllied44",
-        "outcome": "What happened, more or less, for the rest of the war. MacArthur keeps making the argument publicly, the Joint Chiefs keep working around him privately, and the Philippines campaign proceeds under his command essentially as history recorded it."
+        "outcome": "What happened, more or less, for the rest of the war. MacArthur keeps making the argument publicly, the Joint Chiefs keep working around him privately, and the Philippines campaign goes ahead under his command much as it did in the real war."
       },
       {
         "label": "Relieve him for insubordination: unified command discipline matters more than one theatre commander's popularity",
@@ -642,7 +642,7 @@
           "initiative": -2
         },
         "next": "philippineSeaAllied44",
-        "outcome": "Speculative. Freed from the political weight of MacArthur's public promise, Pacific strategy is reassessed on Nimitz's terms: whether Formosa serves the fleet better than Luzon. The debate that MacArthur won in the real war by persistence is settled by staff study instead, and staff studies do not always come out where the persistent man would have pushed them."
+        "outcome": "Speculative. Freed from the political weight of MacArthur's public promise, Pacific strategy is reassessed on Nimitz's terms, starting with whether Formosa would serve the fleet better than Luzon. The debate that MacArthur won in the real war by persistence is settled by staff study instead, and staff studies do not always come out where the persistent man would have pushed them."
       }
     ]
   },
@@ -650,7 +650,7 @@
     "date": "OCTOBER 1944",
     "title": "Stilwell's Narrower Command",
     "historicalRecord": false,
-    "situation": "Speculative. Hurley's week produced a document and not a resolution: Chiang will accept Stilwell in command of Chinese forces in Burma and Yunnan only. It is less than Stilwell wanted and more than the real breakdown left him. Command in China's interior, and of the Nationalist divisions facing Ichi-Go, stays with Chiang's generals. Ichi-Go itself is already overrunning airfields on its own timetable, and this negotiation was never in a position to stop it.",
+    "situation": "Speculative. Hurley's week produced a document, not a settlement. Chiang will accept Stilwell in command of Chinese forces in Burma and Yunnan, and nowhere else. It is less than Stilwell wanted and more than the real breakdown left him. Command in China's interior, and of the Nationalist divisions facing Ichi-Go, stays with Chiang's generals. Ichi-Go itself is already overrunning airfields on its own timetable, and this negotiation was never in a position to stop it.",
     "choices": [
       {
         "label": "Accept the narrower command as the real, achievable outcome, rather than reopen the fight for more",
@@ -671,7 +671,7 @@
         "outcome": "Speculative. Stilwell stays in China, in a role smaller than the ultimatum asked for and larger than the real recall left him, which was none. Whether a general who stays inside China achieves more than he could from Washington is uncertain. Ichi-Go's outcome barely moves, since it was a problem of divisions and supply that no negotiation in Chungking could fix."
       },
       {
-        "label": "Push again for the fuller command the original ultimatum demanded, betting the narrower deal is a first step, not a ceiling",
+        "label": "Push again for the fuller command the original ultimatum demanded, treating the narrower deal as a first step, not a ceiling",
         "advisor": {
           "name": "Stilwell",
           "position": "Two and a half years in the theatre were not spent to command Yunnan, and the ultimatum should be put again for what the war requires."
@@ -693,7 +693,7 @@
     "date": "JUNE 1945",
     "title": "The City Groves Wanted Most",
     "historicalRecord": true,
-    "situation": "The Target Committee's ranking puts Kyoto first: over a million people, a population and building stock largely untouched by the firebombing that has gutted other candidate cities, which by the committee's logic makes it the clearest test of what the weapon does. Secretary of War Stimson has objected to Groves repeatedly since May. Kyoto was Japan's imperial capital for over a thousand years and remains its religious and cultural centre, and Stimson believes that destroying it would poison any postwar relationship the occupation will need. By Stimson's account, it is the only targeting decision in which President Truman personally took part.",
+    "situation": "The Target Committee's ranking puts Kyoto first. It is a city of over a million people, largely untouched by the firebombing that has gutted other candidate cities, which by the committee's logic makes it the clearest test of what the weapon does. Secretary of War Stimson has objected to Groves repeatedly since May. Kyoto was Japan's imperial capital for over a thousand years and remains its religious and cultural centre, and Stimson believes that destroying it would poison any post-war relationship the occupation will need. By Stimson's account, it is the only targeting decision in which President Truman personally took part.",
     "choices": [
       {
         "label": "Back Stimson: strike Kyoto from the list permanently, over Groves' operational objection",
@@ -729,7 +729,7 @@
           "initiative": 2
         },
         "next": "kyotoStruck45",
-        "outcome": "Speculative. Groves's argument wins on its own logic: a larger, less damaged city makes a clearer demonstration of what the weapon does, and a clearer demonstration is treated as worth more than what Stimson was trying to protect."
+        "outcome": "Speculative. Groves's argument wins on its own terms. A larger, less damaged city makes a clearer demonstration of what the weapon does, and a clearer demonstration is judged to be worth more than what Stimson was trying to protect."
       }
     ]
   },
@@ -737,7 +737,7 @@
     "date": "AUGUST 6, 1945",
     "title": "Stimson's Warning, Ignored",
     "historicalRecord": false,
-    "situation": "Speculative. The weapon that struck Hiroshima in the real war strikes Kyoto instead: a city with a larger population than Hiroshima's, left deliberately untouched by the firebombing, so the toll runs higher than the real first strike by most estimates. Lost with the people are a thousand years of temples, shrines and archives with no second copy anywhere. Stimson's fear that this loss would poison the occupation is no longer a prediction. It is the condition the occupation has to work in.",
+    "situation": "Speculative. The weapon that struck Hiroshima in the real war strikes Kyoto instead. Kyoto is larger than Hiroshima and was deliberately spared the firebombing, and by most estimates the toll is higher than that of the real first strike. Lost with the people are a thousand years of temples, shrines and archives with no second copy anywhere. Stimson's fear that this loss would poison the occupation is no longer a prediction. It is the condition the occupation has to work in.",
     "choices": [
       {
         "label": "Make cultural preservation and restoration an explicit occupation priority, as a direct answer to what was destroyed",
@@ -755,7 +755,7 @@
           "initiative": -1
         },
         "next": "kyotoSecondWeapon45",
-        "outcome": "Speculative. An attempt to answer a loss that has no answer: occupation policy makes the United States explicitly responsible for protecting the Japanese cultural and religious sites that survive, shaped by what Kyoto's absence leaves behind. Whether such a commitment means anything to a population that saw the alternative is a question the policy can state an intention about and cannot settle."
+        "outcome": "Speculative. It is an attempt to answer a loss that cannot be answered. Occupation policy makes the United States explicitly responsible for protecting the Japanese cultural and religious sites that survive, because of what was lost at Kyoto. Whether such a commitment means anything to a population that saw the alternative is a question the policy can state an intention about and cannot settle."
       },
       {
         "label": "Proceed with standard occupation policy: treat this as a wartime decision like any other, not a special case requiring one",
@@ -780,10 +780,10 @@
     "date": "JULY 1945",
     "title": "The Remaining List",
     "historicalRecord": true,
-    "situation": "With Kyoto struck from the target list, the committee's remaining candidates are Hiroshima, Kokura, Niigata and Nagasaki, cities largely untouched by the conventional bombing campaign, chosen partly so that the bomb's effects could be measured against an intact baseline. Leaflets warning of intensified bombing have been dropped over dozens of Japanese cities in general terms. The question now is whether to warn these specific cities by name before a weapon this different arrives.",
+    "situation": "With Kyoto struck from the target list, the committee's remaining candidates are Hiroshima, Kokura, Niigata and Nagasaki, cities largely untouched by the conventional bombing campaign, chosen partly so that the bomb's effects could be measured against an intact baseline. Leaflets warning of intensified bombing have been dropped over dozens of Japanese cities in general terms. The decision now is whether to warn these cities by name before a weapon this different arrives.",
     "choices": [
       {
-        "label": "Decline specific warnings: preserve surprise, rely on the general leaflet campaign already underway",
+        "label": "Decline specific warnings: preserve surprise, rely on the general leaflet campaign already under way",
         "advisor": {
           "name": "Groves",
           "position": "A named warning gives the target city time to move anti-aircraft assets and disperse what the blast is to be measured against, which costs the mission, and the general knows what it costs the people living there."
@@ -815,7 +815,7 @@
           "initiative": -1
         },
         "next": "indianapolisSinking45",
-        "outcome": "A modelled alternative: a warning some civilian officials privately favoured and lost the argument for. Named warnings risk what Groves predicted, dispersed civilians, moved defences and a target that is no longer a clean baseline. Whether it saves lives depends on how seriously a population numbed by months of firebombing warnings takes one more leaflet."
+        "outcome": "A modelled alternative. Some civilian officials privately favoured a warning, and lost the argument. Named warnings risk what Groves predicted, dispersed civilians, moved defences and a target that is no longer a clean baseline. Whether it saves lives depends on how seriously a population numbed by months of firebombing warnings takes one more leaflet."
       }
     ]
   },
@@ -823,7 +823,7 @@
     "date": "AUGUST 6, 1945",
     "title": "Hiroshima",
     "historicalRecord": true,
-    "situation": "The Enola Gay drops the first atomic weapon used in war over Hiroshima at 8:15 in the morning. Estimates of the dead vary: about 70,000 to 80,000 killed at once, and between 90,000 and 166,000 by the end of 1945. Under the order of July 25, use of the weapon against the approved target list was authorised as further bombs became available, with no requirement to seek a new decision before each one. Unless someone intervenes, a second strike is already under way by the order already signed.",
+    "situation": "The Enola Gay drops the first atomic weapon used in war over Hiroshima at 8:15 in the morning. Estimates of the dead vary, from about 70,000 to 80,000 killed at once to between 90,000 and 166,000 by the end of 1945. Under the order of 25 July, the weapon may be used against the approved targets as further bombs become available, with no need to seek a new decision before each one. Unless someone intervenes, a second strike is already under way by the order already signed.",
     "choices": [
       {
         "label": "Let the standing order continue: no new decision required, the second weapon proceeds on schedule",
@@ -852,7 +852,7 @@
           "initiative": -2
         },
         "next": "nagasakiDelayed45",
-        "outcome": "Speculative. In the real war Truman halted further atomic bombing on August 10, one day after Nagasaki. Here the order pauses a few days earlier, and what follows is on a timeline nobody in Washington has mapped."
+        "outcome": "Speculative. In the real war Truman halted further atomic bombing on 10 August, one day after Nagasaki. Here the order is stopped a few days earlier, and nobody in Washington knows what happens next."
       }
     ]
   },
@@ -881,7 +881,7 @@
         "outcome": "What happened. No separate presidential address follows Nagasaki as one followed Hiroshima. The next decision facing Washington concerns what the government says, and does not say, about what the bombing did to the people under it."
       },
       {
-        "label": "Address the public directly again: acknowledge the second strike and its scale honestly",
+        "label": "Address the public directly again: acknowledge the second strike and its full scale",
         "advisor": {
           "name": "Stimson",
           "position": "Silence after the second bomb reads as something the government is unwilling to own, and it is better to account for it plainly than let the absence of an account do the talking."
@@ -895,7 +895,7 @@
           "initiative": -1
         },
         "next": "sovietHokkaido45",
-        "outcome": "A modelled alternative: a more forthcoming public posture than the government took, while the war's ending is still unresolved in Tokyo. Whether candour now makes it easier to handle honestly what happened to the people of both cities in the months afterwards is a separate question."
+        "outcome": "A modelled alternative. The government is more open with the public than it really was, while the end of the war is still undecided in Tokyo. Openness now may or may not make it easier to deal truthfully, in the months afterwards, with what happened to the people of both cities."
       }
     ]
   },
@@ -903,7 +903,7 @@
     "date": "JULY 1945",
     "title": "The Indianapolis",
     "historicalRecord": true,
-    "situation": "Having delivered components of the atomic bomb to Tinian, the cruiser Indianapolis is torpedoed by a Japanese submarine on July 30 and sinks in twelve minutes. About 300 of her crew go down with the ship. Roughly 900 are left in open water, and the ship's failure to arrive at her next port goes unreported for four days: several stations logged that she was overdue and none followed up, a failure spread across enough desks that no single person's negligence explains it. When rescue aircraft find survivors by chance, fewer than 320 are alive. Captain McVay survives, and the Navy has to decide how this is answered.",
+    "situation": "Having delivered components of the atomic bomb to Tinian, the cruiser Indianapolis is torpedoed by a Japanese submarine on 30 July and sinks in twelve minutes. About 300 of her crew go down with the ship. Roughly 900 men are left in open water, and for four days nobody reports that the ship has failed to arrive at her next port. Several stations noted that she was overdue and none followed it up, a failure spread across so many desks that no one person's negligence explains it. When rescue aircraft find survivors by chance, fewer than 320 are alive. Captain McVay survives, and the Navy has to decide how this is answered.",
     "choices": [
       {
         "label": "Court-martial Captain McVay for failing to zigzag his ship in submarine waters",
@@ -938,7 +938,7 @@
           "initiative": -1
         },
         "next": "indianapolisReview45",
-        "outcome": "A modelled alternative: a reckoning aimed at the chain of failures and not at the man left holding the ship. Whether a review this late in the war produces reforms that prevent a four-day gap before the fighting ends is the next question."
+        "outcome": "A modelled alternative. The reckoning is aimed at the chain of failures, not at the man who was left holding the ship. Whether a review this late in the war produces reforms that prevent a four-day gap before the fighting ends is the next question."
       }
     ]
   },
@@ -946,7 +946,7 @@
     "date": "AUGUST 9, 1945",
     "title": "After Kyoto, the Second Weapon",
     "historicalRecord": false,
-    "situation": "Speculative. Three days after Kyoto, the order of 25 July still stands: further weapons are to be used against the approved targets as they are made ready, with no new decision required, and the second is ready on Tinian. In Tokyo the loss of the old capital has done what Stimson feared it would do: the army men in the war council call it proof that the Americans mean to destroy Japan whatever Japan does, and the Soviet declaration of war arrives the same day.\n\nGrew argues that this is the moment to tell Japan the Emperor may remain, before a second city is lost. Groves argues that the order already signed is the only message Tokyo will hear.",
+    "situation": "Speculative. Three days after Kyoto, the order of 25 July still stands. Further weapons are to be used against the approved targets as they are made ready, with no new decision required, and the second is ready on Tinian. In Tokyo the loss of the old capital has done what Stimson feared. The army men in the war council call it proof that the Americans mean to destroy Japan whatever Japan does, and the Soviet declaration of war arrives the same day.\n\nGrew argues that this is the moment to tell Japan the Emperor may remain, before a second city is lost. Groves argues that the order already signed is the only message Tokyo will hear.",
     "choices": [
       {
         "label": "Let the standing order run: the second weapon proceeds against the next target on the list",
