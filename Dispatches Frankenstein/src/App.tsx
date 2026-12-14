@@ -355,6 +355,10 @@ function StampBadge({ resource, delta }: { resource: Resource; delta: number }) 
   );
 }
 
+// A lock that is shut says why in full ink, on a lighter ground than the other stamps: the rest of a locked option is dimmed, and the reason
+// is the one part of it the player needs to read.
+const LOCK_STAMP = "text-ink border-ink/60 !bg-ink/5";
+
 function VoidScreen({ children }: { children: React.ReactNode }) {
   return <div className="min-h-screen flex items-center justify-center px-4 py-10">{children}</div>;
 }
@@ -488,7 +492,7 @@ export default function App() {
     if (state.phase === "MENU") setResumableSave(loadRunSave());
   }, [state.phase]);
 
-  // Tracks which of the 12 endings this browser has discovered, for the
+  // Tracks which of the endings this browser has discovered, for the
   // menu's progress counter and the "new ending" note on the ending screen
   // itself. Persisted separately from the run save, since it should survive
   // across runs rather than being cleared when one finishes.
@@ -577,6 +581,7 @@ export default function App() {
     if (el && prefs.musicEnabled) el.play().catch(() => {});
   }
 
+  // On a phone the button scrolls away with the page: fixed, it sat over the right-hand end of the scene text.
   const settingsButton = (
     <button
       onClick={() => {
@@ -584,7 +589,7 @@ export default function App() {
         setOverlay("SETTINGS");
       }}
       aria-label="Settings"
-      className="fixed top-4 right-4 z-40 p-2 rounded-full border border-brass-dim/70 bg-black/50 text-brass hover:text-brass-bright hover:border-brass transition-colors"
+      className="absolute sm:fixed top-4 right-4 z-40 p-2 rounded-full border border-brass-dim/70 bg-black/50 text-brass hover:text-brass-bright hover:border-brass transition-colors"
     >
       <GearIcon className="w-4 h-4" />
     </button>
@@ -893,7 +898,7 @@ export default function App() {
             </p>
           )}
           <p className="mt-8 font-body italic text-ash text-sm">
-            Ingolstadt, 1818. What you build tonight, you will answer for.
+            Ingolstadt, 1817. What you build tonight, you will answer for.
           </p>
         </div>
       </VoidScreen>
@@ -997,10 +1002,10 @@ export default function App() {
                 }}
                 className="px-6 py-2 border border-brass-dim/60 text-ash font-heading uppercase text-xs tracking-[0.15em] hover:border-brass hover:text-parchment transition-colors"
               >
-                Skip to the Laboratory
+                Skip the Opening
               </button>
               <p className="text-ash/70 text-sm italic mt-2 max-w-xs mx-auto">
-                Jumps straight to the first choice that decides your track. Your reserves reset to zero
+                Jumps past the first three scenes to the University Inquiry, where all three tracks are still open. Your reserves reset to zero
                 {rules.enforceMoney ? ", your purse refills to its full starting sum," : ""} and any
                 option that depended on an earlier choice is out of reach for the rest of this run.
               </p>
@@ -1506,7 +1511,7 @@ export default function App() {
                     }}
                     className={`group block w-full text-left border rounded-sm p-4 transition-colors ${
                       locked
-                        ? "cursor-not-allowed border-ink/15 bg-ink/5 opacity-60"
+                        ? "cursor-not-allowed border-ink/15 bg-ink/5"
                         : armed
                         ? "cursor-pointer border-blood-bright bg-blood/10"
                         : "cursor-pointer border-ink/30 bg-black/[0.03] hover:bg-black/[0.06]"
@@ -1528,19 +1533,19 @@ export default function App() {
                         </span>
                       )}
                       {option.gate && (
-                        <span className="stamp text-brass-dim border-brass-dim">
+                        <span className={`stamp ${gateLocked ? LOCK_STAMP : "text-brass-dim border-brass-dim"}`}>
                           <LockIcon className="w-3 h-3" /> REQUIRES {RESOURCE_LABELS[option.gate.resource].toUpperCase()}{" "}
                           {"≥"}{" "}
                           {option.gate.minThreshold >= 0 ? `+${option.gate.minThreshold}` : option.gate.minThreshold}
                         </span>
                       )}
                       {option.requires && (
-                        <span className="stamp text-brass-dim border-brass-dim">
+                        <span className={`stamp ${condLocked ? LOCK_STAMP : "text-brass-dim border-brass-dim"}`}>
                           <LockIcon className="w-3 h-3" /> {condLocked ? option.requiresHint : "OPEN TO YOU"}
                         </span>
                       )}
                       {option.requiresFlag && (
-                        <span className="stamp text-brass-dim border-brass-dim">
+                        <span className={`stamp ${flagLocked ? LOCK_STAMP : "text-brass-dim border-brass-dim"}`}>
                           <LockIcon className="w-3 h-3" /> {flagLocked ? option.requiresFlagHint ?? "REQUIRES AN EARLIER CHOICE" : "UNLOCKED BY AN EARLIER CHOICE"}
                         </span>
                       )}
@@ -1562,11 +1567,11 @@ export default function App() {
                     >
                       {option.label}
                     </p>
-                    <p className="mt-1.5 text-sm leading-snug text-ink/75">{option.detail}</p>
-                    <QuoteLine quote={option.quote} className="mt-2 text-sm italic text-ink/70" />
+                    <p className={`mt-1.5 text-sm leading-snug ${locked ? "text-ink/50" : "text-ink/75"}`}>{option.detail}</p>
+                    <QuoteLine quote={option.quote} className={`mt-2 text-sm italic ${locked ? "text-ink/45" : "text-ink/70"}`} />
                     {armed && (
                       <p className="mt-2 text-xs uppercase tracking-widest text-blood-bright font-heading font-semibold">
-                        Tap again to confirm
+                        Select again to confirm
                       </p>
                     )}
                   </button>

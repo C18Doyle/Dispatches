@@ -1,8 +1,8 @@
 {
   "prologue": [
-    "Ingolstadt, 1818.",
-    "Your mother died of a fever no physician in Geneva could name, let alone cure, when you were eleven years old. You remember, with total clarity, the specific uselessness of every book in your father’s library that week. None of them had an answer, only postures of grief dressed up as medicine. You have spent thirteen years since then deciding that death is a mechanical failure waiting to be corrected, and the university’s lecture halls, for all their Latin and their caution, have taught you nothing that changes your mind.",
-    "You have told your family you are pursuing your studies. This much, at least, is true. What you have not told them is what those studies have become: three years of anatomy the faculty considers indecent, galvanic theory Professor Krempe forbade you to continue in his own lecture theatre, and the disused west tower of Wolfsberg Castle, granted to you for “independent study” by a Rector who has never once climbed the stairs to check on it.",
+    "Ingolstadt, 1817.",
+    "Your mother died of a scarlet fever she caught nursing Elizabeth through it, in the weeks before you were to leave Geneva for the university. You remember the uselessness of every book in your father’s library that week. None of them had an answer, only grief dressed up as medicine. You have spent the years since deciding that death is a mechanical failure waiting to be corrected, and the university’s lecture halls, for all their Latin and their caution, have taught you nothing that changes your mind.",
+    "You have told your family you are pursuing your studies. This much, at least, is true. What you have not told them is what those studies have become: three years of anatomy the faculty considers indecent, galvanic theory Professor Krempe forbade you to continue in his own lecture theater, and the disused west tower of Wolfsberg Castle, granted to you for “independent study” by a Rector who has never once climbed the stairs to check on it.",
     "Fritz waits for you there most nights already. He is a scholarship student two years below you, the son of a gravedigger’s assistant from a village outside Munich, and he owes his place at the university (tuition, board, the coat on his back) entirely to a debt you settled on his behalf in his first term. He has never asked why you did it. He has also never once, in eighteen months, refused you anything, which is either the most loyal thing you have ever been given or the most dangerous, and you have not yet decided which.",
     "Tonight, the storm finally comes."
   ],
@@ -21,19 +21,19 @@
     },
     {
       "heading": "Fritz",
-      "body": "Fritz can help twice, in two different ways. On Medium or Hard, you may ask his advice up to three times per run. Each use reveals that node’s resource preview on demand, the same one Easy shows automatically. Separately, once per run on any difficulty, you may call in Fritz’s Favor: a resource of your choice improved at the behest of a patron Fritz won’t name, always at some cost elsewhere. Voltage or biomass cost secrecy, and secrecy itself costs a little of the other two instead. Both are optional, and neither can be undone."
+      "body": "Fritz can help in two ways. On Medium or Hard, you may ask his advice up to three times per run. Each use reveals that node’s resource preview on demand, the same one Easy shows automatically. Separately, once per run on any difficulty, you may call in Fritz’s Favor: a resource of your choice improved at the behest of a patron Fritz won’t name, always at some cost elsewhere. Voltage or biomass cost secrecy, and secrecy itself costs a little of the other two instead. Both are optional, and neither can be undone."
     },
     {
       "heading": "Difficulty",
-      "body": "The Apprentice (Easy) shows exactly how each choice will move the Triangle before you commit. The Natural Philosopher (Medium) hides that preview, so you are judging choices by their description and consequence rather than their arithmetic; three uses of Fritz’s advice are all you get to see the numbers directly. The Debtor (Hard) hides it too, and adds a fifth resource: fifty Thaler of borrowed money, spent on certain choices that require paying for materials, bribes or silence, and shown as a “COST” badge on the option. A few choices pay Thaler back, and a few options (a moneylender’s loan, a patent share, a glazier, a toll-keeper) are offered only to The Debtor. Nowhere near enough to cover every costed option in one run, so spending early on one branch can leave you unable to afford another branch’s later ones. That is deliberate: it is a real trade-off, not a trap, since every scene still keeps a free option."
+      "body": "The Apprentice (Easy) shows exactly how each choice will move the Triangle before you commit. The Natural Philosopher (Medium) hides that preview, so you are judging choices by their description and consequence rather than their arithmetic; three uses of Fritz’s advice are all you get to see the numbers directly. The Debtor (Hard) hides it too, and adds a fifth resource: fifty Thaler of borrowed money, spent on certain choices that require paying for materials, bribes or silence, and shown as a “COST” badge on the option. A few choices pay Thaler back, and a few options (a moneylender’s loan, a patent share, a glazier, a toll-keeper) are offered only to The Debtor. The purse will not cover every costed option in one run, so spending early can leave you unable to afford a later one. Every scene still keeps a free option."
     },
     {
       "heading": "Experiments",
-      "body": "Twenty choices are framed as experiments rather than certainties: you are told the odds before committing, and the result is decided by a roll against that percentage. Each can fail in its own way, and a failure leaves something behind (a witness, a debt, a flaw in the harness) that a later scene will remember. A few of the bigger ones also change what happens next, sending a clean success down a path a failure never sees."
+      "body": "Sixteen choices are framed as experiments rather than certainties: you are told the odds before committing, and the result is decided by a roll against that percentage. Each can fail in its own way, and a failure leaves something behind (a witness, a debt, a flaw in the harness) that a later scene will remember. A few of the bigger ones also change what happens next, sending a clean success down a path a failure never sees."
     },
     {
-      "heading": "Returning to the Laboratory",
-      "body": "After you’ve reached any ending once, the Chapter Card offers a second way in: “Skip to the Laboratory,” which jumps straight past Act I’s non-branching opening to the first choice that actually decides your track. It resets your resources to zero, refills a Hard run’s purse to its full starting sum, and forfeits the handful of options that only unlock from an early-game choice: a faster way back in, at the cost of a clean slate."
+      "heading": "Skipping the Opening",
+      "body": "After you have reached any ending once, the Chapter Card offers a second way in: “Skip the Opening,” which jumps past the first three scenes (the materials and the storm) to the University Inquiry, where all three tracks are still open. It resets your resources to zero, refills a Hard run’s purse to its full starting sum, and forfeits the handful of options that only unlock from one of the skipped choices."
     },
     {
       "heading": "The Newspaper",
@@ -49,7 +49,7 @@
     },
     {
       "heading": "How It’s Remembered",
-      "body": "How the story closes isn’t only about which of the fifteen endings you reach. A number of the run’s more human choices (mercy or cruelty, honesty or betrayal, the way the campaign as a whole went) shape a closing line about what kind of thing you actually built, from sensitive and eloquent to crazed and vengeful. There’s no meter to watch for it. It reveals itself only at the end."
+      "body": "How the story closes isn’t only about which of the sixteen endings you reach. A number of the run’s more human choices (mercy or cruelty, honesty or betrayal, the way the campaign as a whole went) shape a closing line about what kind of thing you actually built, from sensitive and eloquent to crazed and vengeful. There’s no meter to watch for it. It reveals itself only at the end."
     },
     {
       "heading": "Strain",
@@ -77,7 +77,7 @@
     },
     {
       "heading": "Reading Options",
-      "body": "Settings has two reading options, kept in this browser only. Plain Type swaps the engraved capitals and the gothic title for the system’s own faces. High Contrast makes the cards white with black text and brightens the grey text on the dark ground."
+      "body": "Settings has two reading options, kept in this browser only. Plain Type swaps the engraved capitals and the gothic title for the system’s own faces. High Contrast makes the cards white with black text and brightens the gray text on the dark ground."
     },
     {
       "heading": "The Saved Card",
@@ -159,8 +159,8 @@
         "value": -4
       },
       "lines": [
-        "The generator’s coughing again. I patched what I could, but it wants a proper engineer, not me with a spanner.",
-        "Half the castle’s candles are lit because the current keeps failing. It’s romantic, if you squint."
+        "The Leyden jars won’t hold a charge past midnight, sir. I sit up with them like a sick dog.",
+        "We’re back to candles in the workroom. Heinrich says the jars are tired. I didn’t know jars could be tired."
       ]
     },
     {
@@ -376,7 +376,7 @@
     "ENDING_2C": "On the Galvanic track, at the last choice, sabotage the obedience circuit and let it walk free.",
     "ENDING_2D": "On the Galvanic track, the last choice has a fourth door. It opens only to a creature that has come to trust you, and that you have let speak.",
     "ENDING_3A": "On the Prometheus track, at the last choice, burn the notes and walk away.",
-    "ENDING_3B": "On the Prometheus track, at the last choice, let someone else take the blame and accept the post.",
+    "ENDING_3B": "On the Prometheus track, at the last choice, give the creature up and accept the post.",
     "ENDING_3C": "On the Prometheus track, at the last choice, publish everything under your own name.",
     "ENDING_3D": "On the Prometheus track, the last choice has a fourth door. It opens only to a creature that has come to trust you, and that you have let speak.",
     "ENDING_CRISIS_VOLTAGE": "Let Voltage fall to -10.",
@@ -387,7 +387,7 @@
   "flagNotes": {
     "executedOrigin": "You took the body from the scaffold.",
     "scaffoldBetrayed": "The hangman’s assistant sold you to the watch.",
-    "waldmanDebt": "Clerk Waldman owes you a favour.",
+    "waldmanDebt": "Clerk Waldman owes you a favor.",
     "clerkTalked": "Clerk Waldman talked.",
     "constructSighted": "The town saw something on the battlements.",
     "superConstruct": "You pushed the hybridization past caution.",
@@ -402,14 +402,15 @@
     "companionPromised": "You promised the creature a companion.",
     "companionFailed": "You failed the creature’s companion.",
     "krugerLoan": "You owe Herr Krüger.",
-    "fritzPatron": "Fritz called in his patron’s favour.",
+    "fritzPatron": "Fritz called in his patron’s favor.",
     "townSawGlow": "The town saw the blue light on the spires.",
     "glowExcused": "You wrote the Rector a dull letter about Saint Elmo’s fire.",
     "acidEaten": "Heinrich’s acid ate into the coils.",
     "tinsmithAsked": "A tinsmith sold you copper and asked what it was for.",
     "creatureBuried": "The creature buried the gravedigger and set a stone at the grave.",
     "railCut": "You cut the live banister loose before the last night.",
-    "creatureWalled": "The creature waited behind the false wall."
+    "creatureWalled": "The creature waited behind the false wall.",
+    "creatureBetrayed": "You told the garrison where the creature was."
   },
   "demoEnd": {
     "title": "End of Act I",

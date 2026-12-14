@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Deliberately single-theme: a candlelit 1818 laboratory ledger. Inverting
+/* Deliberately single-theme: a candlelit 1817 laboratory ledger. Inverting
    this to a light palette would break the conceit, so we commit to dark
    and declare it explicitly rather than by omission. */
 @layer base {
@@ -29,6 +29,12 @@
 
   ::selection {
     background: rgba(201, 48, 44, 0.35);
+  }
+
+  /* Each new screen puts focus on its heading so a screen reader announces it. A heading is not a control, so it
+     shows no focus ring (the menu title used to load with a white box round it). */
+  [tabindex="-1"]:focus {
+    outline: none;
   }
 }
 

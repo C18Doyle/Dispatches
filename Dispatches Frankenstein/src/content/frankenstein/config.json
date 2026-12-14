@@ -243,7 +243,8 @@
         "12A",
         "12B",
         "12C",
-        "12C-X"
+        "12C-X",
+        "12A-READER"
       ]
     },
     {
@@ -284,7 +285,7 @@
     },
     "favorFlag": "fritzPatron"
   },
-  "skipToNodeId": "5",
+  "skipToNodeId": "4",
   "strain": {
     "threshold": -4,
     "perPoint": 0.025,
