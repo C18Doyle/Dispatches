@@ -107,6 +107,11 @@ function Stamp({ text, color, campaignId }) {
 
 const NODE_ATLAS = {
   german: [
+    { id: "fallWeiss39", date: "SEPTEMBER 1939", title: "Poland and the Western Wall" },
+    { id: "phoneyWar39", date: "OCTOBER – NOVEMBER 1939", title: "The Order for the West" },
+    { id: "mechelen40", date: "JANUARY 1940", title: "The Plan in the Snow" },
+    { id: "altmark40", date: "FEBRUARY 1940", title: "The Altmark" },
+    { id: "ore40", date: "MARCH – APRIL 1940", title: "The Date for Norway" },
     { id: "norway40", date: "APRIL 1940", title: "Weserübung: The Norway Gamble" },
     { id: "caseYellow40", date: "MAY 1940", title: "The Manstein Plan" },
     { id: "dunkirk", date: "MAY 1940", title: "The Halt at Dunkirk" },
@@ -282,6 +287,11 @@ const NODE_ATLAS = {
     { id: "prague45", date: "MAY 1945", title: "The Last Operation" },
   ],
   allied: [
+    { id: "saar39", date: "SEPTEMBER 1939", title: "The Promise to Poland" },
+    { id: "dyle39", date: "NOVEMBER 1939 – MARCH 1940", title: "The Plan for the North" },
+    { id: "altmarkRaid40", date: "FEBRUARY 1940", title: "The Altmark" },
+    { id: "finland40", date: "FEBRUARY – MARCH 1940", title: "A Force for Finland" },
+    { id: "wilfred40", date: "APRIL 1940", title: "Wilfred and R 4" },
     { id: "narvik40", date: "APRIL 1940", title: "Narvik" },
     { id: "dunkirk40", date: "MAY 1940", title: "Dunkirk" },
     { id: "halifaxCrisis40", date: "LATE MAY 1940", title: "The War Cabinet Crisis" },
@@ -342,6 +352,10 @@ const NODE_ATLAS = {
     { id: "crusader41", date: "NOVEMBER – DECEMBER 1941", title: "The Relief of Tobruk" },
   ],
   italy: [
+    { id: "nonBelligerence39", date: "SEPTEMBER 1939", title: "The Word for Waiting" },
+    { id: "coal40", date: "FEBRUARY – MARCH 1940", title: "Coal" },
+    { id: "brenner40", date: "MARCH 1940", title: "The Brenner" },
+    { id: "memo40", date: "31 MARCH 1940", title: "The Memorandum" },
     { id: "nonBelligerence40", date: "JUNE 1940", title: "The Parallel War" },
     { id: "alpsFront40", date: "JUNE 1940", title: "The Alps Offensive" },
     { id: "medStrategy40", date: "JULY 1940", title: "The Mediterranean Question" },
@@ -597,11 +611,11 @@ const ENDINGS_GALLERY = [
 // campaigns can produce strong or truly costly outcomes relative to their
 // own objectives, independent of the war's larger, fixed result.
 const TIER_META = {
-  "Major Victory": { short: "Major Victory", color: "#2f5233" },
-  "Minor Victory": { short: "Minor Victory", color: "#40694c" },
-  "Contested Outcome": { short: "Contested", color: "#6b5b1f" },
-  "Minor Defeat": { short: "Minor Defeat", color: "#8a4a2f" },
-  "Major Defeat": { short: "Major Defeat", color: "#7a2e2e" },
+  "Major Victory": { short: T("Major Victory"), color: "#2f5233" },
+  "Minor Victory": { short: T("Minor Victory"), color: "#40694c" },
+  "Contested Outcome": { short: T("Contested"), color: "#6b5b1f" },
+  "Minor Defeat": { short: T("Minor Defeat"), color: "#8a4a2f" },
+  "Major Defeat": { short: T("Major Defeat"), color: "#7a2e2e" },
 };
 
 function EndingTierBadge({ tier }) {
@@ -616,7 +630,7 @@ function EndingTierBadge({ tier }) {
         color: meta.color,
       }}
     >
-      {meta.short}
+      {t(meta.short)}
     </span>
   );
 }
