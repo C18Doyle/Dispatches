@@ -65,7 +65,7 @@ export const continent2 = [
             flags: ["strangerShaken"],
           },
           bad: {
-            text: "He is a good deal cleverer than he looks. Within ten minutes it is he who is asking the questions, so pleasantly that you hardly notice, and in the end you have told him a great many small things about yourself and learned almost nothing about him. He gets out at the next station and tips his green hat to Watson, who is still asleep.",
+            text: "He is a good deal cleverer than he looks. Within ten minutes it is he who is asking the questions, so pleasantly that you hardly notice, and at last you have told him a great many small things about yourself and learned almost nothing about him. He gets out at the next station and tips his green hat to Watson, who is still asleep.",
             stamps: { nerve: -2 },
           },
         },
@@ -379,7 +379,7 @@ export const continent2 = [
         axis: { heart: -1, company: -2 },
         who: "Dr Watson",
         says: "I always thought, you know, that if it came to it, you would be a man to go very quietly. I did not think it would be quite so thoroughly. I shall go on thinking of you. It will have to be enough.",
-        outcome: "You put the Park Lane paper down on the table, and finish your coffee, and ask the waiter for the bill. A week later you are in a small house in the south, with a chemical bench and a window on a garden. London has its mystery, and the Yard its bafflement. Somebody else will solve it, in the end, or no one will. You do not read the papers.",
+        outcome: "You put the Park Lane paper down on the table, and finish your coffee, and ask the waiter for the bill. A week later you are in a small house in the south, with a chemical bench and a window on a garden. London has its mystery, and the Yard its bafflement. Somebody else will solve it, or no one will. You do not read the papers.",
         next: "ENDING_THE_EMPTY_GRAVE",
       }),
     ],

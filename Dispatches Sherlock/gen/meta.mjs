@@ -42,14 +42,14 @@ export const interludes = [
     "CRISIS_EVIDENCE",
     "A Private Note, Torn Across",
     "THERE IS NOTHING IN THE FILE",
-    "You read through your own notes for the third time tonight, and the same thing happens that happened the first and the second. Every link in the chain is sound, and not one is proved. A witness has been frightened off. A ledger has been shown to be a copy. A date has been found to be wrong by a day. If you are to take the Professor in a court of law, you will have to find something he cannot explain away, and soon. The case is hanging by a thread, and he knows exactly where the thread is.",
+    "You read through your own notes for the third time tonight, and the same thing happens that happened the first and the second. Every link in the chain is sound, and not one is proved. A witness has been frightened off. A ledger has been shown to be a copy. A date has been found to be wrong by a day. If this is to come before a court of law, you will have to find something that cannot be explained away, and soon. The case is hanging by a thread, and he knows exactly where the thread is.",
     "crisis",
   ),
   it(
     "CRISIS_STANDING",
     "The Pall Mall Gazette",
     "A GENTLEMAN WHO SEES CONSPIRACIES: THE POLICE GROW WEARY",
-    "A good deal of private irritation has been expressed, in the corridors of Scotland Yard, at the activities of a certain gentleman in Baker Street, who is understood to have a theory of an elaborate criminal conspiracy underlying half the commercial misfortunes of the metropolis. Officers of experience observe that the gentleman has not yet produced a conviction. A senior inspector remarked, 'We are always glad of a clever man. We are less glad when the clever man is wrong, and louder.'",
+    "A good deal of private irritation has been expressed, in the corridors of Scotland Yard, at the activities of a certain gentleman in Baker Street, who is understood to have a theory about a matter that the police regard as closed. Officers of experience observe that the gentleman has not yet produced a conviction. A senior inspector remarked, 'We are always glad of a clever man. We are less glad when the clever man is wrong, and louder.'",
     "crisis",
   ),
   it(

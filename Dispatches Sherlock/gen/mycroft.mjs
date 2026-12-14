@@ -29,7 +29,7 @@ export const mycroft = [
         axis: { trustMycroft: 1 },
         who: "Mycroft Holmes",
         says: "A condition, Sherlock? From you? I had expected something much more extravagant. Very well. Mr Aldous will write it down in a form that allows us all to disregard it at our leisure.",
-        outcome: "There is a pause, and Aldous looks at Mycroft, and Mycroft looks at the fire. In the end it is written down, in a long and cautious sentence that says nothing and could, in the proper hands, mean a great deal. You are aware that you have bought something. You are not yet sure what.",
+        outcome: "There is a pause, and Aldous looks at Mycroft, and Mycroft looks at the fire. At last it is written down, in a long and cautious sentence that says nothing and could, in the proper hands, mean a great deal. You are aware that you have bought something. You are not yet sure what.",
         next: "M2",
       }),
       opt({
@@ -220,14 +220,14 @@ export const mycroft = [
         next: "M6",
       }),
     ],
-    [[flag("specialBranch"), "Greaves's men are in the street outside, in the shadow of the opposite house. Lord Harcastle did not see them. They saw him."]],
+    [[flag("specialBranch"), "Greaves's men are in the street outside, in the lee of the opposite house. Lord Harcastle did not see them. They saw him."]],
   ),
 
   node(
     "M6",
     B,
     "The Bank's Quiet Room",
-    "Wednesday 29 April. The Chief Cashier of the Bank of England receives you in a quiet, panelled room with a green carpet, a coal fire and a clock that ticks like a gentleman clearing his throat. He is a small, neat, grey man who has sat in the same chair for thirty years. He has received the Treasury's minute. He would like, he says, to ask what the Government wishes him to do about the Professor's money, which is large, intricate, and, in his considered opinion, not entirely creditable.",
+    "Wednesday 29 April. The Chief Cashier of the Bank of England receives you in a quiet, panelled room with a green carpet, a coal fire and a clock that ticks like a gentleman clearing his throat. He is a small, neat, grey man who has sat in the same chair for thirty years. He has received the Treasury's minute. He would like, he says, to ask what the Government wishes him to do about the Professor's money, which is large, elaborate, and, in his considered opinion, not entirely creditable.",
     [
       opt({
         label: "Freeze Every Account at Once.",

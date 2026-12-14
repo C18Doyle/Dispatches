@@ -103,7 +103,7 @@ export const act1b = [
         needs: [any(flag("clueHeel"), flag("clueCab")), "Needs at least one of the two traces"],
         who: "Dr Watson",
         says: "A cabman, Holmes? Well, there are some four thousand cabmen in London. But I suppose it is a beginning.",
-        outcome: "You say that the man was a driver, and give the reasons. Watson nods, and writes it down, and admits that he would not have thought of it. It is a modest piece of work. It will be correct in the end, and it will be a month before anyone knows it.",
+        outcome: "You say that the man was a driver, and give the reasons. Watson nods, and writes it down, and admits that he would not have thought of it. It is a modest piece of work. It will be correct, and it will be a month before anyone knows it.",
         next: "4",
       }),
       opt({
@@ -274,7 +274,7 @@ export const act1b = [
         stamps: { standing: 1 },
         who: "The employer",
         says: "I cannot say that I miss the snuff-box so very much, Mr Holmes. It is my wife who feels it. I should much prefer not to have a scene.",
-        outcome: "He is a pale, short-sighted man who has plainly never examined his own books. The studs, you learn, were pawned by a nephew in the autumn, and the snuff-box has been missing since a dinner in November. Nobody has been in the house who was not asked to be there. Dobbs is going to be acquitted in the end. The question is only whether he will be hanged by gossip first.",
+        outcome: "He is a pale, short-sighted man who has plainly never examined his own books. The studs, you learn, were pawned by a nephew in the autumn, and the snuff-box has been missing since a dinner in November. Nobody has been in the house who was not asked to be there. Dobbs is going to be acquitted, whatever you do. The question is only whether he will be hanged by gossip first.",
         next: "K4",
       }),
       opt({
@@ -474,7 +474,7 @@ export const act1b = [
         axis: { heart: 1 },
         who: "Superintendent Hallam",
         says: "I'm obliged to you, Mr Holmes. It's a rare gentleman who walks into a police station to say he's broken into somebody's house. I'd as soon not charge you if I could help it. Could I help it?",
-        outcome: "You tell the whole thing, plainly and without excuse. Hallam listens, writes nothing down, and in the end tears a small sheet from the ledger and puts it in the fire. 'I never saw you,' he says. 'And I'll thank you never to do it again.' You walk out into Marylebone High Street with the odd, light feeling of a man who has put down a small, shameful thing.",
+        outcome: "You tell the whole thing, plainly and without excuse. Hallam listens, writes nothing down, and at last tears a small sheet from the ledger and puts it in the fire. 'I never saw you,' he says. 'And I'll thank you never to do it again.' You walk out into Marylebone High Street with the odd, light feeling of a man who has put down a small, shameful thing.",
         next: "8",
       }),
       opt({
@@ -538,7 +538,7 @@ export const act1b = [
       }),
       opt({
         label: "Send for Lestrade and Reveal It to the Yard.",
-        detail: "A man who has been officially mourned owes the force an official resurrection. It will do your Standing good.",
+        detail: "A man who has been officially mourned owes the force an official resurrection. It will do your name good.",
         stamps: { standing: 1 },
         axis: { trustLestrade: 1 },
         who: "Inspector Lestrade",

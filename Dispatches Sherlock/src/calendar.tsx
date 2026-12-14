@@ -1,7 +1,8 @@
 import { SCENE_DATES } from "./calendar_dates";
 
 /**
- * The calendar tab: where the scene you are in falls in the winter and spring of 1891, and how long to the next date that matters on your road.
+ * The calendar tab: where the scene you are in falls among the dates of its case (for The Final Problem, the winter and spring of 1891), and how long to
+ * the next date that matters on your road.
  * Dates are written the UK way (4 January 1891) wherever they are shown.
  */
 
@@ -18,6 +19,9 @@ interface Milestone {
   roads?: string[];
 }
 
+/** The major cases that are not The Final Problem keep their own calendar: only their own dates are drawn. */
+const OWN_CASES = new Set(["RETURN", "HOUND", "PROFESSOR"]);
+
 export const MILESTONES: Milestone[] = [
   { date: "1891-01-04", label: "The first thread" },
   { date: "1891-04-24", label: "The Professor calls" },
@@ -27,6 +31,15 @@ export const MILESTONES: Milestone[] = [
   { date: "1891-05-05", label: "The Limehouse wharf", roads: ["STREET"] },
   { date: "1891-06-08", label: "The trial", roads: ["YARD"] },
   { date: "1891-06-19", label: "The house in Hackney", roads: ["YARD"] },
+  { date: "1894-03-30", label: "The Park Lane murder", roads: ["RETURN"] },
+  { date: "1894-04-07", label: "The night in Camden House", roads: ["RETURN"] },
+  { date: "1889-10-09", label: "Dr Mortimer calls", roads: ["HOUND"] },
+  { date: "1889-10-12", label: "Sir Henry goes down", roads: ["HOUND"] },
+  { date: "1889-10-19", label: "The stone hut", roads: ["HOUND"] },
+  { date: "1889-10-25", label: "The night of the fog", roads: ["HOUND"] },
+  { date: "1887-01-04", label: "The doctor from Lauder", roads: ["PROFESSOR"] },
+  { date: "1887-01-31", label: "The Board", roads: ["PROFESSOR"] },
+  { date: "1887-02-25", label: "Tea in Kensington", roads: ["PROFESSOR"] },
 ];
 
 const parse = (iso: string) => {
@@ -43,15 +56,22 @@ export function CalendarView({ nodeId, branch, hours = 0 }: { nodeId: string; br
   const iso = SCENE_DATES[nodeId];
   if (!iso) return null;
   const today = dayOf(iso);
-  const mine = MILESTONES.filter((m) => !m.roads || m.roads.includes(branch));
+  // the other major cases keep their own calendar (declared before the filter that reads it)
+  const own = OWN_CASES.has(branch);
+  const mine = MILESTONES.filter((m) => (own ? m.roads?.includes(branch) : !m.roads || m.roads.includes(branch)));
   // Hours are the days in hand: every point that you are short of them is a day that the calendar has already taken from you
   const slip = Math.max(0, Math.min(8, -hours));
   const upcoming = mine.find((m) => dayOf(m.date) >= today);
   const toNext = upcoming ? dayOf(upcoming.date) - today : null;
-  const away = today > 190;
-  const from = Math.max(0, today - 21);
-  const x = (day: number) => 12 + ((Math.max(from, Math.min(from + WINDOW, day)) - from) / WINDOW) * 336;
-  const inWindow = (day: number) => day >= from && day <= from + WINDOW;
+  const away = today > 190 && !own;
+  // The Final Problem: twelve weeks from three weeks before the scene. A case of its own: just its own dates and today, with a few days either side,
+  // so that dates a few days apart are not drawn on top of one another. Days before 1 January 1891 are negative, which is right for the earlier cases.
+  const days = mine.map((m) => dayOf(m.date));
+  const lo = Math.min(today, ...days) - 4;
+  const win = own && days.length ? Math.min(WINDOW, Math.max(21, Math.max(today, ...days) + 6 - lo)) : WINDOW;
+  const from = own && days.length ? lo : today - 21;
+  const x = (day: number) => 12 + ((Math.max(from, Math.min(from + win, day)) - from) / win) * 336;
+  const inWindow = (day: number) => day >= from && day <= from + win;
   const label =
     away && iso >= "1894" ? "April 1894" : away ? (iso.startsWith("1892") ? "Spring 1892" : "1893") : formatDate(iso);
   return (
@@ -64,7 +84,7 @@ export function CalendarView({ nodeId, branch, hours = 0 }: { nodeId: string; br
         <>
           <svg viewBox="0 0 360 86" className="w-full h-auto text-ink" aria-hidden="true" focusable="false">
             <line x1="12" y1="46" x2="348" y2="46" stroke="currentColor" strokeWidth="1.5" />
-            {Array.from({ length: WINDOW + 1 }, (_v, i) => from + i)
+            {Array.from({ length: win + 1 }, (_v, i) => from + i)
               .filter((d) => new Date(START + d * DAY).getUTCDay() === 1)
               .map((d) => {
                 const t = new Date(START + d * DAY);

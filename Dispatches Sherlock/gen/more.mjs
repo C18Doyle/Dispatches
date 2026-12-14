@@ -166,7 +166,7 @@ export const moreNodes = [
         flags: ["cleftSeen"],
         who: "Dr Watson",
         says: "You are going over the edge of a cliff, Holmes, with a rope, in a pair of boots that were bought for Bond Street. I should like to be told what you propose to find there.",
-        outcome: "It takes the whole hour, and a good deal of language. But you find it: a narrow cleft in the rock, a few feet below the lip of the path, with a ledge that will take the weight of a man lying flat, and a root as thick as your wrist to hold by. From the path above it is invisible. You lie in it for a full minute, with the spray on your face and the sky going round, and feel, for the first time in a week, perfectly calm.",
+        outcome: "It takes the whole hour, and a good deal of language. But you find it: a narrow cleft in the rock, a few feet below the lip of the path, with a ledge that will hold a man lying flat, and a root as thick as your wrist to hold by. From the path above it is invisible. You lie in it for a full minute, with the spray on your face and the sky going round, and feel, for the first time in a week, perfectly calm.",
         next: "C8",
       }),
       opt({

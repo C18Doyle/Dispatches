@@ -24,3 +24,32 @@ export const ruinVariants = {
     road("WEB", "AN ARMCHAIR, A MORNING, A CAB", "It is not dramatic. You simply cannot get out of the chair. Watson finds you at nine, grey and silent among the papers, and sends Mrs Hudson for a cab. The case, which you had thought so large, turns out to have been a great deal smaller than the man who was trying to carry it."),
   ],
 };
+
+// The other cases: the base texts and the variants above are The Final Problem's, and name the Professor. A variant per case comes first.
+const minor = { any: [{ branch: "BAND" }, { branch: "BOHEMIA" }, { branch: "CARBUNCLE" }, { branch: "LEAGUE" }] };
+export const caseRuinVariants = {
+  ENDING_CRISIS_EVIDENCE: [
+    road("RETURN", "THE PARK LANE CASE CLOSED: NO EVIDENCE AGAINST ANY PERSON", "The inquest's verdict stands, and nothing is added to it. The Colonel gives evidence at a second hearing in a clear voice, and is thanked again. Lestrade returns the green folder with a note to say that he is sorry. You have come back from the dead with a case that would not stand up in a police court, and the one man in London who knows that you are alive is playing whist in Pall Mall."),
+    road("HOUND", "THE BASKERVILLE INQUEST: DEATH BY MISADVENTURE", "The coroner hears what you have, and it is not enough: a boot, a legend, a letter cut from the Times and a dog that nobody has seen. He thanks you and brings in misadventure. Sir Henry goes back to Canada for the winter, and the Hall is shut. On the moor a naturalist folds his net and waits for the spring."),
+    road("PROFESSOR", "FOUR CASES CLOSED: NO CONNECTION FOUND", "The four cases go back to the four offices that sent them. A widow died of her heart, a clerk drowned himself, a study was not robbed, and a cabman went away. Nobody connects them, because you could not. A mild gentleman in Kensington goes on coaching young men for the Army."),
+    [minor, "A SMALL CASE UNPROVED", "The case was small, and it is lost for want of a single fact that a court would hear. The client is polite about it. You put the papers back in the thin volume and take down another."],
+  ],
+  ENDING_CRISIS_STANDING: [
+    road("RETURN", "A DEAD MAN'S RETURN: THE PAPERS ARE NOT KIND", "The papers have it within the week: a man who was thought to have died in Switzerland is alive, and has been seen in disguise about Park Lane. The Yard is asked to explain, and does so at your expense. The Colonel reads the papers too. He leaves Conduit Street on the Friday and is not seen again."),
+    road("HOUND", "A LONDON DETECTIVE AND A COUNTRY GHOST", "Dartmoor has no liking for strangers who ask questions, and the county newspaper says so. The Chief Constable writes to the Yard, and the Yard writes to you. Dr Mortimer is told by his patients that he has been made a fool of. You go back to London with a sketching-block and a grievance, and the case is left to the legend."),
+    road("PROFESSOR", "A CONSULTING DETECTIVE AND A RESPECTABLE MAN", "It is said at the Yard, and then in the clubs, that Mr Holmes has a theory about a professor of mathematics. It is said with a smile. A letter appears in the Times from a gentleman who signs himself A Teacher, regretting the habits of amateur detectives. You know the hand. Nobody else does."),
+    [minor, "A SMALL CASE, A LARGE EMBARRASSMENT", "The client is angry, the Yard is amused, and a paragraph in the evening paper says what both of them think. You put the papers back in the thin volume."],
+  ],
+  ENDING_CRISIS_NERVE: [
+    road("RETURN", "A RELAPSE IN BAKER STREET", "Three years abroad, a week in London and no sleep. Mrs Hudson finds you at dawn in the armchair with the lamp still lit, and sends for a doctor who is not Watson, because she has no idea where Watson is. The Colonel's case goes back into the Yard's drawer. You lie in your own bed for a fortnight and listen to the street."),
+    road("HOUND", "DOCTOR'S ORDERS: A REST FROM THE MOOR", "The cold, the fog and the cry at night have done what no man could. Watson finds you in the hut with the stove out and your hands shaking, and takes you back to London on the morning train. Sir Henry is told that you are unwell. He stays at the Hall alone, and walks on the moor in the evenings, because nobody is left to tell him not to."),
+    road("PROFESSOR", "A WINTER INDOORS", "The Board has been on the wall for six weeks, and you have looked at it for most of them. One morning Watson finds you standing in front of it at nine, as he left you at midnight. He takes down the cards himself and puts you to bed. He burns nothing, because none of it means anything to him."),
+    [minor, "A REST ORDERED", "Watson says that you have been working too hard, and for once you agree. The case is put away unfinished."],
+  ],
+  ENDING_CRISIS_STRAND: [
+    road("RETURN", "THE RETURN THAT CAME TO NOTHING", "The time ran out, or the men did, or the wires. The week went by, the Colonel kept his habits, and you were never in the right place with the right people at the right hour. On the Monday he takes the boat train. You stand on the platform at Victoria in a seedy coat and watch him go."),
+    road("HOUND", "THE MOOR KEEPS ITS SECRET", "Too few days, too few men or too few wires: the thing that held the case together has gone. You cannot be in London and on the moor at once, and at the last you are in neither. The night of the fog comes and goes without you."),
+    road("PROFESSOR", "THE WINTER RAN OUT", "There was not time, or men, or reach enough to follow four cases and a fifth behind them. The thread that you were holding goes slack, and by the spring there is no thread at all. You put the cards in a drawer. They stay there for four years."),
+    [minor, "OUT OF MEANS", "Time, men or wires: one of them gave out, and a small case could not be finished with what was left."],
+  ],
+};

@@ -49,7 +49,7 @@ export const act1c = [
         flags: ["leanFlight"],
         axis: { company: -1 },
         who: "Your own conscience",
-        says: "You have always been a better detective alone. You have never been a better man. I should like you to bear in mind which of the two is going to matter in the end.",
+        says: "You have always been a better detective alone. You have never been a better man. I should like you to bear in mind which of the two is going to matter at last.",
         outcome: "You draw the curtains and turn the key, and for a long moment there is no sound in the room but the clock. It is, you think, exactly how you would have wished it to be, and for the first time that has the sound of a complaint.",
         next: "FA",
       }),
@@ -149,7 +149,7 @@ export const act1c = [
     "FA",
     B,
     "The Locked Room",
-    "Tuesday 17 February. The sitting-room at 221B has not been so quiet since you were last ill. Mrs Hudson, who knows better than to knock, has left a tray on the landing and has gone away; the lamp is lit; the papers lie in heaps upon the carpet, and on the chair, and on the long deal table, with the weight of a winter's reading in them. You have told yourself a number of times that you are working alone because it is wiser, and that is what you are telling yourself now. You have, you realise, not spoken aloud for two days.",
+    "Tuesday 17 February. The sitting-room at 221B has not been so quiet since you were last ill. Mrs Hudson, who knows better than to knock, has left a tray on the landing and has gone away; the lamp is lit; the papers lie in heaps upon the carpet, and on the chair, and on the long deal table, with a winter's reading in them. You have told yourself a number of times that you are working alone because it is wiser, and that is what you are telling yourself now. You have, you realise, not spoken aloud for two days.",
     [
       opt({
         label: "Take a Client's Case While You Think.",
