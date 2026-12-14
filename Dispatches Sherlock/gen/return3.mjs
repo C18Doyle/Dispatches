@@ -461,7 +461,7 @@ export const returnEndings = [
     "The Empty Window",
     "failure",
     "A NIGHT'S WATCH IN BAKER STREET: NOTHING",
-    "Nobody comes. The figure in the window turns an inch every quarter of an hour until the lamp is out, and the sentinel does not return to the corner. By Monday the Colonel has left Conduit Street, and by Wednesday London. It is a smaller thing than a failure, and a worse one. You have come back from the dead, and you have shown your face, and the one man in England whom you wished to take has simply declined the invitation. You sit in your own armchair, looking at a hat on a stand, and for the first time in three years you feel the weight of being alive.",
+    "Nobody comes. The figure in the window turns an inch every quarter of an hour until the lamp is out, and the sentinel does not return to the corner. By Monday the Colonel has left Conduit Street, and by Wednesday London. It is a smaller thing than a failure, and a worse one. You have come back from the dead, and you have shown your face, and the one man in England whom you wished to take has simply declined the invitation. You sit in your own armchair, looking at a hat on a stand, and for the first time in three years you feel what it costs to be alive.",
   ),
 ];
 

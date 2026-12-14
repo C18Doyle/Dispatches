@@ -35,7 +35,7 @@ export const yard = [
         stamps: { standing: -1, evidence: 1 },
         who: "Inspector Lestrade",
         says: "It's a bold plan, Mr Holmes. It's what I'd do myself, if I were not afraid of what the Chief will say on Tuesday.",
-        outcome: "The room divides, and the Assistant Commissioner takes a long time to decide. In the end he sides with boldness, with a visible reluctance. The orders are drafted for Monday at first light. You are aware that from this moment your name is on every one of them.",
+        outcome: "The room divides, and the Assistant Commissioner takes a long time to decide. At last he sides with boldness, with a visible reluctance. The orders are drafted for Monday at first light. You are aware that from this moment your name is on every one of them.",
         next: "Y2",
       }),
     ],
@@ -65,7 +65,7 @@ export const yard = [
             flags: ["warrantsSworn"],
           },
           bad: {
-            text: "The magistrate listens and nods and questions, and in the end he signs eight of the eleven. The three he refuses are the three that matter most: the Professor's own house, his bank, and the coaching establishment. 'Bring me the ledger,' he says kindly, 'and we shall see.'",
+            text: "The magistrate listens and nods and questions, and at last he signs eight of the eleven. The three he refuses are the three that matter most: the Professor's own house, his bank, and the coaching establishment. 'Bring me the ledger,' he says kindly, 'and we shall see.'",
             stamps: { evidence: -2, standing: -1 },
           },
         },

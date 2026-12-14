@@ -93,7 +93,7 @@ export const houndAct2 = [
         flags: ["hdVandeleur"],
         who: "Your own notebook",
         says: "Vandeleur, of St Oliver's, in the North. A schoolmaster, a naturalist and a debtor. A person who fled from his creditors with a wife and a collection of moths. It is exactly the kind of man who would find a moor attractive.",
-        outcome: "It is a name that means nothing, and a school that means everything. The man who keeps the butterflies on Dartmoor is a person who has had a failed school behind him, and a failed school is a place where a man learns to have two names. You write to the creditors.",
+        outcome: "It is a name that means nothing, and a school that means everything. The man who keeps the butterflies on Dartmoor has had a failed school behind him, and a failed school is a place where a man learns to have two names. You write to the creditors.",
         next: "D12",
       }),
       opt({
@@ -147,6 +147,7 @@ export const houndAct2 = [
       opt({
         label: "Ask the Boy Who Sweeps the Yard.",
         detail: "A boy knows what is sold, and to whom, long before his master will say. It will cost a shilling and a little patience, and he will say less than the truth and more than he knows.",
+        cost: 1,
         stamps: { evidence: 1, wires: 1 },
         flags: ["hdDogBoy"],
         who: "The boy at the shop",
@@ -224,12 +225,12 @@ export const houndAct2 = [
       }),
       opt({
         label: "Tell Watson to Look the Other Way and Say Nothing.",
-        detail: "Anyone who sees nothing is anyone who cannot be asked. It is a poor kind of mercy, and it leaves the matter where it was: in the hands of the Barrymores and the weather.",
+        detail: "Anyone who sees nothing cannot be asked. It is a poor kind of mercy, and it leaves the matter where it was: in the hands of the Barrymores and the weather.",
         stamps: { nerve: 1 },
         flags: ["hdLookAway"],
         who: "Dr Watson",
         says: "I have looked the other way before, Holmes, and I did not enjoy it. I shall not enjoy it now. But I shall do it, and I shall write nothing in my journal that would trouble a magistrate.",
-        outcome: "You send the wire, and sit with it for a long time before you light the lamp. It is not a decision. It is the postponement of one, and you are aware that it is the kind that is generally taken for you in the end by a stronger hand than your own.",
+        outcome: "You send the wire, and sit with it for a long time before you light the lamp. It is not a decision. It is the postponement of one, and you are aware that it is the kind that is generally taken for you, sooner or later, by a stronger hand than your own.",
         next: "D21",
       }),
     ],
@@ -238,11 +239,12 @@ export const houndAct2 = [
     "D14",
     "HOUND",
     "The Man on the Tor",
-    "Wednesday 16 October 1889, evening. A figure, standing against the moon on a tor above the Hall, has been seen by two honest men. It was tall, and thin, and still, and it was watching the moor as a sentry watches a gate. It is not the convict. It is not any labourer on the estate. It is a stranger, and it is somebody who has taken the trouble to be where he can see, without being seen, the whole of the Hall's front. Someone who does that is a person who has either a plan or a purpose. You must decide how to find out which.",
+    "Wednesday 16 October 1889, evening. A figure, standing against the moon on a tor above the Hall, has been seen by two honest men. It was tall, and thin, and still, and it was watching the moor as a sentry watches a gate. It is not the convict. It is not any labourer on the estate. It is a stranger, and it is somebody who has taken the trouble to be where he can see, without being seen, the whole of the Hall's front. Someone who does that has either a plan or a purpose. You must decide how to find out which.",
     [
       opt({
         label: "Send Cartwright Up to the Moor with a Rucksack and a Blanket.",
         detail: "A boy can sleep in a hole, and carry bread, and say that he is looking for a lost dog. He will come back with a great deal more than he went with.",
+        cost: 1,
         stamps: { hands: 1, hours: -1 },
         needFlag: ["hdCartwrightGoes", "Needs Cartwright to be on his way to the Hall"],
         flags: ["hdCartwrightTor"],
@@ -253,7 +255,7 @@ export const houndAct2 = [
       }),
       opt({
         label: "Tell Watson to Leave the Man Alone and Watch Him from the Hall.",
-        detail: "A person who is chased is anyone who runs, and a person who runs is someone who knows. It is better to know him, and to be let alone, and to let him think that he is not seen.",
+        detail: "A person who is chased runs, and a person who runs knows. It is better to know him, and to be let alone, and to let him think that he is not seen.",
         stamps: { nerve: 1 },
         flags: ["hdLeaveTor"],
         who: "Dr Watson",
@@ -263,7 +265,7 @@ export const houndAct2 = [
       }),
       opt({
         label: "Make Up Your Mind to Go Down to Devonshire Yourself.",
-        detail: "Anyone who is on the moor is anyone who can be found there. You will go quietly, by a different station, and take a room in a village that is not Grimpen.",
+        detail: "Anyone who is on the moor can be found there. You will go quietly, by a different station, and take a room in a village that is not Grimpen.",
         stamps: { hours: -1, nerve: 1 },
         flags: ["hdGoDown"],
         who: "Your own notebook",
@@ -432,7 +434,7 @@ export const houndAct2 = [
     "D19",
     "HOUND",
     "Rodger Baskerville",
-    "Friday 18 October 1889, five in the afternoon. The Baskervilles had three brothers. Sir Charles, who is dead, and Henry, the young man's father, who is also dead, and Rodger, the youngest, who was a black sheep and fled to Central America in 1876, and who is said to have died of yellow fever, unmarried. It is Dr Mortimer's belief, and the Baskerville tradition. You have no reason to doubt it, except that you have never in your life met an heir who was as convenient as that. Anyone who has died abroad is anyone who cannot be asked.",
+    "Friday 18 October 1889, five in the afternoon. The Baskervilles had three brothers. Sir Charles, who is dead, and Henry, the young man's father, who is also dead, and Rodger, the youngest, who was a black sheep and fled to Central America in 1876, and who is said to have died of yellow fever, unmarried. It is Dr Mortimer's belief, and the Baskerville tradition. You have no reason to doubt it, except that you have never in your life met an heir who was as convenient as that. Anyone who has died abroad cannot be asked.",
     [
       opt({
         label: "Ask Mycroft for the Consular Records from Central America.",
@@ -456,7 +458,7 @@ export const houndAct2 = [
       }),
       opt({
         label: "Leave the Dead Brother and Work from What Is in the Letters.",
-        detail: "A theory that is not yet wanted may be left in a drawer. It will keep, and a person who has too many theories is someone who has stopped looking.",
+        detail: "A theory that is not yet wanted may be left in a drawer. It will keep, and a person who has too many theories has stopped looking.",
         stamps: { nerve: 1 },
         flags: ["hdDeadBrother"],
         who: "Your own notebook",
@@ -474,7 +476,7 @@ export const houndAct2 = [
     [
       opt({
         label: "Go Down by Night, Alone, and Tell Nobody on the Moor.",
-        detail: "A person who arrives in the dark by a different station is anyone who can be anyone. You will take a room at a farm, or a cave, and be a rumour before you are a face.",
+        detail: "A person who arrives in the dark by a different station can be anyone. You will take a room at a farm, or a cave, and be a rumour before you are a face.",
         stamps: { nerve: 1, hours: -1 },
         flags: ["hdSecretDown"],
         who: "Your own notebook",
@@ -484,7 +486,7 @@ export const houndAct2 = [
       }),
       opt({
         label: "Go Down Openly and Put up at the Hall.",
-        detail: "Anyone who is expected is a person who is not suspected, and someone who is at the Hall is anyone who can be near Sir Henry. It will tell the neighbours that you are interested.",
+        detail: "Anyone who is expected is not suspected, and someone who is at the Hall can be near Sir Henry. It will tell the neighbours that you are interested.",
         stamps: { standing: 1, nerve: -1 },
         flags: ["hdOpenDown"],
         who: "Sir Henry Baskerville",

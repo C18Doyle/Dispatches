@@ -15,7 +15,7 @@ import { continent2 } from "./continent2.mjs";
 import { mycroft } from "./mycroft.mjs";
 import { endings } from "./endings.mjs";
 import { newEndings, replacedEmptyGrave, frontVariants } from "./endings2.mjs";
-import { ruinVariants } from "./endings3.mjs";
+import { ruinVariants, caseRuinVariants } from "./endings3.mjs";
 import { rework } from "./rework.mjs";
 import { applyStrand } from "./strand.mjs";
 import { extras, extraOptions } from "./extras.mjs";
@@ -444,6 +444,10 @@ for (const [id, list] of Object.entries(frontVariants)) {
 for (const [id, list] of Object.entries(ruinVariants)) {
   endingMap[id].variants = list.map(([cond, headline, text]) => ({ when: cond, headline, text }));
 }
+// the other cases' own ruin comes first: the variants above and the base texts are The Final Problem's
+for (const [id, list] of Object.entries(caseRuinVariants)) {
+  endingMap[id].variants = [...list.map(([cond, headline, text]) => ({ when: cond, headline, text })), ...(endingMap[id].variants ?? [])];
+}
 
 // ───────────── config ─────────────
 const resource = (id, label) => ({
@@ -614,7 +618,7 @@ flavorOut.demoEnd = {
 flavorOut.creatureReportLines = { ...flavorOut.creatureReportLines };
 const strandLines = {
   hours: [
-    "We are behind, Holmes. I do not say it to scold you. I say it because the Professor keeps a better diary than we do, and he has not wasted a day.",
+    "We are behind, Holmes. I do not say it to scold you. I say it because the other side keeps a better diary than we do, and he has not wasted a day.",
     "I have counted the days that remain, and I have counted the things that you still wish to do. The two sums do not agree, and I am a doctor, not a conjurer.",
     "Every scene that you read slowly is a day that he spends. I should be very grateful, my dear fellow, for something a little brisk.",
   ],

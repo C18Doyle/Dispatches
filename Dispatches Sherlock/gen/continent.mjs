@@ -126,7 +126,7 @@ export const continent = [
         axis: { company: 1 },
         who: "Dr Watson",
         says: "I see. A man of some importance, with a long arm and a short temper. I do not suppose you will tell me his name. Well. I have never needed it to be on your side.",
-        outcome: "He accepts it with a nod, and asks nothing more. He sleeps, in the end, on the bench, with his head against the panelling and his bag clutched to his chest. You do not. You watch the black windows and the Calais lights, and think that a friend's trust is an odd sort of burden: lighter than a lie, and heavier than the truth.",
+        outcome: "He accepts it with a nod, and asks nothing more. He sleeps, on the bench, with his head against the panelling and his bag clutched to his chest. You do not. You watch the black windows and the Calais lights, and think that a friend's trust is an odd sort of burden: lighter than a lie, and heavier than the truth.",
         next: "C4",
       }),
       opt({
@@ -214,7 +214,7 @@ export const continent = [
             stamps: { evidence: 2 },
           },
           bad: {
-            text: "He is a very gentle old gentleman, in the end, and a very vexed one, and what follows is a most embarrassing quarter of an hour. He is a retired schoolmaster from Tunbridge Wells who has read a great many books on mathematics. The landlord is outraged. Watson, across the room, hides his face in a napkin.",
+            text: "He is a very gentle old gentleman, and a very vexed one, and there follows a most embarrassing quarter of an hour. He is a retired schoolmaster from Tunbridge Wells who has read a great many books on mathematics. The landlord is outraged. Watson, across the room, hides his face in a napkin.",
             stamps: { nerve: -2, standing: -1 },
           },
         },

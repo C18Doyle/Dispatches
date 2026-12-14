@@ -9,7 +9,7 @@
     "validate:schema": "tsx ../packages/engine/tools/validate_schema.ts sherlock",
     "verify:baseline": "tsx ../packages/engine/tools/verify_baseline.ts sherlock",
     "check:boundaries": "node ../packages/engine/tools/check_boundaries.mjs",
-    "test": "npm run typecheck && npm run check:boundaries && npm run check:gen && npm run validate:schema && npm run check:prose && npm run check:style && npm run check:claims && npm run check:continuity && npm run check:map && npm run check:calendar && npm run verify:baseline && npm run validate && npm run check:balance && npm run fuzz && npm run test:saves && npm run test:ledger && npm run verify:ui && npm run check:demo && npm run check-a11y",
+    "test": "npm run typecheck && npm run check:boundaries && npm run check:gen && npm run validate:schema && npm run check:prose && npm run check:style && npm run check:claims && npm run check:continuity && npm run check:map && npm run check:calendar && npm run verify:baseline && npm run validate && npm run check:balance && npm run fuzz && npm run test:saves && npm run test:ledger && npm run verify:ui && npm run check:demo && npm run check-a11y && npm run check:tabs",
     "build:css": "tailwindcss -i ./src/index.css -o ./dist/styles.css --minify",
     "build:js": "node esbuild.config.mjs",
     "build": "npm run build:css && npm run build:js && node scripts/fonts.mjs && node scripts/inline.mjs && npm run build:demo",
@@ -34,7 +34,8 @@
     "check:style": "node scripts/check_style.mjs",
     "check:continuity": "node scripts/check_continuity.mjs",
     "check:layout": "tsx scripts/check_layout.ts",
-    "report:stamps": "tsx scripts/report_stamps.ts"
+    "report:stamps": "tsx scripts/report_stamps.ts",
+    "check:tabs": "node scripts/check_tabs.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",

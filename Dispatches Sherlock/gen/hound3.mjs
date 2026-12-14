@@ -138,7 +138,7 @@ export const houndAct3 = [
     [
       opt({
         label: "Run to the Cry as Fast as You Can Go.",
-        detail: "A scream is a summons, and anyone who hears it and does not run is a person who has no right to the name of friend. It is half a mile of heather, in the dark.",
+        detail: "A scream is a summons, and anyone who hears it and does not run has no right to the name of friend. It is half a mile of heather, in the dark.",
         stamps: { nerve: -1, hours: -1 },
         only: any(flag("hdCoatGiven"), flag("hdLookAway")),
         flags: ["hdRan"],
@@ -189,7 +189,7 @@ export const houndAct3 = [
       }),
       opt({
         label: "Step Out and Meet Stapleton as a Stranger on the Moor.",
-        detail: "Anyone who is surprised is a person who may say a foolish thing. It is a risk, and it will tell the whole of Dartmoor that Sherlock Holmes is here. It will also, perhaps, tell you who he is.",
+        detail: "Anyone who is surprised may say a foolish thing. It is a risk, and it will tell the whole of Dartmoor that Sherlock Holmes is here. It will also, perhaps, tell you who he is.",
         stamps: { nerve: -1, standing: 1 },
         flags: ["hdStapletonMet", "hdWary"],
         who: "Mr Stapleton",
@@ -363,7 +363,7 @@ export const houndAct3 = [
       }),
       opt({
         label: "Let Lestrade Make the Arrest and Wait on the Road.",
-        detail: "Someone who is taken by the Yard is anyone who is taken properly, and the credit is the Yard's. It is a great deal less exciting than a night on the moor, and a great deal safer.",
+        detail: "Someone who is taken by the Yard is taken properly, and the credit is the Yard's. It is a great deal less exciting than a night on the moor, and a great deal safer.",
         stamps: { standing: 1, hands: 1 },
         who: "Inspector Lestrade",
         says: "You'll want to be out of it, Mr Holmes. I'll say I had the warrant from a lady in Coombe Tracey and a tip from London, and leave the rest to the Assizes.",
@@ -393,6 +393,7 @@ export const houndAct3 = [
       opt({
         label: "Wire Lestrade in London and Ask Him to Come Down at Once.",
         detail: "A man who was not told to hold his men can still be sent for. It will cost you two days that you have not got, and a good deal of the Yard's patience, and he will come, grumbling, by the night train.",
+        cost: 2,
         stamps: { standing: -1, hours: -2 },
         flags: ["hdLestradeNear"],
         who: "Inspector Lestrade",
@@ -560,7 +561,7 @@ export const houndAct3 = [
       }),
       opt({
         label: "Whistle for the Men in the Heather.",
-        detail: "A volley has the weight of ten men's nerve, and a beast that is shot by a dozen is a beast that is dead. It is the one thing that can be done in a second, and it may be enough.",
+        detail: "A volley has ten men's nerve behind it, and a beast that is shot by a dozen is a beast that is dead. It is the one thing that can be done in a second, and it may be enough.",
         stamps: { nerve: -1 },
         needs: [flag("hdCordon"), "Needs Lestrade's men hidden along the path"],
         flags: ["hdHoundDead", "hdShaken"],
@@ -674,8 +675,8 @@ export const houndAct3 = [
     [
       opt({
         label: "Say That the Mire Keeps Its Own and Close the Case.",
-        detail: "Anyone who has been sucked into a bog is a person who has been tried, and there is no appeal. It is a clean, plain, unlawful end, and it spares a good many people.",
-        stamps: { standing: -1 },
+        detail: "Anyone who has been sucked into a bog has been tried, and there is no appeal. It is a clean, plain, unlawful end, and it spares a good many people.",
+        stamps: {},
         needs: [flag("hdMire"), "Needs the Mire to have taken him"],
         who: "Dr Mortimer",
         says: "I shall say that it was a misadventure, Mr Holmes, and I shall sign the certificate. The Baskerville curse will have a new chapter. I am only sorry that it has an end.",
@@ -715,7 +716,7 @@ export const houndAct3 = [
       opt({
         label: "Leave the Rest to the County Police and Go Home to London.",
         detail: "A hound is dead, and a baronet is alive, and the case that was set you has been done. The rest is for the magistrates, and you have never in your life enjoyed the aftermath.",
-        stamps: { hours: 1, standing: -1 },
+        stamps: { hours: 1, standing: -2 },
         who: "Dr Watson",
         says: "You are going home, Holmes, and the man is still not found, and the whole of Dartmoor will say that you left it half done. I shall not say it. But I shall think it.",
         outcome: "You take the evening train, with a second-class ticket and a clear conscience, and in the third week of November the papers say that the county police have not been able to find the naturalist of Merripit. His wife has gone to her relations. The hound is buried in a field. It is the neatest, worst and most characteristic ending that you could have devised.",
@@ -772,7 +773,7 @@ export const houndEndings = [
     "The Nerve Broken",
     "narrative",
     "SIR HENRY BASKERVILLE: A NERVOUS BREAKDOWN AFTER A NIGHT ON THE MOOR",
-    "The hound is dead, and Sir Henry is alive, and he does not know it. He lies in a bed at the Hall for three weeks, with Dr Mortimer beside him, and says nothing that makes sense. In the end he is taken to London, and then to the sea, on a long voyage. He is a changed man when he comes back, a stooping, kind, silent man who does not walk on the moor after dark. The Hall has a new master in spirit, and a very old one in fact, and the legend is, in its way, true. Watson writes it up and calls it a triumph. You do not.",
+    "The hound is dead, and Sir Henry is alive, and he does not know it. He lies in a bed at the Hall for three weeks, with Dr Mortimer beside him, and says nothing that makes sense. At last he is taken to London, and then to the sea, on a long voyage. He is a changed man when he comes back, a stooping, kind, silent man who does not walk on the moor after dark. The Hall has a new master in spirit, and a very old one in fact, and the legend is, in its way, true. Watson writes it up and calls it a triumph. You do not.",
   ),
   end(
     "ENDING_A_NAME_ON_THE_MOOR",

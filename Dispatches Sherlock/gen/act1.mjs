@@ -221,7 +221,7 @@ export const act1 = [
       }),
       opt({
         label: "Send Them Away and Trust Your Own Eyes.",
-        detail: "Children should not carry the weight of this. You will carry it yourself.",
+        detail: "Children should not carry this. You will carry it yourself.",
         stamps: { evidence: 1, nerve: -1 },
         axis: { company: -1, heart: 1 },
         who: "Wiggins",
@@ -324,7 +324,7 @@ export const act1 = [
           p: 0.5,
           scale: ["standing", 0.05, 0.25, 0.85],
           ok: {
-            text: "A magistrate with a dislike of coaching establishments signs the warrant on the second reading. The ledger is lifted by the Yard in daylight, listed, signed for, and stored behind two locks at Scotland Yard. It will bear the weight of any cross-examination.",
+            text: "A magistrate with a dislike of coaching establishments signs the warrant on the second reading. The ledger is lifted by the Yard in daylight, listed, signed for, and stored behind two locks at Scotland Yard. It will stand up to any cross-examination.",
             stamps: { evidence: 2, standing: 1 },
             flags: ["ledger"],
           },
@@ -444,7 +444,7 @@ export const act1 = [
     "9",
     B,
     "A Dray at the Corner",
-    "Saturday 11 April. You step off the pavement in Welbeck Street and a two-horse van comes round the corner at a gallop, driverless in appearance, with a whip cracking from somewhere in the shadow of the box. You throw yourself back, and the wheel passes within a hair of your coat. A moment later the van has turned into Wigmore Street and is gone. This is the second attempt, and the first was clumsy. This was close. He is no longer trying to frighten you, you understand. He has begun to be impatient.",
+    "Saturday 11 April. You step off the pavement in Welbeck Street and a two-horse van comes round the corner at a gallop, driverless in appearance, with a whip cracking from somewhere in the dark of the box. You throw yourself back, and the wheel passes within a hair of your coat. A moment later the van has turned into Wigmore Street and is gone. This is the second attempt, and the first was clumsy. This was close. He is no longer trying to frighten you, you understand. He has begun to be impatient.",
     [
       opt({
         label: "Let the Papers Report You Dead for a Week.",

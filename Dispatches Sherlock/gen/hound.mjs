@@ -4,7 +4,15 @@ import { houndAct1 } from "./hound1.mjs";
 import { houndAct2, houndReports, houndTriggers as reportTriggers } from "./hound2.mjs";
 import { houndAct3, houndEndings, houndInterludes, houndTriggers as openTriggers, houndFlavor as base } from "./hound3.mjs";
 
-const nodes = [...houndAct1, ...houndAct2, ...houndAct3];
+
+/** The balance pass The Final Problem has (gen/build.mjs): every gain of Evidence is one point smaller, or the gauge is full long before the last act. */
+const easeEvidence = (list) => {
+  for (const n of list) for (const o of n.options) for (const st of [o.stamps, o.roll?.success.stamps, o.roll?.failure.stamps]) {
+    if (st && st.evidence > 0) { st.evidence -= 1; if (st.evidence === 0) delete st.evidence; }
+  }
+  return list;
+};
+const nodes = easeEvidence([...houndAct1, ...houndAct2, ...houndAct3]);
 
 /** What a scene reminds you of: flags that were set earlier and that the scene reads, by scene. */
 const RECALL = {

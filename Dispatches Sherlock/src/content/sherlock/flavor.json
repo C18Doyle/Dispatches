@@ -228,7 +228,7 @@
     },
     "neutral_neg": {
       "label": "The Solitary",
-      "epilogue": "He is remembered as a man who worked alone, because it was easier. The success of his methods was never doubted, and the cost of them was never added up, and in the end it was Mrs Hudson who did the sum."
+      "epilogue": "He is remembered as a man who worked alone, because it was easier. The success of his methods was never doubted, and the cost of them was never added up, and at last it was Mrs Hudson who did the sum."
     },
     "neg_pos": {
       "label": "The Brilliant Employer",
@@ -240,12 +240,12 @@
     },
     "neg_neg": {
       "label": "The Reasoning Machine",
-      "epilogue": "He is remembered as a thinking engine with nothing to feed it but the problem. The friends fell away. The clients came and went. In the end the only voice that spoke to him, night after night, was his own."
+      "epilogue": "He is remembered as a thinking engine with nothing to feed it but the problem. The friends fell away. The clients came and went. At last the only voice that spoke to him, night after night, was his own."
     }
   },
   "creatureReportLines": {
     "pos_pos": [
-      "He has been gentler this month than I have ever known him. He asks after Mary. He eats what he is given. I have begun to suspect that something frightens him very badly.",
+      "He has been gentler this month than I have ever known him. He asks after my practice. He eats what he is given. I have begun to suspect that something frightens him very badly.",
       "I think he has decided to need us. It is a great step for a man like Holmes, and I should like to mention that I noticed."
     ],
     "pos_neutral": [
@@ -281,7 +281,7 @@
       "If I did not know him I should say there was nothing in him but the work. Since I know him, I say that there is something still, and it is a long way down."
     ],
     "strand_hours": [
-      "We are behind, Holmes. I do not say it to scold you. I say it because the Professor keeps a better diary than we do, and he has not wasted a day.",
+      "We are behind, Holmes. I do not say it to scold you. I say it because the other side keeps a better diary than we do, and he has not wasted a day.",
       "I have counted the days that remain, and I have counted the things that you still wish to do. The two sums do not agree, and I am a doctor, not a conjurer.",
       "Every scene that you read slowly is a day that he spends. I should be very grateful, my dear fellow, for something a little brisk."
     ],
@@ -746,7 +746,7 @@
     "pfConnected": "The same hand has written in four places.",
     "pfCabThread": "You followed the cab-yard.",
     "pfRecovered": "You went back to the names and left the cab-yard.",
-    "pfLostTime": "You lost three days on the cab-yard.",
+    "pfLostTime": "You lost a day on the cab-yard.",
     "pfWrote": "You have written to the provincial university.",
     "pfMycroft": "Mycroft has four small matters at the Foreign Office.",
     "pfMuseum": "You have read the Professor's books at the Museum.",

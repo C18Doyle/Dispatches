@@ -559,6 +559,15 @@ const CARD_KIND: Record<string, string> = {
   ANSWER_PAPER: "card-note",
   ANSWER_BANK: "card-note",
   ANSWER_CABLES: "card-telegram",
+  // the cards of the later cases: letters and notes are notes, Watson's diary is a journal, a station notice is a guide
+  TRANSITION_CAMDEN: "card-note",
+  TRANSITION_HOUND: "card-note",
+  HOUND_R1: "card-note",
+  HOUND_R2: "card-note",
+  HOUND_R3: "card-journal",
+  TRANSITION_MOOR: "card-guide",
+  TRANSITION_PROFESSOR: "card-note",
+  PROF_CARD: "card-calling",
 };
 /** What each kind of card is called in its corner (the class is the kind; no class is a newspaper). */
 const CARD_TAG: Record<string, string> = {
@@ -1229,7 +1238,7 @@ export default function App() {
             </p>
           )}
           <p className="mt-8 font-body italic text-ash text-sm">
-            Five cases lie open on the table. A man who has never been charged with a crime is running the city.
+            Eight cases lie open on the table. A man who has never been charged with a crime is running the city.
           </p>
         </div>
       </VoidScreen>
@@ -1656,7 +1665,8 @@ export default function App() {
                 </span>
               </div>
             )}
-            <div className="flex flex-nowrap gap-2 sm:gap-4">
+            {/* two by two on a phone, where a row of four cuts every name short; one row from sm up */}
+            <div className="grid grid-cols-2 gap-x-4 gap-y-2.5 items-start sm:flex sm:flex-nowrap sm:gap-4">
               {CORE_IDS.map((r) => (
                 <Meter key={r} resource={r} value={state.resources[r]} />
               ))}

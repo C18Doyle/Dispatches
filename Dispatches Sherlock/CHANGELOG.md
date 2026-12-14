@@ -14,6 +14,18 @@ Player-facing and rules-facing changes only. Newest first. Add an entry in the s
 - **Four major cases on the shelf.** The Case-Book now has eight volumes; the shelf says "The Major Cases" over the four and "Minor Cases" over the rest. The demo plays The Hound to Watson's first report and The Professor to the Board.
 - **Two major cases on the shelf.** The shelf says "The Major Cases" over the two and "Minor Cases" over the four. The demo plays The Return to its choice of road, as it plays The Final Problem.
 - **Why an option is shut, or open.** A shut option says which earlier choice it needs (in the words of the Board's notes), or which person's trust or which gauge is short; an open one says what opened it.
+- **A tabs check** (`npm run check:tabs`, in `npm test`): opens every panel (Baker Street, Company, Board, Map, Calendar) on every scene of a run through each of the eight volumes, and fails on a crash or a logged error.
+### Fixed (the release review)
+- **Opening the Calendar no longer blanks the game.** It crashed in every case; no test opened the tabs, so nothing caught it.
+- **The Calendar draws the case you are in.** The Hound, The Return and The Professor were drawn on the months of 1891; each now has a strip fitted to its own dates, so that dates a few days apart do not sit on top of one another.
+- **The gauge names are whole on a phone.** At 375 px the four gauges sat in one row and three names were cut short; on a phone they are now two by two.
+- **The new cards are tagged by what they are**: Watson's reports and the letters are notes, his diary is a journal, the station notice is a guide, and the Professor's card is a calling card (they were all tagged Newspaper). The title screen says eight cases, not five.
+- **The crisis endings belong to their case.** Running out of Evidence, Standing, Nerve or means in The Return, The Hound, The Professor or a minor case gave the 1891 ending about Moriarty; each now has its own (for example "THE MOOR KEEPS ITS SECRET").
+- **Shut options with long conditions say it shortly.** "Three of these four" in place of a dozen quoted notes on the Professor's Board.
+### Changed (the release review)
+- **Balance.** Evidence filled up by the middle of The Hound and The Professor (97% and 100% of careful runs reached +8 before the last act). Every Evidence gain in both cases is one point smaller, as The Final Problem's already were; the Mire ending no longer costs Standing; arresting the cab-yard owner costs more; starting again from the cab-yard leads back to the Board's name scene. The Professor's mild-man ending is now the common careful ending, not the wrong-man one.
+- **Hard mode costs money in the new cases.** Hiring a cabman, sending Cartwright to the moor, wiring Lestrade, a passage abroad and a seat at the Colonel's table all cost from £1 to £6.
+- **A writing pass** against `docs/WRITING.md`: "in the end" and "what follows is" are gone, a dozen stock words are replaced, 29 doubled phrases left by an earlier rewrite ("a person who is chased is anyone who runs") are made single, a game term in the story ("your Standing") is taken out, and Watson no longer asks after Mary in 1887, before he has met her.
 
 ## 0.7.0
 ### Changed

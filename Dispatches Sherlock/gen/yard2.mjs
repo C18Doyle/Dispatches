@@ -80,7 +80,7 @@ export const yard2 = [
           p: 0.45,
           scale: ["evidence", 0.05, 0.2, 0.8],
           ok: {
-            text: "She talks, in the end, for the plain reason that you have understood her arithmetic. Every pawn-ticket in her shop was a loan against a name, and every name was a line in the Professor's ledger. She gives you the key to the cipher, and a drawer's worth of tickets, with the air of a woman who has decided that she would rather be an honest witness than a poor prisoner.",
+            text: "She talks, for the plain reason that you have understood her arithmetic. Every pawn-ticket in her shop was a loan against a name, and every name was a line in the Professor's ledger. She gives you the key to the cipher, and a drawer's worth of tickets, with the air of a woman who has decided that she would rather be an honest witness than a poor prisoner.",
             stamps: { evidence: 3 },
             flags: ["pawnbrokerTalks"],
           },
@@ -181,7 +181,7 @@ export const yard2 = [
     "YX3",
     B,
     "The Deduction in the Study",
-    "Monday, six o'clock. The lamp is lit, and the Chief Inspector has come in with his hat still on, and Lestrade stands in the doorway with his arms folded. They want to know where the Professor has gone. You have the traces laid out in a row on the writing-table, and you are very tired, and you are, for the first time since January, a little afraid that you have missed the obvious. It is, in the end, a question of what you saw, and what you were willing to see.",
+    "Monday, six o'clock. The lamp is lit, and the Chief Inspector has come in with his hat still on, and Lestrade stands in the doorway with his arms folded. They want to know where the Professor has gone. You have the traces laid out in a row on the writing-table, and you are very tired, and you are, for the first time since January, a little afraid that you have missed the obvious. It is, a question of what you saw, and what you were willing to see.",
     [
       opt({
         label: "Name His Road: Through the Party Wall, Then by Canal to Hackney.",

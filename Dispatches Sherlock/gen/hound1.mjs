@@ -95,7 +95,7 @@ export const houndAct1 = [
         flags: ["hdTiptoe"],
         who: "Dr Mortimer",
         says: "On his toes, Mr Holmes, the whole of the way from the gate. I have thought about it every night for two months. A man does not tiptoe along an alley who is walking towards a danger. He does it who is running from one.",
-        outcome: "This is the best thing that anyone has said in the room. You sit up in your chair, and the doctor sees the light come into your face, and at last he looks less like anyone who is carrying a ghost and more like a person who is carrying a clue.",
+        outcome: "This is the best thing that anyone has said in the room. You sit up in your chair, and the doctor sees the light come into your face, and at last he looks less like a man with a ghost on his back and more like a man with a clue in his hand.",
         next: "D4",
       }),
       opt({
@@ -214,6 +214,7 @@ export const houndAct1 = [
       opt({
         label: "Hire Clayton for a Week to Find the Bearded Man Again.",
         detail: "A cabman who has been paid twice is a cabman who looks about him. It is a poor, slow, honest way, and it is the only way that will not alarm the quarry.",
+        cost: 2,
         stamps: { hands: 1, hours: -1 },
         flags: ["hdClayton"],
         who: "Clayton",
@@ -227,7 +228,7 @@ export const houndAct1 = [
         stamps: { evidence: 1 },
         flags: ["hdBeard"],
         who: "Clayton",
-        says: "Well set, sir, and about forty. He'd a way of looking over his shoulder, and he sat as if he was keeping himself in. And I'll tell you what. He wasn't a London man. I'd put him down for a person who'd lived in the country.",
+        says: "Well set, sir, and about forty. He'd a way of looking over his shoulder, and he sat as if he was keeping himself in. And I'll tell you what. He wasn't a London man. I'd put him down for a gent who'd lived in the country.",
         outcome: "It is not much, and it is more than the Yard has had in its hands for a month. You write it down in your own shorthand, and tell Clayton that he has done well. A false beard on a forty-year-old countryman is a thing that you will not forget.",
         next: "D6",
       }),
@@ -317,7 +318,7 @@ export const houndAct1 = [
     [
       opt({
         label: "Send Watson Alone and Let Everyone Think You Are in London.",
-        detail: "A person who is thought to be in the Strand is anyone who need not be on guard against. It is Watson's pen that will tell you everything, and your own two feet that will do what it cannot.",
+        detail: "Nobody guards against someone who is thought to be in the Strand. It is Watson's pen that will tell you everything, and your own two feet that will do what it cannot.",
         stamps: { hands: 1, nerve: 1 },
         flags: ["hdWatsonAlone"],
         axis: { trustWatson: 1 },

@@ -167,7 +167,7 @@ export const returnYard = [
         stamps: { nerve: 1, standing: -1 },
         flags: ["retYardOut"],
         who: "Your own notebook",
-        says: "The Yard shall have the Colonel in the end. I shall not have the Yard in the street on Saturday night. A Colonel who sees a constable will look for a trap, and anyone who looks will find it.",
+        says: "The Yard shall have the Colonel at last. I shall not have the Yard in the street on Saturday night. A Colonel who sees a constable will look for a trap, and anyone who looks will find it.",
         outcome: "You thank Lestrade for the papers, and give him a message that means nothing, and leave. It is a cold, bright morning, and you are walking very fast.",
         next: "E18",
       }),
@@ -407,7 +407,7 @@ export const returnQuiet = [
         label: "Find Von Herder's Old Workshop in Soho.",
         detail: "A blind man leaves his work behind, and a workshop has a ledger. It is a dingy street, and the man is dead, but his daughter is not.",
         who: "Von Herder's daughter",
-        says: "My father made it for a gentleman who had no name, mein Herr, and a second one, in the end, for the same. I have the drawing. I did not know that there had been a second.",
+        says: "My father made it for a gentleman who had no name, mein Herr, and a second one, for the same. I have the drawing. I did not know that there had been a second.",
         roll: {
           p: 0.6,
           scale: ["evidence", 0.03, 0.4, 0.85],
@@ -506,7 +506,7 @@ export const returnQuiet = [
         flags: ["retBust"],
         who: "Your own notebook",
         says: "A plaster head, a wig of Mrs Hudson's, and a nose that is not at all right. By lamplight, from the opposite side of the street, it is not worse than I deserve.",
-        outcome: "It takes you till three. By then the kitchen is full of plaster and candle-ends, and Mrs Hudson has made four pots of tea and said nothing at all. In the end the thing looks back at you with a faint, blind, sarcastic expression, and you find, to your annoyance, that it is rather like.",
+        outcome: "It takes you till three. By then the kitchen is full of plaster and candle-ends, and Mrs Hudson has made four pots of tea and said nothing at all. At last the thing looks back at you with a faint, blind, sarcastic expression, and you find, to your annoyance, that it is rather like.",
         next: "E18",
       }),
       opt({

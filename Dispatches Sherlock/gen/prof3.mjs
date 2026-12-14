@@ -39,7 +39,7 @@ export const profAct3 = [
       }),
       opt({
         label: "Slip Out Before the Bell.",
-        detail: "Anyone who has seen the lecturer has seen enough, and someone who is recognised is anyone who has been marked. It is a cold, quick, prudent thing to do, and it will keep your face a secret for a few hours more.",
+        detail: "Anyone who has seen the lecturer has seen enough, and someone who is recognised has been marked. It is a cold, quick, prudent thing to do, and it will keep your face a secret for a few hours more.",
         stamps: { nerve: 1, hours: 1 },
         flags: ["pfUnseen"],
         who: "Your own notebook",
@@ -151,7 +151,7 @@ export const profAct3 = [
       }),
       opt({
         label: "Let Yourself Be Followed Home and See How It Is Done.",
-        detail: "Anyone who is followed by experts is anyone who can learn the method. They will be good, and quiet, and unworried. You will watch them as you would watch a conjuror.",
+        detail: "Anyone who is followed by experts can learn the method. They will be good, and quiet, and unworried. You will watch them as you would watch a conjuror.",
         stamps: { evidence: 1, nerve: -1 },
         flags: ["pfFollowedHome"],
         who: "Your own notebook",
@@ -176,7 +176,7 @@ export const profAct3 = [
     "P23",
     "PROFESSOR",
     "The Last Move",
-    "Tuesday 1 March 1887, a grey morning. The wall in the sitting-room has been left standing, and Watson has stopped asking what it is for. A week has gone by since the afternoon in Kensington, and nothing at all has happened. This is the most disquieting week that you have known. A person who has been addressed by an equal, in his own house, and has done nothing, is a person who is waiting, and you are the thing that he is waiting for. You have to decide what you will do about him, and you have the choice of five ways, and a day.",
+    "Tuesday 1 March 1887, a grey morning. The wall in the sitting-room has been left standing, and Watson has stopped asking what it is for. A week has gone by since the afternoon in Kensington, and nothing at all has happened. This is the most disquieting week that you have known. A person who has been addressed by an equal, in his own house, and has done nothing, is waiting, and you are the thing that he is waiting for. You have to decide what you will do about him, and you have the choice of five ways, and a day.",
     [
       opt({
         label: "Offer Him the Door and the Warrant: Leave England or Be Tried.",
@@ -194,7 +194,7 @@ export const profAct3 = [
         stamps: { standing: -2, evidence: 1 },
         needFlag: ["pfOffered", "Needs the offer that he made at tea"],
         who: "Your own notebook",
-        says: "I shall consult for him, and I shall be paid, and I shall learn. It is a reasonable plan, with one defect. A person who takes money from a murderer is someone who has taken it, whatever he thinks that he is doing.",
+        says: "I shall consult for him, and I shall be paid, and I shall learn. It is a reasonable plan, with one defect. A person who takes money from a murderer has taken it, whatever he thinks that he is doing.",
         outcome: "You write a short note of acceptance, in your own hand, and it is answered in an hour. The first cheque is for five hundred pounds. It is a delicate, easy, comfortable arrangement, and it is a year before you can bring yourself to look at the bank book. By then you have learned a great deal, and you are the Professor's man, and the Yard knows it.",
         next: "ENDING_THE_OFFER",
       }),
@@ -214,7 +214,7 @@ export const profAct3 = [
         stamps: { nerve: 1, hours: 1 },
         who: "Dr Watson",
         says: "You are going to leave him alone, Holmes. I have never known you so patient, and I do not like it. I only hope that the file is a long one.",
-        outcome: "You put four cards in a drawer, and a name in a book, and shut both. It is the sort of act that nobody sees, and it is, in the end, the one that matters. A mild gentleman goes on coaching young men for the Army in a modest house in Kensington. You buy a new notebook, and write on the first page, in a plain hand, his name.",
+        outcome: "You put four cards in a drawer, and a name in a book, and shut both. It is the sort of act that nobody sees, and it is, the one that matters. A mild gentleman goes on coaching young men for the Army in a modest house in Kensington. You buy a new notebook, and write on the first page, in a plain hand, his name.",
         next: "ENDING_THE_MILD_MAN",
       }),
       opt({
@@ -371,7 +371,7 @@ export const profFlavor = {
     pfConnected: "The same hand has written in four places.",
     pfCabThread: "You followed the cab-yard.",
     pfRecovered: "You went back to the names and left the cab-yard.",
-    pfLostTime: "You lost three days on the cab-yard.",
+    pfLostTime: "You lost a day on the cab-yard.",
     pfWrote: "You have written to the provincial university.",
     pfMycroft: "Mycroft has four small matters at the Foreign Office.",
     pfMuseum: "You have read the Professor's books at the Museum.",

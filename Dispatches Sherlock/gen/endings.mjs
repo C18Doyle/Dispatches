@@ -27,7 +27,7 @@ export const endings = [
     "The Black Dog",
     "failure",
     "CELEBRATED DETECTIVE TAKEN ILL: DOCTOR FORBIDS ALL VISITORS",
-    "There is a limit to what a mind can do without sleep, and you have been past it since March. It comes in the small hours, in a silence so total that you hear the blood in your ears: a heaviness, a sullen refusal of the machine to turn. You sit in the chair and cannot rise. Watson comes at dawn with his bag and his grave, tired face, and sits with you through the morning, and says nothing that is not kind. The Professor has won nothing. He has only waited. A man who has driven himself so hard, you understand, needs no enemy in the end.",
+    "There is a limit to what a mind can do without sleep, and you have been past it since March. It comes in the small hours, in a silence so total that you hear the blood in your ears: a heaviness, a sullen refusal of the machine to turn. You sit in the chair and cannot rise. Watson comes at dawn with his bag and his grave, tired face, and sits with you through the morning, and says nothing that is not kind. The Professor has won nothing. He has only waited. A man who has driven himself so hard, you understand, needs no enemy.",
   ),
 
   // ───────────── the Yard ─────────────

@@ -85,14 +85,14 @@ export const flavor = {
     pos_neg: { label: "The Kind Recluse", epilogue: "He is remembered as a man who cared a great deal, and said so to nobody. He sent anonymous cheques to the families of the dead, and refused every dinner. The few who guessed the truth said it was the loneliest kindness in London." },
     neutral_pos: { label: "The Man With Friends", epilogue: "He is remembered as a man who knew how to work with others: a Doctor, a Brother, an Inspector, a Boy. It was said that he could not do the thing alone, and the saying was true, and he never minded hearing it." },
     neutral_neutral: { label: "The Consulting Detective", epilogue: "He is remembered as the world prefers to remember him: sharp, odd, brilliant and a little aloof. A great reasoner, in the newspapers' phrase, and no more explained than that." },
-    neutral_neg: { label: "The Solitary", epilogue: "He is remembered as a man who worked alone, because it was easier. The success of his methods was never doubted, and the cost of them was never added up, and in the end it was Mrs Hudson who did the sum." },
+    neutral_neg: { label: "The Solitary", epilogue: "He is remembered as a man who worked alone, because it was easier. The success of his methods was never doubted, and the cost of them was never added up, and at last it was Mrs Hudson who did the sum." },
     neg_pos: { label: "The Brilliant Employer", epilogue: "He is remembered as the best mind in London and the most exacting master. He used his friends as he used his microscope, with great skill and little tenderness, and they forgave him for it, because the results were beautiful." },
     neg_neutral: { label: "The Calculating Engine", epilogue: "He is remembered as a mind, rather than a man: a machine for solving. Even those who admired him most admitted that they had never quite been sure he would notice if they left the room." },
-    neg_neg: { label: "The Reasoning Machine", epilogue: "He is remembered as a thinking engine with nothing to feed it but the problem. The friends fell away. The clients came and went. In the end the only voice that spoke to him, night after night, was his own." },
+    neg_neg: { label: "The Reasoning Machine", epilogue: "He is remembered as a thinking engine with nothing to feed it but the problem. The friends fell away. The clients came and went. At last the only voice that spoke to him, night after night, was his own." },
   },
   creatureReportLines: {
     pos_pos: [
-      "He has been gentler this month than I have ever known him. He asks after Mary. He eats what he is given. I have begun to suspect that something frightens him very badly.",
+      "He has been gentler this month than I have ever known him. He asks after my practice. He eats what he is given. I have begun to suspect that something frightens him very badly.",
       "I think he has decided to need us. It is a great step for a man like Holmes, and I should like to mention that I noticed.",
     ],
     pos_neutral: [

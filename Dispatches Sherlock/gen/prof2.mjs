@@ -29,7 +29,7 @@ export const profAct2 = [
         flags: ["pfConnected"],
         who: "Your own notebook",
         says: "J. Moriarty, M.A., on a nurse's testimonial in Lauder. J. Moriarty, guarantor, on a bond in Lombard Street. Moriarty, Prof. J., on a list of subscribers in Fetter Lane. Three towns, three papers, three crimes. One loop in the J.",
-        outcome: "You step back from the wall, and the whole of it comes to you at once, with the strange, soft clearness of a thing that has been in front of you all the time. It is not a pattern of crimes. It is a pattern of a signature. Anyone who commits a murder, and a bank fraud, and a burglary, and a bribe, and signs all four, is a person who does not believe in being caught.",
+        outcome: "You step back from the wall, and the whole of it comes to you at once, with the strange, soft clearness of a thing that has been in front of you all the time. It is not a pattern of crimes. It is a pattern of a signature. Anyone who commits a murder, and a bank fraud, and a burglary, and a bribe, and signs all four, does not believe in being caught.",
         next: "P10",
       }),
       opt({
@@ -44,7 +44,7 @@ export const profAct2 = [
       }),
       opt({
         label: "Take the Cards Down and Call It Four Cases.",
-        detail: "A widow, a clerk, a study and a cabman. Four accidents may be four accidents, and a detective who sees a hand behind every coincidence is someone who has read too many novels.",
+        detail: "A widow, a clerk, a study and a cabman. Four accidents may be four accidents, and a detective who sees a hand behind every coincidence has read too many novels.",
         stamps: { nerve: -1, standing: -2 },
         who: "Dr Watson",
         says: "You are pale, Holmes. You have been looking at that wall for a month. Four things have happened in London in January, and each has a cause, and none of the causes need be the same. Go to bed.",
@@ -63,7 +63,7 @@ export const profAct2 = [
     "P10",
     "PROFESSOR",
     "The Same Hand",
-    "Tuesday 1 February 1887, early. The name is on the table in front of you in a clean, firm schoolmaster's script, four times, on four kinds of paper, and a quarter of London has seen it. It is not in the Directory. It is not in Who's Who, or the Army List, or the Medical Register. It is the name of anyone who has, with a very deliberate hand, put himself at the bottom of a number of pages that other people have forgotten to look at. You have the morning, and a table full of the ways in which a man may be looked for. Three of them are good, and the fourth is the Yard.",
+    "Tuesday 1 February 1887. The name is on the table in front of you in a clean, firm schoolmaster's script, four times, on four kinds of paper, and a quarter of London has seen it. It is not in the Directory. It is not in Who's Who, or the Army List, or the Medical Register. It is the name of someone who has, with a very deliberate hand, put himself at the bottom of a number of pages that other people have forgotten to look at. You have the morning, and a table full of the ways in which a man may be looked for. Three of them are good, and the fourth is the Yard.",
     [
       opt({
         label: "Write to the Provincial University Named on the Testimonial.",
@@ -107,7 +107,7 @@ export const profAct2 = [
       opt({
         label: "Take Rudd to the Yard and Make Him Talk.",
         detail: "Someone who has a windfall and a vanished cabman has a story. A night in the cells will make it plain, and Lestrade will be glad to have it.",
-        stamps: { standing: -2 },
+        stamps: { standing: -3, nerve: -1 },
         who: "Inspector Lestrade",
         says: "You've brought me a cab-yard owner with a legacy and a clean book, Mr Holmes. I'll put him in a cell, if you like. I'd as soon put the Archbishop of Canterbury in one.",
         outcome: "He goes with you in sullen silence. By nightfall it is clear that he is exactly what he says. The legacy is real, and the cabman is a coincidence, and an unfortunate man has spent a night in a cell for a reason that nobody can explain to him. The papers say that Mr Sherlock Holmes has made a mistake.",
@@ -115,13 +115,13 @@ export const profAct2 = [
       }),
       opt({
         label: "Admit That the Thread Is Red and Start Again.",
-        detail: "A good detective is known by what he drops. It will cost you three days, and your pride, and the sense that you have been steered.",
-        stamps: { hours: -3, nerve: -1 },
+        detail: "A good detective is known by what he drops. It will cost you a day, and your pride, and the sense that you have been steered.",
+        stamps: { nerve: -1 },
         flags: ["pfLostTime"],
         who: "Your own notebook",
-        says: "I have lost three days on a cab-yard, and somebody has meant me to. It is a piece of tidy work. Somebody who knew that I should look for a thread has left me one, and a very good one.",
-        outcome: "You walk out of the yard with your hands in your pockets and a distinct, slightly absurd sense of being watched from the roofs. It is a long, silent, tired walk to the river. You stand on the bridge for a while, and then you take a cab home, and begin the whole of it again.",
-        next: "P12",
+        says: "I have lost a day on a cab-yard, and somebody has meant me to. It is a piece of tidy work. Somebody who knew that I should look for a thread has left me one, and a very good one.",
+        outcome: "You walk out of the yard with your hands in your pockets and a distinct, slightly absurd sense of being watched from the roofs. It is a long, silent, tired walk to the river. You stand on the bridge for a while, and then you take a cab home, and begin the whole of it again. For the rest of the day you read every paper in the four cases again, from the first line, and by lamplight a name comes up out of them that you passed over the first time.",
+        next: "P10",
       }),
       opt({
         label: "Go Back to the Four Names and Look at Them Again.",
@@ -145,6 +145,7 @@ export const profAct2 = [
       opt({
         label: "Go to the Provincial University and Find Out Why He Left.",
         detail: "Anyone who is removed from a chair at twenty-five has done something. A college will keep the story in an old man's head, not in a register.",
+        cost: 2,
         stamps: { hours: -1, nerve: 1 },
         flags: ["pfNorth"],
         who: "Your own notebook",
@@ -174,7 +175,7 @@ export const profAct2 = [
       }),
     ],
     [
-      [flag("pfLostTime"), "You have lost three days on a cab-yard. It is the thing that you will not say to Watson."],
+      [flag("pfLostTime"), "You have lost a day on a cab-yard. It is the thing that you will not say to Watson."],
       [flag("pfMycroft"), "Mycroft has told you of four small matters at the Foreign Office, which were disposed of cleanly."],
     ],
   ),
@@ -187,6 +188,7 @@ export const profAct2 = [
       opt({
         label: "Ask the Old Porter What Became of the Student.",
         detail: "A porter keeps a college's secrets in his pockets. If a man left in disgrace, there was a person on the other side of it, and the porter will know the name and the year.",
+        cost: 1,
         stamps: { evidence: 2 },
         flags: ["pfUniversity"],
         who: "The old porter",
@@ -211,7 +213,7 @@ export const profAct2 = [
         flags: ["pfNorthSilent"],
         who: "Your own notebook",
         says: "I have been to a university and I have not been to it. Anyone who is as careful as the Professor will have somebody in every college, and I do not propose to be reported. I know now that he left under a cloud. It is as much as I came to learn.",
-        outcome: "You catch the afternoon train, with a rug on your knees and a feeling that you have wasted two days. It is a long way back to London. You look out at the grey country as it goes past, and decide that anyone who is the most respectable man in London has taken a great deal of trouble to be so.",
+        outcome: "You catch the afternoon train, with a rug on your knees and a feeling that you have wasted two days. It is a long way back to London. You look out at the grey country as it goes past, and decide that the most respectable man in London has taken a great deal of trouble to be so.",
         next: "P14",
       }),
     ],
@@ -246,6 +248,7 @@ export const profAct2 = [
       opt({
         label: "Offer Her a Passage and a Little Money to Say Nothing to Anyone Else.",
         detail: "A frightened witness who is paid to go away is a witness who is safe. It is an ugly way of keeping a person, and it will keep her alive.",
+        cost: 6,
         stamps: { hands: -1, standing: -1 },
         flags: ["pfNurse", "pfNurseSent"],
         who: "Mrs Dunbar",
@@ -283,7 +286,7 @@ export const profAct2 = [
       }),
       opt({
         label: "Ask the Steward Who Pays the Colonel's Subscriptions.",
-        detail: "A club has a subscription book, and a subscription is paid by a cheque or by a person. The Colonel does not look like anyone who pays his own.",
+        detail: "A club has a subscription book, and a subscription is paid by a cheque or by a person. The Colonel does not look as if he pays his own.",
         stamps: { evidence: 1, wires: 1 },
         flags: ["pfSubs"],
         who: "The steward",
@@ -294,6 +297,7 @@ export const profAct2 = [
       opt({
         label: "Go Down and Sit at the Colonel's Table.",
         detail: "A person who sits down opposite a tiger is not safe, and is within reach. It is the one way to see his hands, and to know whether he cheats.",
+        cost: 4,
         stamps: { nerve: -1, evidence: 1 },
         flags: ["pfCardsSat"],
         who: "Colonel Moran",
@@ -322,7 +326,7 @@ export const profAct2 = [
       }),
       opt({
         label: "Ask Him to Keep Out of It and Let You Work Alone.",
-        detail: "Someone who is known to be Mycroft's brother is someone who is watched. If the Professor sees that the Government is looking, he will go quiet, and a quiet professor is no use to anyone.",
+        detail: "Someone who is known to be Mycroft's brother is watched. If the Professor sees that the Government is looking, he will go quiet, and a quiet professor is no use to anyone.",
         stamps: { nerve: 1, hands: -1 },
         flags: ["pfAlone"],
         who: "Mycroft Holmes",
@@ -361,6 +365,7 @@ export const profAct2 = [
       opt({
         label: "Accept and Have the Messenger Followed.",
         detail: "A boy with a clean collar goes back to the man who sent him. A boy who is followed by a good man will lead you to a door, and a door is a thing that you can open.",
+        cost: 1,
         stamps: { hands: 1, hours: -1 },
         flags: ["pfFollowed"],
         who: "Wiggins",
@@ -392,7 +397,7 @@ export const profAct2 = [
     [
       opt({
         label: "Go as Yourself, at Four, with Your Card.",
-        detail: "Someone who sends a card and gets a card is anyone who has been treated as an equal. It is the simplest of all courses, and it is the one that has the least to hide.",
+        detail: "Someone who sends a card and gets a card has been treated as an equal. It is the simplest of all courses, and it is the one that has the least to hide.",
         stamps: { nerve: 1 },
         flags: ["pfCall"],
         who: "Your own notebook",
