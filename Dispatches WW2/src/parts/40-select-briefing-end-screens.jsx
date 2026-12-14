@@ -539,7 +539,7 @@ function SelectScreen({ onChooseCampaign, onResume, onStartGrand, confirmOrders,
               <b>{t("Meters.")}</b> {" "}{t("Manpower, Matériel, and Initiative track your strategic position against the historical baseline (zero). They gate collapses, foreclose options, and decide when your war ends. Matériel is the one number the rules use for fuel, ammunition, steel, shipping and rail together; the three small readings under each meter (open one with its ▸ button) show where your decisions have been putting the weight.")}
             </p>
             <p className="mb-2">
-              <b>{t("⚄ Contested.")}</b> {" "}{t("A handful of decisions are honestly disputed by historians. These roll the same choice can break differently, and rewinding re-rolls them.")}
+              <b>{t("⚄ Contested.")}</b> {" "}{t("A handful of decisions are genuinely disputed by historians. On these the same choice can break differently, and rewinding rolls them again.")}
             </p>
             <p className="mb-2">
               <b>{t("Projected scenarios.")}</b> {" "}{t("Anything beyond the historical record is labelled as reasoned projection and never claims to be what happened.")}
@@ -845,7 +845,7 @@ const WIRE_HEADLINES = [
   { id: "rome-falls", year: 1944, month: "JUNE", headline: "Rome Falls to Allied Forces", dek: "The first Axis capital to be liberated, taken largely intact after German forces withdraw north. Celebrations reported in the streets within hours of entry." },
   { id: "v1-rockets", year: 1944, month: "JUNE", headline: "German Rocket Bombs Strike London", dek: "Unmanned flying bombs reported over southern England for the first time. Damage and casualty figures not yet released." },
   { id: "paris-liberated", year: 1944, month: "AUGUST", headline: "Paris Liberated", dek: "Free French forces enter the city as German garrison surrenders. Scenes of celebration reported throughout the capital." },
-  { id: "yalta", year: 1945, month: "FEBRUARY", headline: "Allied Leaders Conclude Conference at Yalta", dek: "Roosevelt, Churchill, and Stalin conclude talks on the war's final phase and Europe's postwar shape. Full communiqué not yet released." },
+  { id: "yalta", year: 1945, month: "FEBRUARY", headline: "Allied Leaders Conclude Conference at Yalta", dek: "Roosevelt, Churchill, and Stalin conclude talks on the war's final phase and Europe's post-war shape. Full communiqué not yet released." },
   { id: "germany-surrenders", year: 1945, month: "MAY", headline: "Germany Surrenders Unconditionally", dek: "Instruments of surrender signed at Reims and Berlin end the war in Europe. Celebrations reported across Allied capitals; fighting continues in the Pacific." },
 ];
 const WIRE_AGENCY = {
@@ -1611,7 +1611,7 @@ function mapOverrides(year, flags, meters, dayKey) {
   }
   if (flags.barbarossa === "medFirst" && year === 1941) {
     setZones(EAST_FRONT, "contested");
-    note("Barbarossa launched in autumn instead of June, after a summer Mediterranean campaign first: the invasion is underway, just months behind the historical schedule (projection).", EAST_FRONT);
+    note("Barbarossa launched in autumn instead of June, after a summer Mediterranean campaign first: the invasion is under way, just months behind the historical schedule (projection).", EAST_FRONT);
   }
   if (flags.reichStand === "west" && year >= 1945) {
     // Austria's real 1945 split ran roughly east-west (Soviet zone east, the three Western
@@ -1620,7 +1620,7 @@ function mapOverrides(year, flags, meters, dayKey) {
     // (The original o.czechia = "soviet" here was a no-op — MAP_YEAR_STATUS[1945].czechia is
     // already "soviet", so the note had nothing to actually show.)
     o.austria = "soviet";
-    note("The west-weighted final defence let Soviet forces take all of Austria rather than share it: the postwar dividing line sits further west than the historical map (projection).", ["austria"]);
+    note("The west-weighted final defence let Soviet forces take all of Austria rather than share it: the post-war dividing line sits further west than the historical map (projection).", ["austria"]);
   }
   if (flags.reichStand === "east" && year >= 1945) {
     // The mirror case: German defense weighted east means the west collapses faster, so
@@ -1936,11 +1936,11 @@ function mapOverrides(year, flags, meters, dayKey) {
   }
   if (flags.balkans44soviet === "greece" && flags.athensStandoff44 === "hold" && year >= 1944) {
     o.greece = "contested";
-    note("Soviet forces held Athens rather than withdrawing when the British landing found the city already occupied: Greece's postwar alignment is a live, contested argument here, not the settled British sphere the historical percentages agreement produced (projection).", ["greece"]);
+    note("Soviet forces held Athens rather than withdrawing when the British landing found the city already occupied: Greece's post-war alignment is a live, contested argument here, not the settled British sphere the historical percentages agreement produced (projection).", ["greece"]);
   }
   if (flags.polishQuestion45 === "standApart" && year >= 1945) {
     o.poland = "contested";
-    note("An independent, London-loyal Home Army held apart rather than being absorbed into the Soviet-recognised Polish forces: Poland's postwar alignment is genuinely contested here, not the settled Soviet sphere the historical record shows (projection).", ["poland"]);
+    note("An independent, London-loyal Home Army held apart rather than being absorbed into the Soviet-recognised Polish forces: Poland's post-war alignment is genuinely contested here, not the settled Soviet sphere the historical record shows (projection).", ["poland"]);
   }
   if (flags.berlinFeb45 && year >= 1945) {
     o.germany = "soviet";
@@ -1952,7 +1952,7 @@ function mapOverrides(year, flags, meters, dayKey) {
   }
   if (flags.viennaStandoff44 && year === 1944) {
     o.austria = "contested";
-    note("Western Allied forces reached Vienna's approaches ahead of Soviet forces: a genuine alt-history first, though the historical record's own logic still applies once 1945's conference settles the zones: the city ends up divided either way (projection).", ["austria"]);
+    note("Western Allied forces reached Vienna's approaches ahead of Soviet forces, which never happened in the real war, but the zones agreed in 1945 still apply and the city ends up divided either way (projection).", ["austria"]);
   }
   if (flags.coupResponse === "backMussolini" && year === 1943) {
     // No o.italy assignment needed — MAP_YEAR_STATUS already has Italy "contested" for 1943,
@@ -2344,7 +2344,7 @@ const METER_NOTES = {
     fuel: {
       bad: [
         T("Matériel allocations are being argued over by army groups that all need the same tanker cars."),
-        T("The matériel ledger has crossed from tight into constrained."),
+        T("Matériel has gone from tight to constrained."),
       ],
       critical: [T("Panzer crews are siphoning tanks from disabled vehicles to keep the rest moving.")],
       good: [
@@ -2379,7 +2379,7 @@ const METER_NOTES = {
     fuel: {
       bad: [
         T("Matériel allocations are being fought over by fronts that all consider their own axis decisive."),
-        T("The matériel ledger has moved from tight to truly short."),
+        T("Matériel has gone from tight to truly short."),
       ],
       critical: [T("Trucks are being pushed off the road and abandoned for lack of fuel to keep them moving.")],
       good: [
@@ -5251,7 +5251,7 @@ function EndScreen({ campaign, flags, meters, log, pastStages, rewinds, mode, fa
     : collapsed
     ? t("Collapse Ahead of Schedule")
     : total <= 1
-    ? t("Essentially the Historical Outcome")
+    ? t("Close to the Real Outcome")
     : t("Resistance Prolonged");
   const galleryEntry = ENDINGS_GALLERY.find((e) => e.label === endingLabel);
   const endStamp = campaign.projectedEnd ? campaign.projectedEnd(flags, meters).stamp : null;

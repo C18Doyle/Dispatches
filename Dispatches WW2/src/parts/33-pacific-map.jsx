@@ -366,7 +366,7 @@ function mapOverrides(year, flags, meters) {
     set("sovietFarEast", "axis", "The Kwantung Army pressed west towards a Trans-Siberian rail link-up with German forces, a real Axis war aim (per Ribbentrop's own July 1941 telegram) neither side's actual logistics could reach: the deepest push into Soviet territory this counterfactual makes (projection).");
   }
   if (flags.siberianPath === "withdraw" && year >= 1942) {
-    set("sovietFarEast", "neutral", "The Kwantung Army withdrew back to the original Manchurian border after a single hard winter: the gamble conceded without the underlying argument for it ever being conceded (projection).");
+    set("sovietFarEast", "neutral", "The Kwantung Army withdrew to the old Manchurian border after a single hard winter, giving up the venture without ever conceding the argument for it (projection).");
   }
   // China: the baseline holds China flat at "contested" every year regardless of what
   // actually happens there, but this game models a real, well-documented divergence —

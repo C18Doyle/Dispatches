@@ -1628,7 +1628,7 @@ function WarRoomScreen({ campaign, mode, onModeChange, onEnter, onBack }) {
           <span className="text-[11px] uppercase tracking-widest font-bold mr-1" style={{ fontFamily: "'IBM Plex Mono', monospace" }}>
             {t("Your staff")}
           </span>
-          {t("Advisers argue for some orders. Follow one and that adviser trusts you more; pass one over and the trust falls a little. Some advisers are rivals: following one costs the other a little trust. An adviser who is overruled too often goes quiet, and then asks to be relieved. A trusted adviser brings a reconnaissance pass at no cost. On the theater map you can pick an order and see where it would send the army.")}
+          {t("Advisers argue for some orders. Follow one and that adviser trusts you more; pass one over and the trust falls a little. Some advisers are rivals: following one costs the other a little trust. An adviser who is overruled too often goes quiet, and then asks to be relieved. A trusted adviser brings a reconnaissance pass at no cost. On the theatre map you can pick an order and see where it would send the army.")}
         </p>
         {hasForks && (
           <StampToggle

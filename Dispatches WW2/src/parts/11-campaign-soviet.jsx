@@ -22,8 +22,8 @@
           title: "The Finnish Question",
           historicalRecord: true,
           situation:
-            "The Red Army marched into eastern Poland in September, and under the Pact of 23 August the Soviet Union has a free hand in the Baltic. Moscow now wants the frontier on the Karelian Isthmus moved back from Leningrad, which lies some thirty kilometres from it, and has offered Finland territory farther north in exchange. The talks have stalled. Two plans lie on the table. Meretskov, who commands the Leningrad Military District, proposes an offensive on the whole front from the Gulf of Finland to the Arctic, which he expects to take a couple of weeks. Shaposhnikov, the Chief of the General Staff, has a different one: a narrow, heavy blow on the Karelian Isthmus, after a longer build-up, because he does not expect the Finnish defences to give way quickly. Stalin has asked for the plan that will be quickest. The army is vast, the Finnish army is small, and winter is coming." +
-            (flags.hardMode ? " It is two years since the army's officers were purged, and every man in the room knows what it costs to be wrong." : ""),
+            "The Red Army marched into eastern Poland in September, and under the Pact of 23 August the Soviet Union has a free hand in the Baltic. Moscow now wants the frontier on the Karelian Isthmus moved back from Leningrad, which lies some thirty kilometres from it, and has offered Finland territory farther north in exchange. The talks have stalled. There are two plans. Meretskov, who commands the Leningrad Military District, proposes an offensive on the whole front from the Gulf of Finland to the Arctic, which he expects to take a couple of weeks. Shaposhnikov, the Chief of the General Staff, has a different one, a narrow, heavy blow on the Karelian Isthmus after a longer build-up, because he does not expect the Finnish defences to give way quickly. Stalin has asked for the plan that will be quickest. The army is vast, the Finnish army is small, and winter is coming." +
+            (flags.hardMode ? " It is two years since the army's officers were purged, and every man here knows what it costs to be wrong." : ""),
           choices: [
             {
               label: "Attack on the whole front at once, as Meretskov proposes: the Red Army's weight should decide it in a fortnight",
@@ -42,7 +42,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "summaBreak40",
               outcome:
-                "Speculative. Stalin accepts a later date, which in practice means that the war begins when the artillery and the extra divisions are in place, in the worst of the winter. The army that crosses the frontier is concentrated on the Isthmus instead of spread along the whole border. The price is time: Finland's reservists are called up and its engineers have weeks more to dig in, and the world has weeks more to ask what the Soviet Union wants of Finland. The real attack went in on 30 November; this one does not go in until the new year.",
+                "Speculative. Stalin accepts a later date, which means the war begins when the artillery and the extra divisions are in place, in the worst of the winter. The army that crosses the frontier is concentrated on the Isthmus instead of spread along the whole border. The price is time. Finland's reservists are called up and its engineers have weeks more to dig in, and the world has weeks more to ask what the Soviet Union wants of Finland. The real attack went in on 30 November; this one does not go in until the new year.",
             },
           ],
         };
@@ -54,7 +54,7 @@
           historicalRecord: true,
           situation:
             "A month into a war that was to last a fortnight, the army has broken through nowhere. On the Isthmus the Finnish positions, which Moscow calls the Mannerheim Line, are mostly field works, forest and lakes, with few concrete bunkers, but they are held in depth and the Red Army has not yet got its guns and tanks to the right places. North of Lake Ladoga, Finnish ski troops have cut the Soviet columns on the forest roads and destroyed two divisions at Suomussalmi. The thermometer has fallen to forty below. On 14 December the League of Nations expelled the Soviet Union. Meretskov's plan has failed on its own terms, and on 28 December Timoshenko offered to take the command over. Two proposals are before the Main Military Council, which Voroshilov chairs." +
-            (flags.hardMode ? " Someone will be held to account for the winter, and everyone in the room knows it." : ""),
+            (flags.hardMode ? " Someone will be held to account for the winter, and everyone here knows it." : ""),
           choices: [
             {
               label: "Stop, reorganise and rebuild: bring up the heavy guns, form a new front under Timoshenko and attack on the Isthmus alone",
@@ -127,7 +127,7 @@
                   setFlags: { finland40: "helsinki" },
                   impact: { manpower: -2, fuel: -2, initiative: 2 },
                   outcome:
-                    "Speculative. The Finnish army, stretched along two hundred kilometres of coast and forest, cannot stop the leading columns, and by the end of February they are in the capital. The Kuusinen government is moved from Terijoki to Helsinki and is recognised by the Soviet Union and by no one else. It is a victory that has to be garrisoned: the Finnish army has not been beaten, and has gone north and east into the forest.",
+                    "Speculative. The Finnish army, stretched along two hundred kilometres of coast and forest, cannot stop the leading columns, and by the end of February they are in the capital. The Kuusinen government is moved from Terijoki to Helsinki and is recognised by the Soviet Union and by no one else. It is a victory that has to be garrisoned. The Finnish army has not been beaten, and has gone north and east into the forest.",
                 },
                 {
                   weight: 100 - modWeight(20, meters.initiative),
@@ -151,7 +151,7 @@
           historicalRecord: true,
           situation:
             (flags.finland40 === "helsinki"
-              ? "Speculative. There is no peace conference to attend: the Finnish army is in the forest, the Kuusinen government sits in Helsinki and no other government recognises it. Soviet dead and wounded are counted in six figures, and the garrisons that are needed to hold what has been taken are drawn from the army's best divisions. "
+              ? "Speculative. There is no peace conference to attend. The Finnish army is in the forest, the Kuusinen government sits in Helsinki and no other government recognises it. Soviet dead and wounded are counted in six figures, and the garrisons that are needed to hold what has been taken are drawn from the army's best divisions. "
               : flags.finland40 === "overreach"
               ? "Speculative. The peace was signed in Moscow on 12 March and the fighting stopped on 13 March, on terms that give the Soviet Union rather less than the army was promised and a good deal more than Finland wanted to give. Britain and France are no longer talking of an expeditionary force, and Moscow would like the question of Finland to be a closed one. "
               : "The Finns asked for terms in the first days of March, with Vyborg under attack and the Allies' expeditionary force still in its ports. The Moscow Peace was signed on 12 March and the fighting stopped at noon on 13 March. Finland gave up the Karelian Isthmus with Vyborg, Ladoga Karelia with Sortavala and some islands in the Gulf of Finland, about nine per cent of its territory, and leased Hanko to the Soviet Union for thirty years. Moscow had dropped the Kuusinen government at the end of January and treated with the government in Helsinki. The Soviet dead and missing are usually put at about 126,000, against about 25,000 Finnish. ") +
@@ -173,12 +173,12 @@
             },
             {
               label: "Explain the winter away: the terrain and the cold are to blame, and the army and its commissar stay as they are",
-              advisor: { name: "Voroshilov", position: "The Finns had the forest and the snow, and the army broke the line in the end, so the army is sound and what it needs is more of what it has." },
+              advisor: { name: "Voroshilov", position: "The Finns had the forest and the snow, and the army still broke the line, so the army is sound and what it needs is more of what it has." },
               setFlags: { armyReformed40: false, readiness: (flags.readiness || 0) - 1 },
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "plan40",
               outcome:
-                "Speculative. The meeting hears Voroshilov out, and the army's published account of the war is that it overcame a fortified line in winter against a stubborn enemy. Voroshilov stays as he is, and so do the regulations. The army that goes into the next war is the army that went into this one, with Finland's lessons filed away and the frontier moved west by the Pact.",
+                "Speculative. The meeting hears Voroshilov out, and the army's published account of the war is that it overcame a fortified line in winter against a stubborn enemy. Voroshilov stays as he is, and the regulations stay with him. The army that goes into the next war is the army that went into this one, with Finland's lessons filed away and the frontier moved west by the Pact.",
             },
           ],
         };
@@ -189,7 +189,7 @@
           title: "Where the Blow Will Fall",
           historicalRecord: true,
           situation:
-            "France has fallen, and the German army is the only one in Europe that matters. In July the General Staff, under Shaposhnikov, revised its war plan on the assumption that the main German blow would fall north of the Pripet Marshes, towards Belorussia and Smolensk. In August Shaposhnikov left the post of Chief of the General Staff, in poor health and, by some accounts, at odds with Stalin, and Meretskov took it over. The discussions of September began from the same assumption. On 5 October Meretskov and Timoshenko take a plan on those lines to Stalin. Stalin thinks that what Hitler most wants is the grain of Ukraine and the coal of the Donbas, and the General Staff has to decide what to put in front of him: the plan as it is, or a plan that will go through." +
+            "France has fallen, and the German army is the only one in Europe that matters. In July the General Staff, under Shaposhnikov, revised its war plan on the assumption that the main German blow would fall north of the Pripet Marshes, towards Belorussia and Smolensk. In August Shaposhnikov left the post of Chief of the General Staff, in poor health and, by some accounts, at odds with Stalin, and Meretskov took it over. The discussions of September began from the same assumption. On 5 October Meretskov and Timoshenko take a plan on those lines to Stalin. Stalin thinks that what Hitler most wants is the grain of Ukraine and the coal of the Donbas, and the General Staff has to decide what to put in front of him. The plan as it is, or a plan that will go through." +
             (flags.armyReformed40 === false ? " The commissar who explained away the winter is still in office, and the General Staff has less to set against his opinion than it would like." : ""),
           choices: [
             {
@@ -209,7 +209,7 @@
               impact: { manpower: 0, fuel: -1, initiative: 1 },
               next: "games41",
               outcome:
-                "Speculative. The General Staff puts the plan it believes in in front of Stalin, and for once he lets it stand: the main force of the western districts is placed on the Belorussian axis, with the Western Front and the Northwestern Front reinforced, and the South-Western Front is told to hold what it has. It costs the army something in the south, where a German thrust at Kiev will find less in front of it than the record's army had, and it is a gamble on an assessment that happens to be the right one.",
+                "Speculative. The General Staff puts the plan it believes in in front of Stalin, and for once he lets it stand. The main force of the western districts is placed on the Belorussian axis, with the Western Front and the Northwestern Front reinforced, and the South-Western Front is told to hold what it has. It costs the army something in the south, where a German thrust at Kiev will find less in front of it than the real army had, and it rests on an assessment that happens to be the right one.",
             },
           ],
         };
@@ -220,11 +220,11 @@
           title: "The War Games",
           historicalRecord: true,
           situation:
-            "In the first days of January the senior commanders gather in Moscow for two staff games on a map: the first, from 2 to 6 January, on the north-western axis, and the second, from 8 to 11 January, on the south-western. Zhukov commands one side, and Pavlov, who has the Western Special Military District, commands the other. Accounts disagree about which of them was said to have won. What is not in doubt is the argument that follows: how far forward the army should stand, how deep it should be, and whether the new fortified zones near the border are to be finished or left to the old ones behind them. Within weeks Zhukov will have replaced Meretskov as Chief of the General Staff, though the sources differ on the date." +
+            "In the first days of January the senior commanders gather in Moscow for two map exercises, the first from 2 to 6 January on the north-western axis and the second from 8 to 11 January on the south-western. Zhukov commands one side, and Pavlov, who has the Western Special Military District, commands the other. Accounts disagree about which of them was said to have won. What is not in doubt is the argument that follows, about how far forward the army should stand, how deep it should be, and whether the new fortified zones near the border should be finished or the old ones behind them relied on. Within weeks Zhukov will have replaced Meretskov as Chief of the General Staff, though the sources differ on the date." +
             (flags.plan40 === "north" ? " The plan the General Staff is working to puts the weight north of the marshes, which is where Pavlov's district lies, and he knows it." : ""),
           choices: [
             {
-              label: "Let the staff draw its own conclusions: the plan stays, and so does the forward deployment",
+              label: "Let the staff draw its own conclusions: the plan and the forward deployment both stay",
               advisor: { name: "Timoshenko", position: "The plan has been tested and found sound, with its faults to be mended in the field, and moving armies about in the dead of winter is a greater risk than the one it would cure." },
               historical: true,
               setFlags: { games41: "plan" },
@@ -240,7 +240,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 1 },
               next: "prep41",
               outcome:
-                "Speculative. The frontier districts get what they ask for: the corps that were to have stood farther back are moved up behind the border, and the new fortified zones are given first call on the engineers and the concrete. A frontier that is held in strength is a bad thing to be caught outside, and the army is a good deal nearer to the German deployment areas than it was.",
+                "Speculative. The frontier districts get what they ask for. The corps that were to have stood farther back are moved up behind the border, and the new fortified zones get first call on the engineers and the concrete. A frontier that is held in strength is a bad thing to be caught outside, and the army is a good deal nearer to the German deployment areas than it was.",
             },
             {
               label: "Meet them inland: hold the border with covering forces only, and mass the armies in depth on a line behind it",
@@ -261,7 +261,7 @@
           title: "The Mechanised Corps",
           historicalRecord: true,
           situation:
-            "The army that is to fight Germany is in the middle of being remade. Nine mechanised corps were ordered in July 1940, and in February and March a further twenty, but there are tanks for fewer than half of them: the new T-34s and KVs are coming off the lines in hundreds, not in thousands, and the crews are still learning to drive them. At the same time the airfields in the frontier districts are being rebuilt, many of them at once, so that the air regiments are crowded on the few that are left, and the anti-aircraft guns that should protect them have not arrived. There is not enough of anything to do everything, and the General Staff has to say what comes first.",
+            "The army that is to fight Germany is in the middle of being remade. Nine mechanised corps were ordered in July 1940, and in February and March a further twenty, but there are tanks for fewer than half of them. The new T-34s and KVs are coming off the lines in hundreds, not in thousands, and the crews are still learning to drive them. At the same time the airfields in the frontier districts are being rebuilt, many of them at once, so that the air regiments are crowded on the few that are left, and the anti-aircraft guns that should protect them have not arrived. There is not enough of anything to do everything, and the General Staff has to say what comes first.",
           choices: [
             {
               label: "Carry on: form the twenty new corps and rebuild the frontier airfields together",
@@ -289,7 +289,7 @@
               impact: { manpower: -1, fuel: -2, initiative: 1 },
               next: "memo41",
               outcome:
-                "Speculative. The first nine corps get their tanks, and by June there are some of the best-equipped formations in the Red Army on the frontier. The airfield programme goes on as before, and so do the crowded fields and the missing guns. A tank corps is a powerful thing to have in the open on the first morning, and a bad one to leave under the German bombers.",
+                "Speculative. The first nine corps get their tanks, and by June there are some of the best-equipped formations in the Red Army on the frontier. The airfield programme goes on as before, with its crowded fields and its missing guns. A tank corps is a powerful thing to have in the open on the first morning, and a bad one to leave under the German bombers.",
             },
           ],
         };
@@ -300,8 +300,8 @@
           title: "The Memorandum",
           historicalRecord: true,
           situation:
-            "Warnings of every kind say that the Germans will attack, and Stalin does not believe that it will happen this summer. On 15 May a draft is put before him, 'Considerations on the plan of strategic deployment of the armed forces of the Soviet Union', in the names of Zhukov and Timoshenko, in Vasilevsky's handwriting. It can be read in two ways. Read one way, it proposes forestalling the German deployment by a first strike. Read the other, its practical core is plainer: begin to mobilise, bring the armies of the interior districts up to the line of the Dnieper and the Western Dvina, and mass the army in one echelon instead of leaving it in the three thin ones it stands in. The Kiev district shows why. It has nine rifle divisions in the first echelon, fifteen more in the second in deep corps, and a third, the 16th and 19th Armies, still unloading at railway stations. Against it a German group stands in a single echelon of eighteen infantry divisions, with five in reserve. The Red Army could not have struck in May in any case: the new corps have no tanks, the mobilisation plan is not complete and the second-line armies are still in the interior. In May the General Staff has begun to move armies from the interior towards the Dvina and the Dnieper, and about 800,000 reservists have been called to 'training camps'. The movements are said to have slowed as the expected date of the attack passed, and to have been taken up in earnest only in the second week of June." +
-            (flags.readiness >= 2 ? " The army is better placed than the record's was, and the arguments for waiting and for striking are both a good deal stronger for it." : flags.readiness <= -1 ? " The army is worse placed than the record's was, and what is on the table is a plan for an army that is not there." : ""),
+            "Warnings of every kind say that the Germans will attack, and Stalin does not believe that it will happen this summer. On 15 May a draft is put before him, 'Considerations on the plan of strategic deployment of the armed forces of the Soviet Union', in the names of Zhukov and Timoshenko, in Vasilevsky's handwriting. It can be read in two ways. Read one way, it proposes forestalling the German deployment by a first strike. Read the other way, its practical core is plainer. Begin to mobilise, bring the armies of the interior districts up to the line of the Dnieper and the Western Dvina, and mass the army in one echelon instead of leaving it in the three thin ones it stands in now. The Kiev district shows why. It has nine rifle divisions in the first echelon, fifteen more in the second in deep corps, and a third, the 16th and 19th Armies, still unloading at railway stations. Against it a German group stands in a single echelon of eighteen infantry divisions, with five in reserve. The Red Army could not have struck in May in any case. The new corps have no tanks, the mobilisation plan is not complete and the second-line armies are still in the interior. In May the General Staff has begun to move armies from the interior towards the Dvina and the Dnieper, and about 800,000 reservists have been called to 'training camps'. The movements are said to have slowed as the expected date of the attack passed, and to have been taken up in earnest only in the second week of June." +
+            (flags.readiness >= 2 ? " The army is better placed than the record's was, and the arguments for waiting and for striking are both a good deal stronger for it." : flags.readiness <= -1 ? " The army is worse placed than the real one was, and the plan in front of you is a plan for an army that is not there." : ""),
           choices: [
             {
               label: "Reject the first strike, but move the second-line armies up to the Dvina and the Dnieper by degrees, and say nothing",
@@ -388,9 +388,9 @@
           title: "The Border Collapses",
           historicalRecord: true,
           situation:
-            "Operation Barbarossa has struck along the entire frontier with a violence Soviet intelligence assessments insisted was still months away. Whole air regiments are destroyed on the ground in the opening hours; forward armies, deployed close to the border under the doctrine of meeting any attack on enemy soil, are being encircled faster than Stavka can confirm the reports. Stalin has not been seen in public for two days: the apparatus is, for a moment, functioning without its center.\n\nThe honest question in front of you has nothing to do with cleverness: it is whether the forward-deployed armies fight where they stand, or whether what can still move, moves east before the encirclements close." +
+            "Operation Barbarossa has struck along the entire frontier with a violence Soviet intelligence assessments insisted was still months away. Whole air regiments are destroyed on the ground in the opening hours; forward armies, deployed close to the border under the doctrine of meeting any attack on enemy soil, are being encircled faster than Stavka can confirm the reports. Stalin has not been seen in public for two days. The apparatus is, for a moment, functioning without its centre.\n\nThe choice in front of you has nothing to do with cleverness. It is whether the forward-deployed armies fight where they stand, or whether what can still move, moves east before the encirclements close." +
             (flags.legacyGermanOpening === "westCommitted"
-              ? "\n\n[Grand Campaign] History will note that Berlin spent real effort chasing a cross-Channel invasion that never came before turning fully east: a delay nobody in this room can see or credit, but one that means the divisions now pouring over the frontier are not quite the force they might have been."
+              ? "\n\n[Grand Campaign] Berlin spent real effort preparing a cross-Channel invasion that never came before turning fully east. Nobody here can see that delay or take credit for it, but it means the divisions now pouring over the frontier are not quite the force they might have been."
               : flags.legacyGermanOpening === "eastPriority"
               ? "\n\n[Grand Campaign] History will note that Berlin abandoned any real pretence of finishing Britain months ago and committed everything to this instead, which may be why the forward armies are vanishing from the map faster than the reports can be confirmed."
               : "") +
@@ -398,13 +398,13 @@
               ? " Fragmentary reports from the frontier commands describe some German formations still arriving even now, hours into the attack, if accurate, the opening blow may not have landed with its full intended weight."
               : "") +
             (rd >= 3
-              ? " This morning the Red Army stands less badly than it has any right to. Over the winter and spring the decisions taken in this room have put the weight where the German blow is coming, spread the aircraft and brought the second line up; the blow still falls, and falls hard, but the commands that receive it are awake, and some of the first reports say that the Germans did not find what they expected."
+              ? " This morning the Red Army stands less badly than it has any right to. Over the winter and spring this command's decisions have put the weight where the German blow is coming, spread the aircraft and brought the second line up; the blow still falls, and falls hard, but the commands that receive it are awake, and some of the first reports say that the Germans did not find what they expected."
               : rd >= 1
               ? " The frontier is not entirely asleep. Some of what the General Staff did over the winter and spring is in place, and a few of the commands that receive the first blow had been told to expect it, but the directive of the small hours reaches most of them too late."
               : rd <= -3
               ? " The army is caught in the worst of its postures, halfway between a defence and an attack, with its commands waiting for orders that will not come in time."
               : rd <= -1
-              ? " The army is worse placed than the record's was: the frontier armies are in the wrong places in the wrong formations, the aircraft are packed on their fields and the second line is on the railways."
+              ? " The army is worse placed than the record's was. The frontier armies are in the wrong places in the wrong formations, the aircraft are packed on their fields and the second line is on the railways."
               : ""),
           choices: [
             {
@@ -415,7 +415,7 @@
               impact: { manpower: -2 + (edge >= 2 ? 1 : edge <= -2 ? -1 : 0), fuel: 0, initiative: edge > 0 ? 1 : edge < 0 ? -1 : 0 },
               next: "brodyCounterstroke41",
               outcome:
-                "Order No. 227 was still a year away, but its spirit governed June 1941 already: forward armies held rigid lines and were encircled wholesale: Białystok–Minsk alone cost some 300,000 men in the war's first ten days. The doctrine that caused this catastrophe was itself a product of the purges: officers who might have argued for elastic defence had, disproportionately, already been shot.",
+                "Order No. 227 was still a year away, but its spirit already ruled in June 1941. The forward armies held rigid lines and were encircled whole, and the Białystok–Minsk pocket alone cost some 300,000 men in the first weeks of the war. The doctrine behind this catastrophe came out of the purges. The officers who might have argued for an elastic defence had, out of all proportion, already been shot.",
             },
             {
               label: "Order a fighting withdrawal: trade ground for the army's survival",
@@ -425,7 +425,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "brodyCounterstroke41",
                             outcome:
-                "Not the historical choice: Stalin's early instinct ran the opposite direction, and few commanders survived arguing for it in June 1941. An earlier, more disciplined withdrawal preserves meaningfully more of the pre-war army, at the direct cost of ceding territory and industrial capacity faster than the historical retreat did. The trade of men against ground opens here at its most extreme.",
+                "Not what happened. Stalin's first instinct ran the other way, and few commanders who argued for this in June 1941 survived. An earlier, more disciplined withdrawal preserves meaningfully more of the pre-war army, at the direct cost of ceding territory and industrial capacity faster than the historical retreat did. The trade of men against ground opens here at its most extreme.",
               uncertain: flags.hardMode
                 ? [
                     {
@@ -434,7 +434,7 @@
                       impact: { manpower: 1, fuel: 0, initiative: -1 },
                       next: "brodyCounterstroke41",
                       outcome:
-                        "Not the historical choice: Stalin's early instinct ran the opposite direction, and few commanders survived arguing for it in June 1941. An earlier, more disciplined withdrawal preserves meaningfully more of the pre-war army, at the direct cost of ceding territory and industrial capacity faster than the historical retreat did. The trade of men against ground opens here at its most extreme.",
+                        "Not what happened. Stalin's first instinct ran the other way, and few commanders who argued for this in June 1941 survived. An earlier, more disciplined withdrawal preserves meaningfully more of the pre-war army, at the direct cost of ceding territory and industrial capacity faster than the historical retreat did. The trade of men against ground opens here at its most extreme.",
                     },
                     {
                       weight: 6,
@@ -443,7 +443,7 @@
                       impact: { manpower: 0, fuel: 0, initiative: -1 },
                       next: "brodyCounterstroke41",
                       outcome:
-                        "A car is waiting outside headquarters before the order has even finished being transmitted down the line, but the war's first week buys a rare mercy an identical order later would not: there is no established record yet to weigh it against. The reprimand is formal and written, not fatal. Ordering a withdrawal in June 1941 reads, to the men who report on this sort of thing, as the defeatism the standing order exists to punish, and it will be remembered, the next time this decision comes up again.",
+                        "A car is waiting outside headquarters before the order has even finished being transmitted down the line, but the war's first week buys a rare mercy an identical order later would not. There is no established record yet to weigh it against. The reprimand is formal and written, not fatal. Ordering a withdrawal in June 1941 reads, to the men who report on this sort of thing, as the defeatism the standing order exists to punish, and it will be remembered, the next time this decision comes up again.",
                     },
                   ]
                 : undefined,
@@ -465,7 +465,7 @@
           title: "Six Mechanised Corps",
           historicalRecord: true,
           situation:
-            "Directive No. 3, sent on the night of June 22, orders the Southwestern Front to stop being surprised and counterattack. The 5th and 6th Armies are to strike concentrically towards Lublin with at least five mechanised corps and the front's aircraft, destroy the German group advancing from Vladimir-Volynsky, and take the Lublin area by the end of June 24. On paper the means exist: six mechanised corps, the 4th, 8th, 9th, 15th, 19th and 22nd, with some 3,500 tanks between them, 443 of them the new T-34s and KVs, against about 750 in Kleist's First Panzer Group. On the ground the corps are scattered across the front's rear, short of trucks, fuel and shells, and will have to march to the fight under German aircraft while orders pass over the civilian telephone network. Zhukov has arrived from Moscow and wants every corps in at once. Kirponos, who commands the front, wants them pulled together before they fight." +
+            "Directive No. 3, sent on the night of 22 June, orders the Southwestern Front to stop being surprised and counterattack. The 5th and 6th Armies are to strike concentrically towards Lublin with at least five mechanised corps and the front's aircraft, destroy the German group advancing from Vladimir-Volynsky, and take the Lublin area by the end of 24 June. The plans say the means exist. Six mechanised corps, the 4th, 8th, 9th, 15th, 19th and 22nd, have some 3,500 tanks between them, 443 of them the new T-34s and KVs, against about 750 in Kleist's First Panzer Group. On the ground the corps are scattered across the front's rear, short of trucks, fuel and shells, and will have to march to the fight under German aircraft while orders pass over the civilian telephone network. Zhukov has arrived from Moscow and wants every corps in at once. Kirponos, who commands the front, wants them pulled together before they fight." +
             (flags.border41 === "withdraw"
               ? " The army that withdrew from the frontier rather than hold it is in better order than the one the directive was written for, and the directive does not know it."
               : "") +
@@ -501,7 +501,7 @@
                 id: "brodyCounterstroke41",
                 title: "Order of Battle: Dubno, Lutsk, Brody",
                 flavor:
-                  "Directive No. 3 orders the Southwestern Front to counterattack on the second day of the war. On paper the front has six mechanised corps and about 3,400 tanks against some 750 in Kleist's group, and in the field almost none of them is where it is wanted. They are strung out across the rear, short of trucks, fuel and shells, and each has a long march under German aircraft to a battle that is already moving past it. Zhukov has come from Moscow to see the order carried out. Kirponos, who commands the front, has the order in his hand and doubts it can be done. What's decided here is how thinly the blow is spread: how much into the tanks of the mechanised corps, how much into the infantry that has to go in beside them, how much into the few aircraft the front has left, and how much into getting orders to the corps over a telephone network the Germans are cutting.",
+                  "Directive No. 3 orders the Southwestern Front to counterattack on the second day of the war. On paper the front has six mechanised corps and about 3,400 tanks against some 750 in Kleist's group, and in the field almost none of them is where it is wanted. They are strung out across the rear, short of trucks, fuel and shells, and each has a long march under German aircraft to a battle that is already moving past it. Zhukov has come from Moscow to see the order carried out. Kirponos, who commands the front, has the order in his hand and doubts it can be done. The front has to decide how thinly to spread the blow between the tanks of the mechanised corps, the infantry that has to go in beside them, the few aircraft the front has left, and getting orders to the corps over a telephone network the Germans are cutting.",
                 categories: [
                   { id: "armour", name: "Mechanised Corps", meter: "fuel", strand: "steel" },
                   { id: "infantry", name: "Infantry & Rifle Corps", meter: "manpower" },
@@ -542,7 +542,7 @@
                   },
                 },
                 // Round 23: orders from above in the campaign's hard mode (modeled, not documented).
-                hardRule: { text: "Directive No. 3 stands as written: the corps are to strike for Lublin, and the front commander's request to concentrate them first has been overruled in Moscow.", lockApproach: "strikeForLublin" },
+                hardRule: { text: "Directive No. 3 stands as written. The corps are to strike for Lublin, and Moscow has overruled the front commander's request to concentrate them first.", lockApproach: "strikeForLublin" },
                 conditions: "High summer on the plains of western Ukraine, with dust, thin cover and German aircraft over every road, and marches of many hours to reach the battle.",
                 terrainModifiers: { air: 0.9 },
                 terrainNotes: { air: "German fighters over every airfield and road" },
@@ -677,14 +677,14 @@
                   setFlags: { brodyResult: "blow" },
                   impact: { manpower: -2, fuel: -2, initiative: 2 },
                   outcome:
-                    "Speculative. For once the corps arrive near enough together to count. The group that took Dubno in the real battle is joined there by the corps on either side of it, the panzer division it cut off is made to turn about, and the German advance towards Kiev is held on the Styr for some days. It is the biggest tank battle of the war's first week, fought as a battle and not as a series of ambushes. It ends as the real one did, in the wreck of the corps that fought it: an obsolete tank park has no answer to a modern one for long. But it buys what the real counterattack could not, which is days, and the officers who fought it now know how to run a mechanised corps.",
+                    "Speculative. For once the corps arrive near enough together to count. The group that took Dubno in the real battle is joined there by the corps on either side of it, the panzer division it cut off is made to turn about, and the German advance towards Kiev is held on the Styr for some days. It is the biggest tank battle of the war's first week, fought as a battle and not as a series of ambushes. It ends as the real one did, in the wreck of the corps that fought it, because an obsolete tank park cannot hold out against a modern one for long. But it buys what the real counterattack could not, which is days, and the officers who fought it now know how to run a mechanised corps.",
                 },
                 {
                   weight: 100 - modWeight(20, meters.initiative),
                   title: "Six corps, beaten one by one",
                   impact: { manpower: -2, fuel: -2, initiative: 1 },
                   outcome:
-                    "What happened. The corps went in from June 24, a few at a time as each arrived, short of fuel and ammunition, without air cover and with commanders who could not reach one another. The German tank groups took them one after another: the 19th Mechanised Corps was down to 32 of its 453 tanks by the 29th, and by July 7 the 15th had 9 per cent of its tanks and the 8th 5 per cent. One group did reach the rear of the German 11th Panzer Division and took Dubno on June 27, and had nothing left to exploit it with. The counterattack delayed Kleist only briefly, and the Southwestern Front lost most of the armour it would have needed in September.",
+                    "What happened. The corps went in from 24 June, a few at a time as each arrived, short of fuel and ammunition, without air cover and with commanders who could not reach one another. The German tank groups took them one after another. The 19th Mechanised Corps was down to 32 of its 453 tanks by the 29th, and by 7 July the 15th had 9 per cent of its tanks and the 8th 5 per cent. One group did reach the rear of the German 11th Panzer Division and took Dubno on 27 June, and had nothing left to exploit it with. The counterattack delayed Kleist only briefly, and the Southwestern Front lost most of the armour it would have needed in September.",
                 },
               ],
             },
@@ -703,7 +703,7 @@
                   setFlags: { brodyResult: "blow" },
                   impact: { manpower: -1, fuel: -1, initiative: 2 },
                   outcome:
-                    "Speculative. Held back for two days and thrown in together, the corps that reach the start line arrive with their fuel and most of their shells and hit the flank of Kleist's column in one weight. It is the biggest tank battle of the war's first week fought as a battle instead of a series of ambushes: German columns are cut, a panzer division is made to turn about, and the advance towards Kiev is held for some days. The corps are still wrecked by the end of it, an obsolete tank park does not survive contact with a modern one, but they have bought something worth the price, and the officers who fought it know how to run a mechanised corps now.",
+                    "Speculative. Held back for two days and thrown in together, the corps that reach the start line arrive with their fuel and most of their shells and hit the flank of Kleist's column in one weight. It is the biggest tank battle of the war's first week fought as a battle instead of a series of ambushes. German columns are cut, a panzer division is made to turn about, and the advance towards Kiev is held for some days. The corps are still wrecked by the end of it, an obsolete tank park does not survive contact with a modern one, but they have bought something worth the price, and the officers who fought it know how to run a mechanised corps now.",
                 },
                 {
                   weight: 100 - modWeight(40, meters.initiative),
@@ -711,7 +711,7 @@
                   setFlags: { brodyResult: "caught" },
                   impact: { manpower: -2, fuel: -2, initiative: -1 },
                   outcome:
-                    "Speculative. The two days are the two days the Luftwaffe needed. The corps, assembling in the open with their trucks and fuel columns, are found from the air and hit before they can strike, and Kleist's panzers advance past the start line while the blow is still being gathered. What follows is the historical battle without even the delay it bought: the same corps, caught in worse order, on worse ground. Waiting was the argument for a stronger blow; it was not an argument against an enemy who did not wait.",
+                    "Speculative. The two days are the two days the Luftwaffe needed. The corps, assembling in the open with their trucks and fuel columns, are found from the air and hit before they can strike, and Kleist's panzers advance past the start line while the blow is still being gathered. Then comes the real battle without even the delay it bought, the same corps caught in worse order on worse ground. Waiting was the argument for a stronger blow; it was not an argument against an enemy who did not wait.",
                 },
               ],
             },
@@ -723,7 +723,7 @@
               impact: { manpower: 1, fuel: 1, initiative: -2 },
               next: "smolensk41",
               outcome:
-                "Speculative, and an order that disobeys a directive from Moscow in its first week. The corps are pulled back to the fortified regions on the old frontier, at Novograd-Volynsky and Korosten, and to the line of the Dnieper behind them, giving up Brody, Lutsk and Rovno without a fight and with them any claim that the front tried to stop the panzers at the border. What is kept is most of an armoured force the real front lost in a week: tanks that are mostly obsolete, but a great many of them, with their crews and their repair parks. What is given is ground and the initiative. Kleist advances faster than he did, and the Southwestern Front spends the summer fighting on a line that is already behind the one it started from.",
+                "Speculative, and an order that disobeys a directive from Moscow in its first week. The corps are pulled back to the fortified regions on the old frontier, at Novograd-Volynsky and Korosten, and to the line of the Dnieper behind them, giving up Brody, Lutsk and Rovno without a fight and with them any claim that the front tried to stop the panzers at the border. What is kept is most of an armoured force the real front lost in a week. The tanks are mostly obsolete, but there are a great many of them, with their crews and their repair parks. What is given is ground and the initiative. Kleist advances faster than he did, and the Southwestern Front spends the summer fighting on a line that is already behind the one it started from.",
               uncertain: flags.hardMode
                 ? [
                     {
@@ -741,7 +741,7 @@
                       impact: { manpower: 0, fuel: 0, initiative: -2 },
                       next: "smolensk41",
                       outcome:
-                        "The report reaches Moscow before the corps have finished moving. A withdrawal ordered in the teeth of Directive No. 3 reads, to the men who read such reports, as the defeatism the standing order exists to punish, and Pavlov, whose Western Front has already collapsed, is a warning no one needs to be told about. The reprimand is written, not fatal: the war is a week old and the armour is still where you put it. It will be remembered the next time this decision comes up.",
+                        "The report reaches Moscow before the corps have finished moving. A withdrawal ordered in the teeth of Directive No. 3 reads, to the men who read such reports, as the defeatism the standing order exists to punish, and Pavlov, whose Western Front has already collapsed, is a warning no one needs to be told about. The reprimand is written, not fatal. The war is a week old and the armour is still where you put it. It will be remembered the next time this decision comes up.",
                     },
                   ]
                 : undefined,
@@ -755,22 +755,22 @@
           title: "The Salient at Yelnya",
           historicalRecord: true,
           situation:
-            "Since July the Germans have held a salient at Yelnya, a rail and road junction on the Smolensk–Moscow road some three hundred kilometres from the capital, the farthest east they have pushed on the Moscow road. Hitler has sent Guderian's panzers south towards Kiev and told Army Group Centre to hold where it stands, so the salient is held by one corps, XX Corps, with the 10th Panzer Division and the SS Das Reich beside it. Zhukov, relieved as Chief of the General Staff for saying that Kiev should be given up, now commands the Reserve Front, and proposes to use it to clear the salient: the 24th and 43rd Armies, with every gun Stavka can find, attacking on August 30. The argument against is that the Reserve Front is the last army Moscow has, and it is meant to dig in on the Vyazma line, not to fight a week's battle for a railway junction." +
+            "Since July the Germans have held a salient at Yelnya, a rail and road junction on the Smolensk–Moscow road some three hundred kilometres from the capital, the farthest east they have pushed on the Moscow road. Hitler has sent Guderian's panzers south towards Kiev and told Army Group Centre to hold where it stands, so the salient is held by one corps, XX Corps, with the 10th Panzer Division and the SS Das Reich beside it. Zhukov, removed as Chief of the General Staff for saying that Kiev should be given up, now commands the Reserve Front and proposes to use it to clear the salient, with the 24th and 43rd Armies and every gun Stavka can find attacking on 30 August. The argument against is that the Reserve Front is the last army Moscow has, and it is meant to dig in on the Vyazma line, not to fight a week's battle for a railway junction." +
             (flags.brody41 === "withdraw"
-              ? " The armour kept back in June is, for the first time, an argument for striking: there is something to strike with."
+              ? " The armour kept back in June is, for the first time, an argument for striking. There is something to strike with."
               : flags.brody41 === "counterattack"
               ? " The armour that went into the June counterattack is gone, and the Reserve Front would have to do it with infantry and guns."
               : ""),
           choices: [
             {
-              label: "Clear the salient: Zhukov's Reserve Front attacks on August 30",
-              advisor: { name: "Zhukov", position: "A German corps that is made to give up ground once learns that it can be made to, and so does the army that did it, which is worth more than the junction." },
+              label: "Clear the salient: Zhukov's Reserve Front attacks on 30 August",
+              advisor: { name: "Zhukov", position: "A German corps that is made to give up ground once learns that it can be made to, and the army that did it learns the same, which is worth more than the junction." },
               historical: true,
               setFlags: { yelnya41: "strike" },
               impact: { manpower: -1, fuel: 0, initiative: 1 },
               next: "evacuateIndustry41",
               outcome:
-                "What happened. The attack began on August 30 and ran for nine days against XX Corps; by the end of it the Germans had given up the salient. It was the first substantial reverse the Wehrmacht suffered in Barbarossa, and it cost 31,853 Soviet casualties, 10,701 of them killed or missing, against some 23,000 for XX Corps over the month to September 8. The divisions that fought it, the 100th and 127th Rifle Divisions among them, were renamed the 1st and 2nd Guards later that month: the Red Army's first Guards units. The Reserve Front came out of the battle smaller and more confident, and was still in the open when the October offensive broke over it.",
+                "What happened. The attack began on 30 August and ran for nine days against XX Corps; by the end of it the Germans had given up the salient. It was the first substantial reverse the Wehrmacht suffered in Barbarossa, and it cost 31,853 Soviet casualties, 10,701 of them killed or missing, against some 23,000 for XX Corps over the month to 8 September. The divisions that fought it, the 100th and 127th Rifle Divisions among them, were renamed the 1st and 2nd Guards later that month, the Red Army's first Guards units. The Reserve Front came out of the battle smaller and more confident, and was still in the open when the October offensive broke over it.",
             },
             {
               label: "Leave the salient: keep the Reserve Front's armies back and build the Vyazma line",
@@ -779,7 +779,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "evacuateIndustry41",
               outcome:
-                "Speculative. The Reserve Front is left to dig, and the salient is left where it is: XX Corps keeps its forward base on the Moscow road, and the Reserve Front keeps the thirty thousand men the real battle cost it. What the Red Army does not get is its first victory of the war, the one that proved to its own soldiers that a German corps could be made to give up ground, and the Guards designation that came out of it has no battle to come out of. Shaposhnikov's line is a better line for the work, and the October offensive will test it all the same.",
+                "Speculative. The Reserve Front is left to dig, and the salient is left where it is. XX Corps keeps its forward base on the Moscow road, and the Reserve Front keeps the thirty thousand men the real battle cost it. What the Red Army does not get is its first victory of the war, the one that proved to its own soldiers that a German corps could be made to give up ground, and the Guards designation that came out of it has no battle to come out of. Shaposhnikov's line is a better line for the work, and the October offensive will test it all the same.",
             },
           ],
         };
@@ -795,17 +795,17 @@
           // already across the Dnieper far to the south at Kremenchuk and driving north to close
           // the other half of the ring — named here rather than folded silently into "German."
           situation:
-            "The battle around Smolensk is the first real check on the German advance: costly, and not decisive, but it buys weeks German planning did not budget for. Further south, an entire Southwestern Front sits exposed around Kiev as German panzers close on it from two directions at once: Army Group Centre's turning south to envelop rather than pressing on towards Moscow, Army Group South's already across the Dnieper far to the south at Kremenchuk and driving north to meet them. Zhukov has already told Stalin directly that Kiev cannot be held and should be abandoned now, before the trap closes. Stalin's response was to relieve Zhukov of his post as Chief of the General Staff on the spot." +
+            "The battle around Smolensk is the first real check on the German advance. It is costly and not decisive, but it buys weeks that German planning did not allow for. Further south, a whole Southwestern Front sits exposed around Kiev as German panzers close on it from two directions at once. Army Group Centre's armour has turned south to envelop it instead of pressing on to Moscow, and Army Group South's is already across the Dnieper far to the south at Kremenchuk and driving north to meet it. Zhukov has already told Stalin directly that Kiev cannot be held and should be abandoned now, before the trap closes. Stalin's response was to relieve Zhukov of his post as Chief of the General Staff on the spot." +
             (flags.border41 === "hold"
               ? " Zhukov's own argument for abandoning Kiev is the same one this command already overruled once at the border, in June, and it went no better received the second time."
               : flags.border41 === "withdraw"
               ? " This command has already conceded the principle Zhukov is now arguing for at Kiev, that ground traded early is sometimes ground saved later, even if Stalin's answer to hearing it again is the same."
               : "") +
             (flags.forkKievPush
-              ? " Something is different about this axis of advance, and Kiev is the reason: Army Group Centre's panzers never turned south to envelop the Southwestern Front at all: every report has them continuing straight towards Moscow instead, leaving Kiev's fate an open question rather than a foregone one."
+              ? " This axis of advance is different, and Kiev is the reason. Army Group Centre's panzers never turned south to envelop the Southwestern Front. Every report has them still heading straight for Moscow, so Kiev's fate is open and not already settled."
               : "") +
             (flags.hardMode && (flags.suspicion || 0) >= 1
-              ? " Something else is different this time, and it has nothing to do with Kiev: the special section's interest in this headquarters did not end with the border. Obedience was once its own protection. It no longer reads as a guarantee of anything."
+              ? " Something else is different this time, and it has nothing to do with Kiev. The special section's interest in this headquarters did not end at the border. Obedience was once its own protection. It no longer reads as a guarantee of anything."
               : "") +
             // Round 25 (Brody echo): only when the corps were actually thrown in together.
             (flags.brody41 === "counterattack" ? keyBattleEcho("brodyCounterstroke41", flags) : ""),
@@ -818,7 +818,7 @@
               impact: { manpower: -3, fuel: 0, initiative: 0 },
               next: "yelnya41",
                             outcome:
-                "What happened, and among the costliest single decisions of the entire war on either side: over 600,000 Soviet troops were killed or captured when the Kiev pocket closed in September: the largest encirclement in military history. Zhukov's warning was exact and was overruled anyway. The southern front effectively ceases to exist as an organised force for months.",
+                "What happened, and one of the costliest decisions of the war on either side. More than 600,000 Soviet troops were killed or captured when the Kiev pocket closed in September, the largest encirclement in military history. Zhukov's warning was exact and was overruled anyway. The southern front effectively ceases to exist as an organised force for months.",
               uncertain: flags.hardMode && (flags.suspicion || 0) >= 1
                 ? [
                     {
@@ -827,7 +827,7 @@
                       impact: { manpower: -3, fuel: 0, initiative: 0 },
                       next: "yelnya41",
                       outcome:
-                        "What happened, and among the costliest single decisions of the entire war on either side: over 600,000 Soviet troops were killed or captured when the Kiev pocket closed in September: the largest encirclement in military history. Zhukov's warning was exact and was overruled anyway. This time, obedience is enough to survive being right about nothing.",
+                        "What happened, and one of the costliest decisions of the war on either side. More than 600,000 Soviet troops were killed or captured when the Kiev pocket closed in September, the largest encirclement in military history. Zhukov's warning was exact and was overruled anyway. This time, obedience is enough to survive being right about nothing.",
                     },
                     {
                       weight: 6 * (flags.suspicion || 0),
@@ -836,7 +836,7 @@
                       impact: { manpower: 0, fuel: 0, initiative: 0 },
                       next: "END",
                       outcome:
-                        "Obeying the order does not save you. Someone must answer for six hundred thousand men, and an officer already noted for one prior hesitation is a considerably more convenient answer than the strategy itself. Pavlov obeyed too, at Belostok, and was shot for the disaster his obedience helped produce. The apparatus does not require defiance to find a use for you: it only requires a disaster and a name already in the file.",
+                        "Obeying the order does not save you. Someone must answer for six hundred thousand men, and an officer already noted for one prior hesitation is a considerably more convenient answer than the strategy itself. Pavlov obeyed too, at Belostok, and was shot for the disaster his obedience helped produce. The apparatus does not need defiance to find a use for you. It needs only a disaster and a name already in the file.",
                     },
                   ]
                 : undefined,
@@ -849,7 +849,7 @@
               impact: { manpower: 2, fuel: 0, initiative: -1 },
               next: "yelnya41",
                             outcome:
-                "The option Zhukov proposed and was fired for proposing. An early withdrawal saves the bulk of the Southwestern Front's men and equipment, at the cost of Kiev itself and the political admission that Soviet territory can be voluntarily surrendered. It is, by most postwar assessments, the single clearest 'if only' of the entire eastern war's first year.",
+                "The option Zhukov proposed and was fired for proposing. An early withdrawal saves the bulk of the Southwestern Front's men and equipment, at the cost of Kiev itself and the political admission that Soviet territory can be voluntarily surrendered. It is, by most post-war assessments, the single clearest 'if only' of the entire eastern war's first year.",
               uncertain: flags.hardMode
                 ? [
                     {
@@ -858,7 +858,7 @@
                       impact: { manpower: 2, fuel: 0, initiative: 0 },
                       next: "yelnya41",
                       outcome:
-                        "The option Zhukov proposed and was fired for proposing, and this time, being right lands you only in Zhukov's actual chair rather than somewhere worse: relieved of authority over this decision, overruled, but still standing in the room. An early withdrawal saves the bulk of the Southwestern Front's men and equipment, at the cost of Kiev itself and the political admission that Soviet territory can be voluntarily surrendered.",
+                        "Zhukov proposed this and was dismissed for proposing it, and this time being right lands you only where it landed Zhukov. You lose authority over this decision and are overruled, but you are still at the table. An early withdrawal saves the bulk of the Southwestern Front's men and equipment, at the cost of Kiev itself and the political admission that Soviet territory can be voluntarily surrendered.",
                     },
                     {
                       weight: 18 + 5 * (flags.suspicion || 0),
@@ -867,7 +867,7 @@
                       impact: { manpower: 0, fuel: 0, initiative: 0 },
                       next: "END",
                       outcome:
-                        "Zhukov himself was only relieved of his post for making this exact argument: a demotion, not a disappearance. The room you're standing in proves less forgiving. Advising the voluntary surrender of a city bearing the name it bears, however sound the reasoning, is not a position the political apparatus of September 1941 is prepared to hear twice from the same officer.",
+                        "Zhukov himself was only relieved of his post for making this same argument. It was a demotion, not a disappearance. You are not treated so gently. Advising the voluntary surrender of a city bearing the name it bears, however sound the reasoning, is not a position the political apparatus of September 1941 is prepared to hear twice from the same officer.",
                     },
                   ]
                 : undefined,
@@ -878,10 +878,10 @@
         get industrialShortfall42() {
           return {
           date: "LATE 1941",
-          title: "The Gap in the Ledger",
+          title: "The Shortfall in the Urals",
           historicalRecord: false,
           situation:
-            "The choice to spare rail capacity for the front this autumn is already showing its cost: fewer machine tools reached the Urals than the historical evacuation moved, and the replacement tanks and shells the front will need through the winter and into next year's fighting are going to arrive in smaller numbers than they should. Stavka's planners are now working out how to spread a shortage that doesn't go away just because the front held today.",
+            "The choice to keep rail capacity for the front this autumn is already showing its cost. Fewer machine tools reached the Urals than the real evacuation moved, and the replacement tanks and shells the front needs through the winter and into next year will arrive in smaller numbers than they should. Stavka's planners are now working out how to spread a shortage that doesn't go away just because the front held today.",
           choices: [
             {
               label: "Spread what's available thin: every front gets something rather than some fronts getting enough",
@@ -891,7 +891,7 @@
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "leningrad41",
               outcome:
-                "The equitable answer to a genuine shortage: no single front is left with nothing, but no front gets what the historical, fully-evacuated industrial base would have supplied either. Every unit fights at something under full strength through the winter: survivable, broadly, but a drag on the numbers that the fuller evacuation never had to carry.",
+                "It is a fair answer to a real shortage. No single front is left with nothing, but none gets what the fully evacuated industry of the real war would have supplied either. Every unit fights under strength through the winter. It is survivable, broadly, but it is a drag on the numbers that the fuller evacuation never had to carry.",
             },
             {
               label: "Concentrate what's available: fully equip fewer divisions rather than under-equip many",
@@ -900,7 +900,7 @@
               impact: { manpower: -1, fuel: 1, initiative: 0 },
               next: "leningrad41",
               outcome:
-                "The harder-nosed answer: a smaller number of divisions get equipped to genuine full strength, capable of real offensive action, while others make do with considerably less. It is a defensible use of a real shortage, better one hammer than several sticks, at the acknowledged cost of leaving whole sectors of the front thinner than the fuller evacuation would have left them.",
+                "This is the harder choice. Fewer divisions are brought up to real full strength and made fit for offensive action, while the rest make do with much less. It is a defensible use of a real shortage, better one hammer than several sticks, at the acknowledged cost of leaving whole sectors of the front thinner than the fuller evacuation would have left them.",
             },
           ],
           };
@@ -912,9 +912,9 @@
           title: "The Siege of Leningrad",
           historicalRecord: true,
           situation:
-            "German and Finnish forces have closed the ring around Leningrad, cutting every land route into the city. Hitler's directive is explicit: Leningrad is not to be taken by storm but starved and levelled, denying its population even the option of surrender. Some 2.5 million civilians remain inside alongside the garrison. The only way in or out is across Lake Ladoga: a route that will only become a usable ice road once the winter turns hard enough, and cannot come close to feeding the city before then." +
+            "German and Finnish forces have closed the ring around Leningrad, cutting every land route into the city. Hitler's directive is explicit. Leningrad is not to be taken by storm but starved and levelled, denying its population even the option of surrender. Some 2.5 million civilians remain inside alongside the garrison. The only way in or out is across Lake Ladoga. It will not carry an ice road until the winter turns hard, and until then the boats cannot come close to feeding the city." +
             (flags.forkBarbarossaDelay
-              ? " The frontier's uneven opening in June is still being felt this far into the year: whatever it cost the initial advance, this siege line is the one place it plainly hasn't loosened anything."
+              ? " The uneven opening on the frontier in June is still being felt this late in the year. Whatever it cost the first German advance, it has plainly loosened nothing on this siege line."
               : "") +
             (flags.hardMode && (flags.suspicion || 0) >= 1
               ? " The file on this headquarters has not closed. If anything it has thickened, and a command that has already drawn one look from the special section learns to read every subsequent order as a test, whether or not it was meant as one."
@@ -928,7 +928,7 @@
               impact: { manpower: 0, fuel: -1, initiative: 0 },
               next: flags.kiev41 === "withdraw" ? "moscowVyazma41" : "moscowPanic41", // round 13: see moscowVyazma41's own comment
                             outcome:
-                "The city held through 872 days of siege. The first winter alone is estimated to have killed several hundred thousand civilians from cold and starvation, part of a total siege death toll historians place between 800,000 and over a million: overwhelmingly civilian, the deadliest single siege in recorded history. The city never fell, and it held down Army Group North for the rest of the war, a force that never reinforced the drive on Moscow.",
+                "The city held through 872 days of siege. The first winter alone is thought to have killed several hundred thousand civilians from cold and hunger, part of a total death toll for the siege that historians put between 800,000 and over a million. It was the deadliest siege in history, and most of its dead were civilians. The city never fell, and it held down Army Group North for the rest of the war, a force that never reinforced the drive on Moscow.",
               uncertain: flags.hardMode && (flags.suspicion || 0) >= 1
                 ? [
                     {
@@ -946,7 +946,7 @@
                       impact: { manpower: 0, fuel: 0, initiative: 0 },
                       next: "END",
                       outcome:
-                        "The order was followed as written, and it makes no difference. A headquarters already flagged once does not get the benefit of the doubt on the second occasion, whatever it did: the file wants a pattern, and a command that hesitated at the border and now oversees a siege killing hundreds of thousands supplies one, regardless of which orders were whose.",
+                        "The order was followed as written, and it makes no difference. A headquarters already flagged once does not get the benefit of the doubt on the second occasion, whatever it did. The file wants a pattern, and a command that hesitated at the border and now oversees a siege killing hundreds of thousands supplies one, regardless of which orders were whose.",
                     },
                   ]
                 : undefined,
@@ -959,7 +959,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 0 },
               next: flags.kiev41 === "withdraw" ? "moscowVyazma41" : "moscowPanic41", // round 13: see moscowVyazma41's own comment
                             outcome:
-                "An earlier, more aggressive evacuation by small boat and barge before the lake fully freezes, accepting real losses to German air attack, plausibly moves more civilians out before the worst of the first winter, at the cost of transport and escort resources the historical defence used to hold the perimeter instead. No version of this choice escapes the underlying arithmetic of nearly three million people cut off from food; the honest difference is only in how the catastrophe is distributed.",
+                "An earlier, more aggressive evacuation by small boat and barge before the lake fully freezes, accepting real losses to German air attack, plausibly moves more civilians out before the worst of the first winter, at the cost of transport and escort resources the historical defence used to hold the perimeter instead. No version of this choice escapes the fact of nearly three million people cut off from food, and the only difference is in how the catastrophe is shared out.",
               uncertain: flags.hardMode
                 ? [
                     {
@@ -968,7 +968,7 @@
                       impact: { manpower: -1, fuel: 0, initiative: 0 },
                       next: flags.kiev41 === "withdraw" ? "moscowVyazma41" : "moscowPanic41", // round 13: see moscowVyazma41's own comment
                       outcome:
-                        "An earlier, more aggressive evacuation across Lake Ladoga plausibly moves more civilians out before the worst of the first winter. The order goes into a file somewhere, alongside a note about the officer who proposed prioritising evacuation over holding: a note that, this time, goes no further.",
+                        "An earlier, more aggressive evacuation across Lake Ladoga plausibly moves more civilians out before the worst of the first winter. The order goes into a file somewhere, with a note about the officer who proposed putting evacuation before holding. This time the note goes no further.",
                     },
                     {
                       weight: 10 + 5 * (flags.suspicion || 0),
@@ -991,26 +991,26 @@
           title: "The Factories Go East",
           historicalRecord: true,
           situation:
-            "Behind the collapsing front, one of the war's least famous decisive operations is already underway: the physical evacuation of Soviet industry (whole factories, machine tools, and workers) onto flatcars and east beyond the Urals, out of the invader's reach. The scale defies the usual language: over 1,500 major enterprises and some ten million people will move before winter. Every train carrying a dismantled tank plant east is a train not carrying ammunition west, on a rail network already breaking under the weight of the retreat. The choice is brutal arithmetic about which year of the war matters more.",
+            "Behind the collapsing front, one of the least famous decisive operations of the war is already under way. Whole factories, with their machine tools and their workers, are being loaded onto flatcars and sent east to the Urals and beyond, out of the invader's reach. The numbers are hard to take in. More than 1,500 large enterprises and some ten million people are to move before winter. Every train carrying a dismantled tank plant east is a train not carrying ammunition west, on a rail network already breaking under the weight of the retreat. The choice is a brutal one about which year of the war matters more.",
           choices: [
             {
               label: "Full priority to the evacuation: strip rail capacity from the front to move industry east",
-              advisor: { name: "Voznesensky", position: "The front is losing a battle, but if the factories stay west of the Volga the arithmetic of the entire war is lost, so trains are needed for the machines." },
+              advisor: { name: "Voznesensky", position: "The front is losing a battle, but if the factories stay west of the Volga the whole war is lost, so the trains are needed for the machines." },
               historical: true,
               setFlags: { evacIndustry: "full" },
               impact: { manpower: -1, fuel: -1, initiative: 0 },
               next: "leningrad41",
               outcome:
-                "What happened, and arguably the most consequential logistical decision of the war. The evacuated plants were reassembled in the Urals and Siberia, some producing tanks within weeks of arrival, under open sky before the walls went up around them. They became the industrial base that decisively out-produced Germany from 1942 onward. The front paid for it in the short term with everything the diverted trains didn't carry.",
+                "What happened, and perhaps the most consequential decision about supply in the whole war. The evacuated plants were reassembled in the Urals and Siberia, some producing tanks within weeks of arrival, under open sky before the walls went up around them. They became the industrial base that decisively out-produced Germany from 1942 onward. The front paid for it in the short term with everything the diverted trains didn't carry.",
             },
             {
               label: "The front comes first: evacuate only what the fighting can spare",
-              advisor: { name: "Timoshenko", position: "There will be no 1943 arithmetic if the 1941 front dissolves for want of shells, since factories can be rebuilt and a collapsed front cannot." },
+              advisor: { name: "Timoshenko", position: "There will be no 1943 to plan for if the front of 1941 dissolves for want of shells, since factories can be rebuilt and a collapsed front cannot." },
               setFlags: { evacIndustry: "partial" },
               impact: { manpower: 1, fuel: 1, initiative: 0 },
               next: "industrialShortfall42",
               outcome:
-                "Prioritising front supply eases the immediate crisis (more shells, more fuel, more units moved where they're needed this autumn) at the cost of industrial capacity captured or destroyed that the historical evacuation saved. The bill arrives in 1942 and never stops arriving: every tank not built in the Urals is a gap the later years will feel.",
+                "Prioritising front supply eases the immediate crisis (more shells, more fuel, more units moved where they're needed this autumn) at the cost of industrial capacity captured or destroyed that the historical evacuation saved. The bill arrives in 1942 and never stops arriving. Every tank not built in the Urals is a gap the later years will feel.",
             },
           ],
         };
@@ -1039,7 +1039,7 @@
           title: "The Reserve Kiev Bought",
           historicalRecord: false,
           situation:
-            "German spearheads have broken through at Vyazma: the same breakthrough that, in the historical record, is the trigger for the October 16 government panic in Moscow. This time the picture at Stavka's own map table is different: the Southwestern Front, withdrawn from Kiev before the historical encirclement ever closed it, still exists as an organised force. It isn't enough army to close the Vyazma gap outright on its own, but it's a real reserve, one the historical defence of Moscow never had this early in October, and the question Stavka faces is what an intact reserve this early is for.",
+            "German spearheads have broken through at Vyazma. In the real war, this is the breakthrough that set off the government panic in Moscow on 16 October. This time the picture on Stavka's map is different. The Southwestern Front, withdrawn from Kiev before the real encirclement could close, still exists as an organised force. It isn't enough army to close the Vyazma gap outright on its own, but it's a real reserve, one the historical defence of Moscow never had this early in October, and the question Stavka faces is what an intact reserve this early is for.",
           choices: [
             {
               label: "Commit the Southwestern survivors now: close the Vyazma gap before it widens further",
@@ -1048,30 +1048,30 @@
               impact: { manpower: 1, fuel: 0, initiative: 1 },
               next: "moscowDefense41",
               outcome:
-                "A reasoned projection, not a rerun of anything in the record: committed immediately, the preserved Southwestern divisions narrow the Vyazma gap enough that the breakthrough never reaches the scale that triggered the historical government panic in the first place. There is no dramatic evacuation crisis to manage here, no train standing ready with its steam up: a real division of practical, unglamorous soldiering, the kind of thing an intact reserve is supposed to make possible. What it doesn't do is leave anything banked for December.",
+                "Speculative, and not a repeat of anything in the record. Committed at once, the Southwestern divisions that were kept back narrow the Vyazma gap enough that the breakthrough never grows to the size that set off the government's panic in the real war. There is no dramatic evacuation crisis to manage here and no train standing by with steam up, only practical, unglamorous soldiering, the kind of thing an intact reserve is supposed to make possible. What it does not do is leave anything in hand for December.",
             },
             {
-              label: "Hold them back: bank the reserve for a winter counteroffensive with more behind it than history's version had",
-              advisor: { name: "Zhukov", position: "Vyazma will cost ground either way. Spend this reserve closing the gap and it is gone, while holding it makes the difference in six weeks between driving them back and merely stopping them." },
+              label: "Hold them back: keep the reserve for a winter counter-offensive with more behind it than the real one had",
+              advisor: { name: "Zhukov", position: "Vyazma will cost ground whatever is decided. Spend this reserve closing the gap and it is gone, while holding it makes the difference in six weeks between driving them back and merely stopping them." },
               setFlags: { moscowPanic: "stay", reserveCommitment41: "hold" },
               impact: { manpower: -1, fuel: 0, initiative: 0 },
               next: "moscowDefense41",
               outcome:
-                "The harder-nerved bet: the Vyazma gap is left to the historical defence's own thinner October resources to manage, at a real cost in ground and casualties the immediate commitment above would have avoided. What survives the wait is a reserve larger than the historical Far Eastern divisions alone: whatever December's counteroffensive does with it, it does with more than history's version had to work with.",
+                "This takes the harder risk. The Vyazma gap is left to the thinner October resources of the real defence, at a cost in ground and casualties that committing the reserve at once would have avoided. What survives the wait is a reserve larger than the Far Eastern divisions alone, and whatever the December counter-offensive does with it, it has more to work with than the real one did.",
               uncertain: [
                 {
                   weight: 70,
                   title: "The gap holds, barely, without them",
                   impact: { manpower: -1, fuel: 0, initiative: 0 },
                   outcome:
-                    "The thinner October line holds through the worst of it: barely, and at a cost the preserved reserve could have prevented had it been spent here instead of banked. Whether the bet on December was worth it is a question December's own answer hasn't written yet.",
+                    "The thinner October line holds through the worst of it, but only just, and at a cost the reserve could have prevented if it had been spent here instead of kept back. Whether holding back for December was worth it will not be known until December.",
                 },
                 {
                   weight: 30,
                   title: "The gap very nearly doesn't",
                   impact: { manpower: -2, fuel: 0, initiative: -1 },
                   outcome:
-                    "The October line comes closer to real collapse than the historical record's own version ever did: the reserve that could have closed this gap is sitting in the rear, banked for a battle that hasn't happened yet. It holds, in the end, on very little more than the same overextension and exhaustion that saved it historically. Whether banking the reserve was worth this is, again, December's question to answer.",
+                    "The October line comes closer to real collapse than it did in the real war. The reserve that could have closed this gap is sitting in the rear, kept for a battle that has not happened yet. It holds on very little more than the overextension and exhaustion that saved it in the real war. Whether keeping the reserve back was worth this is, again, for December to answer.",
                 },
               ],
             },
@@ -1084,29 +1084,29 @@
           title: "The Moscow Panic",
           historicalRecord: true,
           situation:
-            "German spearheads have broken through at Vyazma, and for one day, October 16, the Soviet capital comes closer to collapse from within than the enemy ever forces from without. Government ministries burn documents; the rail stations mob with fleeing officials; NKVD order in parts of the city briefly lapses. The government has formally decided to evacuate to Kuibyshev. The question that history turned on was narrower: does Stalin himself go, with everything his departure would tell the city, the army, and the world?" +
+            "German spearheads have broken through at Vyazma, and for one day, 16 October, the Soviet capital comes closer to collapse from within than the enemy ever forces from without. Government ministries burn documents; the rail stations mob with fleeing officials; NKVD order in parts of the city briefly lapses. The government has formally decided to evacuate to Kuibyshev. What the real war turned on was narrower. Does Stalin himself go, with everything his going would tell the city, the army and the world?" +
             (flags.forkKievPush
               ? " Without the historical Kiev diversion to slow Army Group Centre down over the late summer, the spearheads that broke through at Vyazma arrived considerably sooner than the historical schedule ever allowed for, which is most of why today's panic reaches as far into the government as it does."
               : ""),
           choices: [
             {
               label: "Stalin stays in Moscow: the announcement itself is the weapon",
-              advisor: { name: "Stalin", position: "Boarding that train means Moscow is already German, so he will be at the parade on November 7 in this city, and the radio will say so." },
+              advisor: { name: "Stalin", position: "Boarding that train means Moscow is already German, so he will be at the parade on 7 November in this city, and the radio will say so." },
               historical: true,
               setFlags: { moscowPanic: "stay" },
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "moscowDefense41",
               outcome:
-                "The announcement that Stalin remained (capped by the November 7 Revolution Day parade, troops marching through Red Square directly to the front line) is credited by most historians with breaking the panic within days. Whatever else is true of the man, the decision to visibly stay was among the most effective single acts of the Soviet war. The NKVD restored order in the city under martial law, shooting looters and deserters on the spot.",
+                "The announcement that Stalin remained (capped by the 7 November Revolution Day parade, troops marching through Red Square directly to the front line) is credited by most historians with breaking the panic within days. Whatever else is true of the man, the decision to visibly stay was among the most effective single acts of the Soviet war. The NKVD restored order in the city under martial law, shooting looters and deserters on the spot.",
             },
             {
               label: "The government evacuates in full, Stalin included: continuity of command over symbolism",
-              advisor: { name: "Molotov", position: "Governments that are captured get no credit for symbolism, and Kuibyshev exists precisely for this moment." },
+              advisor: { name: "Molotov", position: "Governments that are captured get no credit for symbolism, and Kuibyshev exists for exactly this moment." },
               setFlags: { moscowPanic: "left" },
               impact: { manpower: -2, fuel: 0, initiative: 0 },
               next: "moscowDefense41",
               outcome:
-                "A plausible projection of the decision Stalin's own train stood ready for: it waited, steam up, while he decided: a full evacuation is the administratively sound choice and the psychologically catastrophic one. The capital's defence continues under Zhukov regardless, but the panic that history's version broke in days runs deeper and longer here, and every soldier holding the Mozhaisk line does so knowing the government did not believe the line would hold.",
+                "Speculative, though Stalin's own train stood ready for it, steam up, while he decided. A full evacuation is sound administration and a disaster for morale. Zhukov's defence of the capital continues, but the panic that historically broke within days runs deeper and lasts longer, and every soldier on the Mozhaisk line knows the government did not believe the line would hold.",
             },
           ],
         };
@@ -1117,7 +1117,7 @@
           title: "The Special Section",
           historicalRecord: false,
           situation:
-            "A visit that is not on your calendar: the front's Special Section (the NKVD's presence inside the army, the organ that will later be named SMERSH) has a file open on one of your best divisional commanders. In October his division retreated eleven kilometers without written orders; it is also the reason the division still exists, and for half your line's stability since. The special section officer across the desk is not asking whether the retreat was correct. He is asking for your assessment of the commander's political reliability, and both of you know the assessment is the verdict.",
+            "An unannounced visit. The front's Special Section, the NKVD's arm inside the army and later to become SMERSH, has opened a file on one of your best divisional commanders. In October his division retreated eleven kilometres without written orders; it is also the reason the division still exists, and for half your line's stability since. The special section officer across the desk is not asking whether the retreat was correct. He is asking for your assessment of the commander's political reliability, and both of you know the assessment is the verdict.",
           choices: [
             {
               label: "Give them what the file needs: the commander's war is over, yours continues",
@@ -1127,7 +1127,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 0 },
               next: flags.moscow41 === "counteroffensive" ? "winterGeneral42" : "lendLease42",
               outcome:
-                "The signature is small, as promised. The commander is recalled within the week and your own file grows correspondingly thinner: the apparatus remembers cooperation, and forgets it as fast as it stops being offered. The division fights on under a replacement who has learned the only lesson this transaction teaches: eleven kilometres of survivable retreat is worth less than one page of political reliability. Your line is politically secure and militarily dumber, in precisely that order.",
+                "The signature is a small one, as promised. The commander is recalled within the week, and your own file gets thinner. The apparatus remembers cooperation, and forgets it as soon as it stops. The division fights on under a replacement who has learned what this teaches. Eleven kilometres of retreat that keeps men alive count for less than one page of political reliability. Your line is politically secure and militarily worse, in that order.",
             },
             {
               label: "Defend him on the record: the retreat saved the division and your assessment says so",
@@ -1137,7 +1137,7 @@
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: flags.moscow41 === "counteroffensive" ? "winterGeneral42" : "lendLease42",
               outcome:
-                "The assessment goes in as written: the retreat was militarily correct and the commander is among the front's best. The special section officer thanks you without warmth and closes the file without comment: his file. Somewhere, yours acquires a page. The commander keeps his division, the division keeps its judgment, and the front is stronger for a decision whose full price, if there is one, will be presented later, without an itemised bill.",
+                "The assessment goes in as written. The retreat was militarily correct and the commander is among the front's best. The special section officer thanks you without warmth and closes his file without comment. Somewhere, yours acquires a page. The commander keeps his division, the division keeps its judgment, and the front is stronger for a decision whose full price, if there is one, will be presented later, without an itemised bill.",
             },
           ],
         };
@@ -1148,7 +1148,7 @@
           title: "The Lifeline Routes",
           historicalRecord: true,
           situation:
-            "American and British aid, the trucks, aviation fuel, rail stock and food the Soviet war economy is shortest of, flows along two main routes. The Arctic convoys to Murmansk are fast, but run a gauntlet of German aircraft and U-boats based in Norway. The Persian Corridor through Iran is safe, but slow and still being built. Moscow's pressure on the Western Allies is constant: more, faster, whatever the losses. The question on the Soviet side of the ledger is which route to stake the year's planning on." +
+            "American and British aid, the trucks, aviation fuel, rail stock and food the Soviet war economy is shortest of, flows along two main routes. The Arctic convoys to Murmansk are fast, but run a gauntlet of German aircraft and U-boats based in Norway. The Persian Corridor through Iran is safe, but slow and still being built. Moscow presses the Western Allies constantly for more, faster, whatever the losses. On the Soviet side, the year's planning has to be built on one route or the other." +
             // Round 21 (Moscow echo): only when the player actually fought the December battle.
             (flags.moscow41 === "counteroffensive"
               ? (flags.moscow41Result === "spent" ? " The winter's blow before Moscow gained ground and no more, and the army that fought it is short of everything the convoys bring." : "") + keyBattleEcho("moscow41", flags)
@@ -1169,14 +1169,14 @@
                   title: "The convoys get through",
                   impact: { manpower: 0, fuel: 1, initiative: 1 },
                   outcome:
-                    "Substantially the historical pattern outside its worst month: most Arctic convoys arrived, and the aid mattered enormously: Soviet accounts after the archives opened acknowledge what wartime propaganda minimised, that Lend-Lease trucks, rail stock, and aviation fuel were load-bearing elements of every offensive from Stalingrad onward. The Arctic route stays open at a cost in ships and sailors that the tonnage delivered justified, and delivered on the timetable Mikoyan argued for.",
+                    "Largely what happened outside the worst month. Most Arctic convoys arrived, and the aid mattered enormously. Soviet accounts written after the archives opened admit what wartime propaganda played down, that Lend-Lease trucks, rolling stock and aviation fuel carried real weight in every offensive from Stalingrad on. The Arctic route stays open, the tonnage delivered justifies its cost in ships and sailors, and it arrives on the timetable Mikoyan argued for.",
                 },
                 {
                   weight: 30,
                   title: "A PQ17 summer",
                   impact: { manpower: 0, fuel: -1, initiative: 0 },
                   outcome:
-                    "The route at its historical worst: a scattered convoy costs two-thirds of its ships and stops Arctic sailings for months, just as the southern front needs everything. So it went with PQ17 in July 1942, ordered to disperse against a battleship threat that never came, then destroyed piecemeal by aircraft and U-boats. The Persian Corridor's slow build-out suddenly looks less like a hedge and more like the plan.",
+                    "This is the route at its worst, as it was in the real war. A scattered convoy loses two-thirds of its ships, and Arctic sailings stop for months, just when the southern front needs everything. So it went with PQ17 in July 1942, ordered to disperse against a battleship threat that never came, then destroyed piecemeal by aircraft and U-boats. The Persian Corridor's slow build-out suddenly looks less like a hedge and more like the plan.",
                 },
               ],
             },
@@ -1187,7 +1187,7 @@
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "kharkov42",
               outcome:
-                "One considered account of the rebalancing that history performed gradually anyway: by 1943 the Persian Corridor carried more tonnage than the Arctic ever had. Doing it a year early trades 1942 deliveries for 1943 reliability: safer, larger, later. The front's hardest year feels the difference in every quartermaster's ledger before the compensation arrives.",
+                "A modelled alternative. The real war made the same shift gradually, and by 1943 the Persian Corridor was carrying more than the Arctic route. Doing it a year early swaps deliveries in 1942 for a safer, larger flow that comes later. In the front's hardest year every quartermaster feels the difference before the compensation arrives.",
             },
           ],
         };
@@ -1208,14 +1208,14 @@
           historicalRecord: true,
           directive: true,
           situation:
-            "The December counteroffensive has thrown Army Group Centre back from Moscow by as much as 300 kilometres in places, and the Germans have stopped retreating mainly because Hitler has forbidden it. On January 5 Stalin tells a Stavka meeting what he wants next: a general offensive from Lake Ladoga to the Black Sea, every front attacking at once so the Germans have no time to dig in. Zhukov argues for the opposite: the Western axis is where conditions are most favourable and the Soviet reserves are strongest, so put everything there. Voznesensky, who runs the war economy, warns that the supplies do not exist to feed offensives everywhere at once. Stalin answers that Voznesensky is always finding difficulties; the front commanders, in fact, already have their directives. What is left to decide is whether the order goes out as written." +
+            "The December counteroffensive has thrown Army Group Centre back from Moscow by as much as 300 kilometres in places, and the Germans have stopped retreating mainly because Hitler has forbidden it. On 5 January Stalin tells a Stavka meeting what he wants next. It is a general offensive from Lake Ladoga to the Black Sea, with every front attacking at once so that the Germans have no time to dig in. Zhukov argues for the opposite. The Western axis is where conditions are most favourable and the Soviet reserves are strongest, so put everything there. Voznesensky, who runs the war economy, warns that the supplies do not exist to feed offensives everywhere at once. Stalin answers that Voznesensky is always finding difficulties; the front commanders, in fact, already have their directives. What is left to decide is whether the order goes out as written." +
             (flags.moscow41Result === "spent"
-              ? " The December blow gained ground and no more, and what it left is thin: a concentration of the whole reserve in one place is a plan for an army that has a reserve."
+              ? " The December blow gained ground and no more, and it left little behind. Concentrating the whole reserve in one place is a plan for an army that still has a reserve."
               : flags.reserveCommitment41 === "hold" || flags.armourBanked41
-              ? " This time there is a reserve to argue about: the force banked in the autumn is still intact, and it is the one thing in the room that Zhukov's plan and Stalin's both want."
+              ? " This time there is a reserve to argue about. The force saved in the autumn is still intact, and it is the one thing at this conference that Zhukov's plan and Stalin's both want."
               : "") +
             (flags.hardMode && (flags.suspicion || 0) >= 2
-              ? " Your file is thicker than it was in June, and the room knows it: Zhukov's argument will be heard, and so will the way you vote on it."
+              ? " Your file is thicker than it was in June, and everyone at the table knows it. Zhukov's argument will be heard, and so will the way you vote on it."
               : ""),
           choices: [
             {
@@ -1243,7 +1243,7 @@
               impact: { manpower: -1, fuel: -1, initiative: 1 },
               next: "rzhevVyazma42",
               outcome:
-                "Speculative. The plan Stalin proposed is not given up easily, and the version that goes out is Zhukov's: the Kalinin and Western Fronts get the reserve armies, the heavy guns, the airborne corps and the first call on the railways, and the other fronts are told to hold what they have. The offensives on the Volkhov and in the Crimea are cancelled before most of them are acted on. What this gives the centre is what no front had in the real winter, a weight behind the blow. What it takes is the other operations, and with them the argument that Stalin was right about all of them.",
+                "Speculative. Stalin does not give up his plan easily, but the version that goes out is Zhukov's. The Kalinin and Western Fronts get the reserve armies, the heavy guns, the airborne corps and first call on the railways, and the other fronts are told to hold what they have. The offensives on the Volkhov and in the Crimea are cancelled before most of them are acted on. What this gives the centre is what no front had in the real winter, a weight behind the blow. What it takes is the other operations, and with them the argument that Stalin was right about all of them.",
             },
             {
               label: "Stop where the line stands: rebuild the armies and keep the reserve for the spring",
@@ -1253,7 +1253,7 @@
               impact: { manpower: 1, fuel: 1, initiative: -1 },
               next: "lendLease42",
               outcome:
-                "Speculative. The line is held where the December blow left it, and the front commanders' directives are recalled before most have been acted on. The armies keep the casualties the winter would have cost them: the Rzhev–Vyazma operation alone cost about 600,000 men in the real January to April. What is given up is the ground the offensive would have taken, which in the centre was ground the Germans took back, and the one thing Stalin feared the pause would give the enemy, time. Hitler's order to hold has kept Army Group Centre together, and a German army left to dig in through January and February builds the Rzhev salient into a fortress.",
+                "Speculative. The line is held where the December blow left it, and the front commanders' directives are recalled before most have been acted on. The armies keep the men the winter would have cost them. In the real war the Rzhev–Vyazma operation alone cost nearly 780,000 casualties between January and April. What is given up is the ground the offensive would have taken, which in the centre was ground the Germans took back, and the one thing Stalin feared the pause would give the enemy, time. Hitler's order to hold has kept Army Group Centre together, and a German army left to dig in through January and February builds the Rzhev salient into a fortress.",
             },
           ],
         };
@@ -1272,12 +1272,12 @@
           title: "The Pincers at Vyazma",
           historicalRecord: false,
           situation:
-            "With the general offensive cancelled, the Western and Kalinin Fronts have what no front had in the real winter: nearly the whole of Stavka's reserve, the heavy guns, the airborne corps and the first call on the railways. The plan is the one that was drawn: the Kalinin Front's armies break through from the north, the Western Front's from the south, and the two meet at Vyazma, well behind the German front, cutting off the Ninth Army and the rest of Army Group Centre's forces in the bulge. By the end of January the cavalry riding with the 22nd, 29th and 39th Armies has gone 110 kilometres into the German flank, as it did in the real winter, and the question is how to close the ring behind it. Belov's Guards cavalry corps, the 33rd Army and an airborne corps are already in the German rear, or can be sent there." +
+            "With the general offensive cancelled, the Western and Kalinin Fronts have nearly the whole of Stavka's reserve, the heavy guns, the airborne corps and first call on the railways. No front had that much in the real winter. The plan is the one that was drawn up. The Kalinin Front's armies break through from the north and the Western Front's from the south, and the two meet at Vyazma, well behind the German front, cutting off the Ninth Army and the rest of Army Group Centre's forces in the bulge. By the end of January the cavalry riding with the 22nd, 29th and 39th Armies has gone 110 kilometres into the German flank, as it did in the real winter, and the ring now has to be closed behind it. Belov's Guards cavalry corps, the 33rd Army and an airborne corps are already in the German rear, or can be sent there." +
             (bonus >= 14
-              ? " What was banked in the summer and autumn is on the table now, and it shows: there are tanks, reserves and a front that is not already spent."
+              ? " What was saved in the summer and autumn is available now, and it shows. There are tanks, there are reserves, and the front is not already spent."
               : bonus >= 6
-              ? " Some of what was banked earlier is still in hand, which the real winter's armies would have given a good deal for."
-              : " Little was banked earlier, and it shows in the rear: this is a blow made with what the winter left, and the winter did not leave much."),
+              ? " Some of what was kept back earlier is still in hand, and the armies of the real winter would have given a good deal for it."
+              : " Little was kept back earlier, and it shows in the rear. This is a blow made with what the winter left, and the winter did not leave much."),
           choices: [
             {
               label: "Send the cavalry and the airborne corps ahead to hold the Vyazma highway, and close the ring behind them",
@@ -1305,7 +1305,7 @@
                 id: "rzhevVyazma42",
                 title: "Order of Battle: The Pincers at Vyazma",
                 flavor:
-                  "The general offensive has been cancelled, and the Kalinin and Western Fronts have what no front had in the real winter: nearly all of the reserve, the heavy guns, the airborne corps and the first call on the railways. The plan is two pincers meeting at Vyazma, well behind the German front. What it needs, and has never had, is the weight to keep the corridor open behind the horsemen for as long as it takes the pincers to close. What's decided here is where that weight goes: how much into the armies that must break the line and widen the gap, how much into the cavalry riding ahead, how much into the airborne corps that has to hold the highway and the railway, and how much into keeping all of them supplied by road, rail and air through a Russian January.",
+                  "The general offensive has been cancelled, and the Kalinin and Western Fronts have what no front had in the real winter. They hold nearly all of the reserve, the heavy guns, the airborne corps and the first call on the railways. The plan is two pincers meeting at Vyazma, well behind the German front. What it needs, and has never had, is the weight to keep the corridor open behind the horsemen for as long as it takes the pincers to close. That weight has to be divided between the armies that must break the line and widen the gap, the cavalry riding ahead, the airborne corps that has to hold the highway and the railway, and the work of keeping all of them supplied by road, rail and air through a Russian January.",
                 categories: [
                   { id: "armies", name: "Pincer Armies", meter: "manpower" },
                   { id: "cavalry", name: "Cavalry Corps", meter: "initiative" },
@@ -1347,7 +1347,7 @@
                   },
                 },
                 // Round 23: orders from above in the campaign's hard mode (modeled, not documented).
-                hardRule: { text: "Stavka's order is that no ground won behind the German line is to be given up: nothing falls back, whatever the corridor looks like.", noGiveGround: true },
+                hardRule: { text: "Stavka's order is that no ground won behind the German line is to be given up. Nothing falls back, whatever the corridor looks like.", noGiveGround: true },
                 conditions: "Deep winter in the forests and marshes between Rzhev and Vyazma, with few roads and none good, and the thaw still two months off.",
                 terrainModifiers: { supply: 0.9, airborne: 0.9 },
                 terrainNotes: { supply: "forest tracks under snow", airborne: "drop zones in deep forest and cold" },
@@ -1421,7 +1421,7 @@
                     "A transport aircraft banks over the forest, and men go out of the door into the cold.",
                     "A group of paratroopers lands miles from its drop zone and begins to march.",
                     "A TB-3 goes down in flames over the German lines.",
-                    "Paratroopers gather on a frozen lake and are counted: fewer than the manifest said.",
+                    "Paratroopers gather on a frozen lake and are counted. There are fewer than the manifest said.",
                     "A paratroop company reaches the Vyazma highway and mines the road.",
                   ],
                   supply: [
@@ -1481,7 +1481,7 @@
                   impact: { manpower: -1, fuel: -1, initiative: 3 },
                   next: "smolenskThaw42",
                   outcome:
-                    "Speculative. The cavalry hold the highway, the airborne corps hold the railway, and the 33rd Army, with more behind it than in the real winter, keeps its supply line open long enough for the Kalinin Front's armies to come down from the north and meet it near Vyazma. The German Ninth Army and part of the Fourth are cut off in the Rzhev–Vyazma bulge with Hitler's order that no one retreats still in force. It is the winter the Red Army was always imagined to have had: the Germans no longer hold a salient pointed at Moscow, because its base has been cut. What it costs is the usual price of a deep operation in January. The cavalry and the airborne corps are very far from help, and some of them will not come back.",
+                    "Speculative. The cavalry hold the highway, the airborne corps hold the railway, and the 33rd Army, with more behind it than in the real winter, keeps its supply line open long enough for the Kalinin Front's armies to come down from the north and meet it near Vyazma. The German Ninth Army and part of the Fourth are cut off in the Rzhev–Vyazma bulge with Hitler's order that no one retreats still in force. It is the winter the Red Army was always imagined to have had. The Germans no longer hold a salient pointed at Moscow, because its base has been cut. What it costs is the usual price of a deep operation in January. The cavalry and the airborne corps are very far from help, and some of them will not come back.",
                 },
                 {
                   weight: 100 - wholePocket,
@@ -1490,7 +1490,7 @@
                   impact: { manpower: -3, fuel: -1, initiative: -1 },
                   next: "lendLease42",
                   outcome:
-                    "Speculative, and close to the real winter. The cavalry and the airborne corps hold the highway for as long as they can and the ring does not close behind them: the Germans' shorter lines bring up the divisions to keep the corridor open, supplies for the 33rd Army fail, and the units sent ahead are cut off themselves, as the real ones were. Model's counterattack comes in the summer and finishes what the winter started. The reserve was concentrated, and it was still not enough for what the plan asked of it.",
+                    "Speculative, and close to the real winter. The cavalry and the airborne corps hold the highway for as long as they can, but the ring does not close behind them. On their shorter lines the Germans bring up the divisions to keep the corridor open, supplies for the 33rd Army fail, and the units sent ahead are cut off themselves, as the real ones were. Model's counterattack comes in the summer and finishes what the winter started. The reserve was concentrated, and it was still not enough for what the plan asked of it.",
                 },
               ],
             },
@@ -1517,7 +1517,7 @@
                   impact: { manpower: -1, fuel: 0, initiative: 1 },
                   next: "lendLease42",
                   outcome:
-                    "Speculative. The railway is cut and the salient is pushed back toward Rzhev instead of being cut off at its base. The Germans give up the western edge of it in good order; the Ninth Army keeps its shape, and a smaller salient stays on the road to Moscow. It is the winter's result the real Stavka would have taken: ground gained, an army intact on both sides, and nothing decided.",
+                    "Speculative. The railway is cut and the salient is pushed back towards Rzhev instead of being cut off at its base. The Germans give up the western edge of it in good order; the Ninth Army keeps its shape, and a smaller salient stays on the road to Moscow. It is a result the real Stavka would have taken for the winter, with ground gained, both armies intact, and nothing decided.",
                 },
                 {
                   weight: Math.max(5, 100 - slowPocket - Math.max(5, 55 - Math.round(bonus / 4))),
@@ -1578,7 +1578,7 @@
               impact: { manpower: 1, fuel: 1, initiative: -1 },
               next: "lendLease42",
               outcome:
-                "Speculative. The front stops at Vyazma and the upper Dnieper, the railways are relaid before the thaw closes the roads, and the armies spend April and May getting their guns, fuel and replacements forward. Smolensk is left to the Germans for the time being, with a stronger line than they had before but no longer a salient pointed at Moscow. What the pause costs is time: Army Group Centre has a spring to rebuild in, and the German summer offensive will not be aimed at a front that has not been broken.",
+                "Speculative. The front stops at Vyazma and the upper Dnieper, the railways are relaid before the thaw closes the roads, and the armies spend April and May getting their guns, fuel and replacements forward. Smolensk is left to the Germans for the time being, with a stronger line than they had before but no longer a salient pointed at Moscow. The pause costs time. Army Group Centre gets a spring to rebuild in, and the German summer offensive will not be aimed at a front that has not been broken.",
             },
           ],
         };
@@ -1589,7 +1589,7 @@
           title: "The Barvenkovo Salient",
           historicalRecord: true,
           situation:
-            "South of Kharkov, the winter fighting left the Southwestern Front holding a long salient around Izyum and Barvenkovo. Timoshenko, with Khrushchev as his political commissar and Bagramyan as his chief of staff, proposes to use it as the springboard for a spring offensive: retake Kharkov and drive on towards Poltava, Pavlograd and Sinelnikovo. Stalin has approved it. What the front's planners know is that the Germans are concentrating around the salient. What they do not know is that the German plan, Operation Fredericus, is to cut it off at the neck, with Kleist's First Panzer Army from the south and Paulus's Sixth Army from the north, and that its date is within days of the Soviet start." +
+            "South of Kharkov, the winter fighting left the Southwestern Front holding a long salient around Izyum and Barvenkovo. Timoshenko, with Khrushchev as his political commissar and Bagramyan as his chief of staff, proposes to use it as the springboard for a spring offensive to retake Kharkov and drive on towards Poltava, Pavlograd and Sinelnikovo. Stalin has approved it. What the front's planners know is that the Germans are concentrating around the salient. What they do not know is that the German plan, Operation Fredericus, is to cut it off at the neck, with Kleist's First Panzer Army from the south and Paulus's Sixth Army from the north, and that its date is within days of the Soviet start." +
             (flags.winter42 === "general"
               ? " The winter's general offensive has left the front's reserves thinner than the plan for this one assumes."
               : flags.winter42 === "pause"
@@ -1599,24 +1599,24 @@
               : ""),
           choices: [
             {
-              label: "Launch the offensive on May 12, as Timoshenko proposes",
+              label: "Launch the offensive on 12 May, as Timoshenko proposes",
               advisor: { name: "Timoshenko", position: "The salient is the best springboard on the southern front, and an army that waits inside it lets the Germans choose the day, so he would strike first and take Kharkov." },
               historical: true,
               setFlags: { kharkov42: "attack" },
               impact: { manpower: -2, fuel: -1, initiative: -1 },
               next: "order227_42",
               outcome:
-                "What happened. The Southwestern Front attacked on May 12 and made ground towards Kharkov for five days. On the 17th Kleist's First Panzer Army struck the southern shoulder of the salient. On the 18th Vasilevsky, speaking for the General Staff, urged Stalin to halt the offensive and pull back, and Stalin refused. By May 28 the front had lost 277,190 men, 170,958 of them killed, missing or captured, along with some 1,250 tanks and about 2,000 guns and howitzers, against German losses of perhaps 20,000 to 30,000 men and 108 tanks. Case Blue began on June 28 against a southern front without its reserves.",
+                "What happened. The Southwestern Front attacked on 12 May and made ground towards Kharkov for five days. On the 17th Kleist's First Panzer Army struck the southern shoulder of the salient. On the 18th Vasilevsky, speaking for the General Staff, urged Stalin to halt the offensive and pull back, and Stalin refused. By 28 May the front had lost 277,190 men, 170,958 of them killed, missing or captured, along with some 1,250 tanks and about 2,000 guns and howitzers, against German losses of perhaps 20,000 to 30,000 men and 108 tanks. Case Blue began on 28 June against a southern front without its reserves.",
             },
             {
               label: "Cancel the offensive and pull the armies out of the salient before the Germans close it",
-              advisor: { name: "Vasilevsky", position: "A salient that is worth holding when the enemy can be seen is a trap when he cannot, so he told Stalin on May 18 to stop, and would say it a week earlier if he were asked." },
+              advisor: { name: "Vasilevsky", position: "A salient that is worth holding when the enemy can be seen is a trap when he cannot, so he told Stalin on 18 May to stop, and would say it a week earlier if he were asked." },
               setFlags: { kharkov42: "withdraw", suspicion: Math.min(5, (flags.suspicion || 0) + 1) },
               suspicionDelta: 1,
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "order227_42",
               outcome:
-                "Speculative. The offensive Stalin approved is cancelled in the week it was due, and the armies in the salient are pulled back behind the Donets before the Germans can close their pincers. The Southwestern Front goes into the summer with the 277,000 men, 1,250 tanks and some 2,000 guns that the real offensive lost in a fortnight, and without the salient that was to be its springboard. Fredericus meets an empty neck. Case Blue, when it comes on June 28, meets a southern front thinner than it was in April and a good deal stronger than it was in June.",
+                "Speculative. The offensive Stalin approved is cancelled in the week it was due, and the armies in the salient are pulled back behind the Donets before the Germans can close their pincers. The Southwestern Front goes into the summer with the 277,000 men, 1,250 tanks and some 2,000 guns that the real offensive lost in a fortnight, and without the salient that was to be its springboard. Fredericus meets an empty neck. Case Blue, when it comes on 28 June, meets a southern front thinner than it was in April and a good deal stronger than it was in June.",
               uncertain: flags.hardMode
                 ? [
                     {
@@ -1634,7 +1634,7 @@
                       impact: { manpower: 0, fuel: 0, initiative: 0 },
                       next: "END",
                       outcome:
-                        "Stalin approved the offensive, and an order cancelling it is, in the year the apparatus has learned the word, a vote of no confidence in him. Vasilevsky was heard on May 18 with the offensive already under way; a headquarters that tries to prevent it before it starts is not heard, it is reported. The car is waiting before the troops in the salient have finished turning round.",
+                        "Stalin approved the offensive, and an order cancelling it is, in the year the apparatus has learned the word, a vote of no confidence in him. Vasilevsky was heard on 18 May with the offensive already under way; a headquarters that tries to prevent it before it starts is not heard, it is reported. The car is waiting before the troops in the salient have finished turning round.",
                     },
                   ]
                 : undefined,
@@ -1651,9 +1651,9 @@
           situation:
             "On this map there is no Rzhev salient. The winter's pocket at Vyazma took its base, and Army Group Centre has spent the year behind the upper Dnieper with the Western and Kalinin Fronts facing it " +
             (flags.smolenskTaken42 ? "from Smolensk itself" : "from the Vyazma line, within sight of Smolensk") +
-            ". The autumn reserve has been given to the centre, as Zhukov wanted, and the plan he proposes is the one he drew in the real autumn as Operation Mars with its target moved: Orsha, Vitebsk and the road to Minsk, to open alongside Uranus so that Army Group Centre cannot send its reserves south. The question is how hard to hit." +
+            ". The autumn reserve has gone to the centre, as Zhukov wanted, and he proposes the plan he drew up in the real autumn as Operation Mars, with its target moved to Orsha, Vitebsk and the road to Minsk. It would open alongside Uranus so that Army Group Centre cannot send its reserves south. You must decide how hard to hit." +
             (flags.centerBroken42 === "pocket" && !flags.smolenskTaken42
-              ? " The thaw that stopped the armies short of Smolensk in April has long since dried, and the German line in front of the city is not the one that was there before the pocket: it is shorter, and it has had eight months to dig."
+              ? " The thaw that stopped the armies short of Smolensk in April has long since dried, and the German line in front of the city is not the one that was there before the pocket. It is shorter, and it has had eight months to dig."
               : ""),
           choices: [
             {
@@ -1676,7 +1676,7 @@
                   title: "The gateway holds",
                   impact: { manpower: -3, fuel: -1, initiative: 0 },
                   outcome:
-                    "Speculative. The Germans, who have had a year to turn the Orsha–Vitebsk gateway into the kind of line this war has already taught them to build, stop the attack after eight days on the second belt of their defences. The front moves a little, and the losses are ones that cannot be spared with Uranus about to begin: the centre has bought no relief for the south, and has spent men the south could have used.",
+                    "Speculative. The Germans, who have had a year to turn the Orsha–Vitebsk gateway into the kind of line this war has already taught them to build, stop the attack after eight days on the second belt of their defences. The front moves a little, and the losses are ones that cannot be spared with Uranus about to begin. The centre has bought no relief for the south, and has spent men the south could have used.",
                 },
               ],
             },
@@ -1712,7 +1712,7 @@
           title: "The First Blow at the Salient",
           historicalRecord: true,
           situation:
-            "While Case Blue tears open the southern front, Zhukov has his own offensive underway in the center: a push by the Western and Kalinin Fronts to crack the German salient at Rzhev before it can be reinforced from elsewhere. Konev's armies opened the attack on the 30th of July with the heaviest artillery preparation the front has yet fired; the Western Front's own assault followed days later, driving toward Karmanovo and the Vazuza. Model's 9th Army has thrown five fresh divisions into the gap and stabilized the line: the advance now runs a village at a time, and every village costs a division's worth of men to take.",
+            "While Case Blue tears open the southern front, Zhukov has his own offensive under way in the centre, where the Western and Kalinin Fronts are pushing to crack the German salient at Rzhev before it can be reinforced from elsewhere. Konev's armies opened the attack on the 30th of July with the heaviest artillery preparation the front has yet fired; the Western Front's own assault followed days later, driving towards Karmanovo and the Vazuza. Model's 9th Army has thrown five fresh divisions into the gap and steadied the line. The advance now goes a village at a time, and every village costs a division's worth of men.",
           choices: [
             {
               label: "Press the assault to its historical limit: Karmanovo or the last man",
@@ -1722,7 +1722,7 @@
               impact: { manpower: -2, fuel: 0, initiative: 0 },
               next: "autumnWeight42",
               outcome:
-                "What happened: the offensive ran five more weeks past this point, capturing Karmanovo on the 23rd of August and a bridgehead over the Vazuza near Zubtsov, and then stopping, unable to force the shortened line Model had built behind the first collapse. Combined losses across the participating armies passed 290,000; German 9th Army alone lost over 53,000 by mid-September. The salient held. Contemporaries called it the Rzhev Meat Grinder, and Soviet official histories stayed quiet about the toll for decades.",
+                "What happened. The offensive ran five more weeks past this point, capturing Karmanovo on the 23rd of August and a bridgehead over the Vazuza near Zubtsov, and then stopping, unable to force the shortened line Model had built behind the first collapse. Combined losses across the participating armies passed 290,000; German 9th Army alone lost over 53,000 by mid-September. The salient held. Contemporaries called it the Rzhev Meat Grinder, and Soviet official histories stayed quiet about the toll for decades.",
             },
             {
               label: "Scale the offensive back to holding pressure: preserve the armies for autumn",
@@ -1731,7 +1731,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "autumnWeight42",
               outcome:
-                "Speculative: the historical operation never broke the salient at any cost, so trading the second half of its casualty bill for a smaller advance forfeits little the full-price version bought. What it costs is a hedge, not a result, if Mars is chosen again in the autumn, it will be argued for by the same logic that just failed here, against the same commander, on the same ground.",
+                "Speculative. The historical operation never broke the salient at any cost, so trading the second half of its casualty bill for a smaller advance forfeits little the full-price version bought. What it costs is a hedge, not a result, if Mars is chosen again in the autumn, it will be argued for by the same logic that just failed here, against the same commander, on the same ground.",
             },
           ],
         };
@@ -1742,25 +1742,25 @@
           title: "Not One Step Back",
           historicalRecord: true,
           situation:
-            "As the German summer offensive tears open the southern front, Order No. 227 arrives from Moscow: the order history remembers by its refrain: Ni shagu nazad. Not one step back. Its instruments are explicit in the text itself: blocking detachments positioned behind wavering units, penal battalions for officers and men deemed to have retreated without orders, and a definition of 'panic-monger' elastic enough to reach anyone. It is among the most infamous documents of the Soviet war, and among the most debated, because a real historiographic argument exists about how much its terror, versus its frank admission of the country's desperate position, did the work of stiffening the front." +
+            "As the German summer offensive tears open the southern front, Order No. 227 arrives from Moscow. History remembers it by its refrain, Ni shagu nazad, not one step back. Its instruments are written into the text. There are blocking detachments behind wavering units, penal battalions for officers and men judged to have retreated without orders, and a definition of 'panic-monger' loose enough to reach anyone. It is one of the most notorious documents of the Soviet war, and one of the most argued over. Historians still dispute how much of the stiffening of the front came from its terror and how much from its frank admission of how desperate the country's position was." +
             (flags.border41 === "withdraw"
               ? " This command has argued for a fighting withdrawal before, at the border in June of last year, and survived saying so. Order 227 is Moscow settling that argument for good, in writing, for every headquarters and not just this one."
               : flags.border41 === "hold"
-              ? " This command never had to make the case for trading ground that Order 227 now forecloses outright: the border was held, not withdrawn, and the question the order answers was never really this desk's own open question."
+              ? " This command never had to make the case for trading ground that Order 227 now forecloses outright. The border was held, not withdrawn, and the question the order answers was never really this desk's own open question."
               : "") +
             (flags.kharkov42 === "withdraw"
-              ? " The southern front that was not spent in the Izyum salient in May is the one thing about this summer that the real Stavka never had: it is retreating, but it is retreating with its armies, and the order that was written for a front that had lost them reads, here, more like a standing instruction than a reaction."
+              ? " The southern front that was not spent in the Izyum salient in May is the one thing about this summer that the real Stavka never had. It is retreating, but it is retreating with its armies, and the order that was written for a front that had lost them reads, here, more like a standing instruction than a reaction."
               : flags.kharkov42 === "attack"
-              ? " The front that lost 277,000 men in the Izyum salient in May is the front this order is being written for, and everyone in this room knows which decision it follows."
+              ? " The front that lost 277,000 men in the Izyum salient in May is the front this order is being written for, and everyone here knows which decision it follows."
               : "") +
             (flags.centerBroken42 === "pocket"
-              ? " In the centre, for once, there is nothing to hold: the winter's pocket at Vyazma has put the Germans a long way from Moscow, and the order's blocking detachments belong to the other front."
+              ? " In the centre, for once, there is nothing to hold. The winter's pocket at Vyazma has put the Germans a long way from Moscow, and the order's blocking detachments belong to the other front."
               : "") +
             (flags.forkStalingradConsolidate
-              ? " One thing about the southern front doesn't fit the pattern Order 227 was written to answer: forward units approaching the city are reportedly consolidating short of it rather than pressing directly into the outskirts: an uncharacteristic pause nobody in this room ordered or expected."
+              ? " One thing on the southern front does not fit the pattern Order 227 was written for. German forward units approaching the city are reported to be stopping short of it instead of pushing straight into the outskirts, a pause nobody here ordered or expected."
               : "") +
             (flags.hardMode && (flags.suspicion || 0) >= 2
-              ? " Your own headquarters is, by this point in the war, a place the special section has visited more than once. The order's language about panic-mongers and defeatists is elastic enough to reach anyone standing in this room: obedient or not, hesitant or not. No order at this point is read as merely an order."
+              ? " Your own headquarters is, by this point in the war, a place the special section has visited more than once. The order's language about panic-mongers and defeatists stretches far enough to reach anyone at this headquarters, obedient or not, hesitant or not. No order at this point is read as merely an order."
               : ""),
           choices: [
             {
@@ -1771,7 +1771,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 0 },
               next: flags.centerBroken42 === "pocket" ? "autumnWeight42" : "rzhevSummer42",
                             outcome:
-                "The order was read aloud to every unit in the Red Army; penal battalions and blocking detachments became institutional facts, and hundreds of thousands of men eventually passed through the penal system, used for the war's most lethal tasks. Whether the terror or the honesty did more of the work remains a real dispute, soldiers' memoirs cite both, but the southern front's collapse slowed, and the human cost of the method was not incidental to it.",
+                "The order was read aloud to every unit in the Red Army; penal battalions and blocking detachments became institutional facts, and hundreds of thousands of men eventually passed through the penal system, used for the war's most lethal tasks. Whether the terror or the candour did more of the work is still disputed, and soldiers' memoirs cite both. The collapse of the southern front slowed, and the human cost of the method was part of how it worked.",
               uncertain: flags.hardMode && (flags.suspicion || 0) >= 2
                 ? [
                     {
@@ -1789,7 +1789,7 @@
                       impact: { manpower: 0, fuel: 0, initiative: 0 },
                       next: "END",
                       outcome:
-                        "Full enforcement, to the letter, changes nothing about a file that was already open. By this stage of the terror's logic, the question was never really whether this headquarters would comply: it was whether compliance would be believed. This time, it isn't.",
+                        "Full enforcement, to the letter, changes nothing about a file that was already open. By this stage of the terror, nobody really doubted that this headquarters would comply. It was whether compliance would be believed. This time, it isn't.",
                     },
                   ]
                 : undefined,
@@ -1802,7 +1802,7 @@
                             impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: flags.centerBroken42 === "pocket" ? "autumnWeight42" : "rzhevSummer42",
               outcome:
-                "A speculative reading of the argument some front commanders quietly made and some quietly practised: the order's admission of crisis travels army-wide either way, while its cruelest instruments are applied sparingly. Most of the historical order's disciplinary architecture was, in practice, softened within months as the crisis passed: this command simply starts there.",
+                "Speculative. Some front commanders argued for this in private and some did it without saying so. The order's admission of crisis is read to every army, but its cruellest instruments are used sparingly. Within months, as the crisis passed, most of the order's disciplinary machinery was softened in the real war, and this command simply starts there.",
               uncertain: flags.hardMode
                 ? [
                     {
@@ -1811,7 +1811,7 @@
                       impact: { manpower: 1, fuel: 0, initiative: 0 },
                       next: flags.centerBroken42 === "pocket" ? "autumnWeight42" : "rzhevSummer42",
                       outcome:
-                        "The likely shape of the argument some front commanders quietly made and some quietly practiced: the order's admission of crisis travels army-wide either way, while its cruelest instruments are applied sparingly. The paperwork records full compliance. The paperwork is not closely audited this month; the front is too busy surviving.",
+                        "This is probably how it went with the commanders who argued for it in private and the ones who did it without saying so. The order's admission of crisis is read to every army, while its cruellest instruments are used sparingly. The paperwork records full compliance. Nobody checks the paperwork closely this month, because the front is too busy surviving.",
                     },
                     {
                       weight: 5 + 5 * (flags.suspicion || 0),
@@ -1834,9 +1834,9 @@
           title: "The City on the Volga",
           historicalRecord: true,
           situation:
-            "Sixth Army is inside Stalingrad, and the battle has become the thing the word 'Stalingrad' now means: a fight measured in buildings, floors, and hours of life expectancy. Chuikov's 62nd Army holds a shrinking strip of ruins against the river. His emerging doctrine is unconventional and deliberate'hug' the enemy so closely that German air and artillery superiority cannot be used without hitting their own men, feed the fight in small packets across the Volga at night, make every cellar cost a squad. The alternative pressed by some staff officers is to fight the defence conventionally: proper lines, proper reliefs, proper distances, and proper exposure to everything the Luftwaffe can drop." +
+            "Sixth Army is inside Stalingrad, and the battle has become what the word 'Stalingrad' now means. It is a fight measured in buildings, in floors, and in hours of life expectancy. Chuikov's 62nd Army holds a shrinking strip of ruins against the river. His emerging doctrine is unconventional and deliberate'hug' the enemy so closely that German air and artillery superiority cannot be used without hitting their own men, feed the fight in small packets across the Volga at night, make every cellar cost a squad. Some staff officers press for a conventional defence, with proper lines, proper reliefs, proper distances, and proper exposure to everything the Luftwaffe can drop." +
             (flags.caucasus42 === "elastic"
-              ? " Whatever reinforcement the Caucasus front traded away for room to manoeuvre isn't reaching this city either way: Stalingrad's defenders are fighting with what Chuikov already has, regardless of which mountain valley the German advance is currently exhausting itself in."
+              ? " No reinforcement the Caucasus front gave up for room to manoeuvre is reaching this city. Stalingrad's defenders are fighting with what Chuikov already has, whichever mountain valley the German advance is wearing itself out in."
               : flags.caucasus42 === "terek"
               ? " The rigid Terek line to the south is holding on its own reserves, at least, which is one flank Chuikov doesn't have to think about tonight."
               : ""),
@@ -1900,7 +1900,7 @@
                     real: "The army was supplied across the river every night by ferry, and the wounded went back the same way. The landing stages were under fire all day.",
                   },
                 },
-                hardRule: { text: "Stalin's order stands: not one more step is to be given, and the strip on the river is to be held where it is.", noGiveGround: true },
+                hardRule: { text: "Stalin's order stands. Not one more step is to be given, and the strip on the river is to be held where it is.", noGiveGround: true },
                 conditions: "Early autumn turning to the first frosts, in a city of ruins, with the Volga running full behind and ice not yet on it.",
                 terrainModifiers: { ferries: 0.9 },
                 terrainNotes: { ferries: "the crossing under fire" },
@@ -1953,7 +1953,7 @@
                   guns:
                     "The guns on the east bank are the heaviest weapon the 62nd Army has, and they can fire over the river without being touched by the German infantry. Each commitment here puts more guns and more shells behind the line.",
                   groups:
-                    "The assault groups are what the Germans meet in every building: a dozen men with grenades, submachine guns and a flamethrower. Each commitment here puts more of them in the ruins, fighting for a floor at a time.",
+                    "In every building the Germans meet the assault groups, a dozen men with grenades, submachine guns and a flamethrower. Each commitment here puts more of them in the ruins, fighting for a floor at a time.",
                   ferries:
                     "The ferries bring across the men and shells, and take away the wounded, every night under fire. Each commitment here puts more boats on the river and more men on the landing stages.",
                 },
@@ -2029,7 +2029,7 @@
                 },
               },
               outcome:
-                "What happened, and it worked: the hugging doctrine neutralized German air superiority inside the city, turned Sixth Army's strength into a liability fed piecemeal into rubble, and, the strategic point, held the fight in place, consuming German attention and reserves while Uranus massed on the flanks. The cost inside the 62nd Army was staggering and Chuikov never pretended otherwise; divisions crossed the Volga and ceased to exist in days. The city held by as much as it needed to: the last few hundred meters to the river, never lost.",
+                "What happened, and it worked. Hugging the enemy took away the German advantage in the air inside the city and turned Sixth Army's strength into a weakness, fed piecemeal into the rubble. Above all it held the fight in place, drawing in German attention and reserves while Uranus massed on the flanks. The cost inside the 62nd Army was staggering and Chuikov never pretended otherwise; divisions crossed the Volga and ceased to exist in days. The city held by just as much as it needed to. The last few hundred metres to the river were never lost.",
               uncertain: [
                   {
                     weight: modWeight(70, meters.manpower),
@@ -2037,7 +2037,7 @@
                     setFlags: { stalingradResult: "held" },
                     impact: { manpower: -1, fuel: 0, initiative: 1 },
                     outcome:
-                      "What happened, and it worked: the hugging doctrine neutralised German air superiority inside the city, turned Sixth Army's strength into a liability fed piecemeal into rubble, and held the fight in place while Uranus massed on the flanks. Divisions crossed the Volga and ceased to exist in days, and Chuikov never pretended otherwise. By mid-November the army held only narrow zones along the west bank, and the last few hundred metres to the river were never lost.",
+                      "What happened, and it worked. Hugging the enemy took away the German advantage in the air inside the city, turned Sixth Army's strength into a weakness fed piecemeal into the rubble, and held the fight in place while Uranus massed on the flanks. Divisions crossed the Volga and ceased to exist in days, and Chuikov never pretended otherwise. By mid-November the army held only narrow zones along the west bank, and the last few hundred metres to the river were never lost.",
                   },
                   {
                     weight: 100 - modWeight(70, meters.manpower),
@@ -2056,7 +2056,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "stalingradCounter42",
               outcome:
-                "A fair projection of the orthodox alternative, and most assessments think it fails faster: conventional lines at conventional distances are what German air and artillery superiority was built to destroy. The 62nd Army husbands its men better week to week, and likely gets pushed into the Volga sooner, which puts the entire Uranus timetable, built on the city continuing to hold and consume, under pressure it historically never faced.",
+                "Speculative, and most studies think the conventional alternative fails sooner. Ordinary lines at ordinary distances are exactly what German air and artillery superiority was built to destroy. The 62nd Army husbands its men better week to week, and likely gets pushed into the Volga sooner, which puts the entire Uranus timetable, built on the city continuing to hold and consume, under pressure it historically never faced.",
             },
           ],
         };
@@ -2067,7 +2067,7 @@
           title: "What the Looser Ring Let Through",
           historicalRecord: false,
           situation:
-            "The shallower encirclement did what it was built to do (closed faster, held tighter against relief) and let through what a looser ring always lets through: organised German remnants who fought clear of the pocket before it sealed, rather than the disorganised stragglers a tighter trap would have produced. They are somewhere on the winter steppe now, still armed, still capable of forming a defensive line if given the time to do it.",
+            "The shallower encirclement did what it was built to do, closing faster and holding tighter against relief. It also let through what a looser ring always lets through, organised German remnants that fought clear of the pocket before it sealed, not the disorganised stragglers a tighter trap would have left. They are somewhere on the winter steppe now, still armed, still capable of forming a defensive line if given the time to do it.",
           choices: [
             {
               label: "Detach mobile forces to hunt the remnants down before they can regroup",
@@ -2077,7 +2077,7 @@
               impact: { manpower: -1, fuel: -1, initiative: 0 },
               next: "southernPursuit43",
               outcome:
-                "The aggressive answer to a problem the shallow ring created: armour peels off from the main pursuit to run the remnants down before they can organise, at a real cost in fuel and tempo the wider offensive can otherwise less afford to spend on mopping up. Most of what escaped is caught or scattered for good: the encirclement's incompleteness is corrected after the fact, at a price the deep envelopment never would have required paying at all.",
+                "The shallow ring created the problem, and this is the forceful answer to it. Armour breaks off from the main pursuit to run the remnants down before they can organise, at a real cost in fuel and pace that the wider offensive can ill afford to spend on mopping up. Most of what escaped is caught or scattered for good. The gaps in the ring are closed after the event, at a price the deep envelopment would never have had to pay.",
             },
             {
               label: "Let them go: the main offensive's momentum matters more than a clean count",
@@ -2087,7 +2087,7 @@
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "southernPursuit43",
               outcome:
-                "The offensive-minded answer: the main pursuit keeps its full weight and tempo, and the escaped remnants are left to whatever the front's rear-area security forces eventually make of them. Some truly disappear into the winter; a smaller fraction reappears later, reorganized, as the kind of scratch defensive line the tighter historical envelopment made considerably rarer.",
+                "This puts the offensive first. The main pursuit keeps its full weight and pace, and the remnants who escaped are left to whatever the front's rear security troops can make of them. Some truly disappear into the winter; a smaller fraction reappears later, reorganised, as the kind of scratch defensive line the tighter historical envelopment made considerably rarer.",
             },
           ],
           };
@@ -2099,11 +2099,11 @@
           title: "The Bigger Prize",
           historicalRecord: true,
           situation:
-            "With Sixth Army sealed in the Stalingrad pocket, a larger opportunity glitters on the map: German Army Group A is still deep in the Caucasus, at the end of a single vulnerable corridor running through Rostov. A hard drive to Rostov could close that corridor and trap not one army but an entire army group: a catastrophe beside which even Stalingrad would look preliminary. The historical Stavka saw it, reached for it, and watched it slip away: the drive fell short and Army Group A conducted one of the war's great escapes. How much to stake on the reach is what's being decided." +
+            "With Sixth Army sealed in the Stalingrad pocket, a larger chance shows on the map. German Army Group A is still deep in the Caucasus, at the end of a single exposed corridor that runs through Rostov. A hard drive on Rostov could close that corridor and trap not one army but a whole army group, a disaster that would make even Stalingrad look like a rehearsal. The historical Stavka saw it, reached for it, and watched it slip away. The drive fell short and Army Group A conducted one of the war's great escapes. How much to stake on the reach is what's being decided." +
             (flags.uranus42 === "deep"
               ? " The ring that closed around Sixth Army last month closed deep and clean, nothing of note slipped it, and the same divisions freed by that fuller envelopment are the ones this drive on Rostov would use."
               : flags.uranus42 === "shallow"
-              ? " The looser ring Stavka chose to close around Stalingrad let a real slice of German strength escape west before the encirclement finished forming: strength that is, this month, what a Rostov drive would run into first."
+              ? " The looser ring Stavka chose at Stalingrad let a real slice of German strength escape west before it closed, and this month that strength is what a drive on Rostov would run into first."
               : "") +
             (flags.uranusResult === "deep" ? keyBattleEcho("uranus", flags) : ""),
           choices: [
@@ -2121,7 +2121,7 @@
                   impact: { manpower: 0, fuel: -1, initiative: 1 },
                   next: "southernVacuum43",
                   outcome:
-                    "The reach succeeds where history's fell short: Rostov falls before Army Group A can thread the corridor, and the largest encirclement of the war closes around an entire army group: a projection at the favorable edge of what the logistics plausibly allowed, and marked accordingly. The German southern front doesn't merely lose a battle; it loses its entire structure a year ahead of the historical schedule, and there is suddenly very little German army left between Stavka and the Balkans.",
+                    "The reach succeeds where the real one fell short. Rostov falls before Army Group A can get back through the corridor, and the largest encirclement of the war closes round a whole army group. This is at the favourable edge of what the logistics could plausibly allow, and it is marked as such. The German southern front does not just lose a battle. It loses its whole structure a year before it did historically, and suddenly there is very little German army left between Stavka and the Balkans.",
                 },
                 {
                   weight: 100 - modWeight(flags.uranus42 === "deep" ? 33 : flags.uranus42 === "shallow" ? 18 : 25, meters.fuel),
@@ -2140,7 +2140,7 @@
               impact: { manpower: 1, fuel: 1, initiative: -1 },
               next: "kharkov43",
               outcome:
-                "An honest account of the conservative allocation: the pocket is reduced faster and at lower cost, the winter's gains are properly consolidated, and Army Group A walks out of the Caucasus entirely unmolested, its escape not even contested. The safest version of the winter, and the one that leaves the largest German force intact for 1943's battles.",
+                "The cautious allocation has a clear result. The pocket is reduced faster and more cheaply, the winter's gains are properly secured, and Army Group A walks out of the Caucasus untouched, its escape not even contested. The safest version of the winter, and the one that leaves the largest German force intact for 1943's battles.",
             },
           ],
         };
@@ -2151,7 +2151,7 @@
           title: "The War Behind the Lines",
           historicalRecord: true,
           situation:
-            "By 1943 the partisan movement in the occupied territories has grown from scattered survival into something Moscow can direct: perhaps 200,000 armed fighters with radio links to the Central Staff. As the Kursk confrontation builds, what to spend them on is the real decision. The staff's plan, what will become Operation Rail War, proposes coordinated mass attacks on the rail network feeding the German buildup. The alternative is quieter: keep the partisans gathering intelligence and husbanding strength, and accept that visible sabotage brings reprisals against the civilian population on a scale the movement cannot prevent.",
+            "By 1943 the partisan movement in the occupied territories has grown from scattered groups surviving in the woods into a force Moscow can direct, perhaps 200,000 armed fighters with radio links to the Central Staff. As the Kursk confrontation builds, what to spend them on is the real decision. The staff's plan, what will become Operation Rail War, proposes coordinated mass attacks on the rail network feeding the German buildup. The quieter alternative is to keep the partisans gathering intelligence and saving their strength, because visible sabotage brings reprisals against civilians on a scale the movement cannot prevent.",
           choices: [
             {
               label: "Launch the Rail War: coordinated mass sabotage of the German supply network",
@@ -2166,14 +2166,14 @@
                   title: "Closer to paralysis than the record usually credits",
                   impact: { manpower: 0, fuel: 2, initiative: 0 },
                   outcome:
-                    "Tens of thousands of demolition charges hit the rail network feeding Kursk, and this time the locomotives go with the track: the harder loss to replace, and the outcome the operation's planners had promised. German logistics into the salient tighten measurably in the weeks before the offensive. The reprisals follow as they always followed: villages burned and populations shot in reprisal ratios set in advance, on a scale that does not depend on how effective the sabotage was.",
+                    "Tens of thousands of demolition charges hit the rail network feeding Kursk, and this time the locomotives go with the track. They are much harder to replace, and their loss is what the operation's planners had promised. German logistics into the salient tighten measurably in the weeks before the offensive. The reprisals follow as they always did. Villages are burned and people shot at ratios set in advance, on a scale that has nothing to do with how well the sabotage worked.",
                 },
                 {
                   weight: 60,
                   title: "Rails, not locomotives: the sceptics' reading",
                   impact: { manpower: 0, fuel: 1, initiative: 0 },
                   outcome:
-                    "The charges go in by the tens of thousands and the disruption is real, but it is track, not locomotives: the rails are relaid faster than they are cut, and the paralysis Ponomarenko promised Stavka does not arrive. The reprisals arrive on schedule regardless: villages burned and populations shot at ratios set in advance, which were never calibrated to how much damage the partisans did.",
+                    "The charges go in by the tens of thousands and the disruption is real, but it is track, not locomotives. The rails are relaid faster than they are cut, and the paralysis Ponomarenko promised Stavka does not arrive. The reprisals come all the same. Villages are burned and people shot at ratios set in advance, which never had anything to do with how much damage the partisans did.",
                 },
               ],
             },
@@ -2184,7 +2184,7 @@
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "kurskDefense43",
               outcome:
-                "A careful extrapolation of the quieter doctrine: the movement's intelligence value, already substantial in the historical record, becomes its whole purpose, and the reprisal cycle visible sabotage fed runs measurably cooler. The cost is the Rail War's real, if debated, contribution to the Kursk defensive victory, and the harder-to-measure effect that visible resistance had on both occupied morale and German rear-area nerves.",
+                "A modelled alternative. Under the quieter doctrine the movement's value as a source of intelligence, already large in the real war, becomes its whole purpose, and the cycle of reprisals that visible sabotage fed runs noticeably cooler. The cost is the Rail War's real, if debated, contribution to the Kursk defensive victory, and the harder-to-measure effect that visible resistance had on both occupied morale and German rear-area nerves.",
             },
           ],
         };
@@ -2195,9 +2195,9 @@
           title: "The Fortress in the Rear",
           historicalRecord: true,
           situation:
-            "The Vistula–Oder advance has left German East Prussia, and the fortress city of Königsberg, cut off but unconquered in the rear, a garrison of hundreds of thousands behind the main axis of advance. The historical Stavka committed enormous forces to storming it: a two-and-a-half-month reduction of some of the most fortified ground in Europe. The alternative was always available on the map: seal it, screen it, and let a garrison that can no longer affect the war rot on the wrong side of the front while everything else drives on Berlin." +
+            "The Vistula–Oder advance has left German East Prussia, and the fortress city of Königsberg, cut off but unconquered in the rear, a garrison of hundreds of thousands behind the main axis of advance. In the real war Stavka committed huge forces to storming it, and reducing some of the most heavily fortified ground in Europe took two and a half months. The alternative was always there on the map. Seal it off, screen it, and leave a garrison that can no longer affect the war to rot on the wrong side of the front while everything else drives on Berlin." +
             (flags.finlandOutcome === "occupation"
-              ? " The manpower still garrisoning a hostile Finland isn't available for either answer to this question: a cost from a different front, still being paid on this one."
+              ? " The men still garrisoning a hostile Finland are not available for either answer here. It is a cost from another front, still being paid on this one."
               : flags.finlandOutcome === "armistice"
               ? " The northern flank settled by armistice rather than occupation means every division that would otherwise be garrisoning Finland is available for whichever answer this staff chooses."
               : ""),
@@ -2210,7 +2210,7 @@
               impact: { manpower: -2, fuel: 0, initiative: 0 },
               next: "balatonVienna45",
               outcome:
-                "The East Prussian operation became one of the costliest campaigns of the war's final year: Königsberg itself fell in April after a siege reduction of exceptional violence, and total Soviet casualties in the operation ran into the hundreds of thousands. Whether the fortress truly threatened the Berlin axis or merely offended the doctrine that no enemy force stays intact in the rear remains a fair question; the historical answer was paid for either way.",
+                "The East Prussian operation became one of the costliest campaigns of the war's final year. Königsberg itself fell in April after a siege reduction of exceptional violence, and total Soviet casualties in the operation ran into the hundreds of thousands. Whether the fortress truly threatened the Berlin axis or only offended the doctrine that no enemy force stays intact in the rear is still debated. In the real war the price was paid regardless.",
             },
             {
               label: "Seal it and starve it: screen the fortress, keep the weight on Berlin",
@@ -2219,7 +2219,7 @@
               impact: { manpower: 2, fuel: 0, initiative: 0 },
               next: "maskingForceQuestion45",
               outcome:
-                "A screened East Prussia can shell the Baltic coast and consume a masking force, and can do essentially nothing else: Courland's actual garrison sat this way, intact and irrelevant, until May 8. The men the historical storm spent are preserved for the Berlin operation instead. What this course forgoes is harder to put on a ledger: the historical campaign was also, unavoidably, about what East Prussia meant: the war being carried, finally and terribly, into the country that launched it. What in fact to do with the troops now watching a garrison that can't affect the war is its own, smaller question.",
+                "A screened East Prussia can shell the Baltic coast and tie down a masking force, and it can do almost nothing else. The real Courland garrison spent the end of the war like that, intact and irrelevant, until the surrender. The men the historical storm used up are kept for the Berlin operation. What is lost is harder to count. The real campaign was also about what East Prussia meant, the war carried at last, and terribly, into the country that started it. What to do with the troops now watching a garrison that cannot affect the war is a separate and smaller question.",
             },
           ],
         };
@@ -2230,16 +2230,16 @@
           title: "Fire in the Smoke",
           historicalRecord: false,
           situation:
-            "Two Soviet spearheads, each convinced the other is a slower-moving problem rather than an army sharing the same burning city, exchange fire in the confusion of a converging double envelopment. It is the kind of incident every army that fights this way has feared and rarely spoken of afterwards. With the war days from its end, Stavka has to decide what to do about a story that reflects badly on the rivalry Stalin himself engineered. This is the exact cost the decision to let both fronts race for the city rather than concentrate behind a single thrust was always going to risk somewhere: it has just arrived a few days before the surrender rather than after it.",
+            "Two Soviet spearheads, each convinced the other is a slower-moving problem rather than an army sharing the same burning city, exchange fire in the confusion of a converging double envelopment. It is the kind of incident every army that fights this way has feared and rarely spoken of afterwards. With the war days from its end, Stavka has to decide what to do about a story that reflects badly on the rivalry Stalin himself engineered. This is the exact cost the decision to let both fronts race for the city rather than concentrate behind a single thrust was always going to risk somewhere. It has just arrived a few days before the surrender rather than after it.",
           choices: [
             {
               label: "File it honestly: the incident goes into the record, consequences where they're due",
-              advisor: { name: "Antonov", position: "Berlin's fall is days away, and it is better for this to cost someone a reprimand now than to cost the army its honesty about itself for the next fifty years." },
+              advisor: { name: "Antonov", position: "Berlin's fall is days away, and it is better for this to cost someone a reprimand now than to cost the army its truthfulness about itself for the next fifty years." },
               setFlags: { berlinRivalryIncident45: "honest" },
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "prague45",
               outcome:
-                "The rarer choice, and the harder one to make about your own celebrated victory in its final week: the incident is recorded plainly, without the usual smoothing. It changes nothing about Berlin's fall, and it costs the victory a small piece of the myth the rivalry was already generating for itself.",
+                "It is the rarer choice, and the harder one to make about your own celebrated victory in its last week. The incident goes into the record plainly, without the usual smoothing. It changes nothing about Berlin's fall, and it costs the victory a small piece of the myth the rivalry was already generating for itself.",
             },
             {
               label: "Absorb it quietly: the victory's story doesn't need this chapter",
@@ -2249,7 +2249,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 1 },
               next: "prague45",
               outcome:
-                "The likelier choice, and the one the war's actual triumphant record tends to make about its own costliest week: the incident is absorbed into the general chaos of the assault, unrecorded as anything distinct, the same way most of what a converging double envelopment costs quietly becomes 'friendly fire, confirmed unavoidable' in the after-action file.",
+                "This is the likelier choice, and the one the record of a victorious war tends to make about its costliest week. The incident is lost in the general chaos of the assault and never recorded as anything separate, the way most of what a converging double envelopment costs ends up in the after-action file as 'friendly fire, confirmed unavoidable'.",
             },
           ],
         };
@@ -2260,14 +2260,14 @@
           title: "Seelow and the City",
           historicalRecord: true,
           situation:
-            "The final assault. Between the Oder bridgeheads and Berlin stand the Seelow Heights: the last prepared defensive line of the war, held by everything Heinrici could scrape together and positioned exactly where every Soviet planning map said the main blow must fall. Zhukov's plan for the opening night is infamous before it begins: a massed night attack behind 143 anti-aircraft searchlights, intended to blind the defenders. The alternative pressed within his own staff is patience: take an extra day to suppress the heights properly before the infantry goes up them." +
+            "The final assault. Between the Oder bridgeheads and Berlin stand the Seelow Heights, the last prepared defensive line of the war. Heinrici has manned them with everything he could scrape together, exactly where every Soviet planning map says the main blow must fall. Zhukov's plan for the opening night is a massed night attack behind 143 anti-aircraft searchlights, meant to blind the defenders. Some of his own staff press for patience, an extra day to suppress the heights properly before the infantry goes up them." +
             (meters.manpower <= -6
-              ? " There is a fact this staff meeting doesn't need to say aloud: four years of costly choices have left this army with too little left in the ranks to spend on a shock assault against a prepared line. Whatever Berlin costs from here, it will be paid for the methodical way: there isn't a division to spare for the other one."
+              ? " Nobody at this staff meeting needs to say it aloud. Four years of costly choices have left this army with too few men in the ranks to spend on a shock assault against a prepared line. Whatever Berlin costs from here, it will have to be taken the slow way. There is not a division to spare for the other."
               : "") +
             (flags.berlin45soviet === "concentrated"
-              ? " Konev's front is not a second claimant on the searchlights or the Seelow assault at all this week: Stavka settled that argument before the Oder bridgeheads were even secured, and this staff meeting is arguing tactics for one front's attack, not deconflicting two."
+              ? " Konev's front has no claim on the searchlights or the Seelow assault this week. Stavka settled that before the Oder bridgeheads were even secure, and this staff meeting is arguing tactics for one front's attack, not sorting out two."
               : flags.berlin45soviet === "race"
-              ? " Zhukov's own urgency about the searchlights and the extra day has a second audience this week that the historical planning never quite had: Konev's front is coming from the south on its own schedule, and neither commander is inclined to be the one who arrives second."
+              ? " Zhukov's own urgency about the searchlights and the extra day has a second audience this week that the historical planning never quite had. Konev's front is coming from the south on its own schedule, and neither commander is inclined to be the one who arrives second."
               : ""),
           choices: [
             {
@@ -2331,7 +2331,7 @@
                     real: "The Germans had flooded the plain below the heights by releasing a reservoir, and everything that crossed had to cross on the roads and bridges that the engineers could make.",
                   },
                 },
-                hardRule: { text: "Zhukov's plan stands as issued: the barrage is to open before dawn, the searchlights are to be used, and the tank armies are to be committed on the first day.", lockApproach: "tanksOnTheFirstDay" },
+                hardRule: { text: "Zhukov's plan stands as issued. The barrage is to open before dawn, the searchlights are to be used, and the tank armies are to be committed on the first day.", lockApproach: "tanksOnTheFirstDay" },
                 conditions: "Mid-April on the Oderbruch: wet ground, flooded fields and a ridge of heights above them, with the roads the only firm ground.",
                 terrainModifiers: { tanks: 0.85, engineers: 0.9 },
                 terrainNotes: { tanks: "the flooded plain and narrow roads", engineers: "a flooded plain under fire" },
@@ -2463,7 +2463,7 @@
                 },
               },
               outcome:
-                "What happened, and it went wrong in every way the skeptics predicted: the searchlights silhouetted the attackers against their own beams and reflected off battlefield haze into Soviet eyes; Heinrici had already pulled his men off the bombarded first line into the second; and the heights held for three days at a cost in Soviet dead that Zhukov's rivals never let him forget. Berlin fell on schedule anyway, May 2, because by April 1945 no tactical setback could change the arithmetic. The men spent on the heights were spent against a verdict already rendered.",
+                "What happened. It went wrong in every way the sceptics predicted. The searchlights silhouetted the attackers against their own beams and glared back off the battlefield haze into Soviet eyes, Heinrici had pulled his men back to the second line before the bombardment fell on the first, and the heights held for three days at a cost in Soviet dead that Zhukov's rivals never let him forget. Berlin fell on time anyway, on 2 May, because by April 1945 no tactical setback could change the balance. The men spent on the heights were spent against a verdict already rendered.",
               uncertain: [
                   {
                     weight: modWeight(30, meters.fuel),
@@ -2479,7 +2479,7 @@
                     setFlags: { seelowResult: "slow" },
                     impact: { manpower: -2, fuel: 0, initiative: 0 },
                     outcome:
-                      "What happened, and it went wrong in every way the sceptics predicted. The barrage fell on trenches Heinrici had already emptied, the searchlights were made useless by their own dust and smoke, and the tank armies crowded the one dry road behind the infantry. The heights held for three days, at a cost in Soviet dead that Zhukov's rivals never let him forget. Berlin fell on schedule anyway, on May 2, because by April 1945 no tactical setback could change the arithmetic. The men spent on the heights were spent against a verdict already rendered.",
+                      "What happened, and it went wrong in every way the sceptics predicted. The barrage fell on trenches Heinrici had already emptied, the searchlights were made useless by their own dust and smoke, and the tank armies crowded the one dry road behind the infantry. The heights held for three days, at a cost in Soviet dead that Zhukov's rivals never let him forget. Berlin fell on time anyway, on 2 May, because by April 1945 no tactical setback could change the balance. The men spent on the heights were spent against a verdict already rendered.",
                   },
               ],
             },
@@ -2490,7 +2490,7 @@
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: flags.berlinRivalryStreets ? "berlinRivalryIncident45" : "prague45",
               outcome:
-                "A plausible projection of the methodical alternative: a properly suppressed Seelow costs a day (a day Koniev's southern axis uses to strengthen its claim on the city, with everything the Zhukov–Koniev rivalry made of such things) and spares a meaningful fraction of the assault's historical casualties. Berlin's fall moves by days at most; the war's final ledger of Soviet dead moves by more. Which of those mattered more in April 1945 depends entirely on which map table you were standing at.",
+                "Speculative. A properly suppressed Seelow costs a day, a day Konev's southern axis uses to strengthen its claim on the city, with everything the rivalry between Zhukov and Konev made of such things, and it spares a good part of the assault's real casualties. Berlin's fall moves by days at most, and the final count of Soviet dead moves by more. Which of those mattered more in April 1945 depends entirely on which map table you were standing at.",
             },
           ].concat([
               {
@@ -2501,7 +2501,7 @@
                 impact: { manpower: -1, fuel: -2, initiative: 1 },
                 next: flags.berlinRivalryStreets ? "berlinRivalryIncident45" : "prague45",
                 outcome:
-                  "SPECULATIVE in more than scale here: Koniev's southern axis on Berlin was real, but Rokossovsky's front was historically pointed north, at Stettin and the Baltic coast, in part precisely so it would not become a third claimant on a city Zhukov and Koniev were already racing each other for. Turning it onto Berlin's northern approaches instead is invented here, not just a heavier version of what happened. What that invention buys, though, holds up on its own terms: the last prepared defensive line of the war has no answer to an attack that never arrives, while the city behind it is encircled from two directions at once. Berlin falls faster and cheaper than the historical assault managed, and the searchlights stay in their crates. The garrison surrenders to a ring rather than a battle.",
+                  "Speculative in more than scale. Konev's southern axis towards Berlin was real, but Rokossovsky's front historically pointed north, at Stettin and the Baltic coast, partly so that it would not become a third claimant to a city Zhukov and Konev were already racing each other for. Turning it onto Berlin's northern approaches instead is invented here, not just a heavier version of what happened. Even so, what that invention buys holds up on its own terms. The last prepared defensive line of the war has no answer to an attack that never comes, while the city behind it is encircled from two directions at once. Berlin falls faster and cheaper than the historical assault managed, and the searchlights stay in their crates. The garrison surrenders to a ring rather than a battle.",
               },
             ]),
         };
@@ -2515,16 +2515,16 @@
             (flags.kiev41 === "hold"
               ? "Kiev's fall freed German armour for a renewed push directly at the capital, Operation Typhoon, and the southern front's collapse means fewer reserves stand between the panzers and Moscow than a cleaner withdrawal would have preserved. "
               : "Typhoon comes regardless, aimed now at a capital defended by a southern front that survived Kiev in better order than history's version. ") +
-            "German spearheads reach within twenty miles of the city. The government has partially evacuated to Kuibyshev; panic briefly grips Moscow itself in mid-October. What Stavka has that the German staff does not yet know about: fresh, winter-equipped divisions from the Far East, released once intelligence, a spy network reporting from Tokyo, confirms Japan will move south, not against Siberia." +
+            "German spearheads reach within twenty miles of the city. The government has partially evacuated to Kuibyshev; panic briefly grips Moscow itself in mid-October. Stavka has something the German staff does not yet know about. Fresh divisions equipped for winter have come from the Far East, released after a spy network in Tokyo reported that Japan will move south, not against Siberia." +
             (flags.border41 === "withdraw"
               ? " The army defending the capital this week is, in no small part, the one a fighting withdrawal at the border saved five months ago rather than spent holding ground that couldn't be held anyway."
               : flags.border41 === "hold"
               ? " Whatever divisions were lost holding rigid at the border in June are divisions this defence cannot call back now, whatever their absence costs the line outside Moscow."
               : "") +
             (flags.reserveCommitment41 === "hold"
-              ? " And the Far Eastern divisions aren't the only reserve on the board this time: the Southwestern Front survivors banked back in October, rather than spent closing the Vyazma gap, are still sitting uncommitted behind the line."
+              ? " And this time the Far Eastern divisions are not the only reserve. The survivors of the Southwestern Front, kept back in October instead of being spent closing the gap at Vyazma, are still uncommitted behind the line."
               : flags.reserveCommitment41 === "now"
-              ? " The Southwestern Front survivors that closed the Vyazma gap back in October are already spent: whatever December decides, it decides with the Far Eastern divisions alone, same as the historical record."
+              ? " The Southwestern Front survivors that closed the Vyazma gap back in October are already spent. Whatever December decides, it decides with the Far Eastern divisions alone, same as the historical record."
               : ""),
           choices: [
             {
@@ -2552,7 +2552,7 @@
                 id: "moscow41",
                 title: "Order of Battle: The Blow Before Moscow",
                 flavor:
-                  "The Germans have shot their bolt. Army Group Centre has barely a third of its vehicles running, its infantry regiments are down to a hundred and fifty or two hundred riflemen, and no one in the German line has winter clothing. Zhukov wants every fresh army that has come west (1st Shock, the divisions released from the Far East, the rest of the reserve Stavka has been gathering since the autumn) to attack together, on the same morning, before the Germans can dig in. The reserve is large by the standards of this war and small by the standards of the front it has to cover, and Zhukov himself said so. What's decided here is how thinly it is spread: how much into the rifle armies' blow, how much into the cavalry and ski columns that have to get behind the German flank, how much of the air that came west covers them, and how much of the railway goes to ammunition and winter clothing in place of more men.",
+                  "The Germans have shot their bolt. Army Group Centre has barely a third of its vehicles running, its infantry regiments are down to a hundred and fifty or two hundred riflemen, and no one in the German line has winter clothing. Zhukov wants every fresh army that has come west (1st Shock, the divisions released from the Far East, the rest of the reserve Stavka has been gathering since the autumn) to attack together, on the same morning, before the Germans can dig in. The reserve is large by the standards of this war and small by the standards of the front it has to cover, and Zhukov himself said so. It has to be spread between the rifle armies' blow, the cavalry and ski columns that have to get behind the German flank, the aircraft that came west to cover them, and railway space for ammunition and winter clothing in place of more men.",
                 categories: [
                   { id: "reserves", name: "Fresh Rifle Armies", meter: "manpower" },
                   { id: "exploitation", name: "Cavalry & Ski Columns", meter: "initiative" },
@@ -2587,7 +2587,7 @@
                       "The air forces of the Western and Kalinin Fronts, with the fighters of Moscow's air defence",
                       "Air units brought west from Siberia and the Far East, over 1,500 aircraft by the sources' account of the transfers",
                     ],
-                    real: "German air strength was much reduced: Luftflotte 2 had only 549 serviceable aircraft when the offensive began.",
+                    real: "German air strength was much reduced. Luftflotte 2 had only 549 serviceable aircraft when the offensive began.",
                   },
                   supply: {
                     units: [
@@ -2598,7 +2598,7 @@
                   },
                 },
                 // Round 23: orders from above in the campaign's hard mode (modeled, not documented).
-                hardRule: { text: "Stalin's order is that Moscow stays in Soviet hands and no ground is to be given: the line may not fall back.", noGiveGround: true },
+                hardRule: { text: "Stalin's order is that Moscow stays in Soviet hands and no ground is to be given. The line may not fall back.", noGiveGround: true },
                 // Round 22. Ground and weather, verified 2026-10-05 (Wikipedia, Battle of Moscow): sources disagree
                 // on the December temperature (Soviet records -28.8 C at the lowest, German reports -36 to -45 C),
                 // and German frostbite cases passed 130,000, so the cold is a fact of the ground. The attrition rule
@@ -2737,9 +2737,9 @@
                   setFlags: { moscow41Result: "thrown" },
                   impact: { manpower: 2, fuel: 0, initiative: flags.reserveCommitment41 === "hold" ? 2 : 1 },
                   outcome:
-                    "What happened, launched December 5, 1941. Fresh Siberian divisions, and a German army with no winter equipment because the campaign was planned to be over by autumn, combined to drive Army Group Centre back as much as 150 miles in places. It was the first major German reversal of the war, and it ended, permanently, any version of a quick victory in the east." +
+                    "What happened, launched 5 December 1941. Fresh Siberian divisions, and a German army with no winter equipment because the campaign was planned to be over by autumn, combined to drive Army Group Centre back as much as 150 miles in places. It was the first major German reversal of the war, and it ended, permanently, any version of a quick victory in the east." +
                     (flags.reserveCommitment41 === "hold"
-                      ? " This time the Siberian divisions aren't attacking alone: the Southwestern Front reserve banked in October goes in beside them, a counteroffensive with more actual weight behind it than the historical version ever had."
+                      ? " This time the Siberian divisions aren't attacking alone. The Southwestern Front reserve kept back in October goes in beside them, and the counter-offensive has more weight behind it than the real one ever had."
                       : ""),
                 },
                 {
@@ -2748,7 +2748,7 @@
                   setFlags: { moscow41Result: "spent" },
                   impact: { manpower: -2, fuel: -1, initiative: -1 },
                   outcome:
-                    "The minority projection, closer to what Zhukov feared than to what happened: the armies drive the Germans from the immediate approaches to Moscow and then stop, their reserves spent and their ammunition short, against a line that has fallen back onto villages it can hold. The capital is safe and the front stays close to it. What was history's first great Soviet reversal becomes a costly relief of the siege, and the winter's other offensives, which never had enough reserve behind them, have even less.",
+                    "The less likely result, closer to what Zhukov feared than to what happened. The armies drive the Germans from the near approaches to Moscow and then stop, their reserves used up and their ammunition short, against a line that has fallen back on villages it can hold. The capital is safe and the front stays close to it. What was history's first great Soviet reversal becomes a costly relief of the siege, and the winter's other offensives, which never had enough reserve behind them, have even less.",
                 },
               ],
             },
@@ -2759,7 +2759,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: flags.hardMode ? "specialSection41" : "lendLease42",
               outcome:
-                "One considered account of the more cautious path: Moscow's defence holds on the strength of the city's own garrison and the German offensive's own exhaustion, without spending the Far Eastern reserve. It preserves a fresh, uncommitted force for 1942 at the cost of the historical counteroffensive's dramatic reversal: Army Group Centre is fought to a halt rather than driven back, and the initiative changes hands more slowly.",
+                "A modelled alternative. Moscow's defence holds on the strength of the city's own garrison and the exhaustion of the German offensive, without spending the Far Eastern reserve. It keeps a fresh force for 1942, but gives up the dramatic reversal of the real counter-offensive. Army Group Centre is fought to a halt instead of being driven back, and the initiative changes hands more slowly.",
             },
           ],
         };
@@ -2772,8 +2772,8 @@
           historicalRecord: true,
           directive: true,
           situation: noSalient
-            ? "The autumn's strategic reserve, fresh armies forming behind the Volga, can weight one of two theatres, and Stavka's internal argument over which is genuine. The centre: there is no Rzhev salient on this map to take away, because the winter's pocket at Vyazma took its base, and Zhukov wants the reserve for a drive west from the line the winter won, timed to open beside Uranus in the south. The south: everything (the city fight on the Volga, the Caucasus oil line where German spearheads have reached the high passes) argues the war's decision is being made there and the reserve belongs behind it."
-            : "The autumn's strategic reserve, fresh armies forming behind the Volga, can weight one of two theatres, and Stavka's internal argument over which is genuine. The centre: the Rzhev salient still points at Moscow, and Zhukov wants the reserve for a matched pair of offensives, Mars against Rzhev alongside Uranus in the south. The south: everything (the city fight on the Volga, the Caucasus oil line where German spearheads have reached the high passes) argues the war's decision is being made there and the reserve belongs behind it.",
+            ? "The autumn's strategic reserve, fresh armies forming behind the Volga, can weight one of two theatres, and Stavka's internal argument over which is genuine. In the centre there is no Rzhev salient on this map to remove, because the winter's pocket at Vyazma took its base, and Zhukov wants the reserve for a drive west from the line the winter won, timed to open alongside Uranus in the south. In the south, everything (the city fight on the Volga, the Caucasus oil line where German spearheads have reached the high passes) suggests the war is being decided there and the reserve belongs behind it."
+            : "The autumn's strategic reserve, fresh armies forming behind the Volga, can weight one of two theatres, and Stavka's internal argument over which is genuine. In the centre the Rzhev salient still points at Moscow, and Zhukov wants the reserve for a matched pair of offensives, Mars against Rzhev alongside Uranus in the south. In the south, everything (the city fight on the Volga, the Caucasus oil line where German spearheads have reached the high passes) suggests the war is being decided there and the reserve belongs behind it.",
           choices: [
             {
               label: noSalient
@@ -2787,8 +2787,8 @@
               impact: noSalient ? { manpower: -2, fuel: 0, initiative: 0 } : { manpower: -3, fuel: 0, initiative: 0 },
               next: noSalient ? "westernOffensive42" : "rzhev42",
               outcome: noSalient
-                ? "The reserve goes to the centre, to the army group that was beaten there in the winter and has been rebuilding ever since. The offensive that follows is not the one in the histories: it is the one the spring's pocket made possible, and what it is worth depends on how hard it is hit and how much of the south it is allowed to cost."
-                : "What happened: the reserve fed both Mars and Uranus, and the center's share was about to be spent against Model's prepared defense at Rzhev. The twin-offensive concept was sound arithmetic and, in the center, terrible geology; the battle at Rzhev became the one Soviet histories stayed silent about for fifty years.",
+                ? "The reserve goes to the centre, to the army group that was beaten there in the winter and has been rebuilding ever since. The offensive that follows is not the one in the histories. It is the one the spring's pocket made possible, and what it is worth depends on how hard it is hit and how much of the south it is allowed to cost."
+                : "What happened. The reserve fed both Mars and Uranus, and the centre's share was about to be spent against Model's prepared defence at Rzhev. Two offensives at once looked sound in the plans and, in the centre, ran into terrible ground. The battle at Rzhev became the one that Soviet histories kept silent about for fifty years.",
             },
             {
               label: "Weight the south: everything behind the Volga and the Caucasus line",
@@ -2797,8 +2797,8 @@
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "caucasusDefense42",
               outcome: noSalient
-                ? "A speculative reading of the single-theater concentration: the centre is held where the winter left it, and the reserve's full weight goes behind the Volga and the mountain passes. What the concentration buys in the south, the next chapter tests directly; what it forgoes is a second blow at an army group that has had a year to mend, which German reserves are now free to use."
-                : "A speculative reading of the single-theater concentration: the center holds Rzhev with pressure rather than assault, sparing Mars's historical six-figure cost, and the reserve's full weight goes behind the Volga and the mountain passes. What the concentration buys in the south, the next chapter tests directly; what it forgoes is the pinning effect Mars's defenders always claimed for it, which German reserves are now free to disprove.",
+                ? "Speculative. Everything goes to one theatre. The centre is held where the winter left it, and the full weight of the reserve goes behind the Volga and the mountain passes. What the concentration buys in the south, the next chapter tests directly; what it forgoes is a second blow at an army group that has had a year to mend, which German reserves are now free to use."
+                : "Speculative. Everything goes to one theatre. The centre keeps up pressure on Rzhev without assaulting it, which spares the six-figure cost of the real Mars, and the full weight of the reserve goes behind the Volga and the mountain passes. What the concentration buys in the south, the next chapter tests directly; what it forgoes is the pinning effect Mars's defenders always claimed for it, which German reserves are now free to disprove.",
             },
           ],
         };
@@ -2809,7 +2809,7 @@
           title: "The Mountain Line",
           historicalRecord: false,
           situation:
-            "With the reserve weighted south, the Caucasus defence becomes a chosen battle rather than an improvised one. German spearheads hold the high passes and have planted a flag on Elbrus for the newsreels, but their supply line runs six hundred kilometres back to Rostov, and every kilometre of mountain road is an argument against them. The reinforced defence can be spent two ways: holding the oil line rigidly at Grozny and the Terek, or trading the last mountain approaches for position: letting the German advance exhaust itself another valley deeper before the winter counterblow.",
+            "With the reserve sent south, the defence of the Caucasus becomes a battle of your choosing and not an improvised one. German spearheads hold the high passes and have planted a flag on Elbrus for the newsreels, but their supply line runs six hundred kilometres back to Rostov, and every kilometre of mountain road works against them. The reinforced defence can be used in two ways. It can hold the oil line rigidly at Grozny and the Terek, or it can give up the last mountain approaches for position and let the German advance wear itself out another valley deeper before the winter counterblow.",
           choices: [
             {
               label: "Hold the Terek line rigid, not a barrel of Grozny's oil within their reach",
@@ -2820,7 +2820,7 @@
               impact: { manpower: -1, fuel: 1, initiative: 0 },
               next: "stalingradStreets42",
               outcome:
-                "The reinforced Terek line holds as the historical, thinner version of it also ultimately held, the German mountain drive was beaten as much by its own supply line as by any defence, but the reinforcement buys certainty where history ran on margin. Grozny's refineries keep working; the projection's main dividend is a southern flank entering the winter counteroffensive season already solid rather than merely surviving.",
+                "The reinforced Terek line holds, as the thinner real one also did, because the German drive into the mountains was beaten as much by its own supply line as by any defence. The reinforcement gives certainty where history ran on a narrow margin. Grozny's refineries keep working, and the main gain is a southern flank that goes into the season of the winter counteroffensive already firm and not merely surviving.",
             },
             {
               label: "Elastic defence: trade the last valleys, let the mountains finish what they started",
@@ -2834,14 +2834,14 @@
                   title: "The trade holds at a safe distance",
                   impact: { manpower: 1, fuel: -1, initiative: 0 },
                   outcome:
-                    "The elastic version spends geography instead of men: the German advance gains valleys it cannot supply and holds passes that winter will close behind it, while the defence banks its strength. The trade runs close to Grozny but stays on the right side of it: the overextension bill arrives on schedule, and the oil survives to collect on it.",
+                    "The elastic defence spends ground instead of men. The German advance gains valleys it cannot supply and passes that winter will close behind it, while the defence keeps its strength. The trade runs close to Grozny but stays on the right side of it. The overextension bill arrives on schedule, and the oil survives to collect on it.",
                 },
                 {
                   weight: 100 - modWeight(72, meters.fuel),
                   title: "The elasticity runs out too close to the wells",
                   impact: { manpower: 0, fuel: -2, initiative: 0 },
                   outcome:
-                    "The risk the rigid school named stops being a risk and becomes the result: the trade for space runs a valley further than planned, and Grozny's refineries end up inside the zone traded away before the winter counterblow arrives to take it back. The oil is recovered eventually, the counteroffensive still comes, but not before the enemy gets a season's use of it.",
+                    "The risk the advocates of a rigid defence warned of comes true. The retreat runs a valley further than planned, and Grozny's refineries end up inside the ground given away before the winter counterblow arrives to take it back. The oil is recovered eventually, the counteroffensive still comes, but not before the enemy gets a season's use of it.",
                 },
               ],
             },
@@ -2856,10 +2856,10 @@
           situation:
             "A stubborn German salient at Rzhev, roughly 130 miles from Moscow, has absorbed repeated Soviet offensives through 1942 without breaking. As Stavka finalises the plan that will become Operation Uranus at Stalingrad, Zhukov himself is preparing a second, simultaneous offensive against Rzhev, Operation Mars, arguing the salient still threatens the capital and that German reserves pinned there cannot reinforce the south." +
             (flags.rzhevSummer42 === "limited"
-              ? " The armies that will carry Mars are not the ones the historical record spent here in August: this command held the summer offensive to limited pressure rather than pressing it to Karmanovo and past, so Zhukov is arguing his case with formations that went into autumn less bled than they otherwise would have."
+              ? " The armies that will carry out Mars are not the ones the real war spent here in August. This command kept the summer offensive to limited pressure instead of pushing it to Karmanovo and beyond, so Zhukov is arguing his case with formations that went into the autumn less bled than they would otherwise have been."
               : "") +
             (flags.forkRzhevThin
-              ? "\n\nOne detail Zhukov's own staff can't yet explain: Model's garrison here is reporting thinner than the winter's usual pattern: reserves that should be backstopping this salient are, for reasons Soviet intelligence hasn't identified, not where the order of battle says they should be."
+              ? "\n\nThere is one thing Zhukov's own staff cannot yet explain. Model's garrison here reports thinner than it usually does in winter, and the reserves that should stand behind this salient are not where the order of battle puts them, for reasons Soviet intelligence has not found."
               : ""),
           choices: [
             {
@@ -2870,16 +2870,16 @@
               impact: { manpower: -2, fuel: 0, initiative: 0 },
               next: "stalingradStreets42",
               outcome:
-                "Operation Mars, launched days after Uranus, failed to break the Rzhev salient against a well-prepared defence under Model, at a cost historians estimate above 100,000 Soviet dead: a toll on the scale of Stalingrad's own casualties, for none of its strategic result. Soviet official histories did not acknowledge the operation's existence for nearly fifty years.",
+                "Operation Mars, launched six days after Uranus, failed to break the Rzhev salient against a well-prepared defence under Model, at a cost some historians put at around 100,000 Soviet dead. It bought none of the strategic result that Uranus did. Soviet official histories did not acknowledge the operation's existence for nearly fifty years.",
             },
             {
               label: "Scale Rzhev back to holding pressure only: commit the freed reserves to the south",
-              advisor: { name: "Vasilevsky", position: "Uranus is working, while Mars is a wager that Rzhev's German garrison would otherwise reinforce the Volga. That wager is not believed, and the men are better spent where the plan is already succeeding." },
+              advisor: { name: "Vasilevsky", position: "Uranus is working. Mars assumes that Rzhev's German garrison would otherwise be sent to the Volga, and I do not believe it. The men are better used where the plan is already succeeding." },
               setFlags: { rzhev42: "holding" },
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "stalingradStreets42",
               outcome:
-                "A reduced Rzhev commitment preserves meaningfully more men for the theatre where Stavka's main effort is already succeeding. Most postwar assessments judge Mars's actual value in pinning German reserves away from the south to have been smaller than its historical cost: this course tests that judgment directly rather than accepting it on faith.",
+                "A reduced Rzhev commitment preserves meaningfully more men for the theatre where Stavka's main effort is already succeeding. Most post-war assessments judge that what Mars did to pin German reserves away from the south was worth less than it cost. This course tests that judgement directly instead of taking it on faith.",
             },
           ],
         };
@@ -2892,9 +2892,9 @@
           title: "Operation Uranus",
           historicalRecord: true,
           situation:
-            "German Sixth Army is committed, street by street, to the ruins of Stalingrad: the kind of static, grinding fight Soviet planners have learned to feed rather than resist directly. Its flanks, north and south of the city, are held by Romanian and Italian armies: weaker, more thinly equipped, and now the target of the largest counteroffensive Stavka has assembled. How large to make the encirclement, and how far to trust that German reserves cannot reach it in time, is what's undecided." +
+            "German Sixth Army is committed, street by street, to the ruins of Stalingrad. Soviet planners have learned to feed this kind of static, grinding fight instead of meeting it head on. Its flanks north and south of the city are held by Romanian and Italian armies, weaker and more thinly equipped, and now the target of the largest counter-offensive Stavka has assembled. How large to make the encirclement, and how far to trust that German reserves cannot reach it in time, is what's undecided." +
             (flags.forkStalingradConsolidate
-              ? " Sixth Army's own earlier hesitation to press fully into the city has left it somewhat better organised on the flanks than the historical, fully-committed version ever was: Uranus is closing on a defence that had a little more time to prepare for it."
+              ? " Sixth Army's own earlier hesitation to press fully into the city has left it somewhat better organised on the flanks than the historical, fully-committed version ever was. Uranus is closing on a defence that had a little more time to prepare for it."
               : "") +
             (flags.kharkov42 === "withdraw"
               ? " The Southwestern Front that was not spent in the Izyum salient in May is on the Don this November with the armies, tanks and guns the real front lost at Kharkov, and Stavka is planning Uranus with more behind it than history's planners had."
@@ -2903,7 +2903,7 @@
               ? " The reserve that the limited attack in the centre freed is behind the Don as well."
               : "") +
             (flags.forkRzhevThin && flags.rzhev42 === "mars"
-              ? " Whatever thinned Model's garrison at Rzhev never got explained, and it hasn't mattered enough on its own to change anything here: Mars still spent itself against the salient at full historical cost, and Uranus was assembled and launched without reference to it."
+              ? " Whatever thinned Model's garrison at Rzhev was never explained, and on its own it has not mattered enough to change anything here. Mars still spent itself against the salient at its full real cost, and Uranus was assembled and launched without regard to it."
               : "") +
             (flags.stalingradResult === "cut"
               ? " The 62nd Army is holding the city in separate pockets of ruins, and the staff are counting what it will take to keep them alive for the next fortnight."
@@ -2922,7 +2922,7 @@
               keyBattleSubgame: {
                 id: "uranus",
                 title: "Order of Battle: Operation Uranus",
-                flavor: "Three fronts stand on the flanks of Sixth Army, and the plan has been built in secret for a month: two pincers, one from the Don bridgeheads in the north-west and one from the lakes south of the city, to meet at Kalach on the Don. The ground in front of them is held by Romanian armies that Stavka knows to be thin and badly equipped, with a German panzer corps standing in reserve behind them. The railways have carried the build-up, the deception has hidden it, and fog may keep the aircraft on the ground on the first morning. What is decided here is how the weight is spread: how much goes to the rifle armies that must break the line, how much to the tank and cavalry corps that will race for the Don, how much to the air armies that fog may ground, and how much to the railways and dumps that every one of them depends on.",
+                flavor: "Three fronts stand on the flanks of Sixth Army, and the plan has been built in secret for two months. Two pincers, one from the Don bridgeheads in the north-west and one from the lakes south of the city, are to meet at Kalach on the Don. The ground in front of them is held by Romanian armies that Stavka knows to be thin and badly equipped, with a German panzer corps standing in reserve behind them. The railways have carried the build-up, the deception has hidden it, and fog may keep the aircraft on the ground on the first morning. The weight is split between the rifle armies that must break the line, the tank and cavalry corps that will race for the Don, the air armies that fog may ground, and the railways and dumps that every one of them depends on.",
                 categories: [
                   { id: "breakthrough", name: "Breakthrough Armies", meter: "manpower" },
                   { id: "armour", name: "Tank & Cavalry Corps", meter: "fuel", strand: "steel" },
@@ -3043,13 +3043,13 @@
                     real: "The build-up was hidden by the maskirovka and carried by the railways.",
                   },
                 },
-                hardRule: { text: "Order No. 227 is in force: not one step back, and the line may not give ground.", noGiveGround: true },
+                hardRule: { text: "Order No. 227 is in force. Not one step back, and the line may not give ground.", noGiveGround: true },
                 decisions: [
                   {
                     id: "kalachMeeting",
                     time: "1900",
                     title: "The meeting at Kalach",
-                    prompt: "The pincers have met, or are about to, on the Don. The mobile corps are tired and short of fuel, and two things need doing: sealing the inner ring around Sixth Army, and pushing an outer ring west to keep any relief force away. They cannot do both with the same tanks. The front commanders have to decide where the corps go.",
+                    prompt: "The pincers have met, or are about to, on the Don. The mobile corps are tired and short of fuel, and two things need doing. The inner ring around Sixth Army has to be sealed, and an outer ring pushed west to keep any relief force away. They cannot do both with the same tanks. The front commanders have to decide where the corps go.",
                     options: [
                       {
                         id: "driveOuter",
@@ -3088,7 +3088,7 @@
                   setFlags: { uranusResult: "deep" },
                   impact: { manpower: 1, fuel: 0, initiative: 1 },
                   outcome:
-                    "What happened, November 19–23, 1942. The pincers closed roughly 100 kilometres west of Stalingrad, trapping the entire Sixth Army (some 250,000 men) far more completely than a shallower envelopment would have. Manstein's relief attempt in December came within roughly 30 miles and was stopped; the trapped army surrendered in February 1943, one of the war's turning points.",
+                    "What happened, 19–23 November 1942. The pincers closed roughly 100 kilometres west of Stalingrad, trapping the entire Sixth Army (some 250,000 men) far more completely than a shallower envelopment would have. Manstein's relief attempt in December came within roughly 30 miles and was stopped; the trapped army surrendered in February 1943, one of the war's turning points.",
                 },
                 {
                   weight: 100 - Math.min(95, modWeight(75, meters.initiative) + uranusBonus),
@@ -3097,7 +3097,7 @@
                   impact: { manpower: -1, fuel: 0, initiative: 0 },
                   next: "escapedRemnants43",
                   outcome:
-                    "The minority projection, which the fog and the Romanian resistance made possible on the day: the pincers meet, but later and closer to the city than the plan intended, and a part of Sixth Army and its reserves slips west before the ring shuts. Stalingrad still falls and the army is still lost as an army, but what escaped is a thing Manstein can use, and the prisoner count that shocked Berlin is smaller.",
+                    "The less likely result, which the fog and the Romanian resistance made possible on the day. The pincers meet, but later and nearer the city than the plan intended, and part of Sixth Army and its reserves slips west before the ring shuts. Stalingrad still falls and the army is still lost as an army, but what escaped is a thing Manstein can use, and the prisoner count that shocked Berlin is smaller.",
                 },
               ],
             },
@@ -3108,7 +3108,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 0 },
               next: "escapedRemnants43",
               outcome:
-                "The likely shape of the more conservative version of the same plan: a shallower ring is faster to close and harder for a relief attempt to threaten from outside, but it lets a meaningful fraction of Sixth Army fight its way out or avoid encirclement entirely before the trap shuts. Stalingrad still falls; the encirclement's total prisoner count, the number that shocked the German high command most, is smaller. What escaped is now somewhere on the steppe, and still armed.",
+                "A modelled alternative. A shallower ring is faster to close and harder for a relief attempt to break from outside, but it lets a good part of Sixth Army fight its way out, or avoid encirclement altogether, before the trap shuts. Stalingrad still falls; the encirclement's total prisoner count, the number that shocked the German high command most, is smaller. What escaped is now somewhere on the steppe, and still armed.",
             },
           ],
         };
@@ -3119,9 +3119,9 @@
           title: "The Southern Vacuum",
           historicalRecord: false,
           situation:
-            "An entire German army group is gone, a full year ahead of the historical schedule, and the southern theatre that army group anchored is, for the moment, essentially empty. Ukraine and the approaches to the Balkans lie open in a way no Soviet offensive has found the German line before. The trouble with a vacuum this size and this early is that filling it faster than the front's own logistics can support is the mistake that produced the historical Kharkov overextension a month later: on a much smaller collapse than this one. The instinct that closed the deep envelopment at Stalingrad in November has closed this one too. The ring that let nothing out at the Volga let nothing out at Rostov, and this vacuum is what that instinct, run twice in a year, looks like on a map." +
+            "A whole German army group is gone, a full year earlier than it went historically, and the southern theatre it held is for the moment almost empty. Ukraine and the approaches to the Balkans lie more open than any Soviet offensive has found them. The danger of a gap this large this early is the one that led to the real overextension at Kharkov a month later, after a much smaller collapse than this, which is to fill it faster than the front's supply lines can support. The instinct that closed the deep envelopment at Stalingrad in November has closed this one too. The ring let nothing out at the Volga and nothing out at Rostov, and this empty map is what that instinct looks like when it works twice in one year." +
             (meters.fuel <= -3
-              ? " The maximalist answer is already off the table before the staff finishes briefing it: there isn't fuel enough left in this theatre's tanks to drive deep into a vacuum this size, whatever the map's temptation. Whatever fills the gap, it won't be a fast armoured push."
+              ? " The most ambitious answer is ruled out before the staff has finished briefing it. There isn't fuel enough left in this theatre's tanks to drive deep into a vacuum this size, whatever the map's temptation. Whatever fills the gap, it won't be a fast armoured push."
               : ""),
           choices: [
             {
@@ -3134,7 +3134,7 @@
               impact: { manpower: -2, fuel: -2, initiative: 1 },
               next: "vacuumOverreach43",
               outcome:
-                "The maximalist read of an unprecedented opportunity: the offensive drives deep into Ukraine on momentum and audacity, well past what the supply lines can sustain: the historical Kharkov overextension, repeated at a scale the historical version never risked, because this time the prize justified the gamble. Whether the front can hold what it just took is now the entire war in miniature.",
+                "The offensive drives deep into Ukraine on momentum and nerve, well past what the supply lines can support. It is the real overextension at Kharkov repeated on a scale the real one never risked, on the argument that this time the prize is worth it. Whether the front can hold what it has just taken now decides everything.",
             },
             {
               label: "Fill the gap methodically: advance only as far as supply lines can properly support",
@@ -3144,7 +3144,7 @@
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "kharkov43",
               outcome:
-                "The disciplined answer to a temptation the historical Kharkov overextension existed specifically to warn against: the advance stops where supply allows rather than where the map permits, banking the destroyed army group's strategic effect without gambling it on a logistics-defying lunge. Slower, and considerably less likely to hand back in February what was won in January.",
+                "The real overextension at Kharkov is the warning against exactly this temptation. The advance stops where supply allows and not where the map invites. The destroyed army group still counts for its full strategic effect, and nothing is thrown away on a lunge the supply lines cannot carry. It is slower, and much less likely to give back in February what was won in January.",
             },
           ],
           };
@@ -3156,9 +3156,9 @@
           title: "The Salient Outruns Itself",
           historicalRecord: false,
           situation:
-            "Ukraine opened faster than it could be held. The spearhead is now a salient rather than a front (deep, narrow, and increasingly dependent on supply columns running further behind it every day the advance continues) and German intelligence is reading what this staff would read in the same position: an overextension too tempting for whatever counterstroke capacity Manstein still has not to try. The question is no longer whether to take more ground. It's whether to keep reaching for the Dnieper crossings before that counterstroke can organise, or spend this month's momentum digging in on ground that can be defended when it comes." +
+            "Ukraine opened faster than it could be held. The spearhead is now a salient, not a front, deep and narrow and more dependent every day on supply columns running further behind it. German intelligence reads it as this staff would in its place, as an overreach too tempting for Manstein not to strike at with whatever he still has. Whether to take more ground is no longer in doubt. It's whether to keep reaching for the Dnieper crossings before that counterstroke can organise, or spend this month's momentum digging in on ground that can be defended when it comes." +
             (meters.fuel <= -4
-              ? " The reaching option is already closing itself off: there isn't fuel left in this salient's tanks to run further columns out from a supply line already stretched past what doctrine calls sound."
+              ? " The reaching option is already closing itself off. There isn't fuel left in this salient's tanks to run further columns out from a supply line already stretched past what doctrine calls sound."
               : ""),
           choices: [
             {
@@ -3177,7 +3177,7 @@
                   setFlags: { vacuumOverreachResult: "crossings" },
                   impact: { manpower: 0, fuel: -1, initiative: 2 },
                   outcome:
-                    "The gamble clears ground the historical offensive never reached: forward elements seize crossings over the Dnieper a full year ahead of the real 1943 fighting for the same river line, on a salient thinner and more exposed than any staff manual would sign off on. What Manstein's counterstroke meets, when it comes, is a front that has already banked a prize the real Red Army spent another year fighting for: whatever the counterstroke costs to answer, it isn't answering nothing.",
+                    "The risk opens ground the real offensive never reached. Forward units seize crossings over the Dnieper a full year before the real fighting for the same river line in 1943, at the tip of a salient thinner and more exposed than any staff manual would approve. When Manstein's counterstroke comes, it meets a front that has already taken what the real Red Army spent another year fighting for. Whatever it costs to fight off the counterstroke, there is something real to show for it.",
                 },
                 {
                   weight: 100 - modWeight(30, meters.fuel),
@@ -3185,7 +3185,7 @@
                   setFlags: { vacuumOverreachResult: "cutOff" },
                   impact: { manpower: -3, fuel: -1, initiative: -1 },
                   outcome:
-                    "The overextension does what overextensions do: the lead formations outrun both fuel and infantry support, and Manstein's counterstroke doesn't wait for the crossings to be reached: it cuts the salient's neck first. What was the most exposed Soviet spearhead of the entire eastern war loses more, in men and equipment, than the historical Kharkov overextension ever risked, for a river line that stays German for another year regardless.",
+                    "The overextension goes the way overextensions go. The leading formations outrun their fuel and their infantry, and Manstein's counterstroke does not wait for them to reach the crossings. It cuts the neck of the salient first. The most exposed Soviet spearhead of the eastern war loses more men and equipment than the real overextension at Kharkov ever risked, and the river line stays German for another year all the same.",
                 },
               ],
             },
@@ -3197,7 +3197,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "kharkov43",
               outcome:
-                "The harder discipline, held a second time in as many decisions: rather than reach for a prize the salient's own supply lines can't yet support defending, the front pulls back onto ground with a real flank and a real rear: costing some of January's gains but denying Manstein's counterstroke the thin, overextended neck it would otherwise be built to cut.",
+                "The harder discipline holds for the second decision running. The front does not reach for a prize its supply lines cannot yet defend. It pulls back onto ground with a proper flank and a proper rear, which costs some of January's gains but leaves Manstein's counterstroke no thin, overstretched neck to cut.",
             },
           ],
           };
@@ -3209,11 +3209,11 @@
           title: "What's Left to Chase",
           historicalRecord: true,
           situation:
-            "Army Group A is through the gap, but 'through' doesn't mean 'safe': the withdrawal is a column strung out across difficult Caucasus terrain, rear guards fighting delaying actions, equipment abandoned at every river crossing that couldn't be forced fast enough. The door that was supposed to close is open a crack, and a crack is still something. What it costs to widen it, against an enemy that has already proven this winter it can extract itself skilfully even from a closing trap, is the real question now." +
+            "Army Group A is through the gap, but 'through' doesn't mean 'safe'. The withdrawal is a column strung out across difficult Caucasus terrain, rear guards fighting delaying actions, equipment abandoned at every river crossing that couldn't be forced fast enough. The door that was supposed to close is open a crack, and a crack is still something. Widening it now will cost something, against an enemy that has already shown this winter it can slip out of a closing trap with skill." +
             (flags.uranus42 === "deep"
-              ? " There is a real irony in that: the same command that closed the Stalingrad ring without a single gap open in it is watching this one slip anyway, on ground and weather Sixth Army's own encirclement never had to contend with."
+              ? " The irony is plain. The same command that closed the Stalingrad ring without a single gap is watching this one slip anyway, on ground and in weather that the encirclement of Sixth Army never had to contend with."
               : flags.uranus42 === "shallow"
-              ? " It is the same pattern this command has now seen twice this winter: the looser ring at Stalingrad let a slice of German strength go, and this drive is watching a second one do the same."
+              ? " This command has now seen the same thing twice this winter. The looser ring at Stalingrad let a slice of German strength go, and this drive is watching a second slip away the same way."
               : ""),
           choices: [
             {
@@ -3225,7 +3225,7 @@
               impact: { manpower: -1, fuel: -1, initiative: 0 },
               next: "kharkov43",
               outcome:
-                "The harder read of an unresolved question: continuing to press into terrain that favours the withdrawing force over the pursuing one costs real strength for real but limited additional damage: more equipment abandoned, more rear guards destroyed rather than merely delayed, none of it changing the fact that Army Group A's core survived intact through the gap regardless of how hard the pursuit runs after it.",
+                "The pursuit presses on into country that favours the side withdrawing over the side pursuing. It costs real strength for real but limited extra damage. More equipment is abandoned and more rearguards are destroyed instead of merely held up, and none of it changes the fact that the core of Army Group A got through the gap intact, however hard the pursuit runs after it.",
             },
             {
               label: "Let the withdrawal finish: pivot the freed-up strength towards exploiting Stalingrad instead",
@@ -3235,7 +3235,7 @@
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "kharkov43",
               outcome:
-                "What happened, and the disciplined reading of a costly winter. The pursuit is called off, and the strength it would have spent goes into exploiting the Stalingrad victory already won. Army Group A's survival becomes a problem for 1943, not a debt collected in the mountains at a price this winter's logistics could not afford.",
+                "What happened, and the sober choice in a costly winter. The pursuit is called off, and the strength it would have used goes into exploiting the victory already won at Stalingrad. Army Group A's escape becomes a problem for 1943, not a debt collected in the mountains at a price this winter's supply lines could not pay.",
             },
           ],
         };
@@ -3246,18 +3246,18 @@
           title: "The Overextension at Kharkov",
           historicalRecord: true,
           situation:
-            "Fresh from Stalingrad's triumph, Soviet forces push aggressively west, liberating Kharkov in mid-February and continuing towards the Dnieper: outrunning fuel depots, tank repair shops, and their own infantry support in the process. German intelligence, and Manstein personally, read the overextension as an opening for the kind of mobile backhand counterstroke the German army no longer has the strength to attempt on any larger scale." +
+            "Fresh from the triumph at Stalingrad, Soviet forces push hard west, liberating Kharkov in mid-February and going on towards the Dnieper. On the way they outrun their fuel depots, their tank repair shops and their own infantry. German intelligence, and Manstein personally, read the overextension as an opening for the kind of mobile backhand counterstroke the German army no longer has the strength to attempt on any larger scale." +
             (flags.rostovAftermath43 === "press"
-              ? " This is the second time in as many months this front has pressed a pursuit past what its own supply lines could support: Rostov's aftermath already ran this exact risk once, and the habit that worked there is being tested again here."
+              ? " This is the second time in as many months this front has pressed a pursuit past what its own supply lines could support. The days after Rostov already ran this same risk once, and the habit that worked there is being tested again here."
               : flags.rostovAftermath43 === "pivot"
-              ? " Rostov's pursuit was reined in deliberately last month rather than run to its limit: whatever discipline that decision reflected isn't the one governing this front's current momentum towards Kharkov."
+              ? " Last month the pursuit at Rostov was deliberately reined in instead of being run to its limit. Whatever discipline that showed is not what is driving this front towards Kharkov now."
               : "") +
             (flags.vacuumOverreachResult === "crossings"
-              ? " This front has already gambled once this winter and won: the Dnieper crossings taken in January are the reason Manstein's counterstroke has more ground to cross before it reaches anything that matters."
+              ? " This front has already taken one great risk this winter and won. The Dnieper crossings taken in January are the reason Manstein's counterstroke has more ground to cross before it reaches anything that matters."
               : flags.vacuumOverreachResult === "cutOff"
-              ? " This front has already paid for one overextended salient this winter, cut off before it ever reached the river it was reaching for: whatever appetite existed for repeating that risk should have been spent already."
+              ? " This front has already paid for one overstretched salient this winter, cut off before it reached the river it was making for. Any appetite for running that risk again should have been used up by now."
               : flags.southernVacuum43 === "methodical"
-              ? " This front chose the disciplined read of January's vacuum over the maximalist one: the caution now facing its own test against Manstein's counterstroke."
+              ? " This front chose caution over the most ambitious course when January left the map empty, and the caution now meets its own test against Manstein's counterstroke."
               : ""),
           choices: [
             {
@@ -3278,7 +3278,7 @@
                   title: "Manstein's backhand lands",
                   impact: { manpower: -2, fuel: 0, initiative: 0 },
                   outcome:
-                    "Largely what happened. Manstein's counterstroke, spearheaded by SS Panzer divisions, recaptures Kharkov in mid-March: the last major German operational victory in the east, and a sharp reminder that even after Stalingrad the war was not a one-way advance. The front stabilises into the salient that will become Kursk.",
+                    "Largely what happened. Manstein's counterstroke, led by SS panzer divisions, retakes Kharkov in mid-March. It is the last major German operational victory in the east, and a sharp reminder that even after Stalingrad the war is not yet a one-way advance. The front stabilises into the salient that will become Kursk.",
                 },
                 {
                   weight: 100 - modWeight(70, meters.fuel),
@@ -3296,7 +3296,7 @@
               impact: { manpower: 1, fuel: 1, initiative: 0 },
               next: "katynRevelation43",
               outcome:
-                "A fair projection of the more disciplined choice: forgoing Kharkov's recapture for now in exchange for a defensive line German counterattack has much less to work with. It is, in essence, the lesson Stavka only fully absorbed after the historical version of this exact mistake: arrived at here a season early.",
+                "Speculative, and the more careful choice. Kharkov is not retaken for now, and in return the front holds a defensive line that gives a German counterattack much less to work with. Stavka learned this lesson fully only after making the mistake for real, and here it learns it a season early.",
             },
           ].concat([
               {
@@ -3307,7 +3307,7 @@
                 impact: { manpower: -2, fuel: -1, initiative: 1 },
                 next: "katynRevelation43",
                 outcome:
-                  "SPECULATIVE: no version of this front had a reserve intact enough to try this; the historical overextension happened precisely because Golikov's front had nothing left to screen its own flank once it reached Kharkov. Here, the discipline this command has banked since Stalingrad means there is something left: a covering force screens the Kharkov approach while the main body presses on toward the Dnieper without waiting to refight the city at all. Most operational historians would still back Manstein to find some opening elsewhere, the man built a career on finding them, but he isn't handed this particular one. The cost is a reserve spent thin at the moment it might have been needed for something else, and a front now committed further west than its supply lines were built to support this early.",
+                  "Speculative. No real version of this front had a reserve intact enough to try this. The real overextension happened because Golikov's front had nothing left to screen its own flank once it reached Kharkov. Here, the discipline this command has kept since Stalingrad means there is something left. A covering force screens the approach to Kharkov while the main body presses on towards the Dnieper without waiting to fight for the city again. Most operational historians would still back Manstein to find some opening elsewhere, the man built a career on finding them, but he isn't handed this particular one. The cost is a reserve spent thin at the moment it might have been needed for something else, and a front now committed further west than its supply lines were built to support this early.",
               },
             ]).concat(
             flags.hardMode && (flags.suspicion || 0) >= 3
@@ -3320,7 +3320,7 @@
                     impact: { manpower: -1, fuel: 0, initiative: 0 },
                     next: "quietSector43",
                     outcome:
-                      "A path only a sufficiently marked officer would think to take: stepping sideways into a quieter command, away from the decisions a watched file makes riskier than they should be. It costs standing and a share of the war's biggest moments. It also, for now, costs the special section a reason to keep looking.",
+                      "Only an officer who is already marked would think of it. You step sideways into a quieter command, away from decisions that a watched file makes riskier than they should be. It costs standing and a share of the war's biggest moments. It also, for now, costs the special section a reason to keep looking.",
                   },
                 ]
               : []
@@ -3343,7 +3343,7 @@
               impact: { manpower: 0, fuel: 1, initiative: 0 },
               next: "katynRevelation43",
               outcome:
-                "The sector holds, unremarkably, and unremarkable is the point. The file, six months on, has a new note in it: nothing. For an officer in this position in 1943, nothing is close to the best entry available.",
+                "The sector holds, unremarkably, and unremarkable is the point. Six months on, there is one new entry in the file, 'nothing to report'. For an officer in this position in 1943, nothing is close to the best entry available.",
             },
             {
               label: "Use the quieter posting to really fix something the front-line commands never had time for",
@@ -3352,7 +3352,7 @@
               impact: { manpower: 1, fuel: 1, initiative: 0 },
               next: "katynRevelation43",
               outcome:
-                "The quieter posting turns out to be really useful: supply and replacement discipline the front-line commands never had time to institute gets built here instead, quietly improving the divisions that eventually rotate through. It is not the kind of contribution that gets an officer noticed. It is, this year, the kind an officer in this position should want.",
+                "The quieter posting turns out to be useful. The supply and replacement discipline the front-line commands never had time to set up is built here instead, and it improves the divisions that rotate through in time. It is not the kind of contribution that gets an officer noticed. It is, this year, the kind an officer in this position should want.",
             },
           ],
         };
@@ -3363,17 +3363,17 @@
           title: "The Katyn Announcement",
           historicalRecord: true,
           situation:
-            "German radio announces the discovery of mass graves at Katyn Forest: thousands of Polish officers, executed in 1940. Berlin blames Moscow. Moscow's own hands are, in fact, not clean here, and everyone making this decision already knows it.",
+            "German radio announces the discovery of mass graves in the Katyn Forest, holding thousands of Polish officers shot in 1940. Berlin blames Moscow. Moscow's own hands are, in fact, not clean here, and everyone making this decision already knows it.",
           choices: [
             {
               label: "Deny everything: blame German atrocity propaganda",
-              advisor: { name: "Molotov", position: "The Germans murder millions and accuse the Soviet side of thousands, and the answer is the same either way, that it is a lie." },
+              advisor: { name: "Molotov", position: "The Germans murder millions and accuse the Soviet side of thousands, and the answer is the same in every case, that it is a lie." },
               historical: true,
               setFlags: { katyn43: "deny" },
               impact: { manpower: 0, fuel: 0, initiative: 1 },
               next: "katynBreak43",
               outcome:
-                "The denial held as Soviet policy for nearly fifty years: the USSR would not formally acknowledge Katyn until 1990. In April 1943 it costs one relationship directly: the Polish government-in-exile in London, already suspicious, breaks diplomatic relations within weeks. What fills the vacuum that break leaves is the next real question.",
+                "The denial remained Soviet policy for nearly fifty years, and the USSR did not formally acknowledge Katyn until 1990. In April 1943 it costs one relationship directly. The Polish government-in-exile in London, already suspicious, asks the Red Cross to investigate, and within two weeks Moscow has broken off relations with it. What fills the gap that the break leaves comes next.",
             },
             {
               label: "Offer a limited, quiet acknowledgement to London alone",
@@ -3383,7 +3383,7 @@
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "katynBreak43",
               outcome:
-                "A quiet, limited acknowledgement might have slowed the diplomatic break with London, or, just as plausibly, have been leaked and used against Moscow regardless. Either way, the wartime alliance with the London Poles was already effectively over; this only changes how it ends, not whether, and what fills the vacuum is still the next real question.",
+                "A quiet, limited acknowledgement might have slowed the diplomatic break with London, or, just as plausibly, have been leaked and used against Moscow regardless. The wartime alliance with the London Poles was finished in any case. This changes only how it ends, not whether, and what fills the gap comes next.",
             },
           ],
         };
@@ -3394,7 +3394,7 @@
           title: "Who Speaks for Poland Now",
           historicalRecord: true,
           situation:
-            "The London Poles are gone from Moscow's diplomatic table, and the practical question that leaves behind is not sentimental: it is who Stavka coordinates with, recognises, and arms as Soviet forces approach Polish territory over the next two years. London's government-in-exile still has genuine standing with most Poles and with the Western Allies. It also, after Katyn, has no interest whatsoever in coordinating with Moscow, and won't for the rest of the war. The choice made here is the first real step towards a question that returns as the front moves west.",
+            "The London Poles are gone from Moscow's diplomatic table, and the practical question that leaves behind is not sentimental. It is who Stavka coordinates with, recognises, and arms as Soviet forces approach Polish territory over the next two years. London's government-in-exile still has genuine standing with most Poles and with the Western Allies. It also, after Katyn, has no interest whatsoever in coordinating with Moscow, and won't for the rest of the war. The choice made here is the first real step towards a question that returns as the front moves west.",
           choices: [
             {
               label: "Begin cultivating an alternative Polish political body: one that will work with Moscow",
@@ -3404,7 +3404,7 @@
               impact: { manpower: 0, fuel: 0, initiative: 1 },
               next: "partisans43",
               outcome:
-                "What happened: the diplomatic vacuum left by the break becomes the space in which what will eventually be called the Lublin Committee starts to take shape: a Polish political leadership willing to coordinate with Moscow, assembled well before Soviet forces reach Polish soil. It resolves the immediate coordination problem. It also sets up the exact rivalry with London's government that the war's final two years, and the postwar settlement after it, will spend arguing about.",
+                "What happened. The gap left by the break is where what will later be called the Lublin Committee starts to take shape. It is a Polish leadership willing to work with Moscow, assembled well before Soviet forces reach Polish soil. It resolves the immediate coordination problem. It also sets up the exact rivalry with London's government that the war's final two years, and the post-war settlement after it, will spend arguing about.",
             },
             {
               label: "Leave the Polish question open for now: a political problem for later, not this spring",
@@ -3415,7 +3415,7 @@
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "partisans43",
               outcome:
-                "The patient reading, and a legitimately plausible one: with the front still deep in Soviet territory, formalising a rival Polish leadership this early commits to a political fight before the military situation demands one. It costs the two years of preparation the historical alternative body used to build real standing before Soviet forces needed a Polish administration to hand territory to: a decision the later Polish question will inherit either way.",
+                "This is a patient choice, and a plausible one. With the front still deep inside Soviet territory, setting up a rival Polish leadership this early starts a political fight before the military situation needs one. It loses the two years the real committee used to build some standing before Soviet forces needed a Polish administration to hand territory to, and the later Polish question will be shaped by that.",
             },
           ],
         };
@@ -3426,14 +3426,14 @@
           title: "The Kursk Salient",
           historicalRecord: true,
           situation:
-            "Soviet intelligence, including sources inside British codebreaking that Stavka does not fully explain even internally, has identified the coming German attack on the Kursk salient with unusual precision: axis, approximate date, even something close to the true order of battle. The question this creates is unfamiliar in this war: not how to survive a surprise, but what to do with the rarest asset either side has held: advance knowledge of the enemy's plan." +
+            "Soviet intelligence has identified the coming German attack on the Kursk salient with unusual precision, partly through sources inside British codebreaking that Stavka does not fully explain even to itself. It knows the axis, the approximate date and something close to the true order of battle. This is a new problem in this war. It is not how to survive a surprise. It is what to do with the rarest thing either side has had, advance knowledge of the enemy's plan." +
             (flags.quietSector43 === "useful"
-              ? " The supply and replacement discipline built quietly in a sector nobody was watching is, this month, the kind of unglamorous readiness that turns advance warning into a defence capable of using it: divisions rotating into the salient arrive fed, equipped, and on schedule, which is not something this war has been able to take for granted."
+              ? " The supply and replacement discipline built in a sector nobody was watching is, this month, the kind of unglamorous readiness that turns advance warning into a defence able to use it. Divisions rotating into the salient arrive fed, equipped and on time, which nobody in this war has been able to take for granted."
               : flags.quietSector43 === "byBook"
-              ? " The quiet, unremarkable sector that earned no attention earned no particular readiness either: an officer who spent the spring being invisible is, this month, simply one more command among many executing Zhukov's plan, no better prepared than the war generally allows and no worse."
+              ? " The quiet sector that drew no attention drew no special readiness either. An officer who spent the spring keeping out of sight is now one more commander among many carrying out Zhukov's plan, no better prepared than the war usually allows, and no worse."
               : "") +
             (meters.manpower <= -3
-              ? " One answer to advance warning isn't available regardless of what this staff decides: there aren't reserves left to strike the assembly areas first with anything resembling real force. Whatever this knowledge buys, it buys through defence, not preemption."
+              ? " One answer to advance warning isn't available regardless of what this staff decides. There aren't reserves left to strike the assembly areas first with anything resembling real force. Whatever this knowledge buys, it buys through defence, not preemption."
               : ""),
           choices: [
             {
@@ -3459,7 +3459,7 @@
                 id: "kurskSoviet43",
                 title: "Order of Battle: The Kursk Salient, Soviet Side",
                 flavor:
-                  "Stavka knows where the blow is coming and roughly when. Zhukov's plan is to let the Germans exhaust themselves against the deepest defence the Red Army has ever built, and only then go over to the offensive. The Central Front under Rokossovsky holds the north of the salient, the Voronezh Front under Vatutin the south, and Konev's Steppe Front waits behind them. Three belts of trenches, mines and anti-tank guns lie in front, and three more behind. The question is not whether to defend but how to spread the defence: how many of the rifle divisions go into the forward belts, how much of the anti-tank and mine system is manned and fed, how much of the tank reserve is held back for the counterstroke, and how much of the air armies goes over the belts.",
+                  "Stavka knows where the blow is coming and roughly when. Zhukov's plan is to let the Germans exhaust themselves against the deepest defence the Red Army has ever built, and only then go over to the offensive. The Central Front under Rokossovsky holds the north of the salient, the Voronezh Front under Vatutin the south, and Konev's Steppe Front waits behind them. Three belts of trenches, mines and anti-tank guns lie in front, and three more behind. The decision to defend has been made. This order spreads the defence between the rifle divisions in the forward belts, the anti-tank and mine system that has to be manned and fed, the tank reserve held back for the counterstroke, and the air armies over the belts.",
                 categories: [
                   { id: "infantry", name: "Rifle Armies in the Belts", meter: "manpower" },
                   { id: "antiTank", name: "Anti-Tank Guns and Minefields", meter: "fuel", strand: "steel" },
@@ -3498,7 +3498,7 @@
                     real: "The Soviet air armies had between 2,800 and 3,500 aircraft, and fought a long battle for the sky over the belts.",
                   },
                 },
-                hardRule: { text: "Stavka's plan stands: the defence is to be fought in the belts as laid out, and no part of the tank reserve is to be used before the Germans are exhausted.", lockApproach: "holdTheBelts" },
+                hardRule: { text: "Stavka's plan stands. The defence is to be fought in the belts as laid out, and no part of the tank reserve is to be used before the Germans are exhausted.", lockApproach: "holdTheBelts" },
                 conditions: "High summer on the black-earth steppe, with dust, heat and long daylight, and ground that has been dug, mined and fortified for three months.",
                 terrainModifiers: { tanks: 0.95 },
                 terrainNotes: { tanks: "dust and long marches to the line" },
@@ -3549,7 +3549,7 @@
                   infantry:
                     "The rifle armies hold the forward belts and take the first German blow. Each commitment here puts more of the divisions into the trenches and into the strongpoints between them.",
                   antiTank:
-                    "The anti-tank guns and the minefields are the heart of Zhukov's plan: ground that German armour cannot cross without being broken. Each commitment here puts more guns into the strongpoints and more mines into the ground, and more shells behind them.",
+                    "Zhukov's plan rests on the anti-tank guns and the minefields, ground that German armour cannot cross without being broken. Each commitment here puts more guns into the strongpoints and more mines into the ground, and more shells behind them.",
                   tanks:
                     "The tank reserve is the counterstroke, held back behind the second belt until the Germans are spent. Each commitment here puts more of the tank corps up to the line, ready to move.",
                   air:
@@ -3627,7 +3627,7 @@
                 },
               },
               outcome:
-                "What happened, and it worked precisely as planned: minefield densities up to 2,500 per kilometre and anti-tank gun belts arranged in mutually supporting layers absorbed the German offensive's momentum within days. It was the last major German strategic offensive of the eastern war: after Kursk, initiative belongs to Stavka for the rest of the conflict, without interruption.",
+                "What happened, and it worked as planned. Minefields laid at up to 2,500 mines a kilometre and belts of anti-tank guns in mutually supporting layers broke the momentum of the German offensive within days. It was the last major German strategic offensive in the east. After Kursk the initiative belonged to Stavka without a break for the rest of the war.",
               uncertain: [
                   {
                     weight: modWeight(75, meters.manpower),
@@ -3635,7 +3635,7 @@
                     setFlags: { kurskResult: "held" },
                     impact: { manpower: -1, fuel: 0, initiative: -1 },
                     outcome:
-                      "What happened, and it worked as planned: the minefields and anti-tank belts absorbed the German offensive within days, the northern face barely moved, and in the south the Germans got through the first belt and no further. Prokhorovka on July 12 was a great armoured clash that cost both sides heavily, and Hitler called the offensive off the next day. It was the last major German strategic offensive of the eastern war, and the first time one had been halted before it broke through.",
+                      "What happened. It worked as planned. The minefields and anti-tank belts soaked up the German offensive within a week, the northern face barely moved, and in the south the Germans broke through two belts but were held at the third. Prokhorovka on 12 July was a great armoured clash that cost both sides heavily, and Hitler called the offensive off the next day. It was the last major German strategic offensive of the eastern war, and the first time one had been halted before it broke through.",
                   },
                   {
                     weight: 100 - modWeight(75, meters.manpower),
@@ -3643,7 +3643,7 @@
                     setFlags: { kurskResult: "bent" },
                     impact: { manpower: -2, fuel: -1, initiative: -1 },
                     outcome:
-                      "Speculative. The belts hold in the north and bend in the south: the German wedge gets through the first two belts on the third day, and the reserve has to be thrown in earlier than Zhukov wanted and in worse order. The offensive still fails, as the whole plan was designed to make it fail, but the cost is higher, and the tank army that was to have gone over to the attack is half spent before it can.",
+                      "Speculative. The belts hold in the north and bend in the south. The German wedge gets through the first two belts on the third day, and the reserve has to be thrown in earlier than Zhukov wanted and in worse order. The offensive still fails, as the whole plan was designed to make it fail, but the cost is higher, and the tank army that was to have gone over to the attack is half spent before it can.",
                   },
               ],
             },
@@ -3656,7 +3656,7 @@
               impact: { manpower: -2, fuel: 0, initiative: 0 },
               next: "preemptResult43",
               outcome:
-                "An honest account of the option Stavka seriously debated and rejected: striking first sacrifices the defensive advantage of a prepared, mined position in exchange for surprise against forces still assembling. Most Soviet planners judged the defensive plan superior specifically because it let German armour exhaust itself against prepared ground: attacking first risks meeting that same armour at its freshest, on ground not yet fortified in your favour. Which risk paid off is a question the planners themselves were still arguing when the guns went off.",
+                "Stavka seriously debated this option and rejected it. Striking first gives up the defensive advantage of a prepared, mined position in return for surprise against forces still assembling. Most Soviet planners preferred the defensive plan because it let German armour wear itself out against prepared ground. Attacking first risks meeting that armour at its freshest, on ground not yet fortified in your favour. The planners were still arguing about which risk was the right one when the guns opened.",
             },
           ],
         };
@@ -3667,7 +3667,7 @@
           title: "The Strike Before the Storm",
           historicalRecord: false,
           situation:
-            "The preemptive strike has landed against German forces still assembling in their jump-off positions, and the honest verdict is mixed in the way the planners who rejected this option warned it would be. Some formations are caught disorganised. Others, further from the strike's actual axis, absorb the blow and simply launch on schedule regardless, now fully alerted rather than surprised.",
+            "The pre-emptive strike has hit German forces still assembling in their start positions, and the result is mixed in just the way the planners who rejected this option warned it would be. Some formations are caught disorganised. Others, further from the strike's actual axis, absorb the blow and simply launch on schedule regardless, now fully alerted rather than surprised.",
           choices: [
             {
               label: "Press the advantage where the strike landed: reinforce the disrupted sectors immediately",
@@ -3677,7 +3677,7 @@
               impact: { manpower: -1, fuel: -1, initiative: 1 },
               next: "axis43",
               outcome:
-                "The aggressive read of a truly mixed result: reserves pour into the sectors where the preemptive strike in truth disrupted German assembly, turning a partial success into something closer to a real local victory, while the sectors where the strike missed absorb the German offensive at close to its full, alerted strength, as the planners who preferred the defensive plan predicted they would.",
+                "The result is truly mixed, and this makes the most of it. Reserves pour into the sectors where the pre-emptive strike really did disrupt the German assembly, turning a partial success into something close to a local victory, while the sectors where the strike missed take the German offensive at almost its full strength, now alerted, as the planners who preferred the defensive plan predicted.",
             },
             {
               label: "Fall back on the prepared defensive lines regardless: the strike bought what it bought, don't chase more",
@@ -3686,7 +3686,7 @@
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "axis43",
               outcome:
-                "The disciplined answer: whatever the preemptive strike achieved or didn't, the prepared minefields and anti-tank belts are still there, and the plan reverts to absorbing the offensive on ground built for that purpose. The strike's actual contribution (real in places, negligible in others) gets banked rather than gambled further, which is close to what the planners who preferred the defensive option in the first place would have recommended doing with it.",
+                "Whatever the pre-emptive strike did or did not achieve, the prepared minefields and anti-tank belts are still there, and the plan goes back to absorbing the offensive on ground built for that purpose. What the strike gained, real in places and slight in others, is kept and not risked further, which is close to what the planners who preferred the defensive option from the start would have advised.",
             },
           ],
           };
@@ -3699,7 +3699,7 @@
           historicalRecord: true,
           directive: true,
           situation:
-            "Kursk is won, the initiative is permanently Soviet, and the summer's pursuit must choose its main axis. South: the race to the Dnieper: the Donbas industrial region, Kiev, and the road into Ukraine, where the terrain runs fast and the political weight is heaviest. West: the Smolensk axis: Operation Suvorov's road, straight toward Belorussia and the shortest geographic line to Germany, into terrain of forests and prepared defensive lines that favors the defender. The historical answer weighted south decisively; the western school never stopped arguing its case." +
+            "Kursk is won, the initiative is Soviet for good, and the summer pursuit must choose its main axis. To the south is the race to the Dnieper, for the Donbas industrial region, Kiev and the road into Ukraine, where the ground is fast and the political weight is heaviest. To the west is the Smolensk axis, the road of Operation Suvorov, straight towards Belorussia and the shortest line to Germany, through forest and prepared defensive lines that favour the defender. The real Stavka put its main weight in the south, and the western school never stopped arguing its case." +
             (flags.kurskResult === "bent"
               ? " The belts held at Kursk, but the line bent in the south, and the tank army that was to have led the pursuit is half spent."
               : "") +
@@ -3707,13 +3707,13 @@
           choices: [
             {
               label: "South: the Dnieper, the Donbas, and Kiev before winter",
-              advisor: { name: "Vatutin", position: "Ukraine is grain, coal, iron and forty million people, so the war's ledger is written in the south and the pursuit belongs where the ledger is." },
+              advisor: { name: "Vatutin", position: "Ukraine is grain, coal, iron and forty million people. The war will be decided in the south, and that is where the pursuit belongs." },
               historical: true,
               setFlags: { axis43: "dnieper" },
               impact: { manpower: 0, fuel: 0, initiative: 1 },
               next: "dnieperRace43",
               outcome:
-                "The southern weighting drove the pursuit to the Dnieper and across it before the year ended: the fastest strategic advance the Soviet war had yet produced, into the theatre where the economic and political stakes ran highest. The western axis advanced too, " + (flags.smolenskTaken42 ? "out of the Smolensk it had held for a year" : "took Smolensk") + ", and stalled exactly where its sceptics predicted: in the forests and field fortifications that would wait for Bagration to solve them properly.",
+                "With the weight in the south, the pursuit reached the Dnieper and crossed it before the year was out. It was the fastest strategic advance of the Soviet war so far, into the theatre where the economic and political stakes were highest. The western axis advanced too, " + (flags.smolenskTaken42 ? "out of the Smolensk it had held for a year" : "took Smolensk") + ", and stalled where its sceptics predicted, in the forests and field fortifications that only Bagration would properly break.",
             },
             {
               label: "West: the Smolensk axis, the shortest line pointed at Germany itself",
@@ -3733,9 +3733,9 @@
           title: "The Gates of Smolensk",
           historicalRecord: false,
           situation:
-            "The reinforced western axis grinds forward through terrain that explains, kilometre by kilometre, why the historical Stavka weighted south: forest, marsh, and German field fortifications in successive belts: the same ground that will make Bagration's 1944 deception necessary. " + (flags.smolenskTaken42 ? "Smolensk has been Soviet since the spring of 1942, so the reinforcement is aimed past it, and what it buys there is the real matter." : "Smolensk falls, as it did historically; what the reinforcement buys beyond it is the real matter.") + " The staff's argument now is between pressing into the fortified Orsha–Vitebsk gateway before winter, or converting the season's gains into forward positioning and letting 1944's blow start from here." +
+            "The reinforced western axis grinds forward through country that shows, kilometre by kilometre, why the real Stavka put its weight in the south. There is forest, marsh and belt after belt of German field fortifications, the same ground that will make the deception before Bagration necessary in 1944. " + (flags.smolenskTaken42 ? "Smolensk has been Soviet since the spring of 1942, so the reinforcement is aimed past it, and what it buys there is the real matter." : "Smolensk falls, as it did historically; what the reinforcement buys beyond it is the real matter.") + " The staff's argument now is between pressing into the fortified Orsha–Vitebsk gateway before winter, or converting the season's gains into forward positioning and letting 1944's blow start from here." +
             (meters.manpower <= -3
-              ? " The more aggressive answer isn't seriously on the table this month: there isn't strength left to press a fortified gateway this deep. Whatever 1944 starts from, it starts from wherever this season's more modest gains leave it."
+              ? " The more aggressive answer is not seriously possible this month. There isn't strength left to press a fortified gateway this deep. Whatever 1944 starts from, it starts from wherever this season's more modest gains leave it."
               : ""),
           choices: [
             {
@@ -3752,14 +3752,14 @@
                   title: "The gateway cracks further than expected",
                   impact: { manpower: -1, fuel: 0, initiative: 1 },
                   outcome:
-                    "The favourable edge of an honestly contested question: reinforced mass, thrown at Orsha and Vitebsk in enough weight, does more than the smaller historical offensives managed: forward positions gained hold through the season, and the western axis enters 1944 further along than the historical stop line reached. It is not a breakthrough. It is a meaningfully better foothold than most staff assessments of this exact gamble expected.",
+                    "This is the favourable end of a question that is still argued. Reinforced weight, thrown at Orsha and Vitebsk in enough strength, does more than the smaller real offensives managed. The ground gained holds through the season, and the western axis goes into 1944 further on than the real front stopped. It is not a breakthrough. It is a much better foothold than most staff officers expected.",
                 },
                 {
                   weight: 100 - modWeight(30, meters.manpower),
                   title: "The gateway holds regardless",
                   impact: { manpower: -2, fuel: 0, initiative: 0 },
                   outcome:
-                    "The likelier reading, and the one that vindicates the historical pattern: even reinforced, the gateway holds through winter: the western axis's terrain problem was never a mass problem, and mass was what the reinforcement supplied. The forward positions are real; the cost of pressing them was the western school's own argument used against it.",
+                    "This is the likelier result, and it bears out the real pattern. Even reinforced, the gateway holds through the winter, because the trouble on the western axis was always the ground and not a shortage of men, and men were all the reinforcement supplied. The forward positions are real. The cost of pressing them proves the case the western school was arguing against.",
                 },
               ],
             },
@@ -3770,7 +3770,7 @@
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "leningrad44",
               outcome:
-                "The consolidation banks the axis shift: 1944's great offensive will launch from positions the historical version spent its opening days reaching, with the armies that would have been spent on winter gateway assaults intact. The projection's honest caveat: the southern theatre this weighting starved advanced correspondingly slower, and Ukraine's liberation, with everything it meant to the people waiting for it, runs months behind the historical clock.",
+                "The consolidation locks in the shift of axis. The great offensive of 1944 will start from positions that the real one spent its opening days reaching, and the armies that would have been spent on the winter assaults at the gateway are still intact. There is a cost. The southern theatre that this weighting starved advances more slowly, and the liberation of Ukraine, with everything it meant to the people waiting for it, runs months behind the real timetable.",
             },
           ],
         };
@@ -3781,7 +3781,7 @@
           title: "The Race to the Dnieper",
           historicalRecord: true,
           situation:
-            "The post-Kursk advance reaches the Dnieper faster than the army's own bridging equipment can follow. Hitler has ordered the river held as the 'Eastern Wall': a fortified line meant to stop the Soviet advance outright. The choice in front of Stavka is whether to force crossings immediately, by whatever means troops can improvise, or wait for proper artillery and bridging support at the cost of giving German engineers time to dig the wall in.",
+            "The post-Kursk advance reaches the Dnieper faster than the army's own bridging equipment can follow. Hitler has ordered the river held as the 'Eastern Wall', a fortified line meant to stop the Soviet advance outright. The choice in front of Stavka is whether to force crossings immediately, by whatever means troops can improvise, or wait for proper artillery and bridging support at the cost of giving German engineers time to dig the wall in.",
           choices: [
             {
               label: "Force the river now, wherever a crossing presents itself: improvise the means",
@@ -3791,7 +3791,7 @@
               impact: { manpower: -2, fuel: 0, initiative: 1 },
               next: "leningrad44",
               outcome:
-                "Soviet troops crossed the Dnieper on log rafts, empty fuel drums and anything else that floated, seizing dozens of small bridgeheads before German defences could organise along the 'Eastern Wall.' The improvisation worked: the river line never became the fortress Hitler had ordered. The cost in drowned and killed soldiers was high enough that the crossing produced an unusually large share of the war's Hero of the Soviet Union citations, itself a measure of the losses.",
+                "Soviet troops crossed the Dnieper on log rafts, empty fuel drums and anything else that floated, seizing dozens of small bridgeheads before German defences could organise along the 'Eastern Wall.' The improvisation worked. The river line never became the fortress Hitler had ordered. The cost in drowned and killed soldiers was high enough that the crossing produced an unusually large share of the war's Hero of the Soviet Union citations, itself a measure of the losses.",
             },
             {
               label: "Slow down: mass artillery and proper bridging equipment before attempting a crossing",
@@ -3800,7 +3800,7 @@
               impact: { manpower: 1, fuel: -1, initiative: -1 },
               next: "easternWallBreach43",
               outcome:
-                "A more methodical crossing saves lives at the cost of time the Germans use to entrench the west bank further, turning the 'Eastern Wall' into something closer to the fortified line it was designed to be. Kiev's liberation (timed historically to fall on the anniversary of the Revolution, November 7) would likely land later in this war, and the wall the extra days bought is now a real defensive line rather than a propaganda phrase, which changes what breaching it costs.",
+                "A more methodical crossing saves lives at the cost of time the Germans use to entrench the west bank further, turning the 'Eastern Wall' into something closer to the fortified line it was designed to be. Kiev's liberation (timed historically to fall on the anniversary of the Revolution, 7 November) would likely land later in this war, and the wall the extra days bought is now a real defensive line rather than a propaganda phrase, which changes what breaching it costs.",
             },
           ],
         };
@@ -3811,7 +3811,7 @@
           title: "The Wall That Actually Held",
           historicalRecord: false,
           situation:
-            "The extra days bought German engineers what Hitler's order alone never could: a real defensive line along the west bank, not the improvised scramble the historical rushed crossing caught half-finished. Kiev sits behind it, and taking the city now means a proper set-piece assault against prepared positions rather than the historical race against an incomplete wall.",
+            "The extra days gave German engineers what Hitler's order alone never could, a real defensive line along the west bank instead of the half-finished scramble that the rushed crossing caught in the real war. Kiev sits behind it, and taking the city now means a proper set-piece assault against prepared positions rather than the historical race against an incomplete wall.",
           choices: [
             {
               label: "Mass artillery for a deliberate breakthrough: spend the shells the wait bought time to bring up",
@@ -3823,21 +3823,21 @@
               impact: { manpower: 1, fuel: -2, initiative: 0 },
               next: "leningrad44",
               outcome:
-                "The trade the slower crossing was always implicitly making: fuel and shells spent now, against a wall that exists specifically because the crossing bought time to build it. Kiev falls to a breakthrough rather than an improvised rush: slower, better-supplied, and arguably the more honest use of the caution that created the problem in the first place.",
+                "The slower crossing always meant this trade. Fuel and shells are spent now against a wall that exists because the crossing gave the Germans time to build it. Kiev falls to a breakthrough instead of an improvised rush, more slowly and better supplied, and the caution that created the problem at least pays for itself.",
               uncertain: [
                 {
                   weight: modWeight(60, meters.fuel),
                   title: "The bombardment does what it was supposed to do",
                   impact: { manpower: 1, fuel: -2, initiative: 0 },
                   outcome:
-                    "The shells buy what they were spent for: the wall cracks where the guns are pointed, Kiev falls on schedule, and the deliberate approach vindicates itself in full: slower than the historical rush, but with a fraction of its cost in drowned and killed soldiers.",
+                    "The shells do what they were fired for. The wall cracks where the guns are aimed, Kiev falls on time, and the deliberate approach is fully justified. It is slower than the real rush, at a fraction of its cost in drowned and killed soldiers.",
                 },
                 {
                   weight: 100 - modWeight(60, meters.fuel),
                   title: "The wall is deeper than the reconnaissance estimated",
                   impact: { manpower: 0, fuel: -2, initiative: -1 },
                   outcome:
-                    "The bombardment opens the first belt and finds a second behind it that nobody's maps showed: the extra days German engineers had didn't just widen the wall, they deepened it. Kiev still falls, a week later than planned and for more shells than budgeted, but it falls.",
+                    "The bombardment opens the first belt and finds a second behind it that nobody's maps showed. The extra days German engineers had didn't just widen the wall, they deepened it. Kiev still falls, a week later than planned and for more shells than budgeted, but it falls.",
                 },
               ],
             },
@@ -3849,7 +3849,7 @@
               impact: { manpower: 0, fuel: 0, initiative: -1 },
               next: "leningrad44",
               outcome:
-                "The patient answer to a problem the impatient answer created: reconnaissance in force finds a weakly-held sector rather than testing the wall's strongest point directly, and Kiev falls to infiltration rather than bombardment. Slower again, but the fuel this course saves is fuel Bagration will want next summer.",
+                "The impatient answer created this problem, and the patient one solves it. Reconnaissance in force finds a weakly held sector instead of testing the wall at its strongest point, and Kiev falls to infiltration, not bombardment. Slower again, but the fuel this course saves is fuel Bagration will want next summer.",
             },
           ],
           };
@@ -3861,21 +3861,21 @@
           title: "Operation Bagration",
           historicalRecord: true,
           situation:
-            "Stavka's deception effort, maskirovka, for the summer offensive is the largest of the war: false radio traffic, dummy armour concentrations, and leaked plans all point German intelligence towards a strike in the south, against Army Group North Ukraine. The real blow, some 2.3 million men with overwhelming armour and air support, is massing in secret against Army Group Centre. How far to press it once German lines break is what's unresolved, whether Bagration remains a destruction of Army Group Centre, or becomes a race for Warsaw and the war's political map." +
+            "Stavka's deception plan for the summer offensive, its maskirovka, is the largest of the war. False radio traffic, dummy concentrations of armour and leaked plans all point German intelligence towards a strike in the south, against Army Group North Ukraine. The real blow, some 2.3 million men with overwhelming armour and air support, is massing in secret against Army Group Centre. How far to press it once German lines break is what's unresolved, whether Bagration remains a destruction of Army Group Centre, or becomes a race for Warsaw and the war's political map." +
             (meters.manpower <= -5
-              ? " One question the staff maps don't need to settle: three years of costly choices have left this front with nothing left to press with. Whatever Bagration destroys, it will not be chasing the wreckage to Warsaw's gates afterwards: there is no reserve behind the breakthrough to do the chasing."
+              ? " Nobody needs a staff map to see it. Three years of costly choices have left this front with nothing to press on with. Whatever Bagration destroys, it will not chase the wreckage to the gates of Warsaw afterwards, because there is no reserve behind the breakthrough to do the chasing."
               : "") +
             (flags.fastWest42
-              ? " The line this offensive has to break is not the one history found: Army Group Centre has been behind the Berezina since the winter of 1942, and the blow starts well west of where the real one did."
+              ? " The line this offensive has to break is not the one history found. Army Group Centre has been behind the Berezina since the winter of 1942, and the blow starts well west of where the real one did."
               : "") +
             (flags.smolenskGates === "press"
-              ? " The habit of pressing past the safe stopping point is an old one on this front by now: Smolensk's gates were the first place this command chose momentum over caution, and Bagration is only the largest version of a decision already made once before."
+              ? " The habit of pressing past the safe stopping point is an old one on this front by now. Smolensk's gates were the first place this command chose momentum over caution, and Bagration is only the largest version of a decision already made once before."
               : "") +
             (flags.easternWallBreach43 === "probe"
               ? " The fuel saved probing rather than bombarding the Eastern Wall last autumn is fuel this offensive is spending now instead."
               : "") +
             (flags.forkDeceptionSeen
-              ? " One thread of the maskirovka plan hasn't held as cleanly as the rest: persistent German air reconnaissance over the Centre sector's concentration areas, ground the deception plan was supposed to keep uninteresting, has been reported for a fortnight now, and staff cannot yet say whether it will be read correctly, or in time, by whoever receives it in Berlin."
+              ? " One part of the maskirovka plan has not held as well as the rest. For a fortnight now there have been reports of persistent German air reconnaissance over the concentration areas in the Centre sector, ground the deception plan was meant to keep dull, and the staff cannot yet say whether whoever receives the photographs in Berlin will read them correctly, or in time."
               : "") +
             (flags.crimea44 === "mask"
               ? " The Crimea was not stormed in the spring, and the divisions that would have taken Sevastopol are on this front instead."
@@ -3885,13 +3885,13 @@
           choices: [
             {
               label: "Press the offensive to its logical operational limit: destroy Army Group Centre completely",
-              advisor: { name: "Rokossovsky", position: "The front has been broken open, and the only question left is how much of the enemy's army is destroyed before the army's own supply lines say stop." },
+              advisor: { name: "Rokossovsky", position: "The front has been broken open, and all that is left to decide is how much of the enemy's army is destroyed before our own supply lines say stop." },
               historical: true,
               setFlags: { bagration44soviet: "full" },
               impact: { manpower: -1, fuel: -1, initiative: 1 },
               next: "warsawUprising44",
               outcome:
-                "What happened, launched June 22, 1944: three years to the day after Barbarossa. Army Group Centre was effectively destroyed: 28 divisions gone, casualties estimated between 300,000 and 450,000, the largest single defeat the German army suffered in the entire war. Soviet forces reached the outskirts of Warsaw by early August, where the offensive's own supply lines, not German resistance, finally imposed a halt.",
+                "What happened. It began on 22 June 1944, three years to the day after Barbarossa. Army Group Centre was effectively destroyed: 28 divisions gone, casualties estimated between 300,000 and 450,000, the largest single defeat the German army suffered in the entire war. Soviet forces reached the outskirts of Warsaw by early August, where the offensive's own supply lines, not German resistance, finally imposed a halt.",
               // Key Battle Subgame, battle #6 (round 15). Dev build only, same
               // KEY_BATTLE_SUBGAME_ENABLED-gated spread as Omaha/Stalingrad/Alam Halfa — shipped
               // builds keep this choice exactly as it was (deterministic, straight to
@@ -3915,7 +3915,7 @@
                       id: "bagrationSoviet44",
                       title: "Order of Battle: The Drive on Minsk",
                       flavor:
-                        "The front is open, and the only real question left is how fast the ring closes east of Minsk before what's left of Army Group Centre finds a way back through it. The maskirovka has done its work, the reserves that could have blunted this are watching Lvov instead, and what stands between the spearheads and a hundred thousand trapped Germans is a matter of pace: how much of the rifle mass keeps the pocket sealed, how much of the tank strength drives the encirclement shut, what the air armies can do to a road network already choked with retreating columns, and how much gets held back to keep the whole advance fed rather than stretched thin across four hundred miles of liberated Belorussia.",
+                        "The front is open, and the only real question left is how fast the ring closes east of Minsk before what's left of Army Group Centre finds a way back through it. The maskirovka has done its work, and the reserves that could have blunted this are watching Lvov instead. Only pace now stands between the spearheads and a hundred thousand trapped Germans. The staff sets how much of the rifle mass keeps the pocket sealed, how much of the tank strength drives the encirclement shut, what the air armies can do to a road network already choked with retreating columns, and how much is held back to keep the whole advance fed instead of stretched thin across four hundred miles of liberated Belorussia.",
                       effectiveness: { divisions: 2.0, armour: 2.6, air: 1.8, supply: 2.2 },
                       orderOfBattle: {
                         divisions: {
@@ -3948,7 +3948,7 @@
                         },
                       },
                       // Round 23: orders from above in the campaign's hard mode (modeled, not documented).
-                      hardRule: { text: "Stavka's order is that every gain is held: the line may not give ground.", noGiveGround: true },
+                      hardRule: { text: "Stavka's order is that every gain is held. The line may not give ground.", noGiveGround: true },
                       // Round 22. Verified 2026-10-05 (Wikipedia, Operation Bagration): the Soviets left four tank armies
                       // in the L'vov area and let the Germans know it, so that the reserves stayed in the south; the
                       // fortified cities (Vitebsk, Orsha, Mogilev, Bobruisk, Minsk) became traps; the Soviet air armies
@@ -3997,7 +3997,7 @@
                         divisions:
                           "The rifle armies seal the ring after the tanks cut it. Chernyakhovsky's front alone commits rifle strength in the hundreds of thousands. Without them pressing behind the armoured spearheads, whatever gets encircled finds its way back out.",
                         armour:
-                          "Roughly six thousand tanks and assault guns committed against fewer than five hundred the Germans can field. Rotmistrov sees less a battle of manoeuvre than a battle of arithmetic, and the arithmetic is decided. The only variable is how quickly the ring closes.",
+                          "About six thousand tanks and assault guns against fewer than five hundred on the German side. Rotmistrov expects a battle of numbers more than of manoeuvre, and the numbers are not in doubt. The ring will close, and it is a matter of how quickly.",
                         air:
                           "Nearly eight thousand aircraft massed against well under a thousand the Luftwaffe can put up, barely six hundred of those still flying. The roads out of the pocket are ours to strike whenever chosen.",
                         supply:
@@ -4081,7 +4081,7 @@
                         setFlags: { bagrationMinsk: "sealed" },
                         impact: { manpower: 1, fuel: 0, initiative: 1 },
                         outcome:
-                          "The ring closes east of Minsk close to on schedule, and what the historical record already calls the worst German intelligence failure of the war gets the clean encirclement its own planning assumed rather than the partial one several divisions escaped through. Army Group Centre doesn't just lose 28 divisions' worth of strength on paper: it loses the men inside this specific pocket as an organised force, in full, rather than in the scattered fragments that historically slipped west.",
+                          "The ring closes east of Minsk almost on time, and what is already called the worst German intelligence failure of the war ends in the clean encirclement the Soviet plan assumed, not the partial one several divisions escaped through. Army Group Centre loses more than 28 divisions on the order of battle. It loses every man in this pocket as an organised force, not just the scattered fragments that historically slipped away west.",
                       },
                       {
                         weight: 100 - modWeight(60, meters.fuel),
@@ -4089,7 +4089,7 @@
                         setFlags: { bagrationMinsk: "leaked" },
                         impact: { manpower: -2, fuel: -1, initiative: -1 },
                         outcome:
-                          "Close to what happened: the ring closes late and thin, and a meaningful fraction of the encircled force (spearheaded by the 25th Panzergrenadier Division, the way the record already describes) scatters west through gaps the advance didn't have the reach to seal in time. Army Group Center is still destroyed as a fighting force; it just isn't destroyed as completely, or as fast, as the plan wanted.",
+                          "Close to what happened. The ring closes late and thin, and a meaningful fraction of the encircled force (spearheaded by the 25th Panzergrenadier Division, the way the record already describes) scatters west through gaps the advance didn't have the reach to seal in time. Army Group Centre is still destroyed as a fighting force; it just isn't destroyed as completely, or as fast, as the plan wanted.",
                       },
                     ],
                   }
@@ -4102,7 +4102,7 @@
               impact: { manpower: 1, fuel: 1, initiative: 0 },
               next: "iasiKishinev44",
               outcome:
-                "A careful extrapolation of the more conservative operational choice: consolidating before Warsaw preserves the offensive's own logistics and reduces losses to overextension, at the cost of momentum the historical push all the way to the city's outskirts carried. With the northern axis paused, Stavka's attention shifts south, where Romania's own government is about to hand the war a different kind of opportunity.",
+                "A modelled alternative. Consolidating before Warsaw protects the offensive's own supply lines and cuts the losses that overreach brings, at the cost of the momentum that carried the real push all the way to the city's outskirts. With the northern axis paused, Stavka's attention shifts south, where Romania's own government is about to hand the war a different kind of opportunity.",
             },
           ].concat([
               {
@@ -4115,7 +4115,7 @@
                 impact: { manpower: 1, fuel: -3, initiative: 0 },
                 next: "warsawUprising44",
                 outcome:
-                  "SPECULATIVE in scale, not in kind: the Red Army's rear services did this sort of forward dumping before major operations, and Khrulev spent the war arguing for more of it; what no 1944 front had was the accumulated surplus to do it on the scale this command can now afford. Bagration launches a fortnight later and destroys Army Group Center just as thoroughly, but the spearheads that reach the Vistula in August arrive with fuel in the tanks and a supply chain that has moved up behind them rather than stretched out behind them. Whatever happens at Warsaw next, the logistics argument that dominated the historical decision will not be available in the same form.",
+                  "Speculative in scale but not in kind. The Red Army's rear services did this sort of forward dumping before major operations, and Khrulev spent the war arguing for more of it. What no front had in 1944 was a surplus large enough to do it on the scale this command can now afford. Bagration launches a fortnight later and destroys Army Group Centre just as thoroughly, but the spearheads that reach the Vistula in August arrive with fuel in the tanks and a supply chain that has moved up behind them rather than stretched out behind them. Whatever happens at Warsaw next, the logistics argument that dominated the historical decision will not be available in the same form.",
               },
             ]),
         };
@@ -4129,12 +4129,12 @@
           title: "The Ring Is Lifted",
           historicalRecord: true,
           situation:
-            "Leningrad has been besieged for nearly nine hundred days, and Stavka means to end it in the depth of winter. The Leningrad Front under Govorov, the Volkhov Front under Meretskov and the 2nd Baltic Front under Popov are to attack together against Army Group North, whose commander Küchler has asked Hitler for leave to fall back and has been refused. The Second Shock Army has been moved across Lake Ladoga to the Oranienbaum bridgehead for the blow from the north, and the Soviet fronts have some 1.24 million men to the Germans' 500,000. The question that is open is how much to ask of the offensive: to lift the siege and push the Germans back from the city, or to try to close a ring behind the 18th Army in the Luga region and destroy it." +
+            "Leningrad has been besieged for nearly nine hundred days, and Stavka means to end it in the depth of winter. The Leningrad Front under Govorov, the Volkhov Front under Meretskov and the 2nd Baltic Front under Popov are to attack together against Army Group North, whose commander Küchler has asked Hitler for leave to fall back and has been refused. The Second Shock Army has been moved across Lake Ladoga to the Oranienbaum bridgehead for the blow from the north, and the Soviet fronts have some 1.24 million men to the Germans' 500,000. What is still open is how much to ask of the offensive. It can lift the siege and push the Germans back from the city, or it can try to close a ring behind the 18th Army in the Luga region and destroy it." +
             (flags.dnieper43 === "forced"
-              ? " The fast crossing of the Dnieper last autumn is on the staff's mind: the war has taught that an army can be asked for more than the textbooks allow, and that it sometimes gives it."
+              ? " The fast crossing of the Dnieper last autumn is on the staff's mind. The war has taught that an army can be asked for more than the textbooks allow, and that it sometimes gives it."
               : "") +
             (meters.manpower <= -3
-              ? " There is a limit to what this front can be asked for, and the staff know where it is: the divisions that would have to close a deep ring are not at full strength, and every plan on the table has to be one they can carry out."
+              ? " There is a limit to what this front can be asked for, and the staff know where it is. The divisions that would have to close a deep ring are under strength, and every plan put forward has to be one they can carry out."
               : ""),
           choices: [
             {
@@ -4145,7 +4145,7 @@
               impact: { manpower: -1, fuel: -1, initiative: 1 },
               next: "rightBank44",
               outcome:
-                "What was attempted, and what was achieved. The offensive began on January 14, and Stalin declared the siege lifted on the 26th, with a 324-gun salute that evening; the Germans were pushed back between 60 and 100 kilometres to the Luga River and Novgorod, Luga and Mga were retaken. The plan to close the ring on the 18th Army did not work: the fronts did not coordinate their blows, and the Army kept a large part of its fighting strength. Küchler was replaced by Model on February 1. The Soviet side lost about 314,000 men to the Germans' 72,000, by the Soviet and German figures.",
+                "What was attempted, and what was achieved. The offensive began on 14 January, and Stalin declared the siege lifted on the 26th, with a 324-gun salute that evening; the Germans were pushed back between 60 and 100 kilometres to the Luga River and Novgorod, Luga and Mga were retaken. The plan to close the ring on the 18th Army did not work. The fronts did not coordinate their blows, and the Army kept a large part of its fighting strength. Küchler was replaced by Model on 1 February. The Soviet side lost about 314,000 men to the Germans' 72,000, by the Soviet and German figures.",
             },
             {
               label: "Settle for lifting the siege: clear the railways and stop at the Luga",
@@ -4154,7 +4154,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "rightBank44",
               outcome:
-                "A modelled alternative to the historical plan. The siege is lifted in the last week of January, as it was, and the railways to the city are cleared; the fronts stop at the Luga and do not try to close a ring behind the 18th Army. Fewer men are lost in the winter forest than the deep offensive cost, and the German army that Küchler was refused leave to withdraw is allowed to withdraw anyway, in good order, to a shorter line. The siege is over either way. What the Soviet command gives up is the chance, which the real offensive also missed, of ending the war in the north that winter.",
+                "A modelled alternative to the historical plan. The siege is lifted in the last week of January, as it was, and the railways to the city are cleared; the fronts stop at the Luga and do not try to close a ring behind the 18th Army. Fewer men are lost in the winter forest than the deep offensive cost, and the German army that Küchler was refused leave to withdraw is allowed to withdraw anyway, in good order, to a shorter line. The siege is over in any case. What the Soviet command gives up is the chance, which the real offensive also missed, of ending the war in the north that winter.",
             },
           ],
         };
@@ -4165,7 +4165,7 @@
           title: "The Cauldron at Korsun",
           historicalRecord: true,
           situation:
-            "On the right bank of the Dnieper, Vatutin's 1st Ukrainian Front and Konev's 2nd Ukrainian Front have closed a ring at Zvenigorodka on January 28 around some 60,000 Germans in six divisions at about 55 per cent of their strength, with the 5th SS Panzer Division Wiking among them. Stalin wants the pocket destroyed. Manstein is trying to relieve it, in a thaw that has turned the roads to mud and immobilized German vehicles while Soviet lend-lease trucks still run; the Luftwaffe can bring in only half of what the pocket needs each day. What is open is how the ring should be held: to squeeze it tight and destroy what is inside, or to hold it at a distance and keep the tank armies facing the relief force." +
+            "On the right bank of the Dnieper, Vatutin's 1st Ukrainian Front and Konev's 2nd Ukrainian Front have closed a ring at Zvenigorodka on 28 January around some 60,000 Germans in six divisions at about 55 per cent of their strength, with the 5th SS Panzer Division Wiking among them. Stalin wants the pocket destroyed. Manstein is trying to relieve it, in a thaw that has turned the roads to mud and immobilised German vehicles while Soviet lend-lease trucks still run; the Luftwaffe can bring in only half of what the pocket needs each day. What is still open is how to hold the ring. It can be squeezed tight to destroy what is inside, or held at a distance with the tank armies facing the relief force." +
             (flags.leningrad44 === "deep"
               ? " The Leningrad offensive three weeks ago has shown what happens when fronts try to close a ring without sharing it between them, and the staff are determined that the two commanders here will not repeat it."
               : flags.leningrad44 === "limited"
@@ -4183,7 +4183,7 @@
               impact: { manpower: -1, fuel: -1, initiative: 1 },
               next: "crimea44",
               outcome:
-                "What was attempted. The ring was held and squeezed, and the German breakout on February 16 and 17 was met at the Soviet line. The Soviet side claimed some 55,000 dead and 18,000 captured; the Germans' own figure for the men who escaped is 40,423. The Soviet fronts lost about 80,000 men. Twelve days after the breakout Vatutin was shot by Ukrainian insurgents, on February 29, and he died of his wounds on April 15.",
+                "What was attempted. The ring was held and squeezed, and the German breakout on 16 and 17 February was met at the Soviet line. The Soviet side claimed some 55,000 dead and 18,000 captured; the Germans' own figure for the men who escaped is 40,423. The Soviet fronts lost about 80,000 men. Twelve days after the breakout Vatutin was shot by Ukrainian insurgents, on 29 February, and he died of his wounds on 15 April.",
             },
             {
               label: "Hold the ring at a distance: keep the tank armies facing outward against the relief and let the pocket starve",
@@ -4205,7 +4205,7 @@
           situation:
             "Hitler refused to let the 17th Army leave the Crimea, because he believed that giving it up would turn Turkey against him and open the Romanian oilfields to Soviet bombers, and some 230,000 German and Romanian soldiers are still on the peninsula, cut off from the mainland since November 1943. Tolbukhin's 4th Ukrainian Front is to attack across the Perekop isthmus and the Sivash, while the Separate Coastal Army under Yeryomenko comes from the Kerch bridgehead, with the Black Sea Fleet in support. Sevastopol is the great fortress on the far end of the peninsula." +
             (flags.rightBank44 === "destroy"
-              ? " The winter on the Dnieper has shown how an army that has been given an order not to leave a pocket ends: the staff have it in front of them as they plan."
+              ? " The winter on the Dnieper has shown how an army that has been given an order not to leave a pocket ends. The staff have it in front of them as they plan."
               : flags.rightBank44 === "distance"
               ? " The pocket at Korsun let a good part of its army go, and Stavka's orders for the Crimea are stricter about gaps than they were in February."
               : ""),
@@ -4218,7 +4218,7 @@
               impact: { manpower: -1, fuel: -1, initiative: 1 },
               next: "bagrationSoviet44",
               outcome:
-                "What happened. The offensive opened on April 8; Kerch fell on the 11th and Simferopol on the 13th, and Sevastopol was assaulted from the end of April and taken on May 9. The Germans, allowed to leave at last, evacuated over 113,000 men by sea between April 14 and May 14, and the ships carrying them were hit hard: the Totila and the Teja were sunk on May 10, with the loss of as many as 10,000 lives. The Soviet side lost about 85,000 men and the Axis about 97,000.",
+                "What happened. The offensive opened on 8 April; Kerch fell on the 11th and Simferopol on the 13th, and Sevastopol was assaulted from the end of April and taken on 9 May. The Germans, allowed to leave at last, evacuated over 113,000 men by sea between 14 April and 14 May, and the ships carrying them were hit hard. The Totila and the Teja were sunk on 10 May, with the loss of as many as 10,000 lives. The Soviet side lost about 85,000 men and the Axis about 97,000.",
             },
             {
               label: "Seal the isthmus and mask the peninsula: spare the army the fortress assault and keep it for the summer",
@@ -4240,7 +4240,7 @@
           title: "The Cannae in Romania",
           historicalRecord: true,
           situation:
-            "Malinovsky's 2nd Ukrainian Front and Tolbukhin's 3rd Ukrainian Front are about to attack Army Group South Ukraine, under Friessner, along the Prut and the Dniester, where much of the line is held by Romanian troops. The plan is a double envelopment: break the line on both sides of Jassy and Kishinev and meet behind the German Sixth Army. Beyond it lie the Ploesti oilfields, which have fuelled the German war since 1941, and the road to Bucharest. The Soviet staff have two ways to spend the first week: by closing the ring, and by driving for the oil." +
+            "Malinovsky's 2nd Ukrainian Front and Tolbukhin's 3rd Ukrainian Front are about to attack Army Group South Ukraine, under Friessner, along the Prut and the Dniester, where much of the line is held by Romanian troops. The plan is a double envelopment, breaking the line on both sides of Jassy and Kishinev and meeting behind the German Sixth Army. Beyond it lie the Ploesti oilfields, which have fuelled the German war since 1941, and the road to Bucharest. The Soviet staff can spend the first week in one of two ways, closing the ring or driving for the oil." +
             (flags.crimea44 === "assault"
               ? " The army that took Sevastopol in May is on this front now, and its commanders have the lesson of a peninsula where an enemy was cut off and then, at the last, allowed to leave by sea."
               : flags.crimea44 === "mask"
@@ -4258,7 +4258,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 2 },
               next: flags.bagration44soviet === "halt" ? "balkans44" : "finnishArmistice44",
               outcome:
-                "What happened. The offensive opened on August 20, and on the 23rd King Michael's coup in Bucharest took Romania out of the war and the Romanian army collapsed. The two fronts met at Khushi on August 24, and the German Sixth Army was surrounded for the second time in the war. Ploesti was reached on August 30 and Bucharest on the 31st. The operation has been compared to Cannae.",
+                "What happened. The offensive opened on 20 August, and on the 23rd King Michael's coup in Bucharest took Romania out of the war and the Romanian army collapsed. The two fronts met at Khushi on 24 August, and the German Sixth Army was surrounded for the second time in the war. Ploesti was reached on 30 August and Bucharest on the 31st. The operation has been compared to Cannae.",
             },
             {
               label: "Break through and drive for Ploesti and Bucharest: leave the pocket to the second echelon",
@@ -4278,7 +4278,7 @@
           title: "The Siege of Budapest",
           historicalRecord: true,
           situation:
-            "Malinovsky's 2nd Ukrainian Front and Tolbukhin's 3rd have closed a ring round Budapest, with some 33,000 German and 37,000 Hungarian soldiers inside it and more than 800,000 civilians. Two officers sent in under a flag of truce with a demand to surrender were killed on December 29, and the garrison commander, Pfeffer-Wildenbruch, has refused. The Germans are already preparing the relief: three offensives, Konrad I to III, will use about half of the German armoured divisions left on the Eastern Front. The question for Stavka is how much of the army to spend on the city, which can be taken street by street, or can be contained while the main force goes on towards Vienna." +
+            "Malinovsky's 2nd Ukrainian Front and Tolbukhin's 3rd have closed a ring round Budapest, with some 33,000 German and 37,000 Hungarian soldiers inside it and more than 800,000 civilians. Two officers sent in under a flag of truce with a demand to surrender were killed on 29 December, and the garrison commander, Pfeffer-Wildenbruch, has refused. The Germans are already preparing the relief. Three offensives, Konrad I to III, will use about half the German armoured divisions left on the Eastern Front. The question for Stavka is how much of the army to spend on the city, which can be taken street by street, or can be contained while the main force goes on towards Vienna." +
             (flags.iasiKishinev44 === "pincers"
               ? " The road to Hungary was opened by the double envelopment in Romania, and the divisions that fought it are here, at the end of a long advance."
               : flags.iasiKishinev44 === "oilfields"
@@ -4296,7 +4296,7 @@
               impact: { manpower: -2, fuel: 0, initiative: 0 },
               next: "vistulaOder45",
               outcome:
-                "What happened. The siege lasted from the end of December to February 13, in a city where civilians and soldiers were crowded into the same cellars. Konrad III, the last of the relief attempts, came within 25 kilometres of the city by January 26 and could not keep up its impetus for lack of fuel and supplies. Some 28,000 men tried to break out on February 11, into prepared Soviet positions, and only 600 to 700 reached the German lines. The Soviet fronts lost 320,082 men in the 108 days of the Budapest operation.",
+                "What happened. The siege lasted from the end of December to 13 February, in a city where civilians and soldiers were crowded into the same cellars. Konrad III, the last of the relief attempts, came within 25 kilometres of the city by 26 January and could not keep up its impetus for lack of fuel and supplies. Some 28,000 men tried to break out on 11 February, into prepared Soviet positions, and only 600 to 700 reached the German lines. The Soviet fronts lost 320,082 men in the 108 days of the Budapest operation.",
             },
             {
               label: "Contain the city with a minimum force and send the rest towards Vienna",
@@ -4305,7 +4305,7 @@
               impact: { manpower: 0, fuel: -1, initiative: 1 },
               next: "vistulaOder45",
               outcome:
-                "A modelled alternative. A thin ring holds the city, and the main force goes on towards Vienna and the Austrian oil. The garrison lasts longer than the real one did, and the Germans' Konrad offensives, with a thinner Soviet line in front of them, get further than they did. The city is taken after the relief has failed, and not before, and the army that reaches Vienna is a little fresher for it. It is a gamble that the German reserves are no better than they were, and the staff cannot know that.",
+                "A modelled alternative. A thin ring holds the city, and the main force goes on towards Vienna and the Austrian oil. The garrison lasts longer than the real one did, and the Germans' Konrad offensives, with a thinner Soviet line in front of them, get further than they did. The city is taken after the relief has failed, and not before, and the army that reaches Vienna is a little fresher for it. It assumes the German reserves are no better than they were, and the staff cannot know that.",
             },
           ],
         };
@@ -4318,12 +4318,12 @@
           situation:
             "Hitler has sent the Sixth SS Panzer Army to Hungary to hold the last oilfields, and some 260,000 German men are massing between Lake Balaton and the Danube, with the Sixth Army and the Second Panzer Army on either side. The Soviet command knows it. Tolbukhin's 3rd Ukrainian Front can strike first at the assembly areas, as Vatutin once proposed at Kursk, or it can dig in and let the Germans come on, and then go over to the offensive. The ground that matters is the 26th Army's sector in the north, which is to bear the main assault over 44 kilometres of front, and has only 10 to 15 kilometres of depth." +
             (flags.budapest44 === "storm"
-              ? " Budapest fell on February 13, and the army that took it is here, short of men but practised in a defence of cities."
+              ? " Budapest fell on 13 February, and the army that took it is here, short of men but practised in a defence of cities."
               : flags.budapest44 === "contain"
               ? " The ring round Budapest has been held thinly, and the staff know that the Germans fought their way near to it in January and could do so again."
               : "") +
             (flags.kursk43soviet === "defense"
-              ? " This staff has done this before: the defence in depth at Kursk in 1943 is the pattern, and many of the officers who planned it are still here."
+              ? " This staff has done this before. The defence in depth at Kursk in 1943 is the pattern, and many of the officers who planned it are still here."
               : ""),
           choices: [
             {
@@ -4334,7 +4334,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 1 },
               next: "berlinRace45",
               outcome:
-                "What happened. On average the front was mined with more than 700 anti-tank and 600 anti-personnel mines to the kilometre, rising to 2,700 and 2,900 in the 26th Army's sector. Spring Awakening began on March 6 and was stalled by March 15, with some 30,000 German casualties. The Soviet counteroffensive, the Vienna offensive, opened on March 16 and took the city on April 13; it cost the Soviet fronts 167,940 men, about 135,000 of them in combat.",
+                "What happened. On average the front was mined with more than 700 anti-tank and 600 anti-personnel mines to the kilometre, rising to 2,700 and 2,900 in the 26th Army's sector. Spring Awakening began on 6 March and was stalled by 15 March, with some 30,000 German casualties. The Soviet counteroffensive, the Vienna offensive, opened on 16 March and took the city on 13 April; it cost the Soviet fronts 167,940 men, about 135,000 of them in combat.",
             },
             {
               label: "Strike first at the assembly areas around the lake: do not wait for the blow",
@@ -4354,7 +4354,7 @@
           title: "The Last Operation",
           historicalRecord: true,
           situation:
-            "Berlin has fallen, and Germany's surrender is days away, but Army Group Centre under Schörner is still in the field in Czechoslovakia with a large army, and on May 5 the people of Prague have risen against the German garrison and broadcast an appeal for help. Three Soviet fronts, Konev's 1st Ukrainian, Malinovsky's 2nd and Yeryomenko's 4th, with about 1.77 million men, are to attack, and Konev's tank armies, the 3rd and the 4th Guards, can be sent ahead of the rest. The American armies have halted at Plzen, short of Prague, after Soviet objections to any advance to the west of the agreed lines. The question is how fast to go: whether to send the tanks in alone at once, or to wait and go in together." +
+            "Berlin has fallen, and Germany's surrender is days away, but Army Group Centre under Schörner is still in the field in Czechoslovakia with a large army, and on 5 May the people of Prague have risen against the German garrison and broadcast an appeal for help. Three Soviet fronts, Konev's 1st Ukrainian, Malinovsky's 2nd and Yeryomenko's 4th, with about 1.77 million men, are to attack, and Konev's tank armies, the 3rd and the 4th Guards, can be sent ahead of the rest. The American armies have halted at Plzen, short of Prague, after Soviet objections to any advance to the west of the agreed lines. It comes down to speed, whether to send the tanks in alone at once or to wait and go in together." +
             (flags.berlin45soviet === "race"
               ? " The rivalry between the marshals, which was Stalin's own, is still working, and Konev has a point to make after Berlin."
               : flags.berlin45soviet === "concentrated"
@@ -4369,7 +4369,7 @@
               impact: { manpower: -1, fuel: -1, initiative: 1 },
               next: "END",
               outcome:
-                "What happened. The offensive was begun a day early, on May 6, because the uprising had begun, and Konev's tank armies drove south from the area of Riesa. Soviet tanks first entered Prague on May 9, and the German forces in the city were being cleared by the 11th. The Russian Liberation Army's 1st Division under Bunyachenko, which was Vlasov's, had turned on the Germans and fought in the city from May 7, which complicated the Soviet position: they were Soviet citizens in German uniform, and they were fighting the Germans.",
+                "What happened. The offensive was begun a day early, on 6 May, because the uprising had begun, and Konev's tank armies drove south from the area of Riesa. Soviet tanks first entered Prague on 9 May, and the German forces in the city were being cleared by the 11th. The Russian Liberation Army's 1st Division under Bunyachenko, which was Vlasov's, had turned on the Germans and fought in the city from 7 May, which complicated the Soviet position. They were Soviet citizens in German uniform, and they were fighting the Germans.",
             },
             {
               label: "Wait for the three fronts to close together: no tank army goes in alone",
@@ -4389,15 +4389,15 @@
           title: "The Warsaw Uprising",
           historicalRecord: true,
           situation:
-            "As Soviet spearheads reach the Vistula outside Warsaw, the Polish Home Army rises against the German garrison inside the city, expecting the Red Army's advance to complete its link-up within days. What stands between the two is not simple: Soviet forces have just completed an extraordinary 400-mile advance and are, by every logistics assessment, badly overextended, with armour down to a fraction of starting strength and facing a fresh German counterattack, including II SS Panzer Corps, at the city's approaches. At the same time, the Home Army answers to the Polish government-in-exile in London, a rival to the Soviet-backed committee Stalin has installed at Lublin, and that rivalry weighs on what Stavka does next as much as the logistics do." +
+            "As Soviet spearheads reach the Vistula outside Warsaw, the Polish Home Army rises against the German garrison inside the city, expecting the Red Army's advance to complete its link-up within days. What stands between the two is not simple. Soviet forces have just finished an extraordinary advance of 400 miles and are, by every assessment of their supply, badly overstretched, with their armour down to a fraction of its starting strength and a fresh German counter-attack, II SS Panzer Corps among it, waiting at the city's approaches. At the same time, the Home Army answers to the Polish government-in-exile in London, a rival to the Soviet-backed committee Stalin has installed at Lublin, and that rivalry weighs on what Stavka does next as much as the logistics do." +
             (meters.fuel <= -4
-              ? " Whatever weight the political argument carries, it isn't being tested this month: there isn't fuel enough left for a relief column to attempt the approach at all, regardless of who wanted to send one."
+              ? " Whatever weight the political argument carries, it is not being tested this month. There is not enough fuel left for a relief column even to attempt the approach, whoever wanted to send one."
               : "") +
             (flags.forwardSupply44
-              ? " The fortnight spent dumping supply forward before Bagration launched has an uncomfortable consequence here: these divisions are not the overextended, fuel-starved formations the historical halt was explained by. The logistics case that carried real weight in the actual August of 1944 carries much less of it on this front, this month. What that leaves standing is the other argument, the one about Lublin and London, with rather less to stand behind."
+              ? " The fortnight spent dumping supply forward before Bagration launched has an uncomfortable consequence here. These divisions are not the overextended, fuel-starved formations the historical halt was explained by. The logistics case that carried real weight in the actual August of 1944 carries much less of it on this front, this month. What that leaves standing is the other argument, the one about Lublin and London, with rather less to stand behind."
               : "") +
             (flags.forkDeceptionSeen && flags.bagration44soviet === "full"
-              ? " The reconnaissance thread noted over the concentration areas a fortnight before launch never did resolve into a repositioned defence: whoever read those reports in Berlin, and whatever they made of them, Army Group Centre was still destroyed on schedule. Wehrmacht postwar accounts would later wonder aloud how a warning that specific went nowhere."
+              ? " The German reconnaissance noticed over the concentration areas a fortnight before the launch never led to a change in the defence. Whoever read those reports in Berlin, and whatever they made of them, Army Group Centre was still destroyed on schedule. Wehrmacht post-war accounts would later wonder aloud how a warning that specific went nowhere."
               : "") +
             // Round 15 (battle #6 echo): the Minsk encirclement's own detail, not a fork — the
             // overextension this node's own text already turns on reads the same regardless of
@@ -4420,8 +4420,8 @@
                   impact: { manpower: -1, fuel: 0, initiative: 0 },
                   next: "warsawRelief44",
                   outcome: flags.forwardSupply44
-                    ? "With supply forward and armour still fuelled, the push reaches the west bank before II SS Panzer Corps can seal it off: at real cost against fresh armour, but not the forlorn hope the same attempt would have been on the historical logistics. Speculative, and unlikely on the real August's supply position. It is what the same decision looks like when the fortnight was spent two months earlier, and it makes the halt that history chose look considerably more like a choice."
-                    : "The favourable case breaks the way the uprising's fighters hoped it would: the push reaches the west bank before II SS Panzer Corps can seal it off, at real cost against fresh armour. This is not the historical record, most assessments still judge it the less likely outcome, but the logistics case for it was never as closed as the halt's defenders liked to claim.",
+                    ? "With supply forward and the armour still fuelled, the push reaches the west bank before II SS Panzer Corps can seal it off. It costs a great deal against fresh armour, but it is not the forlorn hope the same attempt would have been on the real supply situation. Speculative, and unlikely on the real August's supply position. It is what the same decision looks like when the fortnight was spent two months earlier, and it makes the halt that history chose look considerably more like a choice."
+                    : "The favourable case breaks the way the uprising's fighters hoped it would. The push reaches the west bank before II SS Panzer Corps can seal it off, at real cost against fresh armour. This is not the historical record, most assessments still judge it the less likely outcome, but the logistics case for it was never as closed as the halt's defenders liked to claim.",
                 },
                 {
                   weight: flags.forwardSupply44 ? 100 - modWeight(62, meters.fuel) : 100 - modWeight(22, meters.fuel),
@@ -4429,7 +4429,7 @@
                   impact: { manpower: -1, fuel: -1, initiative: 0 },
                   next: "iasiKishinev44",
                   outcome:
-                    "The likelier case, and the one most assessments favour: the rushed relief meets fresh SS armour at the approaches and is thrown back at real cost, without reaching the city. The uprising's fate ends up close to the historical one regardless of the attempt: proof, in this war, that the logistics argument carried real weight even if it wasn't the only thing in the room.",
+                    "This is the likelier case, and the one most studies favour. The hurried relief meets fresh SS armour on the approaches and is thrown back at real cost without reaching the city. The uprising ends much as it did historically, whatever the attempt, which shows that the supply argument carried real weight in this war, even if it was never the only reason.",
                 },
               ],
             },
@@ -4437,14 +4437,14 @@
               label: "Halt at the Vistula: consolidate the exhausted advance, resupply before any further push",
               advisor: flags.forwardSupply44
                 ? { name: "Bulganin", position: "The order will say supply, and everyone who signs it will know the tanks have fuel, which is better heard here than read in someone's memoir in thirty years." }
-                : { name: "Zhukov", position: "There is no honest order that sends these divisions further this week, after a look at what is left of them." },
+                : { name: "Zhukov", position: "After a look at what is left of these divisions, no order that sends them further this week can be justified." },
               historical: true,
               setFlags: flags.forwardSupply44 ? { warsaw44: "halt", warsawHaltUnexcused: true } : { warsaw44: "halt" },
               impact: { manpower: 1, fuel: 1, initiative: 0 },
               next: "iasiKishinev44",
               outcome: flags.forwardSupply44
-                ? "The same halt history ordered, on a front that, uniquely in this war, cannot honestly explain it the same way. Warsaw's uprising fought alone for 63 days and was crushed; the city was then systematically demolished on Hitler's direct order, block by block, after the surrender. Those are the settled facts and they do not change here. What changes is the accounting behind them: with supply forward and armor fuelled, the logistics defence that carries weight in the historical debate has been spent in advance, and the decision stands on the other argument alone."
-                : "Soviet forces halted along the Vistula for several months while the uprising, fighting alone, was crushed by German forces over 63 days: the city was then systematically demolished on Hitler's direct order in reprisal, block by block, after the surrender. Whether the halt was primarily a logistics necessity or partly a political calculation to let a rival Polish authority be destroyed remains one of the most contested judgment calls of the entire war among historians; the sources support weight on both sides of that question.",
+                ? "The same halt history ordered, on a front that, alone in this war, cannot truthfully explain it the same way. Warsaw's uprising fought alone for 63 days and was crushed; the city was then systematically demolished on Hitler's direct order, block by block, after the surrender. Those are the settled facts and they do not change here. What changes is the reasoning behind them. With supply forward and the armour fuelled, the logistical defence that carries weight in the real debate no longer applies, and the decision has to stand on the other argument alone."
+                : "Soviet forces halted along the Vistula for several months while the uprising, fighting alone, was crushed by German forces over 63 days. The city was then systematically demolished on Hitler's direct order in reprisal, block by block, after the surrender. Whether the halt was primarily a logistics necessity or partly a political calculation to let a rival Polish authority be destroyed remains one of the most contested judgment calls of the entire war among historians; the sources support weight on both sides of that question.",
             },
           ],
         };
@@ -4455,7 +4455,7 @@
           title: "The City Half-Saved",
           historicalRecord: false,
           situation:
-            "A version of history that mostly didn't happen: the west bank relieved, a fighting corridor held open into a city still burning from two months of urban combat, the Home Army's survivors reinforced rather than annihilated. It changes what August 1944 means for Warsaw without changing what November 1944 will still cost: the garrison across the river hasn't been dislodged, only outflanked, and the political question underneath the halt decision hasn't gone away just because the logistics one broke the other way.",
+            "This is a version of history that mostly did not happen. The west bank is relieved, a fighting corridor is held open into a city still burning after two months of street fighting, and the Home Army's survivors are reinforced instead of wiped out. It changes what August 1944 means for Warsaw without changing what November 1944 will still cost. The garrison across the river hasn't been dislodged, only outflanked, and the political question underneath the halt decision hasn't gone away just because the logistics one broke the other way.",
           choices: [
             {
               label: "Arm and reinforce the Home Army directly: treat it as an allied force, not a problem",
@@ -4464,7 +4464,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 0 },
               next: "polishQuestion45",
               outcome:
-                "A rearmed Home Army survives as a fighting force into the winter, and the political question Stalin's installed Lublin committee was built to resolve gets harder to resolve quietly. Poland's postwar shape, in this war, is truly less certain than the historical outcome, which is either the best or the most complicating thing this relief achieved, depending entirely on which government in exile you asked. What Stavka does about an armed, London-loyal force still in the field is a question that has not gone away; it has only moved to next year.",
+                "A rearmed Home Army survives as a fighting force into the winter, and the political problem that Stalin's Lublin committee was set up to settle becomes harder to settle without a fight. Poland's post-war shape, in this war, is truly less certain than the historical outcome, which is either the best or the most complicating thing this relief achieved, depending entirely on which government in exile you asked. What Stavka does about an armed, London-loyal force still in the field is a question that has not gone away; it has only moved to next year.",
             },
             {
               label: "Hold the corridor, but keep the Home Army at arm's length: the city, not its garrison, was the objective",
@@ -4474,7 +4474,7 @@
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "iasiKishinev44",
               outcome:
-                "The narrower reading of the relief: the corridor holds, the city survives in a way its historical version didn't, and the Home Army is fed and treated correctly and armed not at all. The political calculation some historians already suspected in the historical halt doesn't disappear just because the military halt did: it simply moves to a quieter register.",
+                "The relief holds the corridor, and that is all. The city survives, as it did not historically, and the Home Army is fed and properly treated and not armed at all. The political motive some historians already suspected behind the real halt has not gone away because the military halt has. It is simply less visible.",
             },
           ],
         };
@@ -4485,9 +4485,9 @@
           title: "The Balkan Question",
           historicalRecord: true,
           situation:
-            "Romania's government overthrows Antonescu and switches sides in August 1944, opening the road south into the Balkans: Bulgaria, Yugoslavia, where Tito's partisans already control large stretches of territory, and eventually Hungary and the approach to Austria. How hard to press the Balkan axis, against conserving strength for the more direct approach to Germany through Poland, is what's unsettled." +
+            "In August 1944 King Michael of Romania overthrows Antonescu and changes sides, opening the road south into the Balkans. Beyond it lie Bulgaria, Yugoslavia, where Tito's partisans already hold large stretches of territory, and in time Hungary and the approach to Austria. How hard to press the Balkan axis, against conserving strength for the more direct approach to Germany through Poland, is what's unsettled." +
             (meters.fuel <= -3
-              ? " One version of that question answers itself before the staff meets: there isn't fuel enough to press an offensive this far south of the main axis, whatever the political case for it."
+              ? " Here the matter settles itself before the staff even meets. There is not enough fuel to press an offensive this far south of the main axis, whatever the political case for it."
               : ""),
           choices: [
             {
@@ -4502,14 +4502,14 @@
                   title: "Tito's partisans cooperate smoothly",
                   impact: { manpower: -1, fuel: 0, initiative: 1 },
                   outcome:
-                    "A deeper Balkan commitment shapes the postwar political map further west and south than the historical, more measured advance did, at the cost of forces the main axis towards Berlin does not have this winter. Tito's partisans, already the dominant force in Yugoslavia, cooperate with the heavier Soviet presence about as well as the historical lighter one, which is to say, cordially and on Tito's own terms.",
+                    "A deeper Balkan commitment shapes the post-war political map further west and south than the historical, more measured advance did, at the cost of forces the main axis towards Berlin does not have this winter. Tito's partisans, already the dominant force in Yugoslavia, cooperate with the heavier Soviet presence about as well as the historical lighter one, which is to say, cordially and on Tito's own terms.",
                 },
                 {
                   weight: 35,
                   title: "The deeper presence strains a relationship already headed for 1948",
                   impact: { manpower: -2, fuel: 0, initiative: 0 },
                   outcome:
-                    "The variable in any deeper Soviet Balkan commitment: Tito's partisans didn't need Moscow's help to liberate Yugoslavia and the historical record shows he never fully forgot it. A heavier Soviet military presence on his ground now reads less like solidarity and more like the same pattern that produced the 1948 break, just arriving with the Wehrmacht still fighting rather than four years later.",
+                    "The uncertain part of any deeper Soviet commitment in the Balkans is Tito. His partisans did most of the work of liberating Yugoslavia without Moscow, and the record shows he never forgot it. A heavier Soviet military presence on his ground now reads less like solidarity and more like the same pattern that produced the 1948 break, just arriving with the Wehrmacht still fighting rather than four years later.",
                 },
               ],
             },
@@ -4521,7 +4521,7 @@
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "finnishArmistice44",
               outcome:
-                "Broadly what happened. Red Army support for the Balkan front was real but secondary to the main effort aimed at the German heartland; Belgrade was liberated with Soviet support, but Tito's own partisans did the bulk of Yugoslavia's liberation without extensive direct Soviet occupation: a fact that mattered again in 1948, when Yugoslavia became the first communist state to break from Moscow's bloc.",
+                "Broadly what happened. Red Army support in the Balkans was real but came second to the main effort against the German heartland. Belgrade was liberated with Soviet help, but Tito's own partisans did most of the work of freeing Yugoslavia, without a large Soviet occupation, and that mattered again in 1948, when Yugoslavia became the first communist state to break with Moscow.",
             },
             {
               label: "Push further south still: reach Athens before the British do",
@@ -4544,7 +4544,7 @@
           title: "The Race for Athens",
           historicalRecord: false,
           situation:
-            "EAM's partisans already hold most of the Greek countryside, and the mountain roads south are lightly defended: the retreating Germans have no interest in fighting for ground they've already written off. The one real obstacle is time: a British force is en route by sea, and whichever flag reaches Athens first has the stronger claim on what happens to Greece once the guns go quiet. This is not a fight Moscow's diplomacy planned for. It is happening anyway, because the road was open and someone decided to use it.",
+            "EAM's partisans already hold most of the Greek countryside, and the mountain roads south are lightly defended. The retreating Germans have no interest in fighting for ground they've already written off. The one real obstacle is time. A British force is on its way by sea, and whichever flag reaches Athens first will have the stronger claim on what happens to Greece once the guns are silent. This is not a fight Moscow's diplomacy planned for. It is happening anyway, because the road was open and someone decided to use it.",
           choices: [
             {
               label: "Push the column through the mountains, whatever the cost: Athens before the British ships arrive",
@@ -4559,7 +4559,7 @@
                   impact: { manpower: -1, fuel: -1, initiative: 0 },
                   next: "athensStandoff44",
                   outcome:
-                    "The long-odds race breaks the way the boldest reading hoped: mountain roads and EAM's local cooperation get a Soviet column into Athens days ahead of the British landing force: the single furthest a Red Army unit ever reaches into what the war's real diplomacy always treated as exclusively Britain's sphere. Whatever the percentages agreement Churchill and Stalin sign in Moscow this month says on paper, on the ground it will already have been argued with rifles first.",
+                    "The long-odds race comes off. Mountain roads and local help from EAM get a Soviet column into Athens days before the British landing force, the furthest any Red Army unit ever gets into what the diplomacy of the war always treated as Britain's sphere alone. Whatever the percentages agreement that Churchill and Stalin sign in Moscow this month says, the argument on the ground will already have been made with rifles.",
                 },
                 {
                   weight: 100 - modWeight(30, meters.fuel),
@@ -4567,19 +4567,19 @@
                   impact: { manpower: -1, fuel: -1, initiative: 0 },
                   next: "finnishArmistice44",
                   outcome:
-                    "The likelier case, and the one the actual balance of naval versus overland logistics generally favours: British forces land and secure Athens before the Soviet column clears the mountains. The gambit costs fuel and time the main Berlin axis will want back, for a prize that arrives a few days too late to claim. Moscow's diplomacy is spared having to explain a fact on the ground it never authorised.",
+                    "This is the likelier case, and the real balance between supply by sea and supply over land generally favours it. British forces land and secure Athens before the Soviet column is out of the mountains. The gambit costs fuel and time the main Berlin axis will want back, for a prize that arrives a few days too late to claim. Moscow's diplomacy is spared having to explain a fact on the ground it never authorised.",
                 },
               ],
             },
             {
               label: "Halt at the Greek border: Athens was never the objective, only testing whether the road was open",
-              advisor: { name: "Antonov", position: "What was needed has been learned: the road is open and the choice was made not to take it, which is worth more to Moscow's next negotiation than the city would have been." },
+              advisor: { name: "Antonov", position: "We have learned what we needed to. The road is open and we chose not to take it, which is worth more to Moscow's next negotiation than the city would have been." },
               historical: true,
               setFlags: { athensRace44: "halt" },
               impact: { manpower: 1, fuel: 1, initiative: 0 },
               next: "finnishArmistice44",
               outcome:
-                "What happened, in substance if not in this exact staged form: Soviet forces never seriously contested Greece, and Stalin honoured the still-unsigned percentages logic almost to the letter once it was formalised: famously declining to support EAM/ELAS even during the Greek Civil War's bloodiest years that followed. Whatever else is true of the postwar carve-up, this particular restraint was real, and it was Moscow's own choice to keep it.",
+                "What happened, in substance if not in this staged form. Soviet forces never seriously contested Greece, and once the percentages agreement was made Stalin kept to it almost to the letter. He famously refused to back EAM and ELAS even in the worst years of the Greek Civil War that followed. Whatever else is true of the post-war division of Europe, this restraint was real, and Moscow chose it.",
             },
           ],
           };
@@ -4591,7 +4591,7 @@
           title: "A Flag Over Athens",
           historicalRecord: false,
           situation:
-            "Soviet forces hold Athens when the British landing force arrives offshore to find someone else's flag already flying over it. Nothing in the war's actual diplomacy prepared for this moment: Churchill's percentages proposal to Stalin, still weeks from being formally discussed in Moscow, assumed the opposite. What happens next is being decided by two capitals that did not plan for this conversation, on a timeline neither controls.",
+            "Soviet forces hold Athens when the British landing force arrives offshore to find someone else's flag already flying over it. Nothing in the real diplomacy of the war prepared for this moment. Churchill's percentages proposal to Stalin, still weeks from being discussed in Moscow, assumed the opposite. What happens next is being decided by two capitals that did not plan for this conversation, on a timeline neither controls.",
           choices: [
             {
               label: "Hold the position and let Moscow's diplomats argue from strength: the ground is already won",
@@ -4601,7 +4601,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 0 },
               next: "finnishArmistice44",
               outcome:
-                "The maximalist read of an accident of timing turned into leverage: Soviet forces hold Athens while the diplomats argue over a fact the war's actual peace conferences never had to negotiate around. It very likely changes the percentages logic Churchill and Stalin settle on: probably not in Greece's favour of full Soviet control, since the British public and Parliament will not accept losing it quietly, but the eventual compromise costs both sides considerably more than the version history recorded, and the alliance's temperature drops noticeably earlier than it in truth did.",
+                "An accident of timing becomes leverage. Soviet forces hold Athens while the diplomats argue around a fact that the real peace conferences never had to face. It very likely changes the percentages Churchill and Stalin agree on. It probably does not give Moscow full control of Greece, because the British public and Parliament will not accept losing it without a fight. But the compromise costs both sides a good deal more than the real one did, and the alliance cools noticeably sooner than it did historically.",
             },
             {
               label: "Withdraw voluntarily: an accident of timing shouldn't become a permanent crisis between allies",
@@ -4612,7 +4612,7 @@
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "finnishArmistice44",
               outcome:
-                "The restraint that, per the historical record, characterised Stalin's approach to Greece almost without exception: a fact on the ground that could have been kept is voluntarily surrendered, and the war's real diplomatic logic, Greece as Britain's sphere, reasserts itself close to on schedule. It costs nothing tangible and buys the kind of goodwill that a colder, more suspicious alliance would have had far less of going into 1945.",
+                "This is the restraint Stalin showed over Greece, almost without exception, in the real war. A position that could have been kept is given up of his own accord, and the real diplomatic logic of the war, Greece as Britain's sphere, reasserts itself more or less on schedule. It costs nothing tangible and buys the kind of goodwill that a colder, more suspicious alliance would have had far less of going into 1945.",
             },
           ],
           };
@@ -4624,12 +4624,12 @@
           title: "The Polish Question",
           historicalRecord: false,
           situation:
-            "An armed, rearmed, and unmistakably London-loyal Home Army is still in the field as Soviet forces push towards the Vistula and beyond: a different fact than the historical record, where the organisation was broken in the uprising and the Lublin committee's rival claim to govern Poland went essentially unchallenged. Stavka's political officers want an answer: does this force get absorbed, sidelined, or allowed to simply exist as an inconvenient reality the advance rolls past." +
+            "An armed, rearmed and plainly London-loyal Home Army is still in the field as Soviet forces push to the Vistula and beyond. In the real war it was broken in the uprising, and the Lublin committee's rival claim to govern Poland went almost unchallenged. Stavka's political officers want an answer. Is this force to be absorbed, pushed aside, or simply left to exist as an awkward fact the advance rolls past?" +
             (flags.katynBreak43 === "defer"
-              ? " The rival Polish leadership this moment needs has less standing than it might have: two years ago, this command chose to leave the question open rather than begin building it, and the Lublin committee is now assembling its own legitimacy later and faster than the historical version had to."
+              ? " The rival Polish leadership this moment needs has less standing than it might have had. Two years ago this command chose to leave the matter open instead of starting to build one, and the Lublin Committee is now gathering its legitimacy later and faster than the real one had to."
               : "") +
             (flags.katyn43 === "deny"
-              ? " The Home Army's own rank and file have not forgotten what this command still officially denies: a standing grievance the absorption question cannot fully route around, whatever else changes about the military arithmetic."
+              ? " The Home Army's own rank and file have not forgotten what this command still officially denies. It is a standing grievance that the question of absorbing them cannot get round, whatever else changes in the military balance."
               : ""),
           choices: [
             {
@@ -4641,17 +4641,17 @@
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "iasiKishinev44",
               outcome:
-                "The version of the postwar settlement Moscow wanted delivered a year early and by more direct means: the Home Army's survivors are folded into the Soviet-recognised Polish forces, by persuasion where possible and by the plain fact of who controls supply and reinforcement where it isn't. London's government-in-exile loses, in this war, the one card the historical outcome never let it hold in the first place, just more visibly, and with your own name closer to the decision.",
+                "This is the post-war settlement Moscow wanted, delivered a year early and by more direct means. The Home Army's survivors are folded into the Soviet-recognised Polish forces, by persuasion where possible and elsewhere by the plain fact of who controls supply and reinforcement. London's government-in-exile loses, in this war, the one card the historical outcome never let it hold in the first place, just more visibly, and with your own name closer to the decision.",
             },
             {
-              label: "Let them stand apart: a second Polish army exists, and the postwar argument arrives early",
+              label: "Let them stand apart: a second Polish army exists, and the post-war argument arrives early",
               advisor: { name: "Rokossovsky", position: "He did not fight two months to save that army so it could be dissolved by paperwork the moment the shooting stopped elsewhere, so let it stand and let Yalta argue about what standing means." },
               historical: false,
               setFlags: { polishQuestion45: "standApart" },
               impact: { manpower: -1, fuel: 0, initiative: 0 },
               next: "iasiKishinev44",
               outcome:
-                "The harder, more honest version of what this whole relief was in fact for: a really independent Polish force enters 1945 still answering to London, which means the postwar argument about who governs Poland arrives at the negotiating table already half-fought in the field rather than settled by default before anyone sat down. Whether that changes Poland's actual postwar fate, given everything else already decided by whose army stands where, is a question with no answer yet, only a harder version of the argument still to come.",
+                "This is what the relief was really for. A truly independent Polish force goes into 1945 still answering to London, so the post-war argument over who governs Poland reaches the negotiating table already half fought out in the field, not settled by default before anyone sat down. Whether that changes Poland's actual post-war fate, given everything already decided by whose army stands where, nobody can say yet, except that the argument still to come will be harder.",
             },
           ],
           };
@@ -4663,7 +4663,7 @@
           title: "The Finnish Question",
           historicalRecord: false,
           situation:
-            "The Vyborg–Petrozavodsk offensive broke Finland's defensive lines in June, retook Vyborg, and put Finnish forces in a position no amount of the country's earlier resolve can argue away: the Red Army could, if ordered, press through to Helsinki. Finland's government has already answered the writing on the wall: Ryti resigned in August specifically so his own personal promise to Hitler not to seek a separate peace wouldn't bind his successor, and Mannerheim's new government is asking for terms rather than fighting on. What Stavka has to decide is what 'terms' means when the army asking for them is beaten badly enough that unconditional wouldn't be an unreasonable demand.",
+            "The Vyborg–Petrozavodsk offensive broke Finland's defensive lines in June, retook Vyborg, and put Finnish forces in a position no amount of the country's earlier resolve can argue away. The Red Army could, if ordered, press through to Helsinki. Finland's government has already answered the writing on the wall. Ryti resigned in August specifically so his own personal promise to Hitler not to seek a separate peace wouldn't bind his successor, and Mannerheim's new government is asking for terms rather than fighting on. What Stavka has to decide is what 'terms' means when the army asking for them is beaten badly enough that unconditional wouldn't be an unreasonable demand.",
           choices: [
             {
               label: "Grant a limited armistice: territory, reparations, and expulsion of German forces, but Finnish sovereignty intact",
@@ -4673,7 +4673,7 @@
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "budapest44",
               outcome:
-                "What happened, signed September 19th: Finland cedes territory beyond even the 1940 losses and pays heavy reparations. The term that matters most for the war still being fought is that it must expel or intern every German soldier on Finnish soil, a promise that becomes a brief war of its own in Lapland when the Wehrmacht refuses to leave. No occupation, no garrison, no divisions tied down administering a hostile population. The northern flank is settled for the cost of a signature rather than a campaign.",
+                "What happened. In the armistice signed on 19 September, Finland cedes territory beyond even the losses of 1940 and pays heavy reparations. The term that matters most for the war still being fought is that it must expel or intern every German soldier on Finnish soil, a promise that becomes a brief war of its own in Lapland when the Wehrmacht refuses to leave. No occupation, no garrison, no divisions tied down administering a hostile population. The northern flank is settled for the cost of a signature rather than a campaign.",
             },
             {
               label: "Press for full capitulation and occupation: bring Finland into the Soviet sphere directly, as the Baltics were",
@@ -4682,7 +4682,7 @@
               impact: { manpower: -1, fuel: -1, initiative: 1 },
               next: "finlandOccupationCost44",
               outcome:
-                "The harder path, and the one Finland's own history argues hardest against: divisions that could otherwise be finishing the war against Germany instead garrison a country whose population fought two wars in five years rather than accept this outcome. Occupation is achieved in the narrow military sense, resistance is real but not organised on a scale that changes the map, but it is achieved at the cost of the tied-down manpower and unsettled northern flank the historical armistice was specifically designed to avoid.",
+                "It is the harder path, and the one Finland's own history argues against most strongly. Divisions that could be finishing the war against Germany garrison a country whose people fought two wars in five years to avoid exactly this. Occupation is achieved in the narrow military sense, resistance is real but not organised on a scale that changes the map, but it is achieved at the cost of the tied-down manpower and unsettled northern flank the historical armistice was specifically designed to avoid.",
             },
           ],
         };
@@ -4693,7 +4693,7 @@
           title: "What Holding a Hostile Population Actually Costs",
           historicalRecord: false,
           situation:
-            "Finland is occupied in the sense that matters on a map, garrisons sit in Helsinki and every port worth naming, but the population Vasilevsky warned about hasn't stopped being the same one that resisted occupation twice before. Scattered resistance is already testing how this occupation intends to answer it: isolated attacks on rail lines and requisition parties, nothing organised enough to change the military picture, but enough to force a real doctrine question before winter sets the pattern for however long this occupation runs.",
+            "Finland is occupied in the sense that matters on a map, garrisons sit in Helsinki and every port worth naming, but the population Vasilevsky warned about hasn't stopped being the same one that resisted occupation twice before. Scattered resistance is already testing how this occupation means to answer it. There are isolated attacks on rail lines and requisition parties, nothing organised enough to change the military picture, but enough to force a decision on doctrine before the winter sets the pattern for however long the occupation lasts.",
           choices: [
             {
               label: "Answer hard: collective reprisals, broad internment, treat any resistance as a population problem",
@@ -4703,7 +4703,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 1 },
               next: "budapest44",
               outcome:
-                "The doctrine this occupation adopts is the one that suppresses fastest and costs most to maintain: collective pressure quiets organised resistance within the winter, at the price of a garrison commitment that has to stay large indefinitely, and a northern population whose loyalty was never the goal, only its silence. The manpower this front is spending to hold Finland is manpower the German front doesn't get, for as long as this occupation runs.",
+                "The occupation adopts the doctrine that suppresses fastest and costs most to keep up. Collective pressure quiets organised resistance within the winter, at the price of a garrison that has to stay large indefinitely, and of a northern population whose loyalty was never the aim, only its silence. The manpower this front is spending to hold Finland is manpower the German front doesn't get, for as long as this occupation runs.",
             },
             {
               label: "Answer narrow: garrison strategic points only, leave the countryside its own affairs",
@@ -4713,7 +4713,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "budapest44",
               outcome:
-                "The cheaper doctrine, and the one that concedes the most: a narrow garrison footprint costs less in manpower and produces less resistance to answer in the first place, but it is occupation in name more than in practice across most of the country's own territory: the difference between this war and the historical armistice narrows considerably, for a smaller fraction of the price this occupation was originally billed at.",
+                "This is the cheaper doctrine, and it gives up the most. A small garrison costs fewer men and provokes less resistance to begin with, but across most of the country the occupation is one in name more than in fact. The gap between this war and the historical armistice narrows a good deal, at a fraction of what this occupation was first expected to cost.",
             },
           ],
           };
@@ -4724,16 +4724,16 @@
           title: "Berlin in February?",
           historicalRecord: true,
           situation:
-            "The Vistula–Oder offensive is the fastest, most successful Soviet operation of the entire war: a 300-mile advance in three weeks that leaves forward units on the Oder, less than 50 miles from Berlin, by early February, while German defenses are still reeling. Zhukov's own staff draft plans for an immediate continuation straight to the capital. Chuikov argues the city could fall in February if Stavka presses on now; against him stand the undefeated German forces still threatening the offensive's flanks in Pomerania and East Prussia." +
+            "The Vistula–Oder offensive is the fastest and most successful Soviet operation of the whole war. It advances 300 miles in three weeks and leaves forward units on the Oder, less than 50 miles from Berlin, by early February, while the German defences are still reeling. Zhukov's own staff draft plans for an immediate continuation straight to the capital. Chuikov argues the city could fall in February if Stavka presses on now; against him stand the undefeated German forces still threatening the offensive's flanks in Pomerania and East Prussia." +
             (flags.earlyDnieper43
-              ? " This staff has been here before, in a smaller way: the reserve spent skipping Kharkov's recapture back in '43 exists precisely because this command has made a habit of betting the flank is safer than the manual says."
+              ? " This staff has been here before, on a smaller scale. The reserve that was spent skipping the recapture of Kharkov in 1943 exists because this command has made a habit of trusting that the flank is safer than the manual says."
               : "") +
             (flags.finlandOutcome === "occupation"
               ? (flags.finlandOccupationCost44 === "harsh"
-                ? " The northern flank this offensive doesn't have to worry about is one still held down by a garrison this command chose to keep large: manpower that isn't here, on the Oder, because it's still occupying Finland."
+                ? " This offensive need not worry about its northern flank, but that flank is held down by a garrison this command chose to keep large. Those men are not here on the Oder because they are still occupying Finland."
                 : " The narrow garrison this command settled for in Finland freed up more of the north than the harsher option would have, though not as much as simply signing the historical armistice would have.")
               : flags.finlandOutcome === "armistice"
-              ? " The northern flank has been a signed, settled question since September: nothing about Finland is drawing on what this offensive has to spend."
+              ? " The northern flank has been a signed, settled question since September. Nothing about Finland is drawing on what this offensive has to spend."
               : "") +
             (flags.budapest44 === "storm"
               ? " Budapest was taken at a heavy price in February, and the southern fronts are on the road to Vienna."
@@ -4750,19 +4750,19 @@
               uncertain: [
                 {
                   weight: flags.earlyDnieper43 ? modWeight(65, meters.manpower) : modWeight(25, meters.manpower),
-                  title: "The gamble pays off",
+                  title: "The risk comes good",
                   impact: { manpower: -1, fuel: -1, initiative: 3 },
                   next: flags.earlyDnieper43 ? "berlinFeb45" : "eastPrussia45",
                   outcome: flags.earlyDnieper43
-                    ? "The bet this command has been placing since Kharkov pays out at the largest possible stake: the continuation reaches Berlin's outskirts by late February, weeks ahead of the historical April assault, and this time there is a reserve in hand, the one this staff has been quietly husbanding since the Dnieper, to hold the ground taken rather than just visit it. The flank exposure Zhukov's own staff worried about doesn't develop into the war-changing counterattack it might have, and for once, that isn't luck."
-                    : "The minority case, and a real one: the continuation reaches Berlin's outskirts by late February, briefly, weeks ahead of the historical April assault. But this command spent its reserve holding the historical line elsewhere rather than banking it for this moment, and there is nothing in hand to exploit the opening before the German command reorganises around it. The position gets visited, not held. The campaign settles into the same two-month pause Zhukov ordered anyway, only now having already paid the cost of finding out the gamble could have worked.",
+                    ? "The risk this command has been taking since Kharkov comes good on the largest possible scale. The continuation reaches the outskirts of Berlin by late February, weeks before the real assault in April, and this time there is a reserve in hand, the one this staff has been saving since the Dnieper, to hold the ground taken and not just visit it. The flank exposure Zhukov's own staff worried about doesn't develop into the war-changing counterattack it might have, and for once, that isn't luck."
+                    : "Speculative, though not far-fetched. The advance carries on to the outskirts of Berlin by late February, briefly, weeks ahead of the real assault in April. But this command spent its reserve elsewhere, holding the line where the real war held it, instead of keeping it for this moment, and there is nothing in hand to exploit the opening before the German command reorganises around it. The position gets visited, not held. The campaign settles into the same two-month pause Zhukov ordered anyway, having already paid to learn that the risk might have worked.",
                 },
                 {
                   weight: flags.earlyDnieper43 ? 100 - modWeight(65, meters.manpower) : 100 - modWeight(25, meters.manpower),
                   title: "The flanks catch up first",
                   impact: { manpower: -2, fuel: 0, initiative: -1 },
                   outcome:
-                    "The outcome most military historians would bet on, and it vindicates the actual Stavka decision: German forces in Pomerania and East Prussia strike the exposed northern flank hard enough to force a costly pause and redeployment before Berlin can be seriously approached. The two-month pause the historical war took turns out to have been the cheaper option after all.",
+                    "This is the outcome most military historians would expect, and it vindicates the real Stavka decision. German forces in Pomerania and East Prussia strike the exposed northern flank hard enough to force a costly pause and redeployment before Berlin can be seriously approached. The two-month pause the historical war took turns out to have been the cheaper option after all.",
                 },
               ],
             },
@@ -4774,7 +4774,7 @@
               impact: { manpower: 1, fuel: 1, initiative: -1 },
               next: "eastPrussia45",
               outcome:
-                "Stavka paused the main axis for nearly two months to eliminate the flank threats in Pomerania and East Prussia before resuming towards Berlin in April. Whether this cost the war a faster ending or prevented a disaster remains debated (Chuikov argued one way in his postwar memoirs, most professional assessments the other) but it is what Zhukov, with the fullest picture available to any single commander, chose.",
+                "Stavka paused the main axis for nearly two months to eliminate the flank threats in Pomerania and East Prussia before resuming towards Berlin in April. Whether this cost the war a faster ending or prevented a disaster remains debated (Chuikov argued one way in his post-war memoirs, most professional assessments the other) but it is what Zhukov, with the fullest picture available to any single commander, chose.",
             },
           ],
         };
@@ -4786,18 +4786,18 @@
           historicalRecord: false,
           speculative: true,
           situation:
-            "Marked plainly: no version of the real war reached this page. Soviet spearheads stand in Berlin's northern and eastern suburbs three weeks after the historical continuation was called off, with the reserve that would have screened this exact exposure spent, in this timeline, a season earlier at Kharkov instead of at Rostov and Pomerania where history spent it. The garrison facing them is the same patchwork of Volkssturm, exhausted line divisions, and SS remnants the historical April battle fought through, just caught before the Seelow Heights could be dug in three defensive belts deep, and before Heinrici could be brought in to organise them. Zhukov's own staff, in the historical record, thought the city might have fallen this way. Nobody on this staff has fought a Berlin without Seelow to test that belief against.",
+            "Speculative. Nothing in the real war ever came to this. Soviet spearheads stand in the northern and eastern suburbs of Berlin three weeks after the real continuation was called off, and the reserve that would have covered this exposed position was spent a season earlier, at Kharkov instead of at Rostov and in Pomerania where history spent it. The garrison facing them is the same patchwork of Volkssturm, exhausted line divisions, and SS remnants the historical April battle fought through, just caught before the Seelow Heights could be dug in three defensive belts deep, and before Heinrici could be brought in to organise them. Zhukov's own staff, in the historical record, thought the city might have fallen this way. Nobody on this staff has fought a Berlin without Seelow to test that belief against.",
           choices: [
             {
               label: "Push into the city immediately: deny the garrison time to organise the block-by-block defence the historical assault faced",
-              advisor: { name: "Chuikov", position: "Every week given to this garrison is a week spent turning cellars into strongpoints, and he has fought that arithmetic once already, at Stalingrad, from the other side of it." },
+              advisor: { name: "Chuikov", position: "Every week given to this garrison is a week spent turning cellars into strongpoints, and he has fought that kind of battle once already, at Stalingrad, from the other side." },
               checkLabel: "Manpower",
               disabledReason: meters.manpower <= -4 ? "not enough strength left in the spearhead to take the city by immediate assault rather than a properly closed siege" : undefined,
               setFlags: { berlinFeb45: "immediate" },
               impact: { manpower: -3, fuel: -1, initiative: 1 },
               next: "END",
               outcome:
-                "The costliest and fastest version of a battle that, in the actual war, took three more weeks and immeasurably more shelling to finish. Street fighting against a garrison that hasn't finished digging in is still street fighting, the casualty rate this course pays is closer to Stalingrad's than to a walkover, but the city changes hands in days rather than the historical fortnight-plus, and a regime that in the real war held out in the ruins until May 2nd has nothing left to hold out in.",
+                "The costliest and fastest version of a battle that, in the actual war, took three more weeks and immeasurably more shelling to finish. Street fighting against a garrison that hasn't finished digging in is still street fighting, the casualty rate this course pays is closer to Stalingrad's than to a walkover, but the city changes hands in days rather than the historical fortnight-plus, and a regime that in the real war held out in the ruins until 2 May has nothing left to hold out in.",
             },
             {
               label: "Pause three days to bring the follow-up armies level: close the ring properly before committing to the streets",
@@ -4807,7 +4807,7 @@
               impact: { manpower: 1, fuel: 0, initiative: -1 },
               next: "END",
               outcome:
-                "The disciplined version of the same gamble: three days is enough for the follow-up armies to close the ring fully and for the garrison commander to see the position is hopeless before the first street is contested. It is not the historical caution, nothing about a Berlin already reached in March is historical, but it is the same instinct Zhukov's real war ran on. The city surrenders inside a week, without the block-by-block cost the immediate assault pays and without the three additional months of war the historical pace also didn't need to pay.",
+                "Three days is enough for the follow-up armies to close the ring completely and for the garrison commander to see that his position is hopeless before the first street is fought for. It is not the caution of the real war, since nothing about reaching Berlin in March is historical, but it is the instinct Zhukov's real war ran on. The city surrenders inside a week, without the cost of fighting block by block that the immediate assault pays, and without the three extra months of war the real pace never needed either.",
             },
           ],
         };
@@ -4818,7 +4818,7 @@
           title: "The Watchers at the Gate",
           historicalRecord: false,
           situation:
-            "A sealed East Prussia needs a masking force to stay sealed: enough strength to keep several hundred thousand German troops from breaking out towards a front that can't spare the attention, but not so much that it starves the Berlin axis of what the containment strategy was supposed to free up in the first place. Getting that balance wrong in either direction quietly undoes the whole point of not storming the fortress.",
+            "A sealed East Prussia needs a masking force to keep it sealed. It must be strong enough to stop several hundred thousand German troops breaking out towards a front that cannot spare the attention, but not so strong that it starves the Berlin axis of what containment was meant to free in the first place. Getting that balance wrong in either direction undoes the whole point of not storming the fortress.",
           choices: [
             {
               label: "Mask it lean: minimum force to hold the seal, everything else goes to Berlin",
@@ -4828,7 +4828,7 @@
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "balatonVienna45",
               outcome:
-                "The full logic of containment, followed all the way through: the masking force is kept truly minimal, and the strength the historical storm spent stays available for Berlin almost in full. The risk this accepts is real (a lean seal is a seal that could, in principle, be tested) but a garrison this cut off, this low on fuel, was never likely to test it, and the front bets accordingly.",
+                "Containment is followed all the way through. The masking force is kept truly minimal, and almost all the strength the real storming spent stays available for Berlin. The risk is real, since a thin seal could in principle be tested, but a garrison this cut off and this low on fuel was never likely to test it, and the front plans accordingly.",
             },
             {
               label: "Mask it heavy: a real containment force, insurance against a fortress with nothing left to lose",
@@ -4837,7 +4837,7 @@
               impact: { manpower: -1, fuel: 0, initiative: 0 },
               next: "balatonVienna45",
               outcome:
-                "The cautious reading of the same decision: a substantial containment force stays behind, insurance against a fortress that, however unlikely to break out, still has artillery and hundreds of thousands of men with nothing left to lose. It costs the Berlin operation real strength the lean version would have kept, spent on a risk that was probably always smaller than the insurance premium paid against it.",
+                "A large containment force stays behind as insurance against a fortress that is unlikely to break out but still has artillery and hundreds of thousands of men with nothing left to lose. It takes real strength from the Berlin operation that the leaner choice would have kept, against a risk that was probably always smaller than the insurance paid for it.",
             },
           ],
           };
@@ -4849,7 +4849,7 @@
           title: "The Race for Berlin",
           historicalRecord: true,
           situation:
-            "Western Allied forces have crossed the Rhine and could, by most staff estimates, reach Berlin before Soviet forces if ordered to try: Eisenhower has instead directed the main American thrust towards Leipzig and Dresden, judging the political prize not worth the military cost against a city already assigned to the Soviet occupation zone at Yalta. That judgment is not yours to rely on. Zhukov and Konev's fronts stand on the Oder, sixty kilometres out, and the only question left in this war is how the final assault is fought." +
+            "Western Allied forces have crossed the Rhine and could, by most staff estimates, reach Berlin before Soviet forces if ordered to try. Eisenhower has instead directed the main American thrust towards Leipzig and Dresden, judging the political prize not worth the military cost against a city already assigned to the Soviet occupation zone at Yalta. That judgment is not yours to rely on. Zhukov's and Konev's fronts stand on the Oder, sixty kilometres out, and all that is left in this war is how the final assault is fought." +
             (flags.balatonVienna45 === "preempt"
               ? " The southern front struck first at Lake Balaton in March, and its armies come to Vienna and the Danube with the German offensive already broken."
               : flags.balatonVienna45 === "defend"
@@ -4863,7 +4863,7 @@
               impact: { manpower: 1, fuel: 0, initiative: 0 },
               next: "berlinAssault45",
               outcome:
-                "A plausible projection of the more disciplined option: a single, coordinated axis of advance reduces the friendly-fire and coordination failures that a genuine two-front race invites, at some cost in the speed the historical rivalry between Zhukov and Konev in truth produced. Berlin still falls within days either way: the difference here is measured in the assault's cost, not its outcome.",
+                "Speculative, and the more careful option. A single coordinated axis of advance cuts down the friendly fire and the failures of coordination that a real race between two fronts invites, at some cost in the speed that the rivalry between Zhukov and Konev actually produced. Berlin still falls within days. The difference is in what the assault costs, not in how it ends.",
             },
             {
               label: "Let both fronts race for the city: Zhukov from the east, Konev from the south",
@@ -4889,7 +4889,7 @@
                   setFlags: { berlinRivalryStreets: true },
                   next: "berlinAssault45",
                   outcome:
-                    "The same ambiguous boundary, the same two marshals, and this time the risk such an arrangement always carried is realized rather than merely run: converging Soviet formations, each racing to be first into the city, exchange fire on each other in the smoke and confusion of the final days. Such incidents were a real and recorded hazard of this kind of deliberately ambiguous double envelopment; here it happens, rather than merely being risked.",
+                    "The boundary is just as unclear and the marshals are the same two, but this time the risk such an arrangement always carried comes true. Converging Soviet formations, each racing to be first into the city, fire on each other in the smoke and confusion of the last days. Such incidents were a real and recorded hazard of this kind of deliberately ambiguous double envelopment; here it happens, rather than merely being risked.",
                 },
               ],
             },
@@ -4981,7 +4981,7 @@
       idx = Math.max(58, Math.min(70, idx));
       const M = MONTH_NAMES;
       const exact = idx === 64 && this.historicity(flags).ratio >= 0.75;
-      if (exact) return { stamp: "MAY 8, 1945", prose: "May 8, 1945", exact: true };
+      if (exact) return { stamp: "MAY 8, 1945", prose: "8 May 1945", exact: true };
       const p = `${M[idx % 12]} ${1940 + Math.floor(idx / 12)}`;
       return { stamp: p.toUpperCase() + " (PROJECTED)", prose: p, exact: false, idx };
     },
@@ -5078,7 +5078,7 @@
       // essentially every run that reaches this point, so nothing below it was ever live. Deleted,
       // along with its ENDINGS_GALLERY entry. The unconditional default below stays — it's the
       // required fallback for the rare purge/early-exit runs that never reach berlinAssault at all.
-      return "Victory, Priced About the Same";
+      return "Victory at About the Same Cost";
     },
     epilogue(flags, meters) {
       if (flags.purged) {
@@ -5095,55 +5095,55 @@
       let dateClause;
       if (end.exact) {
         dateClause =
-          "Berlin falls in late April 1945, and Germany surrenders unconditionally on May 8: essentially the historical timeline.";
+          "Berlin falls in late April 1945, and Germany surrenders unconditionally on 8 May, almost exactly as it did historically.";
       } else if (this.paceOf(flags, meters) === "early") {
-        dateClause = `Victory in Europe arrives around ${end.prose}: earlier than the historical May 1945, bought with a faster, costlier advance.`;
+        dateClause = `Victory in Europe arrives around ${end.prose}, earlier than the real May 1945, bought with a faster and costlier advance.`;
       } else if (this.paceOf(flags, meters) === "late") {
-        dateClause = `Victory in Europe arrives around ${end.prose}: later than the historical May 1945, the price of choices that spent time to save men.`;
+        dateClause = `Victory in Europe arrives around ${end.prose}, later than the real May 1945, the price of choices that spent time to save men.`;
       } else {
-        dateClause = `Victory in Europe arrives close to the historical schedule, around ${end.prose}.`;
+        dateClause = `Victory in Europe arrives close to the real date, around ${end.prose}.`;
       }
 
       let costClause;
       if ((meters.manpower || 0) >= 3) {
         costClause =
-          " The army that reaches Berlin is larger and more intact than the historical one: a war fought with unusual discipline about when territory was worth an army, and when it wasn't.";
+          " The army that reaches Berlin is larger and more intact than the real one, after a war fought with unusual discipline about when ground was worth an army and when it was not.";
       } else if ((meters.manpower || 0) <= -3) {
         costClause =
-          " The army that reaches Berlin has paid for the ground twice over: a war fought closer to the historical pattern of holding rigid lines regardless of the arithmetic, and at the usual cost.";
+          " The army that reaches Berlin has paid for the ground twice over, in a war fought closer to the real pattern of holding rigid lines whatever the cost, and at the usual price.";
       } else {
         costClause =
-          " The human cost of this war lands close to the historical one: among the highest of any combatant nation in the war by a wide margin, roughly 27 million dead, military and civilian combined.";
+          " The human cost of this war comes close to the real one. Roughly 27 million soldiers and civilians are dead, far more than any other nation in the war lost.";
       }
 
       const notes = [];
       const add = (w, t) => notes.push({ w, t });
       if (flags.specialSection41 === "protect" && (meters.manpower || 0) >= 2)
-        add(6, "The commander protected in 1941 was never billed for it directly, and stayed in the field long enough that his division's later record reads like the case for having protected him: the itemised bill never quite arrives, though whether that's mercy or simply an apparatus with other priorities by then is not a question with an answer here.");
+        add(6, "The commander protected in 1941 was never billed for it directly, and stayed in the field long enough that his division's later record reads like the case for having protected him. The itemised bill never quite arrives, though whether that's mercy or simply an apparatus with other priorities by then is not a question with an answer here.");
       if (flags.specialSection41 === "protect")
-        add(7, "The Special Section's denunciation was refused on the record: the commander whose retreat saved his division kept it, the assessment told the truth, and your own file acquired a page whose bill was never itemised.");
+        add(7, "The Special Section's denunciation was refused on the record. The commander whose retreat saved his division kept it, the assessment told the truth, and your own file gained a page whose cost was never spelled out.");
       if (flags.specialSection41 === "comply")
-        add(7, "The Special Section got its signature: a good commander traded for a thinner file, and a front that learned political reliability outranks eleven kilometres of survivable retreat.");
+        add(7, "The Special Section got its signature. A good commander was given up for a thinner file, and the front learned that political reliability counts for more than eleven kilometres of retreat that men could have survived.");
       if (flags.autumnWeight === "south")
-        add(7, "The autumn 1942 reserve was weighted entirely south: Mars never launched, the Rzhev grinder's cost declined, and the single-theatre concentration tested against the pinning argument Mars's defenders always made.");
+        add(7, "The reserve in the autumn of 1942 went entirely south. Mars never launched, the cost of the Rzhev grinder was avoided, and putting everything into one theatre was tested against the argument Mars's defenders always made, that it pinned German reserves.");
       if (flags.axis43 === "west")
-        add(7, "The post-Kursk pursuit weighted the western axis towards Smolensk and the shortest road to Germany: the school history kept secondary, given the reserves it never had, against the terrain that was always the counter-argument.");
+        add(7, "The pursuit after Kursk put its weight on the western axis, towards Smolensk and the shortest road to Germany. The school of thought the real war kept secondary got the reserves it never had, against the terrain that was always the argument against it.");
       if (flags.evacIndustry === "partial")
-        add(8, "The industrial evacuation was subordinated to front supply in 1941: easing that autumn's crisis at a cost in Urals production capacity that every later year of the war pays for.");
+        add(8, "In 1941 the evacuation of industry came second to supplying the front. It eased that autumn's crisis at a cost in production in the Urals that every later year of the war paid for.");
       if (flags.moscowPanic === "left")
-        add(7, "Stalin's train left Moscow in the October panic: the single most effective symbolic act of the historical Soviet war, not performed here, with a deeper and longer panic as the price.");
+        add(7, "Stalin's train left Moscow in the October panic. His staying had been the most effective symbolic act of the real Soviet war, and it did not happen here, so the panic ran deeper and longer.");
       if (flags.order227 === "discretion")
-        add(7, "Order No. 227 was transmitted but its blocking detachments and penal machinery left to commanders' discretion: the argument some front commanders quietly practised, made policy here.");
+        add(7, "Order No. 227 was sent out, but its blocking detachments and penal machinery were left to the commanders' discretion. What some front commanders did without saying so became policy here.");
       if (flags.pursuit43 === "rostov" && (meters.initiative || 0) >= 1)
         add(8, "The drive on Rostov closed the door on Army Group A: the encirclement history reached for and missed, landed in this war at the favourable edge of what the winter logistics allowed.");
       if (flags.earlyDnieper43)
-        add(8, "The reserve banked since Stalingrad was spent skipping Kharkov's recapture entirely rather than refighting it: a front committed further west a season before its logistics were built to support it, and Manstein's last great counterstroke handed nothing to work with.");
+        add(8, "The reserve kept since Stalingrad was spent on bypassing Kharkov altogether instead of fighting for it again. The front was committed further west a season before its supply lines could support it, and Manstein's last great counterstroke was given nothing to work with.");
       if (flags.leningrad44 === "limited")
-        add(6, "The siege of Leningrad was lifted in January 1944 on a limited plan: the railways cleared, the 18th Army allowed to fall back in order to a shorter line, and the winter forest spared the divisions a deep offensive would have cost.");
+        add(6, "The siege of Leningrad was lifted in January 1944 on a limited plan. The railways were cleared, the 18th Army was allowed to fall back in good order to a shorter line, and the divisions a deep offensive would have cost in the winter forest were saved.");
       if (flags.rightBank44 === "distance")
-        add(6, "The ring at Korsun was held at a distance, and a larger part of the encircled army got out than the historical count allows: Stavka got a victory less complete than the one it asked for.");
+        add(6, "The ring at Korsun was held at a distance, and more of the encircled army got out than in the real count. Stavka got a less complete victory than the one it asked for.");
       if (flags.crimea44 === "mask")
-        add(6, "The Crimea was not stormed in the spring of 1944: the isthmus was sealed and a German army of a quarter of a million men was left on the peninsula, fed and watched, until the summer's blow had been struck elsewhere.");
+        add(6, "The Crimea was not stormed in the spring of 1944. The isthmus was sealed and a German army of a quarter of a million men was left on the peninsula, fed and watched, until the summer's blow had been struck elsewhere.");
       if (flags.iasiKishinev44 === "oilfields")
         add(6, "The drive for the Ploesti oilfields went ahead of the encirclement of the German Sixth Army in Romania, and the oil was Soviet a little earlier than it was in the real war.");
       if (flags.budapest44 === "contain")
@@ -5151,58 +5151,58 @@
       if (flags.balatonVienna45 === "preempt")
         add(7, "The Soviet front struck first at the German assembly areas around Lake Balaton in March 1945, and the last German offensive was cut up before it could open.");
       if (flags.prague45 === "together")
-        add(8, "The tank armies waited for the three fronts to close together and entered Prague on May 11, two days later than they did in the real war.");
+        add(8, "The tank armies waited for the three fronts to close together and entered Prague on 11 May, two days later than they did in the real war.");
       if (flags.prague45 === "rush")
-        add(7, "Konev's tank armies reached Prague on May 9, the day after the surrender was signed in Berlin, in the last major operation of the war in Europe.");
+        add(7, "Konev's tank armies reached Prague on 9 May, the day after the surrender was signed in Berlin, in the last major operation of the war in Europe.");
       if (flags.seelowResult === "quick")
-        add(8, "The Seelow Heights fell on the second day instead of the third, at a lower cost: the best the plan could have done, and not what happened.");
+        add(8, "The Seelow Heights fell on the second day instead of the third, at a lower cost. That was the best the plan could have done, and not what happened.");
       if (keyBattleEcho("seelow45", flags))
         add(6, keyBattleEcho("seelow45", flags).trim());
       if (flags.berlinEnveloped45)
         add(9, "Seelow was never fought. The last prepared defensive line of the war held its position perfectly while the city behind it was encircled from two directions by an army with enough left in the ranks to go around rather than through.");
       if (flags.berlinFeb45)
-        add(9, "Berlin was reached in February and taken by March: six weeks ahead of the historical fall, on the strength of a reserve kept back two years earlier for this moment.");
+        add(9, "Berlin was reached in February and taken by March, six weeks ahead of the real fall, on the strength of a reserve kept back two years earlier for this moment.");
       if (flags.warsawRelieved && flags.forwardSupply44)
-        add(9, "Warsaw was reached, and the thing that reached it was a fortnight of supply dumping done in June, before Bagration launched, by a command that had banked enough to spend it. The uprising's fighters were relieved rather than commemorated.");
+        add(9, "Warsaw was reached, and the thing that reached it was a fortnight of supply dumping done in June, before Bagration launched, by a command that had saved enough to spend it. The uprising's fighters were relieved rather than commemorated.");
       if (flags.warsawHaltUnexcused)
-        add(9, "The Vistula halt was ordered by a front that had fuel in its tanks and supply forward: the one version of that decision no logistics assessment can account for, and the one left standing on its own.");
+        add(9, "The halt on the Vistula was ordered by a front with fuel in its tanks and its supply forward. No assessment of supply can explain that version of the decision, which has to stand on its own.");
       if (flags.forwardSupply44 && !flags.warsawRelieved && !flags.warsawHaltUnexcused)
-        add(7, "Bagration launched a fortnight late with its supply echelons already forward: the offensive that, alone among this war's great advances, stopped where it was told to rather than where its trucks gave out.");
+        add(7, "Bagration launched a fortnight late with its supply echelons already forward. Alone among the great advances of this war, it stopped where it was told to and not where its trucks gave out.");
       if (flags.stalingradStreets === "conventional")
-        add(6, "Stalingrad was defended conventionally rather than by Chuikov's hugging doctrine: proper lines at proper distances, against the air force those distances were built to feed.");
+        add(6, "Stalingrad was defended conventionally instead of by Chuikov's tactic of hugging the enemy, with proper lines at proper distances, the kind of gap the Luftwaffe lived on.");
       if (flags.eastPrussia45 === "sealed")
-        add(6, "Königsberg was sealed and screened rather than stormed: the containment argument taken, and the East Prussian operation's enormous historical cost declined.");
+        add(6, "Königsberg was sealed and screened instead of stormed. The argument for containment won, and the huge cost of the real East Prussian operation was avoided.");
       if (flags.berlinAssault === "methodical")
-        add(6, "The Seelow Heights were suppressed before they were assaulted: Zhukov's infamous searchlight night declined in favour of Chuikov's patience, at the price of a day in the race with Koniev.");
+        add(6, "The Seelow Heights were suppressed before they were assaulted. Zhukov's notorious night of searchlights gave way to Chuikov's patience, at the price of a day in the race with Konev.");
       if (flags.partisans43 === "intelligence")
-        add(5, "The partisan movement was kept dark: intelligence over the Rail War's visible sabotage, and the reprisal cycle that sabotage fed ran measurably cooler.");
+        add(5, "The partisan movement was kept hidden. It gathered intelligence instead of carrying out the visible sabotage of the Rail War, and the cycle of reprisals that sabotage fed ran noticeably cooler.");
       if (flags.rzhev42 === "holding")
-        add(8, "Operation Mars was scaled back rather than launched at full strength: sparing the Rzhev grinder's historical cost, a battle Soviet archives themselves stayed quiet about for fifty years.");
+        add(8, "Operation Mars was scaled back instead of launched at full strength. It spared the real cost of the Rzhev grinder, a battle the Soviet archives themselves kept quiet about for fifty years.");
       if (flags.vistulaOder45 === "pushed")
-        add(8, "The push straight for Berlin in February was attempted here: testing Chuikov's postwar claim against the flank risk Zhukov's own staff warned about, rather than leaving the question a memoir argument.");
+        add(8, "The push straight for Berlin in February was attempted here. It tested Chuikov's post-war claim against the flank risk Zhukov's own staff warned about, instead of leaving it an argument between memoirs.");
       if (flags.warsaw44 === "relieve")
-        add(8, "The Vistula was crossed to relieve the Warsaw Uprising rather than held at: the option history's Stavka did not take, run here against the fresh SS armour that was waiting at the city's approaches.");
+        add(8, "The Vistula was crossed to relieve the Warsaw Uprising instead of being held. The real Stavka did not take that option, and here it ran into the fresh SS armour waiting at the city's approaches.");
       if (flags.leningrad41 === "evacuate")
-        add(7, "An early, aggressive evacuation across Lake Ladoga was prioritised over holding the city rigidly: no version of the siege escapes its catastrophe, but this course distributes it differently.");
+        add(7, "An early, determined evacuation across Lake Ladoga came before holding the city rigidly. No version of the siege escapes its catastrophe, but this course spread it differently.");
       if (flags.kiev41 === "withdraw")
         add(7, "The Kiev withdrawal, the option Zhukov was fired for proposing in the real war, is the war's clearest 'if only,' and it was taken.");
       if (flags.kharkov43 === "halt")
-        add(6, "The pursuit after Stalingrad was deliberately halted before Manstein's backhand blow could land: the lesson Stavka only fully learned from the real Third Kharkov, applied here a season early.");
+        add(6, "The pursuit after Stalingrad was deliberately halted before Manstein's backhand blow could land. Stavka only fully learned that lesson from the real Third Battle of Kharkov, and here it was applied a season early.");
       if (flags.dnieper43 === "prepared")
-        add(6, "The Dnieper crossing was slowed for proper bridging rather than forced by raft and fuel drum: fewer of the war's highest-casualty Hero of the Soviet Union citations, and a later liberation of Kiev.");
+        add(6, "The Dnieper crossing was slowed for proper bridging instead of being forced on rafts and fuel drums. There were fewer Hero of the Soviet Union citations won at a terrible cost, and Kiev was liberated later.");
       if (flags.balkans44soviet === "deep")
-        add(6, "The Balkan advance was pressed deep rather than limited: shaping the postwar political map further west than the historical, more measured campaign did.");
+        add(6, "The Balkan advance was pressed deep instead of being limited, and it shaped the post-war political map further west than the real, more measured campaign did.");
       if (flags.moscow41 === "defend")
         add(6, "Holding the Siberian reserve rather than spending it in December 1941 preserved a fresh force for 1942, at the cost of the historical counteroffensive's dramatic reversal.");
       if (flags.uranus42 === "shallow")
         add(5, "The shallower envelopment at Stalingrad let more of Sixth Army escape the ring than the historical trap allowed.");
       if (flags.kursk43soviet === "preempt")
-        add(5, "Striking first at Kursk traded a prepared defensive advantage for surprise: a road Soviet planners considered and rejected for good reason.");
+        add(5, "Striking first at Kursk traded the advantage of a prepared defence for surprise. Soviet planners considered that road and rejected it for good reason.");
       if (flags.berlin45soviet === "concentrated")
         add(4, "A single concentrated thrust on Berlin avoided the coordination costs the historical Zhukov–Konev rivalry accepted in exchange for speed.");
       // Round 24: what the early branches left behind.
       if (flags.fastWest42)
-        add(10, "The Western Front was thrown at Orsha and Vitebsk beside Uranus in the winter of 1942, and the centre broke a second time: an army group that had been broken in the spring and left a year to mend, hit again before it had.");
+        add(10, "The Western Front was thrown at Orsha and Vitebsk alongside Uranus in the winter of 1942, and the centre broke a second time. An army group broken in the spring, which needed a year to mend, was hit again before it had.");
       if (flags.smolenskTaken42)
         add(10, "Smolensk was retaken in April 1942, seventeen months before the real September 1943, by armies that reached it in the last week of the frost and were stopped by the thaw the day after.");
       if (flags.centerBroken42 === "pocket")
@@ -5210,9 +5210,9 @@
       if (flags.winter42 === "concentrate" && flags.centerBroken42 && flags.centerBroken42 !== "pocket")
         add(8, "The offensive of January 1942 was concentrated on the Western axis, as Zhukov argued, instead of launched on every front at once, and the whole reserve thrown at one place was still not enough there.");
       if (flags.rzhevVyazma42 === "deep" && flags.centerBroken42 === "failed")
-        add(7, "The cavalry and the airborne corps were sent ahead to hold the Vyazma highway and the ring did not close behind them: the real winter's gamble, taken again with more behind it.");
+        add(7, "The cavalry and the airborne corps were sent ahead to hold the Vyazma highway, and the ring did not close behind them. It was the real winter's risk taken again, with more behind it.");
       if (flags.rzhevVyazma42 === "methodical" && flags.centerBroken42 === "reduced")
-        add(6, "The Vyazma ring was closed methodically, the railway at the base of the salient first, and the salient was flattened without being cut: the caution that gives up the great blow for the sure one.");
+        add(6, "The Vyazma ring was closed methodically, starting with the railway at the base of the salient, and the salient was flattened without being cut. It was the caution that gives up the great blow for the sure one.");
       if (flags.winter42 === "pause")
         add(7, "The general offensive of January 1942 was not launched. The armies kept their winter casualties, and the Germans kept the time to turn the Rzhev salient into a fortress.");
       if (flags.winter42 === "general")
@@ -5226,7 +5226,7 @@
       if (flags.kharkov42 === "withdraw")
         add(8, "The Izyum salient was given up before the Germans could close it. The armies, tanks and guns the real offensive lost in May 1942 went into the summer instead, and Case Blue met a southern front that had them.");
       if (flags.kharkov42 === "attack")
-        add(6, "The Kharkov offensive went ahead in May 1942 and the Southwestern Front lost 277,000 men in the Izyum salient: the decision Vasilevsky asked Stalin to reverse on the 18th.");
+        add(6, "The Kharkov offensive went ahead in May 1942, and the Southwestern Front lost 277,000 men in the Izyum salient. Vasilevsky had asked Stalin to call it off on the 18th.");
       if (flags.brody41 === "withdraw")
         add(7, "The mechanised corps were pulled back from the Brody road in June 1941 and the armour kept, against a directive from Moscow, and the ground it cost was the price of having a tank park in the winter.");
       if (flags.brody41 === "concentrate")
@@ -5234,7 +5234,7 @@
       if (flags.brody41 === "counterattack" && flags.brodyResult !== "blow")
         add(4, "The mechanised corps went into the June 1941 counterattack as Directive No. 3 ordered, a few at a time, and by July they were a fraction of their strength.");
       if (flags.brody41 === "counterattack" && flags.brodyResult === "blow")
-        add(6, "The mechanised corps went into the June 1941 counterattack together, as Directive No. 3 ordered, and stopped the panzers on the Styr for some days: by July they were a fraction of their strength, and had bought the days.");
+        add(6, "The mechanised corps went into the June 1941 counter-attack together, as Directive No. 3 ordered, and stopped the panzers on the Styr for some days. By July they were a fraction of their strength, but they had bought the days.");
       if (flags.yelnya41 === "strike")
         add(5, "The Yelnya salient was cleared in September 1941 and the first Guards divisions were made out of the men who fought there.");
       if (flags.yelnya41 === "hold")
@@ -5267,11 +5267,11 @@
       const end = this.projectedEnd(flags, meters);
       const timing =
         this.paceOf(flags, meters) === "early"
-          ? "Victory arrived ahead of the historical May 1945, which means the occupation of eastern and central Europe has had that much longer to harden by the time this account picks back up a year later."
+          ? "Victory arrived before the real May 1945, so the occupation of eastern and central Europe has had that much longer to harden by the time this account picks up again a year later."
           : this.paceOf(flags, meters) === "late"
-          ? "Victory arrived behind the historical May 1945, which means Soviet forces are still consolidating a front the historical record had a year's head start settling by this point."
-          : "Victory arrived close to the historical May 8, 1945, and the year that follows tracks the historical one closely: the Red Army's occupation zone, the machinery of a new political order installed behind it, and a wartime alliance already audibly disagreeing about what Europe's map is supposed to mean now that the shooting has stopped.";
-      return `${timing} Within the year, the governments this front's advance put in place across Eastern Europe are consolidating along lines Stavka's choices shaped only at the margins: the deeper political outcome was set well before any of this command's decisions, by where the armies stood when Germany surrendered. What Stavka spent the whole war managing was never whether that map got drawn. It was how many of the men who drew it lived to see it.`;
+          ? "Victory arrived after the real May 1945, so Soviet forces are still securing a front that in the real war had already had a year to settle by this point."
+          : "Victory came close to the real date of 8 May 1945, and the year that follows tracks the real one closely. There is the Red Army's occupation zone, the machinery of a new political order installed behind it, and a wartime alliance already openly disagreeing about what the map of Europe is supposed to mean now that the shooting has stopped.";
+      return `${timing} Within the year, the governments this front's advance installed across Eastern Europe are taking hold along lines Stavka's choices shaped only at the edges. The deeper political outcome was fixed by where the armies stood when Germany surrendered. What Stavka managed through the whole war was never whether that map got drawn. It was how many of the men who drew it lived to see it.`;
     },
   },
 
