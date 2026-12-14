@@ -5,7 +5,7 @@ Add an entry in the same commit as the change. Engine changes live in packages/e
 Format: version or date, then Fixed / Changed / Added. A change that moves the UI baseline must also be
 listed in tests/baseline/known-diffs.json (see docs/WORKFLOW.md).
 
-## Unreleased
+## 0.5.0 (2026-12-14)
 ### Added
 - **A fourth room in Act I:** the captain's cabin on the Demeter (off scene 8). Read the log, take it, or have the captain write fair weather in it; the choice comes back on the last night at sea and at Whitby.
 - **Three ways to change track in Act II.** From the middle scene of each track there is one more door, to a short bridge scene and into the next track: Quiet to Court ("The Season Takes Notice"), Court to Storm ("The Court Is Too Slow"), Storm to Quiet ("The Storm Burns Out").

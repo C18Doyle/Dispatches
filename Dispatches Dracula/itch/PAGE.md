@@ -94,6 +94,11 @@ All of it is drawn by the game's own artwork code (`src/art.tsx`) in the game's 
 > **0.4.0: a harder Hard, a picture for every ending, and a careful read.**
 > Hard is now properly hard: you begin four points down in every reserve and a short reserve costs you three times as much. Easy and Medium are unchanged. Scenes set indoors have rooms to be set in (a study, a library, a bedchamber, a ward, a ship's hold, a tomb, an opera box, a chapel) and each of Mina's fifteen endings has a picture of its own. Both stories were read through again for sentences that sound machine-made, and "the old man" is now only Mr Swales on the bench at Whitby. Every button is at least 44 pixels to tap. Tell me where Hard goes wrong.
 
+## Devlog post for 0.5.0
+
+> **0.5.0: a fourth room, three bridges, and a careful second read.**
+> The Demeter now has a captain's cabin, where you can read his log, take it or have him write fair weather in it. In Act II each track has a door into the next, so a Quiet Count can still make a season of it. A run that collapses now says what brought it down. Medium has a little more edge. If you killed Mr Harker at the castle, London now remembers that he is dead; that and a dozen smaller slips in the story are fixed. On the ending screen the map shows where it ends. Tell me where the story contradicts itself.
+
 ## The day it goes public
 
 1. Tick browser play on `web-full` (once), set the cover, banner and screenshots, and paste the text above.

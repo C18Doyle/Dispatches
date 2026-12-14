@@ -61,6 +61,6 @@ levers are the strain figures in `config.json` and the heaviest costs in `events
 - Whether the four absence claims above are true of the book.
 - The year. The text never names it; most readers say 1893. The game says nothing.
 - Whether the generated score (`src/score.ts`) is right, or the game wants a composed track.
-- Publishing: the web copy, the download and the demo all go to `dispatches/dispatches-dracula` (see `itch.json`); test builds 0.1.0 to 0.4.0 have been pushed there.
+- Publishing: the web copy, the download and the demo all go to `dispatches/dispatches-dracula` (see `itch.json`); test builds 0.1.0 to 0.5.0 have been pushed there.
 - Whether the two seats should read each other's choices (they do not yet).
 - Whether to build the Sherlock crossover proposed in `docs/proposals/SHERLOCK_AND_DRACULA.md`.
