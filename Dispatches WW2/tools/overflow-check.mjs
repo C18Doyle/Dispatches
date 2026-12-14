@@ -19,7 +19,7 @@ const SIZES = [
   { name: "deck", width: 1280, height: 800 },
   { name: "phone", width: 375, height: 812 },
 ];
-const MIME = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".png": "image/png", ".jpg": "image/jpeg", ".webp": "image/webp", ".ogg": "audio/ogg", ".opus": "audio/ogg" };
+const MIME = { ".woff2": "font/woff2", ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".png": "image/png", ".jpg": "image/jpeg", ".webp": "image/webp", ".ogg": "audio/ogg", ".opus": "audio/ogg" };
 if (!existsSync(join(DIST, "index.html"))) {
   console.error("No build in dist/full: run npm run build:nozip first.");
   process.exit(1);

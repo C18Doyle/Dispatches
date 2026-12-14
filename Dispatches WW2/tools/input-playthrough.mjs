@@ -14,7 +14,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = join(ROOT, "dist", "full");
-const MIME = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".png": "image/png", ".jpg": "image/jpeg", ".ogg": "audio/ogg", ".opus": "audio/ogg" };
+const MIME = { ".woff2": "font/woff2", ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".png": "image/png", ".jpg": "image/jpeg", ".ogg": "audio/ogg", ".opus": "audio/ogg" };
 if (!existsSync(join(DIST, "index.html"))) {
   console.error("No build in dist/full: run npm run build:nozip first.");
   process.exit(1);
@@ -56,6 +56,8 @@ const text = (page) => page.evaluate(() => document.body.innerText);
 const reportNo = async (page) => Number(((await text(page)).match(/· No\. (\d+)/i) || [])[1] || 0);
 const has = (page, sel) => page.evaluate((s) => [...document.querySelectorAll(s)].some((e) => !e.disabled && e.getBoundingClientRect().width > 0), sel);
 const dialogOpen = (page) => page.evaluate(() => !!document.querySelector('[role="dialog"][aria-modal="true"]'));
+// The ending is the end screen's stamp, read from the stamp itself: a report can use the same words in its text ("the file closed with nothing gained").
+const atEnding = (page) => page.evaluate(() => [...document.querySelectorAll(".stamp-in")].some((e) => /File Closed|Command Terminated|Front Collapsed/i.test(e.textContent)));
 async function blur(page) {
   await page.evaluate(() => document.activeElement && document.activeElement.blur && document.activeElement.blur());
 }
@@ -94,7 +96,7 @@ async function openCommand(page, seal) {
   let last = "";
   for (let i = 0; i < 1500 && !ended; i++) {
     const t = await text(page);
-    if (/File Closed|Command Terminated|Front Collapsed/i.test(t)) {
+    if (/File Closed|Command Terminated|Front Collapsed/i.test(t) && (await atEnding(page))) {
       ended = true;
       break;
     }

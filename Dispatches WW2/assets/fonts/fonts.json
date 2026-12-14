@@ -1,0 +1,168 @@
+{
+  "fonts": [
+    {
+      "file": "oswald-400-700-cyrillic.woff2",
+      "family": "Oswald",
+      "style": "normal",
+      "weights": "400 500 600 700",
+      "subset": "cyrillic",
+      "bytes": 11748,
+      "source": "https://fonts.gstatic.com/s/oswald/v57/TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlSHYjedg.woff2"
+    },
+    {
+      "file": "oswald-400-700-latin-ext.woff2",
+      "family": "Oswald",
+      "style": "normal",
+      "weights": "400 500 600 700",
+      "subset": "latin-ext",
+      "bytes": 19104,
+      "source": "https://fonts.gstatic.com/s/oswald/v57/TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlYHYjedg.woff2"
+    },
+    {
+      "file": "oswald-400-700-latin.woff2",
+      "family": "Oswald",
+      "style": "normal",
+      "weights": "400 500 600 700",
+      "subset": "latin",
+      "bytes": 21472,
+      "source": "https://fonts.gstatic.com/s/oswald/v57/TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlWHYg.woff2"
+    },
+    {
+      "file": "courier-prime-400-italic-latin-ext.woff2",
+      "family": "Courier Prime",
+      "style": "italic",
+      "weights": "400",
+      "subset": "latin-ext",
+      "bytes": 14000,
+      "source": "https://fonts.gstatic.com/s/courierprime/v11/u-4n0q2lgwslOqpF_6gQ8kELawRZVsf6lvg.woff2"
+    },
+    {
+      "file": "courier-prime-400-italic-latin.woff2",
+      "family": "Courier Prime",
+      "style": "italic",
+      "weights": "400",
+      "subset": "latin",
+      "bytes": 21556,
+      "source": "https://fonts.gstatic.com/s/courierprime/v11/u-4n0q2lgwslOqpF_6gQ8kELawRZWMf6.woff2"
+    },
+    {
+      "file": "courier-prime-400-latin-ext.woff2",
+      "family": "Courier Prime",
+      "style": "normal",
+      "weights": "400",
+      "subset": "latin-ext",
+      "bytes": 12736,
+      "source": "https://fonts.gstatic.com/s/courierprime/v11/u-450q2lgwslOqpF_6gQ8kELaw9pWt_-.woff2"
+    },
+    {
+      "file": "courier-prime-400-latin.woff2",
+      "family": "Courier Prime",
+      "style": "normal",
+      "weights": "400",
+      "subset": "latin",
+      "bytes": 18640,
+      "source": "https://fonts.gstatic.com/s/courierprime/v11/u-450q2lgwslOqpF_6gQ8kELawFpWg.woff2"
+    },
+    {
+      "file": "ibm-plex-mono-400-cyrillic.woff2",
+      "family": "IBM Plex Mono",
+      "style": "normal",
+      "weights": "400",
+      "subset": "cyrillic",
+      "bytes": 8324,
+      "source": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F63fjptAgt5VM-kVkqdyU8n1isq129k.woff2"
+    },
+    {
+      "file": "ibm-plex-mono-400-latin-ext.woff2",
+      "family": "IBM Plex Mono",
+      "style": "normal",
+      "weights": "400",
+      "subset": "latin-ext",
+      "bytes": 13356,
+      "source": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F63fjptAgt5VM-kVkqdyU8n1iEq129k.woff2"
+    },
+    {
+      "file": "ibm-plex-mono-400-latin.woff2",
+      "family": "IBM Plex Mono",
+      "style": "normal",
+      "weights": "400",
+      "subset": "latin",
+      "bytes": 14648,
+      "source": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F63fjptAgt5VM-kVkqdyU8n1i8q1w.woff2"
+    },
+    {
+      "file": "ibm-plex-mono-500-cyrillic.woff2",
+      "family": "IBM Plex Mono",
+      "style": "normal",
+      "weights": "500",
+      "subset": "cyrillic",
+      "bytes": 8456,
+      "source": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3twJwlRFgtIU.woff2"
+    },
+    {
+      "file": "ibm-plex-mono-500-latin-ext.woff2",
+      "family": "IBM Plex Mono",
+      "style": "normal",
+      "weights": "500",
+      "subset": "latin-ext",
+      "bytes": 13400,
+      "source": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3twJwl5FgtIU.woff2"
+    },
+    {
+      "file": "ibm-plex-mono-500-latin.woff2",
+      "family": "IBM Plex Mono",
+      "style": "normal",
+      "weights": "500",
+      "subset": "latin",
+      "bytes": 14904,
+      "source": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3twJwlBFgg.woff2"
+    },
+    {
+      "file": "ibm-plex-mono-700-cyrillic.woff2",
+      "family": "IBM Plex Mono",
+      "style": "normal",
+      "weights": "700",
+      "subset": "cyrillic",
+      "bytes": 8620,
+      "source": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3pQPwlRFgtIU.woff2"
+    },
+    {
+      "file": "ibm-plex-mono-700-latin-ext.woff2",
+      "family": "IBM Plex Mono",
+      "style": "normal",
+      "weights": "700",
+      "subset": "latin-ext",
+      "bytes": 13312,
+      "source": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3pQPwl5FgtIU.woff2"
+    },
+    {
+      "file": "ibm-plex-mono-700-latin.woff2",
+      "family": "IBM Plex Mono",
+      "style": "normal",
+      "weights": "700",
+      "subset": "latin",
+      "bytes": 14884,
+      "source": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3pQPwlBFgg.woff2"
+    }
+  ],
+  "licences": [
+    {
+      "file": "OFL-oswald.txt",
+      "family": "Oswald",
+      "bytes": 4483,
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/oswald/OFL.txt"
+    },
+    {
+      "file": "OFL-courier-prime.txt",
+      "family": "Courier Prime",
+      "bytes": 4403,
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/courierprime/OFL.txt"
+    },
+    {
+      "file": "OFL-ibm-plex-mono.txt",
+      "family": "IBM Plex Mono",
+      "bytes": 4456,
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/OFL.txt"
+    }
+  ]
+}

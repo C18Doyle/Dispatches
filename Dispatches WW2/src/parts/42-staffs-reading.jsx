@@ -80,7 +80,7 @@ const INTEL_ITEMS = {
     pearlHarbor41: [
       { id: "anchor", grade: "firm", holds: true, relied: [0, 2], source: "the consulate's reports from Honolulu",
         text: "The American battleships will lie at anchor at Pearl Harbor on a Sunday morning, with no warning given and no ship ready for sea.",
-        truth: "On 7 December the battleships were at their moorings and eight of them were hit. 2,403 Americans were killed. The three American carriers were not in the harbor." },
+        truth: "On 7 December the battleships were at their moorings and eight of them were hit. 2,403 Americans were killed. The three American carriers were not in the harbour." },
       { id: "year", grade: "doubtful", holds: false, relied: [0, 2], source: "Yamamoto's own estimate",
         text: "A blow at Pearl Harbor will leave the American fleet unable to act in the Pacific for a year or more.",
         truth: "The carriers survived, and the shipyards, repair shops and oil tanks were untouched. Six of the eight battleships that were hit were repaired and returned to service, and American carriers were fighting at Coral Sea within five months." },
@@ -139,7 +139,7 @@ const INTEL_ITEMS = {
     ],
     iwoJimaAllied45: [
       { id: "gunfire", grade: "doubtful", holds: false, relied: [0], source: "the Navy's schedule for the bombardment",
-        text: "Three days of naval gunfire will break the island's defenses before the landing.",
+        text: "Three days of naval gunfire will break the island's defences before the landing.",
         truth: "Marine planners had asked for ten days. Of about 915 fortified positions on the island, fewer than 200 had been silenced when the Marines landed." },
     ],
   },

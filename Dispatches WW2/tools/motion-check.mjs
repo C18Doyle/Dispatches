@@ -15,7 +15,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = join(ROOT, "dist", "full");
-const MIME = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".png": "image/png", ".jpg": "image/jpeg", ".webp": "image/webp", ".opus": "audio/ogg" };
+const MIME = { ".woff2": "font/woff2", ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".png": "image/png", ".jpg": "image/jpeg", ".webp": "image/webp", ".opus": "audio/ogg" };
 if (!existsSync(join(DIST, "index.html"))) {
   console.error("No build in dist/full: run npm run build:nozip first.");
   process.exit(1);
@@ -87,7 +87,9 @@ async function check(page, where, label) {
 }
 
 const text = (page) => page.evaluate(() => document.body.innerText);
-const has = (page, sel) => page.evaluate((s) => [...document.querySelectorAll(s)].some((e) => !e.disabled && e.getBoundingClientRect().width > 0), sel);
+// The ending is the end screen's stamp, read from the stamp itself: a report can use the same words in its text ("the file closed with nothing gained").
+const atEnding = (page) => page.evaluate(() => [...document.querySelectorAll(".stamp-in")].some((e) => /File Closed|Command Terminated|Front Collapsed/i.test(e.textContent)));
+const has =(page, sel) => page.evaluate((s) => [...document.querySelectorAll(s)].some((e) => !e.disabled && e.getBoundingClientRect().width > 0), sel);
 const screenName = (t) => (t.match(/^[^\n]{0,60}/) || [""])[0].replace(/\s+/g, " ").trim();
 async function key(page, k) {
   await page.evaluate(() => document.activeElement && document.activeElement.blur && document.activeElement.blur());
@@ -146,7 +148,7 @@ for (const mode of [
       stalls = 0;
     } else stalls++;
     last = sig;
-    if (/File Closed|Command Terminated|Front Collapsed/i.test(t)) {
+    if (/File Closed|Command Terminated|Front Collapsed/i.test(t) && (await atEnding(page))) {
       ended = true;
       break;
     }

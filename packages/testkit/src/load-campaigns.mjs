@@ -8,8 +8,12 @@ export function loadCampaignsFromJsx(esbuild, appPath) {
   return loadFromJsx(esbuild, appPath, []).CAMPAIGNS;
 }
 
-/** Like loadCampaignsFromJsx, but also returns the named top-level constants (undefined when a game has none), e.g. ["NODE_ATLAS", "NODE_TOTAL"]. */
-export function loadFromJsx(esbuild, appPath, names = []) {
+/**
+ * Like loadCampaignsFromJsx, but also returns the named top-level constants (undefined when a game has none), e.g. ["NODE_ATLAS", "NODE_TOTAL"].
+ * `globals` puts names the JSX imports into its scope (the imports are stripped), e.g. a game's rules module built for Node, so that
+ * functions which call them can run here; a name the prelude below declares keeps the prelude's value.
+ */
+export function loadFromJsx(esbuild, appPath, names = [], globals = {}) {
   const src = readFileSync(appPath, "utf8").replace(/^import[\s\S]*?from\s+["'][^"']+["'];?[ \t]*$/gm, "").replace(/^import\s+["'][^"']+["'];?[ \t]*$/gm, "");
   const { code } = esbuild.transformSync(src, { loader: "jsx", jsx: "transform", jsxFactory: "React.createElement", jsxFragment: "React.Fragment", format: "cjs", target: "node18" });
   const prelude =
@@ -21,7 +25,8 @@ export function loadFromJsx(esbuild, appPath, names = []) {
     // the language layer (@dispatches/i18n): t() returns its English, nothing is translated here
     `const t = (s) => s, T = (s) => s, initLanguage = () => "en", registerTables = () => {}, subscribeLanguage = () => {}, getLanguage = () => "en", setLanguage = () => {}, LANGUAGES = [], addLanguages = () => {}, languages = () => [], I18N_TABLES = {};\n` +
     `const EMPTY_METERS = { manpower: 0, fuel: 0, initiative: 0, readiness: 0, pipeline: 0 };\n`;
-  const sandbox = { module: { exports: {} }, console, process: { env: {} }, setTimeout, clearTimeout };
+  const sandbox = { ...globals, module: { exports: {} }, console, process: { env: {} }, setTimeout, clearTimeout };
+  for (const n of ["EMPTY_METERS", "t", "T", "React", "Tone"]) delete sandbox[n];
   sandbox.exports = sandbox.module.exports;
   const extra = names.map((n) => `, ${n}: typeof ${n} === "undefined" ? undefined : ${n}`).join("");
   vm.runInNewContext(prelude + code + `\nmodule.exports = { CAMPAIGNS${extra} };\n`, sandbox, { filename: appPath });

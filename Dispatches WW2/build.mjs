@@ -24,7 +24,7 @@
 
 import { build } from "esbuild";
 import { execFileSync } from "node:child_process";
-import { mkdirSync, writeFileSync, rmSync, existsSync, copyFileSync, readdirSync, cpSync } from "node:fs";
+import { mkdirSync, writeFileSync, rmSync, existsSync, copyFileSync, readdirSync, cpSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 
@@ -55,7 +55,8 @@ const STATIC_ASSETS = [];
 // assets/ subpath. Currently just the Checkpoint Map's per-campaign, per-year placeholder
 // art (see CheckpointMap in src/App.jsx, which loads `assets/maps/<campaignId>/<year>.png`
 // relative to index.html).
-const STATIC_ASSET_DIRS = ["maps", "photos", "music"];
+// fonts: the game's typefaces (tools/fetch-fonts.mjs), linked from index.html, so a build needs no network to look right.
+const STATIC_ASSET_DIRS = ["maps", "photos", "music", "fonts"];
 
 const HTML_META = {
   full: {
@@ -82,8 +83,7 @@ function indexHtml(meta) {
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>${meta.title}</title>
 <meta name="description" content="${meta.description}" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Courier+Prime&family=IBM+Plex+Mono:wght@400;500;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/fonts/fonts.css" />
 <link rel="stylesheet" href="output.css" />
 <style>
   html, body { margin: 0; padding: 0; background: #000; max-width: 100%; overflow-x: hidden; }
@@ -143,6 +143,12 @@ async function buildVariant(name, { isDemo = false, grandCampaign = false, keyBa
     // Replace, not add to: a file removed or renamed in assets/ (a JPEG turned WebP) must not linger in the build.
     if (existsSync(dest)) rmSync(dest, { recursive: true, force: true });
     if (existsSync(src)) cpSync(src, dest, { recursive: true });
+  }
+  // Every file the fonts' stylesheet names must be in the build: a missing one falls back to a system font without a word.
+  const fontDir = path.join(outDir, "assets", "fonts");
+  if (!existsSync(path.join(fontDir, "fonts.css"))) throw new Error("assets/fonts/fonts.css is missing: run node tools/fetch-fonts.mjs");
+  for (const [, file] of readFileSync(path.join(fontDir, "fonts.css"), "utf8").matchAll(/url\('([^']+)'\)/g)) {
+    if (!existsSync(path.join(fontDir, file))) throw new Error(`assets/fonts/fonts.css names ${file}, which is not there`);
   }
 }
 

@@ -340,10 +340,26 @@
     {
       "api": "OBJ_HISTORIAN",
       "name": {
-        "english": "The Historical Officer"
+        "english": "The Historical Officer",
+        "german": "Der Geschichtsoffizier",
+        "spanish": "El oficial historiador",
+        "french": "L'officier historien",
+        "italian": "L'ufficiale storico",
+        "japanese": "戦史担当将校",
+        "brazilian": "O oficial historiador",
+        "russian": "Офицер-историк",
+        "schinese": "战史参谋"
       },
       "desc": {
-        "english": "Match the historical decision at 90%+ of comparable points."
+        "english": "Match the historical decision at 90%+ of comparable points.",
+        "german": "Treffen Sie an mindestens 90 % der vergleichbaren Punkte die historische Entscheidung.",
+        "spanish": "Coincide con la decisión histórica en el 90 % o más de los puntos comparables.",
+        "french": "Prendre la décision historique à au moins 90 % des points comparables.",
+        "italian": "Prendi la decisione storica in almeno il 90% dei punti confrontabili.",
+        "japanese": "比較可能な場面の90%以上で史実と同じ決定を下す。",
+        "brazilian": "Iguale a decisão histórica em 90% ou mais dos pontos comparáveis.",
+        "russian": "Принимайте историческое решение не менее чем в 90% сравнимых моментов.",
+        "schinese": "在 90% 以上的可比时刻做出与历史相同的决定。"
       },
       "hidden": false,
       "icon": "icons/obj_historian.jpg",
@@ -352,10 +368,26 @@
     {
       "api": "OBJ_BETTER_THAN_OKW",
       "name": {
-        "english": "Better Than OKW"
+        "english": "Better Than OKW",
+        "german": "Besser als das OKW",
+        "spanish": "Mejor que el OKW",
+        "french": "Mieux que l'OKW",
+        "italian": "Meglio dell'OKW",
+        "japanese": "OKWを上回る",
+        "brazilian": "Melhor que o OKW",
+        "russian": "Лучше OKW",
+        "schinese": "胜过 OKW"
       },
       "desc": {
-        "english": "Outperform the historical choice at 60%+ of comparable points."
+        "english": "Outperform the historical choice at 60%+ of comparable points.",
+        "german": "Übertreffen Sie an mindestens 60 % der vergleichbaren Punkte die historische Wahl.",
+        "spanish": "Supera a la elección histórica en el 60 % o más de los puntos comparables.",
+        "french": "Faire mieux que le choix historique à au moins 60 % des points comparables.",
+        "italian": "Supera la scelta storica in almeno il 60% dei punti confrontabili.",
+        "japanese": "比較可能な場面の60%以上で史実の選択を上回る。",
+        "brazilian": "Supere a escolha histórica em 60% ou mais dos pontos comparáveis.",
+        "russian": "Превзойдите исторический выбор не менее чем в 60% сравнимых моментов.",
+        "schinese": "在 60% 以上的可比时刻胜过历史上的选择。"
       },
       "hidden": false,
       "icon": "icons/obj_better_than_okw.jpg",
@@ -364,10 +396,26 @@
     {
       "api": "OBJ_LONG_DEFENSE",
       "name": {
-        "english": "The Long Defense"
+        "english": "The Long Defence",
+        "german": "Die lange Verteidigung",
+        "spanish": "La larga defensa",
+        "french": "La longue défense",
+        "italian": "La lunga difesa",
+        "japanese": "長き防衛",
+        "brazilian": "A longa defesa",
+        "russian": "Долгая оборона",
+        "schinese": "漫长的防御"
       },
       "desc": {
-        "english": "Keep organized resistance running to October 1945 or beyond."
+        "english": "Keep organised resistance running to October 1945 or beyond.",
+        "german": "Halten Sie organisierten Widerstand bis Oktober 1945 oder länger aufrecht.",
+        "spanish": "Mantén la resistencia organizada hasta octubre de 1945 o más allá.",
+        "french": "Maintenir une résistance organisée jusqu'en octobre 1945 ou au-delà.",
+        "italian": "Mantieni una resistenza organizzata fino a ottobre 1945 o oltre.",
+        "japanese": "組織的な抵抗を1945年10月以降まで続ける。",
+        "brazilian": "Mantenha a resistência organizada até outubro de 1945 ou depois.",
+        "russian": "Поддерживайте организованное сопротивление до октября 1945 года или дольше.",
+        "schinese": "将有组织的抵抗维持到 1945 年 10 月或更晚。"
       },
       "hidden": false,
       "icon": "icons/obj_long_defense.jpg",
@@ -376,10 +424,26 @@
     {
       "api": "OBJ_ARMY_PRESERVED",
       "name": {
-        "english": "The Army Preserved"
+        "english": "The Army Preserved",
+        "german": "Die bewahrte Armee",
+        "spanish": "El ejército preservado",
+        "french": "L'armée préservée",
+        "italian": "L'esercito preservato",
+        "japanese": "温存された軍",
+        "brazilian": "O exército preservado",
+        "russian": "Сохранённая армия",
+        "schinese": "保全的军队"
       },
       "desc": {
-        "english": "Finish a war with Manpower at +4 or better."
+        "english": "Finish a war with Manpower at +4 or better.",
+        "german": "Beenden Sie einen Krieg mit Personal bei +4 oder besser.",
+        "spanish": "Termina una guerra con la Fuerza humana en +4 o mejor.",
+        "french": "Terminer une guerre avec des Effectifs à +4 ou mieux.",
+        "italian": "Termina una guerra con gli Effettivi a +4 o meglio.",
+        "japanese": "人員を+4以上に保って戦争を終える。",
+        "brazilian": "Termine uma guerra com o Efetivo em +4 ou melhor.",
+        "russian": "Завершите войну с живой силой на +4 или выше.",
+        "schinese": "以 +4 或更高的兵力结束一场战争。"
       },
       "hidden": false,
       "icon": "icons/obj_army_preserved.jpg",
@@ -388,10 +452,26 @@
     {
       "api": "OBJ_RELIEVED",
       "name": {
-        "english": "Relieved of Command"
+        "english": "Relieved of Command",
+        "german": "Des Kommandos enthoben",
+        "spanish": "Relevado del mando",
+        "french": "Relevé de son commandement",
+        "italian": "Sollevato dal comando",
+        "japanese": "解任",
+        "brazilian": "Destituído do comando",
+        "russian": "Снят с должности",
+        "schinese": "被解除指挥权"
       },
       "desc": {
-        "english": "Preside over a front collapse: some lessons only teach themselves this way."
+        "english": "Preside over a front collapse: some lessons only teach themselves this way.",
+        "german": "Erleben Sie den Zusammenbruch einer Front unter Ihrem Kommando: Manche Lektionen lehren sich nur auf diese Weise.",
+        "spanish": "Preside el hundimiento de un frente: algunas lecciones solo se aprenden así.",
+        "french": "Présider à l'effondrement d'un front : certaines leçons ne s'apprennent que de cette façon.",
+        "italian": "Presiedi al crollo di un fronte: certe lezioni si imparano solo così.",
+        "japanese": "指揮下の戦線を崩壊させる。こうしてしか学べない教訓もある。",
+        "brazilian": "Presida o colapso de uma frente: certas lições só se aprendem assim.",
+        "russian": "Возглавляйте фронт при его крушении: некоторые уроки усваиваются только так.",
+        "schinese": "在一条战线崩溃时身居指挥：有些教训只能这样学到。"
       },
       "hidden": false,
       "icon": "icons/obj_relieved.jpg",
@@ -400,10 +480,26 @@
     {
       "api": "OBJ_NEVER_EAST",
       "name": {
-        "english": "The War That Never Went East"
+        "english": "The War That Never Went East",
+        "german": "Der Krieg, der nie nach Osten ging",
+        "spanish": "La guerra que nunca fue al este",
+        "french": "La guerre qui n'alla jamais à l'est",
+        "italian": "La guerra che non andò mai a est",
+        "japanese": "東へ向かわなかった戦争",
+        "brazilian": "A guerra que nunca foi para o leste",
+        "russian": "Война, не пошедшая на восток",
+        "schinese": "从未东进的战争"
       },
       "desc": {
-        "english": "Find the war in which Barbarossa was never launched."
+        "english": "Find the war in which Barbarossa was never launched.",
+        "german": "Finden Sie den Krieg, in dem das Unternehmen Barbarossa nie begonnen wurde.",
+        "spanish": "Encuentra la guerra en la que nunca se lanzó la Operación Barbarroja.",
+        "french": "Trouver la guerre où l'opération Barbarossa ne fut jamais lancée.",
+        "italian": "Trova la guerra in cui l'operazione Barbarossa non fu mai lanciata.",
+        "japanese": "バルバロッサ作戦が一度も発動されなかった戦争を見つける。",
+        "brazilian": "Encontre a guerra em que a Operação Barbarossa nunca foi lançada.",
+        "russian": "Найдите войну, в которой операция «Барбаросса» так и не началась.",
+        "schinese": "找到那场从未发动“巴巴罗萨”行动的战争。"
       },
       "hidden": false,
       "icon": "icons/obj_never_east.jpg",
@@ -412,10 +508,26 @@
     {
       "api": "OBJ_UNTOUCHED_ARMY",
       "name": {
-        "english": "The Untouched Army"
+        "english": "The Untouched Army",
+        "german": "Die unberührte Armee",
+        "spanish": "El ejército intacto",
+        "french": "L'armée intacte",
+        "italian": "L'esercito intatto",
+        "japanese": "無傷の軍",
+        "brazilian": "O exército intocado",
+        "russian": "Нетронутая армия",
+        "schinese": "完好的军队"
       },
       "desc": {
-        "english": "End the war holding Festung Norwegen, intact and unbeaten."
+        "english": "End the war holding Festung Norwegen, intact and unbeaten.",
+        "german": "Beenden Sie den Krieg mit der Festung Norwegen in Ihrer Hand, intakt und unbesiegt.",
+        "spanish": "Termina la guerra conservando la Festung Norwegen, intacta e invicta.",
+        "french": "Finir la guerre en tenant la Festung Norwegen, intacte et invaincue.",
+        "italian": "Termina la guerra tenendo la Festung Norwegen, intatta e imbattuta.",
+        "japanese": "ノルウェー要塞を無傷・不敗のまま保って戦争を終える。",
+        "brazilian": "Termine a guerra mantendo a Festung Norwegen, intacta e invicta.",
+        "russian": "Завершите войну, удерживая «Крепость Норвегия» целой и непобеждённой.",
+        "schinese": "以完好、未败的“挪威要塞”结束战争。"
       },
       "hidden": false,
       "icon": "icons/obj_untouched_army.jpg",
@@ -424,10 +536,26 @@
     {
       "api": "OBJ_AGAINST_ODDS",
       "name": {
-        "english": "Against the Odds"
+        "english": "Against the Odds",
+        "german": "Allen Widrigkeiten zum Trotz",
+        "spanish": "Contra todo pronóstico",
+        "french": "Contre toute attente",
+        "italian": "Contro ogni previsione",
+        "japanese": "逆境を越えて",
+        "brazilian": "Contra todas as probabilidades",
+        "russian": "Вопреки всему",
+        "schinese": "逆势而成"
       },
       "desc": {
-        "english": "Complete a war whose exact dice path had under 5% compound likelihood."
+        "english": "Complete a war whose exact dice path had under 5% compound likelihood.",
+        "german": "Schließen Sie einen Krieg ab, dessen genaue Würfelfolge eine Gesamtwahrscheinlichkeit unter 5 % hatte.",
+        "spanish": "Completa una guerra cuya secuencia exacta de dados tuvo menos de un 5 % de probabilidad compuesta.",
+        "french": "Terminer une guerre dont la suite exacte de jets de dés avait une probabilité cumulée inférieure à 5 %.",
+        "italian": "Completa una guerra la cui esatta sequenza di dadi aveva una probabilità composta inferiore al 5%.",
+        "japanese": "ダイスの出目の連なりの複合確率が5%未満だった戦争を完遂する。",
+        "brazilian": "Conclua uma guerra cuja sequência exata de dados teve menos de 5% de probabilidade composta.",
+        "russian": "Завершите войну, точная последовательность бросков которой имела совокупную вероятность ниже 5%.",
+        "schinese": "完成一场骰子结果序列的复合概率低于 5% 的战争。"
       },
       "hidden": false,
       "icon": "icons/obj_against_odds.jpg",
@@ -436,10 +564,26 @@
     {
       "api": "OBJ_IRON_WILL",
       "name": {
-        "english": "Iron Will"
+        "english": "Iron Will",
+        "german": "Eiserner Wille",
+        "spanish": "Voluntad de hierro",
+        "french": "Volonté de fer",
+        "italian": "Volontà di ferro",
+        "japanese": "鉄の意志",
+        "brazilian": "Vontade de ferro",
+        "russian": "Железная воля",
+        "schinese": "钢铁意志"
       },
       "desc": {
-        "english": "Complete a German war in Führer Mode."
+        "english": "Complete a German war in Führer Mode.",
+        "german": "Schließen Sie einen deutschen Krieg im Führer-Modus ab.",
+        "spanish": "Completa una guerra alemana en Modo Führer.",
+        "french": "Terminer une guerre allemande en mode Führer.",
+        "italian": "Completa una guerra tedesca in modalità Führer.",
+        "japanese": "総統モードでドイツの戦争を完遂する。",
+        "brazilian": "Conclua uma guerra alemã no Modo Führer.",
+        "russian": "Завершите войну за Германию в режиме «Фюрер».",
+        "schinese": "在元首模式下完成一场德国的战争。"
       },
       "hidden": false,
       "icon": "icons/obj_iron_will.jpg",
@@ -448,10 +592,26 @@
     {
       "api": "OBJ_QUIET_HERESIES",
       "name": {
-        "english": "The Quiet Heresies"
+        "english": "The Quiet Heresies",
+        "german": "Die stillen Ketzereien",
+        "spanish": "Las herejías silenciosas",
+        "french": "Les hérésies discrètes",
+        "italian": "Le eresie silenziose",
+        "japanese": "静かな異端",
+        "brazilian": "As heresias silenciosas",
+        "russian": "Тихие ереси",
+        "schinese": "无声的异端"
       },
       "desc": {
-        "english": "In Führer Mode, spend every point of political capital defying the command structure."
+        "english": "In Führer Mode, spend every point of political capital defying the command structure.",
+        "german": "Geben Sie im Führer-Modus jeden Punkt politischen Kapitals aus, um sich der Befehlsstruktur zu widersetzen.",
+        "spanish": "En Modo Führer, gasta cada punto de capital político desafiando la estructura de mando.",
+        "french": "En mode Führer, dépenser chaque point de capital politique à défier la structure de commandement.",
+        "italian": "In modalità Führer, spendi ogni punto di capitale politico per opporti alla catena di comando.",
+        "japanese": "総統モードで、政治的資本をすべて指揮系統への反抗に費やす。",
+        "brazilian": "No Modo Führer, gaste cada ponto de capital político desafiando a estrutura de comando.",
+        "russian": "В режиме «Фюрер» потратьте все очки политического капитала на неповиновение командованию.",
+        "schinese": "在元首模式下，把每一点政治资本都用于违抗指挥体系。"
       },
       "hidden": false,
       "icon": "icons/obj_quiet_heresies.jpg",
@@ -460,10 +620,26 @@
     {
       "api": "OBJ_SURVIVED_THE_TERROR",
       "name": {
-        "english": "Survived the Terror"
+        "english": "Survived the Terror",
+        "german": "Den Terror überlebt",
+        "spanish": "Sobrevivir al Terror",
+        "french": "Survivre à la Terreur",
+        "italian": "Sopravvissuto al Terrore",
+        "japanese": "粛清を生き延びて",
+        "brazilian": "Sobreviveu ao Terror",
+        "russian": "Пережить террор",
+        "schinese": "在恐怖中幸存"
       },
       "desc": {
-        "english": "Complete a Soviet war under NKVD Mode without being recalled."
+        "english": "Complete a Soviet war under NKVD Mode without being recalled.",
+        "german": "Schließen Sie einen sowjetischen Krieg im NKWD-Modus ab, ohne abberufen zu werden.",
+        "spanish": "Completa una guerra soviética en Modo NKVD sin que te llamen de vuelta.",
+        "french": "Terminer une guerre soviétique en mode NKVD sans être rappelé.",
+        "italian": "Completa una guerra sovietica in modalità NKVD senza essere richiamato.",
+        "japanese": "NKVDモードで召還されずにソ連の戦争を完遂する。",
+        "brazilian": "Conclua uma guerra soviética no Modo NKVD sem ser chamado de volta.",
+        "russian": "Завершите войну за СССР в режиме НКВД, не будучи отозванным.",
+        "schinese": "在内务人民委员部模式下完成一场苏联的战争，且未被召回。"
       },
       "hidden": false,
       "icon": "icons/obj_survived_the_terror.jpg",
@@ -472,10 +648,26 @@
     {
       "api": "OBJ_RECALLED",
       "name": {
-        "english": "Recalled to Moscow"
+        "english": "Recalled to Moscow",
+        "german": "Nach Moskau abberufen",
+        "spanish": "Llamado a Moscú",
+        "french": "Rappelé à Moscou",
+        "italian": "Richiamato a Mosca",
+        "japanese": "モスクワへの召還",
+        "brazilian": "Chamado de volta a Moscou",
+        "russian": "Отозван в Москву",
+        "schinese": "召回莫斯科"
       },
       "desc": {
-        "english": "Find out what NKVD Mode was watching for."
+        "english": "Find out what NKVD Mode was watching for.",
+        "german": "Finden Sie heraus, worauf der NKWD-Modus achtete.",
+        "spanish": "Descubre qué vigilaba el Modo NKVD.",
+        "french": "Découvrir ce que surveillait le mode NKVD.",
+        "italian": "Scopri che cosa sorvegliava la modalità NKVD.",
+        "japanese": "NKVDモードが何を見張っていたのかを知る。",
+        "brazilian": "Descubra o que o Modo NKVD estava vigiando.",
+        "russian": "Узнайте, за чем следил режим НКВД.",
+        "schinese": "弄清内务人民委员部模式在提防什么。"
       },
       "hidden": false,
       "icon": "icons/obj_recalled.jpg",
@@ -484,10 +676,26 @@
     {
       "api": "OBJ_GRAND_ALLIANCE",
       "name": {
-        "english": "The Grand Alliance"
+        "english": "The Grand Alliance",
+        "german": "Die Große Allianz",
+        "spanish": "La Gran Alianza",
+        "french": "La Grande Alliance",
+        "italian": "La Grande Alleanza",
+        "japanese": "大同盟",
+        "brazilian": "A Grande Aliança",
+        "russian": "Великий союз",
+        "schinese": "伟大同盟"
       },
       "desc": {
-        "english": "Finish a war under Yalta Mode with Coalition Cohesion strongly positive."
+        "english": "Finish a war under Yalta Mode or Coalition Resolve Mode with the coalition strongly united.",
+        "german": "Beenden Sie einen Krieg im Jalta-Modus oder im Modus Koalitionsentschlossenheit mit einer fest geeinten Koalition.",
+        "spanish": "Termina una guerra en Modo Yalta o en Modo Determinación de la Coalición con la coalición firmemente unida.",
+        "french": "Terminer une guerre en mode Yalta ou en mode Résolution de la coalition avec une coalition fermement unie.",
+        "italian": "Termina una guerra in modalità Yalta o in modalità Determinazione della Coalizione con la coalizione saldamente unita.",
+        "japanese": "ヤルタモードまたは連合の決意モードで、連合を固く結束させたまま戦争を終える。",
+        "brazilian": "Termine uma guerra no Modo Yalta ou no Modo Determinação da Coalizão com a coalizão firmemente unida.",
+        "russian": "Завершите войну в режиме «Ялта» или в режиме коалиционной решимости при прочном единстве коалиции.",
+        "schinese": "在雅尔塔模式或联盟决意模式下，以高度团结的联盟结束一场战争。"
       },
       "hidden": false,
       "icon": "icons/obj_grand_alliance.jpg",
@@ -496,10 +704,26 @@
     {
       "api": "OBJ_PAPERS_OVER_CRACKS",
       "name": {
-        "english": "Paper Over the Cracks"
+        "english": "Paper Over the Cracks",
+        "german": "Die Risse übertünchen",
+        "spanish": "Tapar las grietas",
+        "french": "Masquer les fissures",
+        "italian": "Coprire le crepe",
+        "japanese": "ひび割れを取り繕う",
+        "brazilian": "Disfarçar as rachaduras",
+        "russian": "Замазать трещины",
+        "schinese": "粉饰裂痕"
       },
       "desc": {
-        "english": "Finish a war under Yalta Mode with Coalition Cohesion critically frayed, and hold the alliance together anyway."
+        "english": "Finish a war under Yalta Mode or Coalition Resolve Mode with the coalition critically frayed, and hold the alliance together anyway.",
+        "german": "Beenden Sie einen Krieg im Jalta-Modus oder im Modus Koalitionsentschlossenheit mit einer schwer zerrütteten Koalition, und halten Sie das Bündnis trotzdem zusammen.",
+        "spanish": "Termina una guerra en Modo Yalta o en Modo Determinación de la Coalición con la coalición gravemente desgastada, y mantén unida la alianza de todos modos.",
+        "french": "Terminer une guerre en mode Yalta ou en mode Résolution de la coalition avec une coalition gravement effilochée, et maintenir l'alliance malgré tout.",
+        "italian": "Termina una guerra in modalità Yalta o in modalità Determinazione della Coalizione con la coalizione gravemente logorata, e tieni comunque unita l'alleanza.",
+        "japanese": "ヤルタモードまたは連合の決意モードで、連合が深刻にほころんだまま戦争を終え、それでも同盟を保つ。",
+        "brazilian": "Termine uma guerra no Modo Yalta ou no Modo Determinação da Coalizão com a coalizão gravemente desgastada, e mantenha a aliança unida mesmo assim.",
+        "russian": "Завершите войну в режиме «Ялта» или в режиме коалиционной решимости при критически расшатанной коалиции и всё же сохраните союз.",
+        "schinese": "在雅尔塔模式或联盟决意模式下，以严重破裂的联盟结束一场战争，并仍然维系住同盟。"
       },
       "hidden": false,
       "icon": "icons/obj_papers_over_cracks.jpg",
@@ -508,10 +732,26 @@
     {
       "api": "OBJ_ROME_ACTS_ALONE",
       "name": {
-        "english": "Rome Acts Alone"
+        "english": "Rome Acts Alone",
+        "german": "Rom handelt allein",
+        "spanish": "Roma actúa sola",
+        "french": "Rome agit seule",
+        "italian": "Roma agisce da sola",
+        "japanese": "ローマの単独行動",
+        "brazilian": "Roma age sozinha",
+        "russian": "Рим действует один",
+        "schinese": "罗马独自行动"
       },
       "desc": {
-        "english": "Complete an Italian war under Axis Mode without being superseded."
+        "english": "Complete an Italian war under Axis Mode without being superseded.",
+        "german": "Schließen Sie einen italienischen Krieg im Achsen-Modus ab, ohne abgelöst zu werden.",
+        "spanish": "Completa una guerra italiana en Modo Eje sin que te sustituyan.",
+        "french": "Terminer une guerre italienne en mode Axe sans être remplacé.",
+        "italian": "Completa una guerra italiana in modalità Asse senza essere sostituito.",
+        "japanese": "枢軸モードで更迭されずにイタリアの戦争を完遂する。",
+        "brazilian": "Conclua uma guerra italiana no Modo Eixo sem ser substituído.",
+        "russian": "Завершите войну за Италию в режиме «Ось», не будучи сменённым.",
+        "schinese": "在轴心模式下完成一场意大利的战争，且未被取代。"
       },
       "hidden": false,
       "icon": "icons/obj_rome_acts_alone.jpg",
@@ -520,10 +760,26 @@
     {
       "api": "OBJ_SUPERSEDED_BY_BERLIN",
       "name": {
-        "english": "Case Achse, Early"
+        "english": "Case Achse, Early",
+        "german": "Fall Achse, vorzeitig",
+        "spanish": "Caso Achse, antes de tiempo",
+        "french": "Cas Achse, en avance",
+        "italian": "Caso Achse, in anticipo",
+        "japanese": "アクセ作戦、早期発動",
+        "brazilian": "Caso Achse, antes da hora",
+        "russian": "Операция «Ось», досрочно",
+        "schinese": "轴心行动，提前发动"
       },
       "desc": {
-        "english": "Find out what Axis Mode was watching for."
+        "english": "Find out what Axis Mode was watching for.",
+        "german": "Finden Sie heraus, worauf der Achsen-Modus achtete.",
+        "spanish": "Descubre qué vigilaba el Modo Eje.",
+        "french": "Découvrir ce que surveillait le mode Axe.",
+        "italian": "Scopri che cosa sorvegliava la modalità Asse.",
+        "japanese": "枢軸モードが何を見張っていたのかを知る。",
+        "brazilian": "Descubra o que o Modo Eixo estava vigiando.",
+        "russian": "Узнайте, за чем следил режим «Ось».",
+        "schinese": "弄清轴心模式在提防什么。"
       },
       "hidden": false,
       "icon": "icons/obj_superseded_by_berlin.jpg",
@@ -532,10 +788,26 @@
     {
       "api": "OBJ_GERMAN_HISTORIAN",
       "name": {
-        "english": "By the Book, OKW"
+        "english": "By the Book, OKW",
+        "german": "Nach Vorschrift: OKW",
+        "spanish": "Según el manual: OKW",
+        "french": "Dans les règles : OKW",
+        "italian": "Da manuale: OKW",
+        "japanese": "教本どおり：OKW",
+        "brazilian": "Pelo manual: OKW",
+        "russian": "По уставу: OKW",
+        "schinese": "照章行事：OKW"
       },
       "desc": {
-        "english": "Complete a German war matching the historical record at nearly every comparable decision."
+        "english": "Complete a German war matching the historical record at nearly every comparable decision.",
+        "german": "Schließen Sie einen deutschen Krieg ab, der bei fast jeder vergleichbaren Entscheidung dem historischen Verlauf folgt.",
+        "spanish": "Completa una guerra alemana que siga el registro histórico en casi todas las decisiones comparables.",
+        "french": "Terminer une guerre allemande conforme au déroulement historique à presque chaque décision comparable.",
+        "italian": "Completa una guerra tedesca che segua la documentazione storica in quasi ogni decisione confrontabile.",
+        "japanese": "ほぼすべての比較可能な決定で史実どおりにドイツの戦争を完遂する。",
+        "brazilian": "Conclua uma guerra alemã que siga o registro histórico em quase todas as decisões comparáveis.",
+        "russian": "Завершите войну за Германию, следуя историческим событиям почти в каждом сравнимом решении.",
+        "schinese": "完成一场德国的战争，在几乎每个可比决策上都与历史记录一致。"
       },
       "hidden": false,
       "icon": "icons/obj_german_historian.jpg",
@@ -544,10 +816,26 @@
     {
       "api": "OBJ_SOVIET_HISTORIAN",
       "name": {
-        "english": "By the Book, STAVKA"
+        "english": "By the Book, STAVKA",
+        "german": "Nach Vorschrift: STAWKA",
+        "spanish": "Según el manual: STAVKA",
+        "french": "Dans les règles : STAVKA",
+        "italian": "Da manuale: STAVKA",
+        "japanese": "教本どおり：スタフカ",
+        "brazilian": "Pelo manual: STAVKA",
+        "russian": "По уставу: Ставка",
+        "schinese": "照章行事：最高统帅部大本营"
       },
       "desc": {
-        "english": "Complete a Soviet war matching the historical record at nearly every comparable decision."
+        "english": "Complete a Soviet war matching the historical record at nearly every comparable decision.",
+        "german": "Schließen Sie einen sowjetischen Krieg ab, der bei fast jeder vergleichbaren Entscheidung dem historischen Verlauf folgt.",
+        "spanish": "Completa una guerra soviética que siga el registro histórico en casi todas las decisiones comparables.",
+        "french": "Terminer une guerre soviétique conforme au déroulement historique à presque chaque décision comparable.",
+        "italian": "Completa una guerra sovietica che segua la documentazione storica in quasi ogni decisione confrontabile.",
+        "japanese": "ほぼすべての比較可能な決定で史実どおりにソ連の戦争を完遂する。",
+        "brazilian": "Conclua uma guerra soviética que siga o registro histórico em quase todas as decisões comparáveis.",
+        "russian": "Завершите войну за СССР, следуя историческим событиям почти в каждом сравнимом решении.",
+        "schinese": "完成一场苏联的战争，在几乎每个可比决策上都与历史记录一致。"
       },
       "hidden": false,
       "icon": "icons/obj_soviet_historian.jpg",
@@ -556,10 +844,26 @@
     {
       "api": "OBJ_ALLIED_HISTORIAN",
       "name": {
-        "english": "By the Book, SHAEF"
+        "english": "By the Book, SHAEF",
+        "german": "Nach Vorschrift: SHAEF",
+        "spanish": "Según el manual: SHAEF",
+        "french": "Dans les règles : SHAEF",
+        "italian": "Da manuale: SHAEF",
+        "japanese": "教本どおり：SHAEF",
+        "brazilian": "Pelo manual: SHAEF",
+        "russian": "По уставу: SHAEF",
+        "schinese": "照章行事：SHAEF"
       },
       "desc": {
-        "english": "Complete an Allied war matching the historical record at nearly every comparable decision."
+        "english": "Complete an Allied war matching the historical record at nearly every comparable decision.",
+        "german": "Schließen Sie einen alliierten Krieg ab, der bei fast jeder vergleichbaren Entscheidung dem historischen Verlauf folgt.",
+        "spanish": "Completa una guerra aliada que siga el registro histórico en casi todas las decisiones comparables.",
+        "french": "Terminer une guerre alliée conforme au déroulement historique à presque chaque décision comparable.",
+        "italian": "Completa una guerra alleata che segua la documentazione storica in quasi ogni decisione confrontabile.",
+        "japanese": "ほぼすべての比較可能な決定で史実どおりに連合国の戦争を完遂する。",
+        "brazilian": "Conclua uma guerra aliada que siga o registro histórico em quase todas as decisões comparáveis.",
+        "russian": "Завершите войну за союзников, следуя историческим событиям почти в каждом сравнимом решении.",
+        "schinese": "完成一场盟军的战争，在几乎每个可比决策上都与历史记录一致。"
       },
       "hidden": false,
       "icon": "icons/obj_allied_historian.jpg",
@@ -568,10 +872,26 @@
     {
       "api": "OBJ_MOSCOW",
       "name": {
-        "english": "The Kuibyshev Lesson"
+        "english": "The Kuibyshev Lesson",
+        "german": "Die Lektion von Kuibyschew",
+        "spanish": "La lección de Kúibyshev",
+        "french": "La leçon de Kouïbychev",
+        "italian": "La lezione di Kujbyšev",
+        "japanese": "クイビシェフの教訓",
+        "brazilian": "A lição de Kuibyshev",
+        "russian": "Урок Куйбышева",
+        "schinese": "古比雪夫的教训"
       },
       "desc": {
-        "english": "Capture Moscow, and learn what it does and doesn't decide."
+        "english": "Capture Moscow, and learn what it does and doesn't decide.",
+        "german": "Erobern Sie Moskau und lernen Sie, was es entscheidet und was nicht.",
+        "spanish": "Toma Moscú y aprende lo que decide y lo que no.",
+        "french": "Prendre Moscou, et apprendre ce que cela décide et ne décide pas.",
+        "italian": "Conquista Mosca, e impara che cosa decide e che cosa no.",
+        "japanese": "モスクワを占領し、それが何を決め、何を決めないのかを学ぶ。",
+        "brazilian": "Capture Moscou e aprenda o que isso decide e o que não decide.",
+        "russian": "Возьмите Москву и узнайте, что это решает, а что нет.",
+        "schinese": "攻占莫斯科，并认清它能决定什么、不能决定什么。"
       },
       "hidden": false,
       "icon": "icons/obj_moscow.jpg",
@@ -580,10 +900,26 @@
     {
       "api": "OBJ_SPECULATIVE_FILE",
       "name": {
-        "english": "The Speculative File"
+        "english": "The Speculative File",
+        "german": "Die spekulative Akte",
+        "spanish": "El expediente especulativo",
+        "french": "Le dossier spéculatif",
+        "italian": "Il fascicolo speculativo",
+        "japanese": "推測の記録",
+        "brazilian": "O dossiê especulativo",
+        "russian": "Гипотетическое дело",
+        "schinese": "推测性档案"
       },
       "desc": {
-        "english": "Reach one of the campaign's rarest speculative endings: the two armistices, or the earliest end this war ever reaches."
+        "english": "Reach one of the campaign's rarest speculative endings: the two armistices, or the earliest end this war ever reaches.",
+        "german": "Erreichen Sie eines der seltensten spekulativen Enden des Feldzugs: die beiden Waffenstillstände oder das früheste Ende, das dieser Krieg je erreicht.",
+        "spanish": "Alcanza uno de los finales especulativos más raros de la campaña: los dos armisticios, o el final más temprano al que llega esta guerra.",
+        "french": "Atteindre l'un des dénouements spéculatifs les plus rares de la campagne : les deux armistices, ou la fin la plus précoce que cette guerre atteigne jamais.",
+        "italian": "Raggiungi uno dei finali speculativi più rari della campagna: i due armistizi, o la fine più precoce che questa guerra raggiunga mai.",
+        "japanese": "この作戦で最も稀な推測的結末の一つに到達する。二つの休戦か、この戦争が迎える最も早い終わり。",
+        "brazilian": "Alcance um dos finais especulativos mais raros da campanha: os dois armistícios, ou o fim mais precoce que esta guerra chega a alcançar.",
+        "russian": "Достигните одного из самых редких гипотетических финалов кампании: двух перемирий или самого раннего конца этой войны.",
+        "schinese": "达成本战役最罕见的推测性结局之一：两次停战，或这场战争所能达到的最早结束。"
       },
       "hidden": false,
       "icon": "icons/obj_speculative_file.jpg",
@@ -592,10 +928,26 @@
     {
       "api": "OBJ_AHEAD_OF_HISTORY",
       "name": {
-        "english": "Ahead of History"
+        "english": "Ahead of History",
+        "german": "Der Geschichte voraus",
+        "spanish": "Adelantado a la historia",
+        "french": "En avance sur l'histoire",
+        "italian": "In anticipo sulla storia",
+        "japanese": "歴史に先んじて",
+        "brazilian": "À frente da história",
+        "russian": "Опережая историю",
+        "schinese": "领先于历史"
       },
       "desc": {
-        "english": "Finish a war meaningfully earlier than it actually ended, from either side that wanted it over."
+        "english": "Finish a war well before the real one ended, from either side that wanted it over.",
+        "german": "Beenden Sie einen Krieg deutlich vor dem wirklichen Kriegsende, auf einer der Seiten, die ihn beendet sehen wollten.",
+        "spanish": "Termina una guerra mucho antes de que terminara la real, desde cualquiera de los bandos que querían acabarla.",
+        "french": "Terminer une guerre bien avant la fin de la vraie, dans l'un des camps qui voulaient en finir.",
+        "italian": "Termina una guerra molto prima della fine di quella reale, da una delle parti che volevano chiuderla.",
+        "japanese": "戦争を終わらせたかったいずれかの側で、史実よりかなり早く戦争を終える。",
+        "brazilian": "Termine uma guerra bem antes do fim da guerra real, por qualquer um dos lados que queriam encerrá-la.",
+        "russian": "Завершите войну значительно раньше, чем закончилась настоящая, за любую из сторон, желавших её окончания.",
+        "schinese": "站在任一希望结束战争的一方，远早于真实历史结束一场战争。"
       },
       "hidden": false,
       "icon": "icons/obj_ahead_of_history.jpg",
@@ -604,10 +956,26 @@
     {
       "api": "OBJ_BANKED_AND_SPENT",
       "name": {
-        "english": "Banked and Spent"
+        "english": "Banked and Spent",
+        "german": "Angespart und ausgegeben",
+        "spanish": "Ahorrado y gastado",
+        "french": "Épargné puis dépensé",
+        "italian": "Messo da parte e speso",
+        "japanese": "蓄えて使う",
+        "brazilian": "Guardado e gasto",
+        "russian": "Накоплено и потрачено",
+        "schinese": "积蓄与花费"
       },
       "desc": {
-        "english": "Reach one of the surplus-only decisions and take it: a choice available solely to a command that arrived with something left."
+        "english": "Reach one of the surplus-only decisions and take it: a choice available solely to a command that arrived with something left.",
+        "german": "Erreichen Sie eine der Entscheidungen, die nur ein Überschuss eröffnet, und treffen Sie sie: eine Wahl, die nur einem Kommando offensteht, das mit Reserven ankam.",
+        "spanish": "Llega a una de las decisiones que solo abre un excedente y tómala: una opción reservada a un mando que llegó con algo de sobra.",
+        "french": "Atteindre l'une des décisions réservées aux excédents et la prendre : un choix offert seulement à un commandement arrivé avec quelque chose en réserve.",
+        "italian": "Raggiungi una delle decisioni aperte solo da un'eccedenza e prendila: una scelta riservata a un comando arrivato con qualcosa in avanzo.",
+        "japanese": "余力がある時だけ開かれる決定の一つに到達し、それを選ぶ。余力を残して到着した指揮部だけに許される選択。",
+        "brazilian": "Chegue a uma das decisões abertas só por um excedente e tome-a: uma escolha disponível apenas a um comando que chegou com algo de sobra.",
+        "russian": "Дойдите до одного из решений, доступных только при избытке, и примите его: выбор, открытый лишь командованию, пришедшему с запасом.",
+        "schinese": "到达一个只有盈余才能开启的决策并做出它：只有带着余力到来的指挥部才能做出的选择。"
       },
       "hidden": false,
       "icon": "icons/obj_banked_and_spent.jpg",
@@ -616,10 +984,26 @@
     {
       "api": "OBJ_CASABLANCA_HELD",
       "name": {
-        "english": "The Position Held"
+        "english": "The Position Held",
+        "german": "Die gehaltene Position",
+        "spanish": "La posición mantenida",
+        "french": "La position tenue",
+        "italian": "La posizione tenuta",
+        "japanese": "守られた立場",
+        "brazilian": "A posição mantida",
+        "russian": "Позиция удержана",
+        "schinese": "坚守立场"
       },
       "desc": {
-        "english": "Refuse separate terms with the war visibly ending and the offer on the table."
+        "english": "Refuse separate terms with the war visibly ending and the offer on the table.",
+        "german": "Lehnen Sie Sonderbedingungen ab, während der Krieg sichtbar zu Ende geht und das Angebot auf dem Tisch liegt.",
+        "spanish": "Rechaza condiciones por separado con el final de la guerra a la vista y la oferta sobre la mesa.",
+        "french": "Refuser des conditions séparées alors que la guerre touche visiblement à sa fin et que l'offre est sur la table.",
+        "italian": "Rifiuta condizioni separate con la guerra visibilmente alla fine e l'offerta sul tavolo.",
+        "japanese": "戦争の終わりが目に見え、提案が目の前にある中で、単独の条件を拒む。",
+        "brazilian": "Recuse condições em separado com a guerra visivelmente no fim e a oferta na mesa.",
+        "russian": "Отклоните сепаратные условия, когда конец войны уже виден, а предложение лежит на столе.",
+        "schinese": "在战争明显将要结束、提议摆在桌上之时，拒绝单独的条件。"
       },
       "hidden": false,
       "icon": "icons/obj_casablanca_held.jpg",
@@ -628,10 +1012,26 @@
     {
       "api": "OBJ_THREE_COMMANDS",
       "name": {
-        "english": "Every Chair"
+        "english": "Every Chair",
+        "german": "Jeder Stuhl",
+        "spanish": "Todas las sillas",
+        "french": "Tous les sièges",
+        "italian": "Ogni sedia",
+        "japanese": "すべての席",
+        "brazilian": "Todas as cadeiras",
+        "russian": "Каждое кресло",
+        "schinese": "每一个席位"
       },
       "desc": {
-        "english": "Complete a war from every high command: OKW, STAVKA, Comando Supremo, IGHQ, the War Cabinet and the Joint Chiefs."
+        "english": "Complete a war from every high command: OKW, STAVKA, Comando Supremo, IGHQ, the War Cabinet and the Joint Chiefs.",
+        "german": "Schließen Sie mit jedem Oberkommando einen Krieg ab: OKW, STAWKA, Comando Supremo, Kaiserliches Hauptquartier, Kriegskabinett und Vereinigte Stabschefs.",
+        "spanish": "Completa una guerra con cada alto mando: OKW, STAVKA, Comando Supremo, el Cuartel General Imperial, el Gabinete de Guerra y el Estado Mayor Conjunto.",
+        "french": "Terminer une guerre avec chaque haut commandement : OKW, STAVKA, Comando Supremo, le Grand Quartier général impérial, le Cabinet de guerre et les chefs d'état-major interarmées.",
+        "italian": "Completa una guerra con ogni alto comando: OKW, STAVKA, Comando Supremo, il Quartier generale imperiale, il Gabinetto di guerra e i Capi di stato maggiore congiunti.",
+        "japanese": "すべての最高司令部で戦争を完遂する：OKW、スタフカ、コマンド・スプレーモ、大本営、戦時内閣、統合参謀本部。",
+        "brazilian": "Conclua uma guerra em cada alto-comando: OKW, STAVKA, Comando Supremo, o Quartel-General Imperial, o Gabinete de Guerra e o Estado-Maior Conjunto.",
+        "russian": "Завершите войну за каждое верховное командование: OKW, Ставку, Comando Supremo, Императорскую ставку, Военный кабинет и Объединённый комитет начальников штабов.",
+        "schinese": "以每个最高统帅部完成一场战争：OKW、最高统帅部大本营、意大利最高统帅部、大本营、战时内阁和参谋长联席会议。"
       },
       "hidden": false,
       "icon": "icons/obj_three_commands.jpg",
@@ -640,10 +1040,26 @@
     {
       "api": "OBJ_ITALIAN_HISTORIAN",
       "name": {
-        "english": "By the Book, Comando Supremo"
+        "english": "By the Book, Comando Supremo",
+        "german": "Nach Vorschrift: Comando Supremo",
+        "spanish": "Según el manual: Comando Supremo",
+        "french": "Dans les règles : Comando Supremo",
+        "italian": "Da manuale: Comando Supremo",
+        "japanese": "教本どおり：コマンド・スプレーモ",
+        "brazilian": "Pelo manual: Comando Supremo",
+        "russian": "По уставу: Comando Supremo",
+        "schinese": "照章行事：意大利最高统帅部"
       },
       "desc": {
-        "english": "Complete an Italian war matching the historical record at nearly every comparable decision."
+        "english": "Complete an Italian war matching the historical record at nearly every comparable decision.",
+        "german": "Schließen Sie einen italienischen Krieg ab, der bei fast jeder vergleichbaren Entscheidung dem historischen Verlauf folgt.",
+        "spanish": "Completa una guerra italiana que siga el registro histórico en casi todas las decisiones comparables.",
+        "french": "Terminer une guerre italienne conforme au déroulement historique à presque chaque décision comparable.",
+        "italian": "Completa una guerra italiana che segua la documentazione storica in quasi ogni decisione confrontabile.",
+        "japanese": "ほぼすべての比較可能な決定で史実どおりにイタリアの戦争を完遂する。",
+        "brazilian": "Conclua uma guerra italiana que siga o registro histórico em quase todas as decisões comparáveis.",
+        "russian": "Завершите войну за Италию, следуя историческим событиям почти в каждом сравнимом решении.",
+        "schinese": "完成一场意大利的战争，在几乎每个可比决策上都与历史记录一致。"
       },
       "hidden": false,
       "icon": "icons/obj_italian_historian.jpg",
