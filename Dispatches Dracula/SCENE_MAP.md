@@ -35,7 +35,7 @@ flowchart TD
     n_15A["15A: The Doctor from Amsterdam"]
     n_15A_X["15A-X: The Cross at the Pillow"]
     n_16A["16A: The Boxes at Carfax"]
-    n_17A["17A: Mrs Harker"]
+    n_17A["17A: The Cleverest of Them"]
     n_18A["18A: The Last Lair"]
     n_19A["19A: Three Roads Out of London"]
     n_16A_X["16A-X: They Were Waiting"]
@@ -332,8 +332,8 @@ flowchart TD
 | `harkerBlunted` | 1.2 | 4 (echo) | You made Mr Harker forget the road to the castle. |
 | `harkerCross` | 1.2 | 7 (echo) | Mr Harker kept the old woman's crucifix. |
 | `harkerDead` | 7.2 | 17A (echo), 16B (echo), 16C (echo), ENDING_1C (variant), epilogue, gossip | Mr Harker never went home. |
-| `harkerFree` | 7.1 | 17A (echo), ENDING_3A (variant), ENDING_CRISIS_DOMINION (variant), gossip | You left Mr Harker's door open and the road clear. |
-| `harkerLocked` | 7.0 | 17A (echo) | You left Mr Harker locked in, with the key to be found. |
+| `harkerFree` | 7.1 | 17A (echo), 16B (echo), 16C (echo), ENDING_3A (variant), ENDING_CRISIS_DOMINION (variant), gossip | You left Mr Harker's door open and the road clear. |
+| `harkerLocked` | 7.0 | 17A (echo), 16B (echo), 16C (echo) | You left Mr Harker locked in, with the key to be found. |
 | `heldBack` | 3.2 | ENDING_1D (variant), epilogue | You kept away from his blood. |
 | `hostCool` | 1.1 | 3 (echo) | You received Mr Harker correctly and kept your distance. |
 | `hostWarm` | 1.0 | 3 (echo), epilogue | You received Mr Harker as an honoured friend. |
@@ -367,12 +367,12 @@ flowchart TD
 | `markedMina` | 10.2 | 14A (echo) | You watched Mina Murray at Whitby. |
 | `metSeward` | 13A.2 | 15A (echo) | You called on Dr Seward and charmed him. |
 | `metVanHelsing` | 15A.2 | 16A (echo) | You met Van Helsing as a stranger in a bookshop. |
-| `minaListened` | 16B.0 | ENDING_2B (variant), epilogue | You told Mina Harker honestly what you were, and she listened. |
-| `minaMarked` | 17A.2, 16B.1, 16B-X.1, 16C.0 | 19B.1 (lock), ENDING_2A (variant), gossip | You marked Mina Harker. |
-| `minaRead` | 17A.1, 16B.2 | 18A (echo) | You read what Mina Harker had typed. |
-| `minaScreamed` | 16B.0 | 17B (echo) | Mina Harker screamed, and the house woke. |
-| `minaSpared` | 17A.0 | 18A (echo) | You left Mina Harker alone. |
-| `minaSpoken` | 16C.1 | 17C (echo) | You spoke to Mina Harker and showed her what you were. |
+| `minaListened` | 16B.0 | ENDING_2B (variant), epilogue | You told Mina honestly what you were, and she listened. |
+| `minaMarked` | 17A.2, 16B.1, 16B-X.1, 16C.0 | 19B.1 (lock), ENDING_2A (variant), gossip | You marked Mina. |
+| `minaRead` | 17A.1, 16B.2 | 18A (echo) | You read what Mina had typed. |
+| `minaScreamed` | 16B.0 | 17B (echo) | Mina screamed, and the house woke. |
+| `minaSpared` | 17A.0 | 18A (echo) | You left Mina alone. |
+| `minaSpoken` | 16C.1 | 17C (echo) | You spoke to Mina and showed her what you were. |
 | `mirrorsGone` | 3.1 | 4 (echo) | You had every mirror removed from the house. |
 | `mistVisit` | 14C.1 | 15C (echo) | You visited Lucy Westenra as a mist. |
 | `mistedOut` | 16A-X.0 | 17A (echo) | You gave the hunters an empty crypt, and hid in the wall. |
@@ -382,7 +382,7 @@ flowchart TD
 | `operaBox` | 12B.0 | 13B (echo) | You took a box at the opera. |
 | `ownHours` | 12B-X.0 | 13B (echo) | You laughed off a bad moment at dinner as foreign custom. |
 | `pageLost` | 10-HARBOUR.1 | 11 (echo) | You had a page of the Whitby harbour book spoiled. |
-| `papersTaken` | 16C.2 | 17C (echo) | You took Mina Harker's typescript. |
+| `papersTaken` | 16C.2 | 17C (echo) | You took Mina's typescript. |
 | `passedWhitby` | 10.0 | 11 (echo) | You passed Whitby without being noticed. |
 | `piccadillyBought` | 12A.0 | 18A.1 (lock), ENDING_1A (variant), gossip | You bought the house in Piccadilly by the book. |
 | `piccadillyPaid` | 12A.1 | 18A.1 (lock), gossip | You paid a clerk to get the house in Piccadilly. |
@@ -435,7 +435,7 @@ flowchart TD
 | `waitedAsked` | 12B.2 | 13B (echo) | You waited to be asked. |
 | `warningSlipped` | 4.2 | 7 (echo) | A line of his shorthand reached Exeter. |
 | `wentToGround` | 18A.1 | 19A (echo) | You went to ground in a cellar nobody knew. |
-| `withdrewFromMina` | 16B-X.0 | 17B (echo) | You withdrew from Mina Harker for a week. |
+| `withdrewFromMina` | 16B-X.0 | 17B (echo) | You withdrew from Mina for a week. |
 | `wolfHeld` | 12C.0 | 13C (echo) | You held the wolf on a short lead. |
 | `wolfLoose` | 12C.0 | 13C (echo) | The wolf slipped his lead and ran across the Heath. |
 | `wolfSent` | 15B.1 | 16B (echo), epilogue | You sent the wolf through Lucy's window. |

@@ -21,7 +21,7 @@
     },
     {
       "heading": "Locked Options",
-      "body": "Some choices are shown but locked. A lock names what it asks for in plain terms: a reserve that must be high enough, something you did earlier, or something you learned from Mr Harker. Some are hidden on the easier difficulties and on the harder ones, and say so."
+      "body": "Some choices are shown but locked. A lock names what it asks for in plain terms: a reserve that must be high enough, something you did earlier, or something you learned from Mr Harker."
     },
     {
       "heading": "The Children of the Night",
@@ -136,7 +136,7 @@
         "flag": "lucyTaken"
       },
       "lines": [
-        "An owl at Hillingham: They are saying she will not live out the month. the Professor is in the house. He has put garlic on the sill."
+        "An owl at Hillingham: They are saying she will not live out the month. The Professor is in the house. He has put garlic on the sill."
       ]
     },
     {
@@ -144,7 +144,7 @@
         "flag": "minaMarked"
       },
       "lines": [
-        "A moth at a window in Purfleet: The woman is awake at all hours. She wears a scarf at her neck, and a strip of linen over her forehead. She has not spoken to her husband in three days."
+        "A moth at a window in Purfleet: The woman is awake at all hours. She wears a scarf at her neck, and a strip of linen over her forehead. She has not spoken to anyone in three days."
       ]
     },
     {
@@ -377,9 +377,9 @@
     "movedBoxes": "You moved boxes out of Carfax the night before.",
     "carfaxLost": "You let the hunters have Carfax.",
     "ambush": "You waited in the dark and took a man at Carfax.",
-    "minaSpared": "You left Mina Harker alone.",
-    "minaRead": "You read what Mina Harker had typed.",
-    "minaMarked": "You marked Mina Harker.",
+    "minaSpared": "You left Mina alone.",
+    "minaRead": "You read what Mina had typed.",
+    "minaMarked": "You marked Mina.",
     "czarinaBooked": "You booked a berth in the Czarina Catherine.",
     "wentToGround": "You went to ground in a cellar nobody knew.",
     "fogWalker": "You changed cellars every night in the fog.",
@@ -395,9 +395,9 @@
     "flowersRemoved": "You had Lucy's mother take down the garlic.",
     "wolfSent": "You sent the wolf through Lucy's window.",
     "stayedAway": "You stayed away from the Professor's flowers.",
-    "minaListened": "You told Mina Harker honestly what you were, and she listened.",
-    "minaScreamed": "Mina Harker screamed, and the house woke.",
-    "withdrewFromMina": "You withdrew from Mina Harker for a week.",
+    "minaListened": "You told Mina honestly what you were, and she listened.",
+    "minaScreamed": "Mina screamed, and the house woke.",
+    "withdrewFromMina": "You withdrew from Mina for a week.",
     "burnedHand": "The cross burned your hand.",
     "fogSiege": "You besieged the house in fog.",
     "renfieldRescued": "You took Renfield out of the asylum.",
@@ -416,8 +416,8 @@
     "struckVH": "You struck at Van Helsing and were turned back.",
     "triedHost": "You laid your hand on the Professor's bread.",
     "unnervedThem": "You went for the young men's nerves.",
-    "minaSpoken": "You spoke to Mina Harker and showed her what you were.",
-    "papersTaken": "You took Mina Harker's typescript.",
+    "minaSpoken": "You spoke to Mina and showed her what you were.",
+    "papersTaken": "You took Mina's typescript.",
     "foughtAtCarfax": "You fought for Carfax and lost it.",
     "gale": "You raised a gale on the Channel to cover your voyage.",
     "galeFailed": "The gale you raised on the Channel failed you.",

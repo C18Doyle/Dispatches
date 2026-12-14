@@ -54,13 +54,13 @@ Mina's campaign is on the title page as a button (see `CLAUDE.md`). It has had n
 
 ## Before trusting the results
 Five or six testers will find the big problems and too few to find the balance ones. Balance is measured by simulation (`scripts/balance_check.ts`), not by playtest. The simulated careful and bold players
-almost never collapse, and a random player collapses about a sixth of the time, so a human who ignores the reserves will meet a collapse and one who watches them will not. If testers find it too easy, the
+almost never collapse, and a random player collapses on about one run in twenty on Easy, one in seven on Medium and nearly half on Hard, so a human who ignores the reserves will meet a collapse and one who watches them will not. If testers find it too easy, the
 levers are the strain figures in `config.json` and the heaviest costs in `events.json`.
 
 ## Decisions waiting for the author
 - Whether the four absence claims above are true of the book.
 - The year. The text never names it; most readers say 1893. The game says nothing.
 - Whether the generated score (`src/score.ts`) is right, or the game wants a composed track.
-- Publishing: the demo points at the draft page `dispatches/dispatches-dracula`; the full game's target is still REPLACE_ME in `itch.json`. Nothing has been pushed. Cover art.
+- Publishing: the web copy, the download and the demo all go to `dispatches/dispatches-dracula` (see `itch.json`); test builds 0.1.0 to 0.4.0 have been pushed there.
 - Whether the two seats should read each other's choices (they do not yet).
 - Whether to build the Sherlock crossover proposed in `docs/proposals/SHERLOCK_AND_DRACULA.md`.

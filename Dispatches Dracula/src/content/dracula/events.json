@@ -223,7 +223,7 @@
             "speaker": "Jonathan",
             "text": "He had no looking-glass in any room but mine, and by evening mine was gone. I told myself that the house was old."
           },
-          "outcome": "Eyes on his face and off his chin, you wish him good morning, remark on the weather, and have every glass out of every room before dark. Harker says nothing and keeps his collar buttoned.",
+          "outcome": "You keep your eyes on his face and off his chin, wish him good morning, remark on the weather and have every glass out of every room before dark. Harker says nothing and keeps his collar buttoned.",
           "nextNodeId": "4",
           "setFlags": [
             "mirrorsGone"
@@ -240,8 +240,8 @@
             "secrecy": 1
           },
           "quote": {
-            "speaker": "You",
-            "text": "A man is a guest in your house, and you are a very old host. That was the only thing you held on to."
+            "speaker": "The Count",
+            "text": "A man is a guest in my house, and I am a very old host. I held on to that, and to nothing else."
           },
           "outcome": "You are on the stair before he has turned round, and there you stand for a long time with your back to the wall. When you come down at dusk you are very civil, and he is a little afraid of you, and does not know why.",
           "nextNodeId": "4",
@@ -570,7 +570,7 @@
             "speaker": "Jonathan",
             "text": "I walked out at dawn and nobody stopped me. I did not know what to make of it. I still do not."
           },
-          "outcome": "You call off the wolves in a word and leave the north room open. The sisters are asleep in the east wing and will not wake until dusk. He will have a whole day. It costs you, in some coin that you cannot name, in some coin that you cannot name, and you do not look for the reason.",
+          "outcome": "You call off the wolves in a word and leave the north room open. The sisters are asleep in the east wing and will not wake until dusk. He will have a whole day. It costs you something, in a coin you cannot name, and you do not look for the reason.",
           "nextNodeId": "8",
           "setFlags": [
             "harkerFree"
@@ -656,7 +656,7 @@
       "id": "8",
       "branch": "UNIVERSAL",
       "title": "The Hold of the Demeter",
-      "description": "The Demeter is a Russian schooner out of Varna, with a captain, two mates, a cook and five hands, who have been told she carries silver sand and boxes of mould for a firm in Whitby. In your own earth under the hatches you lie, with the crew's feet over your head and the sea against the planks. The passage is long: the Bosphorus, the Dardanelles, the Mediterranean, Gibraltar, Biscay, the Channel and the North Sea. You will be hungry before it is done, and a ship is a small place to be hungry in.",
+      "description": "The Demeter is a Russian schooner out of Varna, with a captain, two mates, a cook and five hands, who have been told she carries silver sand and boxes of mould for a firm in Whitby. You lie in your own earth under the hatches, with the crew's feet over your head and the sea against the planks. The passage is long: the Bosphorus, the Dardanelles, the Mediterranean, Gibraltar, Biscay, the Channel and the North Sea. You will be hungry before it is done, and a ship is a small place to be hungry in.",
       "options": [
         {
           "label": "Keep to the earth and ask nothing of the crew.",
@@ -801,7 +801,7 @@
           },
           "quote": {
             "speaker": "Coastguard",
-            "text": "A great dog, miss, as big as a calf. It went over the side and up the steps like a bat out of hell."
+            "text": "A great dog, miss, as big as a calf. It went over the side and up the steps before I could turn my lamp on it."
           },
           "outcome": "As the schooner grinds onto the sand below the churchyard you go over the bow and up the Abbey steps, grey and low and very fast. A crowd watches the ship. Nobody watches the dog.",
           "nextNodeId": "10",
@@ -844,7 +844,7 @@
               "max": 0.9
             },
             "success": {
-              "outcome": "The schooner drives onto the sand below the churchyard and holds. Down the cliff path comes the crowd with lanterns. You are one more shadow among them, and then you are not there at all.",
+              "outcome": "The schooner drives onto the sand below the churchyard and holds. The crowd comes down the cliff path with lanterns. You are one more shadow among them, and then you are not there at all.",
               "stamps": {
                 "strength": -1,
                 "secrecy": -1,
@@ -1132,7 +1132,7 @@
             "dominion": 1
           },
           "quote": {
-            "speaker": "You",
+            "speaker": "The Count",
             "text": "A mind like a hungry dog. It has been waiting for someone for a very long time."
           },
           "outcome": "You stand in the shrubbery at the end of the garden and let your attention reach over the wall. There is a man in a white room with a box of flies on his knee. He is quite mad. He is also, you find, quite certain of who you are.",
@@ -1243,7 +1243,7 @@
             "speaker": "Harbour clerk",
             "text": "A Count Dracula, sir? We have the bill of lading. I am sorry, sir, for your loss."
           },
-          "outcome": "Clerk and carter have the paper and the cart. The boxes are counted again and signed for, and you are driven away in a hired fly with the earth under a tarpaulin. It is humiliating, and it works.",
+          "outcome": "A clerk brings the paper, and a carter the cart. The boxes are counted again and signed for, and you are driven away in a hired fly with the earth under a tarpaulin. It is humiliating, and it works.",
           "nextNodeId": "11",
           "setFlags": [
             "claimedBoxes"
@@ -1293,7 +1293,7 @@
       "id": "10-QUIET",
       "branch": "UNIVERSAL",
       "title": "The Night Train South",
-      "description": "The luggage van smells of fish and coal. Your boxes are stacked against the wall under a tarpaulin and a Great Northern porter, who has been given a sovereign by Billington and Son, has not looked at them. South through the dark runs the train, through York and Doncaster and Peterborough. You have never travelled so fast, and you are, at last, in the country you have spent half a year reading. It is smaller than the books suggest, and better lit.",
+      "description": "The luggage van smells of fish and coal. Your boxes are stacked against the wall under a tarpaulin and a Great Northern porter, who has been given a sovereign by Billington and Son, has not looked at them. The train runs south through the dark, by York and Doncaster and Peterborough. You have never travelled so fast, and you are, at last, in the country you have spent half a year reading. It is smaller than the books suggest, and better lit.",
       "options": [
         {
           "label": "Ride in the luggage van with the boxes, in the dark.",
@@ -1418,7 +1418,7 @@
       "id": "11-PLAN",
       "branch": "UNIVERSAL",
       "title": "Three Ways to Take a City",
-      "description": "In the study at Carfax, with the lamp turned low and the map of London on the table, you sit. In the chapel are the boxes, in the strong-room the deed. There are the books, the money, the long nights and the whole of an enormous city to learn. It has been a long way in miles and a longer way in years. It is time to decide, once, how to be here.",
+      "description": "You sit in the study at Carfax, with the lamp turned low and the map of London on the table. In the chapel are the boxes, in the strong-room the deed. There are the books, the money, the long nights and the whole of an enormous city to learn. It has been a long way in miles and a longer way in years. It is time to decide, once, how to be here.",
       "options": [
         {
           "label": "Be a neighbour: take the house quietly, buy a second, disturb nothing, and let London forget you.",
@@ -1958,7 +1958,7 @@
       "id": "16A",
       "branch": "QUIET",
       "title": "The Boxes at Carfax",
-      "description": "They come by day, five men with a locksmith and a lantern, and a young woman with a typewriter waiting at the gate. Lord Godalming opens the door because it is his right to open any door. They find the chapel and the boxes in the chapel, and Van Helsing kneels in the dust of the nave with a silver case and lays a fragment of white bread in every chest. You know it the moment it begins. In the cellars across the city, you feel each of the beds go dead like a tooth, one after another.",
+      "description": "They come by day, the hunters and a locksmith with a lantern, and a young woman with a typewriter waiting at the gate. Lord Godalming opens the door because it is his right to open any door. They find the chapel and the boxes in the chapel, and Van Helsing kneels in the dust of the nave with a silver case and lays a fragment of white bread in every chest. You know it the moment it begins. In the cellars across the city, you feel each of the beds go dead like a tooth, one after another.",
       "options": [
         {
           "label": "Move what you can to the other house the night before, each box a lair saved.",
@@ -1980,7 +1980,7 @@
             },
             "about": "strength",
             "success": {
-              "outcome": "You work through the night with a hired cart and two men who are paid not to wonder. By dawn eleven boxes have been moved and the rest are left for the hunters. It is a poor trade, but you have saved eleven beds out of twenty-nine.",
+              "outcome": "You work through the night with a hired cart and two hired men who ask nothing. By dawn eleven boxes have been moved and the rest are left for the hunters. It is a poor trade, but eleven beds are saved.",
               "stamps": {
                 "strength": -1,
                 "secrecy": 0
@@ -1991,7 +1991,7 @@
               ]
             },
             "failure": {
-              "outcome": "The cart is late and the dawn is early. You get four boxes into the cellar before the sky greys, and you finish the night in a coal-hole with your hand over your eyes. Seven boxes are left in the chapel for the Professor.",
+              "outcome": "The cart is late and the dawn is early. You get four boxes into the cellar before the sky greys, and you finish the night in a coal-hole with your hand over your eyes. Seven of the eleven stay in the chapel with the rest, for the Professor.",
               "stamps": {
                 "strength": -2,
                 "secrecy": -1
@@ -2014,7 +2014,7 @@
             "speaker": "Van Helsing",
             "text": "They are sealed, my friends, every one. We have closed a door in his house. There are others, and we shall find them."
           },
-          "outcome": "You watch from the roof of a house a mile away as the hunters leave Carfax in the dusk. Twenty-nine boxes are dead and you feel each one. It is a lot to lose in an afternoon, and you do not intend to lose any more.",
+          "outcome": "You watch from the roof of a house a mile away as the hunters leave Carfax in the dusk. Every box in the chapel is dead, and you feel each one. It is a lot to lose in an afternoon, and you do not intend to lose any more.",
           "nextNodeId": "17A",
           "setFlags": [
             "carfaxLost",
@@ -2119,8 +2119,8 @@
     "17A": {
       "id": "17A",
       "branch": "QUIET",
-      "title": "Mrs Harker",
-      "description": "One of the hunters is a young woman. She has married Jonathan Harker, who came home from the Carpathians with white hair, and she has typed his journal, Dr Seward's phonograph cylinders and her own diary into a single set of papers that every one of the hunters reads. She has, in a way that London's police have never managed, put together what you are. She knows the boxes, the houses, the Demeter's log, and a good deal about your hours. She is the cleverest of them. In the quiet colony she is the one who will find you, or the one you might take.",
+      "title": "The Cleverest of Them",
+      "description": "One of the hunters is a young woman called Mina. She has typed everything they have into a single set of papers that every one of the hunters reads: Dr Seward's phonograph cylinders, her own diary and whatever came back from the castle. She has, in a way that London's police have never managed, put together what you are. She knows the boxes, the houses, the Demeter's log, and a good deal about your hours. She is the cleverest of them. In the quiet colony she is the one who will find you, or the one you might take.",
       "options": [
         {
           "label": "Leave the Harkers alone. Their quarrel is not with you.",
@@ -2131,7 +2131,7 @@
           },
           "quote": {
             "speaker": "Mina",
-            "text": "I shall type it once more, Jonathan, and then I shall put it in a locked drawer. I do not think it will be needed."
+            "text": "I shall type it once more, and then I shall put it in a locked drawer. I do not think it will be needed."
           },
           "outcome": "Purfleet and the house where the Harkers are lodging see nothing of you. You are lean, and tired, and not at all a figure of terror. By the spring you are almost a man who has given something up.",
           "nextNodeId": "18A",
@@ -2189,19 +2189,19 @@
           "when": {
             "flag": "harkerDead"
           },
-          "text": "Her husband never came home. She has typed what she could from his letters and the Demeter's log."
+          "text": "She was to marry Jonathan Harker, and he never came home. She has typed what she could from his letters and the Demeter's log."
         },
         {
           "when": {
             "flag": "harkerFree"
           },
-          "text": "He walked out of the castle in the morning and went home. She has his journal, and she has read it."
+          "text": "He walked out of the castle in the morning and came home with white hair, and she has married him. She has his journal, and she has read it."
         },
         {
           "when": {
             "flag": "harkerLocked"
           },
-          "text": "He found the key in a day or two, and a rope in a week. She has his journal, and she has read it."
+          "text": "He found the key in a day or two, and a rope in a week, and came home with white hair. She has married him, and she has read his journal."
         },
         {
           "when": {
@@ -2225,7 +2225,7 @@
           "when": {
             "flag": "movedFew"
           },
-          "text": "Only four beds got out of Carfax, and seven are left for Van Helsing."
+          "text": "Only four beds got out of Carfax before the dawn."
         },
         {
           "when": {
@@ -2257,7 +2257,7 @@
       "id": "18A",
       "branch": "QUIET",
       "title": "The Last Lair",
-      "description": "Carfax is sealed. The hunters have found Piccadilly, or are about to, and the list of your lairs is a shorter list than it was. At Lloyd's, a steamer called the Czarina Catherine is advertised for Varna on the next tide. In London the autumn is turning cold, and the fog is no longer your servant but a thing that you cannot see through. You are much lighter than you were. What remains is a short list of ways to be alive.",
+      "description": "Carfax is sealed. The hunters have found your second house, or are about to, and the list of your lairs is a shorter list than it was. At Lloyd's, a steamer called the Czarina Catherine is advertised for Varna on the next tide. In London the autumn is turning cold, and the fog has stopped being your servant. You cannot see through it. You are much lighter than you were. What remains is a short list of ways to be alive.",
       "options": [
         {
           "label": "Book a berth in the Czarina Catherine, with the one box you can still reach.",
@@ -2383,7 +2383,7 @@
           },
           "quote": {
             "speaker": "Mina",
-            "text": "We shall never find him, Jonathan. I begin to think he has simply stopped. It is very odd to be sorry."
+            "text": "We shall never find him, Professor. I begin to think he has simply stopped. It is very odd to be sorry."
           },
           "outcome": "You take the last cellar, the one in Mile End that no list names. The carter is paid and forgotten, the candle stays unlit, and for the first time in weeks you are not hurried.",
           "nextNodeId": "ENDING_1A",
@@ -2420,7 +2420,7 @@
           },
           "quote": {
             "speaker": "Quincey",
-            "text": "Mr Harker, you take the throat. I will see to the heart. Ma'am, you keep behind the Doc."
+            "text": "Art, you take the throat. I will see to the heart. Ma'am, you keep behind the Doc."
           },
           "outcome": "You send word to the Slovaks at Galatz and take the long way: rail to Varna, a wagon at the border, the box under sacking. The road is open, and you know every turn of it.",
           "nextNodeId": "ENDING_1C"
@@ -2433,8 +2433,8 @@
             "dominion": -1
           },
           "quote": {
-            "speaker": "You",
-            "text": "It has been a very long night. You would like, for once, to be somewhere nobody has a name for you."
+            "speaker": "The Count",
+            "text": "It has been a very long night. I should like, for once, to be somewhere nobody has a name for me."
           },
           "outcome": "You settle what can be settled: the deed to Billington's strong-room, the last bill paid, the box ordered to Dover. There is nothing else to leave behind.",
           "nextNodeId": "ENDING_1D",
@@ -2775,7 +2775,7 @@
             "speaker": "Arthur",
             "text": "She is getting better, Seward. I cannot tell you how thankful I am. She slept through the night for the first time in a week."
           },
-          "outcome": "Your side of the city is the one you keep to. The girl at Hillingham mends, or seems to, and her suitors send flowers. You are the only one who knows that it is not a miracle, and you do not like how little that helps.",
+          "outcome": "You keep to your own side of the city. The girl at Hillingham mends, or seems to, and her suitors send flowers. You are the only one who knows that it is not a miracle, and you do not like how little that helps.",
           "nextNodeId": "15B",
           "setFlags": [
             "lucyLeftAlone"
@@ -2966,7 +2966,7 @@
       "id": "16B",
       "branch": "COURT",
       "title": "A Woman at a Typewriter",
-      "description": "In the house at Purfleet a young woman is typing. She is called Mina, she is the wife of a man who came home from the Carpathians with white hair, and she is putting together his journal, Dr Seward's cylinders and her own diary into a single account of you. She does it well. In a court of the marked and the faithful, she is the one thing you do not have: someone who sees you plainly. It is an attractive quality, to a man who is very old.",
+      "description": "In the house at Purfleet a young woman is typing. She is called Mina, and she is putting together Dr Seward's cylinders, her own diary and whatever came back from the castle into a single account of you. She does it well. In a court of the marked and the faithful, she is the one thing you do not have: someone who sees you plainly. It is an attractive quality, to a man who is very old.",
       "options": [
         {
           "label": "Come to her honestly, by night, and tell her what you are. Ask her to choose.",
@@ -2998,7 +2998,7 @@
               ]
             },
             "failure": {
-              "outcome": "She is awake, with a candle and a crucifix on the desk, and she has been waiting for you. She looks at you and cries out, and the door is flung open and five men come in with their candles and their bread. You are a grey mist under the door before the first of them has crossed the room.",
+              "outcome": "She is awake, with a candle and a crucifix on the desk, and she has been waiting for you. She looks at you and cries out, and the door is flung open and the men come in with their candles and their bread. You are a grey mist under the door before the first of them has crossed the room.",
               "stamps": {
                 "strength": -1,
                 "secrecy": -2
@@ -3059,19 +3059,32 @@
           "when": {
             "flag": "harkerDead"
           },
-          "text": "Her husband never came home. She is typing from the Demeter's log and a few letters, and she does not believe in them."
+          "text": "She was to marry the man you kept at the castle, and he never came home. She is typing from the Demeter's log and a few letters, and she does not believe in them."
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "flag": "harkerFree"
+              },
+              {
+                "flag": "harkerLocked"
+              }
+            ]
+          },
+          "text": "Her husband came home from the castle with white hair. His journal is on her desk."
         },
         {
           "when": {
             "flag": "flowersRemoved"
           },
-          "text": "Lucy's mother is dead, and the house at Hillingham is in mourning. Mina spent three days there."
+          "text": "Lucy's mother took the flowers down herself, and cannot say why. Mina has been at Hillingham for three days."
         },
         {
           "when": {
             "flag": "wolfSent"
           },
-          "text": "The wolf from the Gardens has been found and returned. The newspapers have been very amusing about it."
+          "text": "Lucy's mother is dead of the fright, and the house at Hillingham is in mourning. The wolf from the Gardens has been found and returned."
         },
         {
           "when": {
@@ -3091,7 +3104,7 @@
       "id": "16B-X",
       "branch": "COURT",
       "title": "A Room Full of Garlic",
-      "description": "In the earth at Carfax your mind goes round and round the same point. She screamed because she had decided to, and that was worse than if she had been frightened. They have put garlic on the window and a cross on the pillow. Five men have heard what you said to her, and one of them is Van Helsing, with his notebook. You have lost a night, and you have lost something you did not know you had.",
+      "description": "In the earth at Carfax your mind goes round and round the same point. She screamed because she had decided to, and that was worse than if she had been frightened. They have put garlic on the window and a cross on the pillow. Every man in the house has heard what you said to her, and one of them is Van Helsing, with his notebook. You have lost a night, and you have lost something you did not know you had.",
       "options": [
         {
           "label": "Retreat. Let a week go by and think again.",
@@ -3102,7 +3115,7 @@
           },
           "quote": {
             "speaker": "Mina",
-            "text": "I did not tell them what he said, Jonathan. I do not know why. It seemed like something that had been said to me."
+            "text": "I did not tell them what he said. I do not know why. It seemed like something that had been said to me."
           },
           "outcome": "You lie in your box for a week and think about it. In the evenings you go to the window of the house at Purfleet, and the light is on and a woman is typing.",
           "nextNodeId": "17B",
@@ -3146,7 +3159,7 @@
             "speaker": "Seward",
             "text": "There is something in the fog. I cannot see it, but the horses will not go down the lane."
           },
-          "outcome": "You send the fog down the lane like a long cold hand, and the horses will not pass. The hunters stay indoors. For three nights the house at Purfleet is a ship in a grey sea, and the people in it do not sleep.",
+          "outcome": "You send the fog down the lane like a long cold hand, and the horses will not pass. The hunters stay indoors. For three nights the house at Purfleet sits in the fog with every lamp lit, and the people in it do not sleep.",
           "nextNodeId": "17B",
           "setFlags": [
             "fogSiege"
@@ -3161,7 +3174,7 @@
       "id": "17B",
       "branch": "COURT",
       "title": "The Court Disperses",
-      "description": "The hunters have found the lairs. They go from house to house with their white bread and their locksmith, and every day there are fewer of your boxes and fewer of your people. A court is made of the things it holds and the people who agree to be held. One by one you can feel yours loosen. The girl at Hillingham is dead, or has changed. In the asylum the patient is silent. At Purfleet the woman is typing. You have a short night to decide what is worth keeping.",
+      "description": "The hunters have found the houses where your people sleep. They go from door to door with their white bread and their locksmith, and every day there are fewer of your people. A court is made of the things it holds and the people who agree to be held. One by one you can feel yours loosen. At Hillingham the windows are bolted. Next door the asylum is quiet, and at Purfleet a lamp burns late in an upper room. You have a short night to decide what is worth keeping.",
       "options": [
         {
           "label": "Break Renfield out of the asylum and keep him at Carfax.",
@@ -3268,7 +3281,7 @@
       "id": "18B",
       "branch": "COURT",
       "title": "The Last Night in London",
-      "description": "There are only a few nights left. The hunters have found Piccadilly and are working through the rest, and in Van Helsing's notebook there is a list of your houses with most of them crossed through. London is cold and the Thames is high. The Czarina Catherine will sail for Varna on the next tide. You can take a household abroad, or a box, or no one. You can stay and make a stand. Each is a way to be at the end of the road, and each has a price.",
+      "description": "There are only a few nights left. In Van Helsing's notebook there is a list of the houses your people sleep in, with most of them crossed through. London is cold and the Thames is high. The Czarina Catherine will sail for Varna on the next tide. You can take a household abroad, or a box, or no one. You can stay and make a stand. Each is a way to be at the end of the road, and each has a price.",
       "options": [
         {
           "label": "Hold Carfax to the last night with the servants you have left.",
@@ -3289,7 +3302,7 @@
           ]
         },
         {
-          "label": "Arrange a household's passage abroad: Mina, Renfield, and the others, under false names.",
+          "label": "Arrange a household's passage abroad, under false names.",
           "detail": "Eight places on a steamer for Antwerp, in four names. A court abroad.",
           "stamps": {
             "dominion": 1,
@@ -3367,7 +3380,7 @@
           "requiresFlagHint": "NEEDS THE PASSAGE BOOKED"
         },
         {
-          "label": "Take Mina with you, home, by the road.",
+          "label": "Take Mina with you, home, by sea.",
           "detail": "Take Mina with you on the Czarina Catherine. The hunters follow by another ship.",
           "stamps": {
             "dominion": 2,
@@ -3375,8 +3388,8 @@
             "secrecy": -1
           },
           "quote": {
-            "speaker": "Jonathan",
-            "text": "Mina is not there, Quincey. Her room is open and her bed is made. I think he has taken her."
+            "speaker": "Dr Seward",
+            "text": "Her room is open and her bed is made, and she is not in the house. I think he has taken her."
           },
           "outcome": "You find her at the quay where you told her to wait, awake and silent. She looks at the ship, and at you, and goes aboard without asking where the boxes are.",
           "nextNodeId": "ENDING_2B",
@@ -3392,7 +3405,7 @@
           },
           "quote": {
             "speaker": "Quincey",
-            "text": "Mr Harker, go round by the chapel. I will take the door. Ma'am, you stay behind the Doc."
+            "text": "Art, go round by the chapel. I will take the door."
           },
           "outcome": "You send Billington's clerks away with the keys, light the lamps, and wait in the chapel. The servants come into the hall one by one and do not ask what you intend.",
           "nextNodeId": "ENDING_2C"
@@ -3408,7 +3421,7 @@
             "speaker": "Mina",
             "text": "He let us go. He stood in the hall and he told us we could go. I do not know what it cost him. I think it cost a great deal."
           },
-          "outcome": "One night you call them into the hall: the servants, the marked, the creatures, and Renfield in his nightshirt. Nothing has been asked of them for a long time.",
+          "outcome": "One night you call them into the hall: the servants, the marked and the creatures. Nothing has been asked of them for a long time.",
           "nextNodeId": "ENDING_2D",
           "requires": {
             "all": [
@@ -3616,7 +3629,7 @@
       "id": "14C",
       "branch": "STORM",
       "title": "The Window at Hillingham",
-      "description": "On a hill in Hampstead stands a house called Hillingham, where a girl called Lucy Westenra is ill and her mother sits up with her. The Professor has put garlic on the window, and the window is bolted. It has not kept the girl from sleeping, and it will not keep a wolf from the glass. A house in which the mother is awake is a house in which the child is not alone. You have a choice of ways in, and none of them is kind.",
+      "description": "Hillingham is a house on a hill in Hampstead, where a girl called Lucy Westenra is ill and her mother sits up with her. The Professor has put garlic on the window, and the window is bolted. It has not kept the girl from sleeping, and it will not keep a wolf from the glass. Her mother is awake most of the night. There is more than one way in.",
       "options": [
         {
           "label": "Send the wolf through the window, and take what you came for in the confusion.",
@@ -3856,11 +3869,11 @@
       "id": "16C",
       "branch": "STORM",
       "title": "The Night Visit at Purfleet",
-      "description": "At one in the morning the attendant finds a patient lying on the floor of his room with his head broken. Upstairs in the same house a young woman sleeps with her husband beside her, in a sleep that is not his own. She is the one who types. In the grey room where the papers are kept she has made a good account of you. She has also, with a sort of fair-minded courage, put your side of it. It is very late and the fog is at the window. What you do in this room will decide a good deal.",
+      "description": "At one in the morning the attendant finds a patient lying on the floor of his room with his head broken. Upstairs in the same house a young woman is asleep. She is the one who types. In the grey room where the papers are kept she has made a good account of you. She has also, with a sort of fair-minded courage, put your side of it. It is very late and the fog is at the window. What you do in this room will decide a good deal.",
       "options": [
         {
-          "label": "Take her, with her husband beside her in a stupor.",
-          "detail": "Take Mina with Jonathan asleep beside her. The hunters will come for the house.",
+          "label": "Take her, while the house sleeps.",
+          "detail": "Take Mina while the house sleeps. The hunters will come for it.",
           "stamps": {
             "strength": 2,
             "dominion": 2,
@@ -3870,7 +3883,7 @@
             "speaker": "Mina",
             "text": "I woke with the taste of salt and iron in my mouth, and a man bending over me, and I could not call out."
           },
-          "outcome": "Jonathan sleeps beside her without stirring. She wakes as you bend to her and does not cry out, and for a long minute it is only the two of you. You take what you need of her. When the house stirs you go by the window, and the last thing you hear is her voice, steady, saying her husband's name.",
+          "outcome": "Nobody in the house stirs. She wakes as you bend to her and does not cry out, and for a long minute it is only the two of you. You take what you need of her. When the house stirs you go by the window, and the last thing you hear is her voice, steady, saying a name.",
           "nextNodeId": "17C",
           "setFlags": [
             "minaMarked"
@@ -3902,17 +3915,17 @@
           }
         },
         {
-          "label": "Take her husband's journal and her typescript, and leave her alone. Her papers are your danger.",
-          "detail": "Take the journal, the typescript and the carbon. She keeps her life, and they lose their map.",
+          "label": "Take her typescript, and leave her alone. Her papers are your danger.",
+          "detail": "Take the typescript, the carbon and her notes. She keeps her life, and they lose their map.",
           "stamps": {
             "secrecy": 1,
             "dominion": 1
           },
           "quote": {
             "speaker": "Mina",
-            "text": "The typescript was on the desk, Jonathan. It is gone. The whole of it, and your journal. I do not think it was a burglar."
+            "text": "The typescript was on the desk, Professor. It is gone, and the carbon with it. I do not think it was a burglar."
           },
-          "outcome": "Journal, typescript and carbon go into your coat, folded. The woman at the desk does not wake. You could have done a great deal more, and she will not forgive even this.",
+          "outcome": "You fold the typescript and the carbon into your coat. The woman at the desk does not wake. You could have done a great deal more, and she will not forgive even this.",
           "nextNodeId": "17C",
           "setFlags": [
             "papersTaken"
@@ -3924,7 +3937,20 @@
           "when": {
             "flag": "harkerDead"
           },
-          "text": "Her husband never came home. She is typing from the Demeter's log and a few letters."
+          "text": "She was to marry the man you kept at the castle. He never came home, and she is typing from the Demeter's log and a few letters."
+        },
+        {
+          "when": {
+            "any": [
+              {
+                "flag": "harkerFree"
+              },
+              {
+                "flag": "harkerLocked"
+              }
+            ]
+          },
+          "text": "Her husband sleeps beside her, in a sleep that is not his own."
         },
         {
           "when": {
@@ -3980,7 +4006,7 @@
       "id": "17C",
       "branch": "STORM",
       "title": "The Siege of Carfax",
-      "description": "They come at noon, five men and a locksmith, with a cart of bread and flowers. In the chapel, in your box, with the lid down, you wait. Your animals are outside, and the fog has not yet lifted. You hear Lord Godalming open the door of the house, because it is his right to open any door. Van Helsing is on his knees in the dust of the nave with a silver box. Somewhere in the garden a rat is crying like a child. The first of your beds goes dead like a tooth.",
+      "description": "They come at noon, the hunters and a locksmith, with a cart of bread and flowers. In the chapel, in your box, with the lid down, you wait. Your animals are outside, and the fog has not yet lifted. You hear Lord Godalming open the door of the house, because it is his right to open any door. Van Helsing is on his knees in the dust of the nave with a silver box. Somewhere in the garden a rat is crying like a child. The first of your beds goes dead like a tooth.",
       "options": [
         {
           "label": "Fight: the rats at the doors, the wolf in the garden, and the fog in the lane.",
@@ -3992,7 +4018,7 @@
           },
           "quote": {
             "speaker": "Quincey",
-            "text": "Mr Harker, mind the left. The Doc has the door. Ma'am, stay behind the Doc."
+            "text": "Art, mind the left. The Doc has the door, and I have the window."
           },
           "outcome": "The rats come out of the walls and the wolf comes round the end of the chapel. For ten minutes the nave is a battle: the Professor's wafers, the young men's guns, the locksmith's crowbar. The hunters hold the door. You are unhurt, and the house is lost.",
           "nextNodeId": "18C",
@@ -4382,7 +4408,7 @@
       "id": "12B-X",
       "branch": "COURT",
       "title": "A Gaffe at Dinner",
-      "description": "The dinner is in Belgrave Square, and the fish has not yet gone round when it happens. A footman bends to fill your glass and you do not move, and you do not move for so long that the lady on your left looks from your face to your plate and back. Nothing has been eaten, as you have said three times. She has begun to tell the man on her other side.",
+      "description": "The dinner is in Belgrave Square, and the fish has not yet gone round when it happens. A footman bends to fill your glass and you do not move, and you do not move for so long that the lady on your left looks from your face to your plate and back. Your plate is untouched, and you have said three times that you dined before you came. She has begun to tell the man on her other side.",
       "options": [
         {
           "label": "Laugh, and say that you keep the hours of your own country.",
@@ -4752,7 +4778,7 @@
           "stamps": {
             "secrecy": 1
           },
-          "outcome": "The entries are short and getting shorter. A man missing from the watch; a second; the cook, who would not go below. The captain has begun to write the names in the margin, like a man counting something he cannot stop. You put the book back at the page where he left it.",
+          "outcome": "The entries are short and getting shorter. A smell in the hold; a man who swears he saw a tall stranger on deck; the cook, who will not go below. The captain has begun to write the names of the watch in the margin each night, like a man counting something. You put the book back at the page where he left it.",
           "nextNodeId": "8",
           "setFlags": [
             "cabinWalked",
@@ -4788,7 +4814,7 @@
             "dominion": 1,
             "strength": -1
           },
-          "outcome": "He comes down from the deck at your word and sits with the pen in his fist, and writes eleven days of fair weather and a following wind. He signs it. He goes back on deck with no memory of the cabin and a faint sense of having been well.",
+          "outcome": "He comes down from the deck at your word and sits with the pen in his fist, and writes fair weather and a following wind for every day since Varna. He signs it. He goes back on deck with no memory of the cabin and a faint sense of having been well.",
           "nextNodeId": "8",
           "setFlags": [
             "cabinWalked",
@@ -5075,9 +5101,9 @@
     "LORE_TYPESCRIPT": {
       "id": "LORE_TYPESCRIPT",
       "kind": "lore",
-      "source": "Mrs Harker's typescript, Purfleet",
+      "source": "A typescript, Purfleet",
       "headline": "THE PAPERS, IN ORDER",
-      "bodyText": "MEMORANDUM. The papers are copied fair and set in order of date: Jonathan's journal from Exeter to the castle, Dr Seward's diary, spoken into the phonograph and written out from the cylinders, and my own. Where an entry is in shorthand I have put it into longhand. I have taken three copies of each.\n\nNothing is explained. I have set the dates side by side and let them say what they say."
+      "bodyText": "MEMORANDUM. The papers are copied fair and set in order of date: what came back from the castle, Dr Seward's diary, spoken into the phonograph and written out from the cylinders, and my own. Where an entry is in shorthand I have put it into longhand. I have taken three copies of each.\n\nNothing is explained. I have set the dates side by side and let them say what they say."
     }
   },
   "endings": {
@@ -5119,7 +5145,7 @@
         {
           "flag": "harkerDead",
           "headline": "TWO MEN KILL A NOBLEMAN ON A WAGON",
-          "text": "You are in your box on a wagon on a road in the mountains, at the end of a clear day. Five men come over the ridge, but the young solicitor is not one of them, because you did not let him come home. A tall American has a bowie knife and a young lord has a hatchet. They do it between them, quickly, with very little ceremony. Then the earth is over you, and you are dust. There is nobody to write it down."
+          "text": "You are in your box on a wagon on a road in the mountains, at the end of a clear day. Four men come over the ridge. The young solicitor is not one of them, because you did not let him come home. A tall American has a bowie knife and a young lord has a hatchet. They do it between them, quickly, with very little ceremony. Then the earth is over you, and you are dust. There is nobody to write it down."
         }
       ]
     },
@@ -5128,7 +5154,7 @@
       "title": "The Long Sleep",
       "kind": "narrative",
       "headline": "A CASTLE IN THE CARPATHIANS FOUND UNOCCUPIED",
-      "text": "You go home by the oldest road, and nobody follows. In the crypt of the old chapel the ten boxes are waiting, and the door is where you left it. You lie down in the nearest and draw the lid over you, and leave the key in the lock on the inside. For a long time there is nothing, and then there is more of it. The castle is empty. Down in the village the wolves go. The sisters sleep in the east wing, and in the morning they find that you are not to be woken.",
+      "text": "You go home by the oldest road, and nobody follows. In the crypt of the old chapel the ten boxes are waiting, and the door is where you left it. You lie down in the nearest and draw the lid over you, and leave the key in the lock on the inside. For a long time there is nothing, and then there is more of it. The castle is empty. The wolves go down to the village and do not come back. The sisters sleep in the east wing, and in the morning they find that you are not to be woken.",
       "variants": [
         {
           "flag": "heldBack",
@@ -5156,12 +5182,12 @@
       "title": "Two to the Pass",
       "kind": "narrative",
       "headline": "WOMAN RECOVERED UNHARMED FROM A MOUNTAIN ROAD",
-      "text": "The voyage is long. She sits on the box in the hold for the whole of it, awake and silent, and you talk. By Biscay you have said more to her than to anyone for centuries. At Varna the road is long and behind you, on another ship, are five men with rifles. They reach the pass at dusk. Somebody says her name, and she does not answer. A long knife goes across your throat and a short one into your heart. As you go to dust, she puts her hand on the lid.",
+      "text": "The voyage is long. She sits on the box in the hold for the whole of it, awake and silent, and you talk. By Biscay you have said more to her than to anyone for centuries. At Varna the road is long and behind you, on another ship, are the hunters, with rifles. They reach the pass at dusk. Somebody says her name, and she does not answer. A long knife goes across your throat and a short one into your heart. As you go to dust, she puts her hand on the lid.",
       "variants": [
         {
           "flag": "minaListened",
           "headline": "WOMAN FOUND ON A MOUNTAIN ROAD WITH A DEAD MAN'S HAND",
-          "text": "She had said she would think, and she thinks the whole of the voyage. At Varna the road is long, and behind you, on another ship, are five men with rifles. At the pass she stands up in the wagon and tells them to wait. They do not wait. You go to dust, with your hand in hers. She says afterwards that she did not know what she meant, and that she has not stopped asking."
+          "text": "She had said she would think, and she thinks the whole of the voyage. At Varna the road is long, and behind you, on another ship, are the hunters, with rifles. At the pass she stands up in the wagon and tells them to wait. They do not wait. You go to dust, with your hand in hers. She says afterwards that she did not know what she meant, and that she has not stopped asking."
         }
       ]
     },
@@ -5170,7 +5196,7 @@
       "title": "The Court Falls",
       "kind": "narrative",
       "headline": "ATTACK ON A HOUSE AT PURFLEET: MANY INJURED",
-      "text": "They come at noon. The servants stand in the hall with their hands at their sides and do not run. You are in the chapel in the box, with a little of your strength and none of your hope. The hunters are not quick, and they are very thorough, and they have brought a great deal of bread. By evening the chapel is quiet and the hall is empty. Somewhere in the garden, a man in a nightshirt is crying for a bird.",
+      "text": "They come at noon. The servants stand in the hall with their hands at their sides and do not run. You are in the chapel in the box, with a little of your strength and none of your hope. The hunters are not quick, and they are very thorough, and they have brought a great deal of bread. By evening the chapel is quiet and the hall is empty. Somewhere close by, a man in a nightshirt is crying for a bird.",
       "variants": [
         {
           "flag": "lastCourt",
@@ -5184,7 +5210,7 @@
       "title": "The Release",
       "kind": "narrative",
       "headline": "A FOREIGN GENTLEMAN LEAVES A HOUSE AT PURFLEET",
-      "text": "You stand in the hall at Carfax and tell each of them they are free. Some weep. Some do not understand. A man in a nightshirt asks if he may have a bird. Then you open the doors and walk down the drive. In the morning the hall is empty and the house is cold. A woman in the house at Purfleet puts a hand to her forehead, as if something had been taken from it, and sits down. You go home alone, down a long road and a quiet one, and for the first time in centuries nobody is waiting at the end of it.",
+      "text": "You stand in the hall at Carfax and tell each of them they are free. Some weep. Some do not understand. Then you open the doors and walk down the drive. In the morning the hall is empty and the house is cold. A woman in the house at Purfleet puts a hand to her forehead, as if something had been taken from it, and sits down. You go home alone, down a long road and a quiet one, and for the first time in centuries nobody is waiting at the end of it.",
       "variants": [
         {
           "flag": "renfieldRescued",
@@ -5302,7 +5328,7 @@
       "title": "Alone at Carfax",
       "kind": "failure",
       "headline": "A HOUSE AT PURFLEET STANDS EMPTY, WITH ALL ITS DOORS OPEN",
-      "text": "One by one they let go. The servants you flattered go back to their own lives. Friends you made at dinner stop returning your letters. Renfield sits at his window and looks the other way, and the wolf will not come when you call. At the end you sit in the chapel at Carfax beside a single box, with a candle and nobody. There is no siege. It has only ever held people who did not agree to be in it. The hunters walk in by the front door.",
+      "text": "One by one they let go. The servants you flattered go back to their own lives. Friends you made at dinner stop returning your letters. Renfield sits at his window and looks the other way, and the wolf will not come when you call. At the end you sit in the chapel at Carfax beside a single box, with a candle and nobody. There is no siege. Everyone who agreed to stay has gone. The hunters walk in by the front door.",
       "variants": [
         {
           "flag": "renfieldSnubbed",

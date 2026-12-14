@@ -1,6 +1,7 @@
 import { evalCondition } from "@dispatches/engine";
 import type { GameState } from "@dispatches/engine";
 import type { SeatMap } from "./seat";
+import { L } from "./labels";
 
 type PlaceState = "held" | "sealed" | "safe" | null;
 
@@ -9,7 +10,8 @@ type PlaceState = "held" | "sealed" | "safe" | null;
  * the same in words, so nothing depends on seeing the picture.
  */
 export default function RouteMap({ map, state, headingId }: { map: SeatMap; state: GameState; headingId: string }) {
-  const at = map.at[state.currentNodeId] ?? map.defaultAt;
+  // At an ending the scene is where the ending happens, when the map names it; otherwise the scene the run is on.
+  const at = (state.endingId ? map.at[state.endingId] : undefined) ?? map.at[state.currentNodeId] ?? map.defaultAt;
   const place = (id: string) => map.places.find((p) => p.id === id);
   const stateOf = (id: string): PlaceState => {
     let s: PlaceState = null;
@@ -52,7 +54,7 @@ export default function RouteMap({ map, state, headingId }: { map: SeatMap; stat
         {described.map(({ p, s }) => (
           <li key={p.id}>
             <span className="font-semibold">{p.label}</span>
-            {p.id === at ? ", where you are" : ""}
+            {p.id === at ? `, ${L.whereYouAre}` : ""}
             {s ? `: ${map.stateLabels[s]}` : ""}
           </li>
         ))}

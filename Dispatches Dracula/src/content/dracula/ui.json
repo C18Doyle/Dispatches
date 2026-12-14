@@ -221,7 +221,7 @@
         ]
       },
       {
-        "name": "Mina Harker",
+        "name": "Mina",
         "lines": [
           {
             "when": {
@@ -305,7 +305,7 @@
                 }
               ]
             },
-            "text": "You told him nobody was coming, and he stopped waiting."
+            "text": "You turned him away, and he stopped waiting."
           }
         ]
       },
@@ -451,7 +451,19 @@
       "8-LOG": "sea",
       "14A-SEASON": "piccadilly",
       "14B-STORM": "carfax",
-      "14C-HUSH": "eastend"
+      "14C-HUSH": "eastend",
+      "ENDING_1A": "eastend",
+      "ENDING_1B": "castle",
+      "ENDING_1C": "castle",
+      "ENDING_1D": "castle",
+      "ENDING_2A": "sea",
+      "ENDING_2B": "castle",
+      "ENDING_2C": "carfax",
+      "ENDING_2D": "carfax",
+      "ENDING_3A": "castle",
+      "ENDING_3B": "carfax",
+      "ENDING_3C": "castle",
+      "ENDING_3D": "carfax"
     },
     "defaultAt": "london",
     "states": [

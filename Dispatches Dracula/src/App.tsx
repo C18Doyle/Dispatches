@@ -168,6 +168,11 @@ function saveLedger(ledger: Ledger) {
  * A choice's quotation. Lines are imagined unless a line is marked as Stoker's own, in which case it carries its chapter, so a player can tell
  * which words are his. (None are marked yet: the game has no checked text of the novel to hold such a claim to.)
  */
+/** A sentence that follows "In the book:", starting lower case unless its first word is a name ("Mina finds Lucy..."). */
+function afterColon(sentence: string): string {
+  return /^(He|She|It|They|The|A|An|His|Her|Fifty|Ten|Twenty)\b/.test(sentence) ? sentence.charAt(0).toLowerCase() + sentence.slice(1) : sentence;
+}
+
 function QuoteLine({ quote, className }: { quote: Quote; className: string }) {
   const novel = quote.kind === "novel" && !!quote.source;
   return (
@@ -598,7 +603,7 @@ export default function App() {
         setOverlay("SETTINGS");
       }}
       aria-label={L.settings}
-      className="fixed top-3 right-3 z-40 flex h-11 w-11 items-center justify-center rounded-full border border-brass-dim/70 bg-black/50 text-brass hover:text-brass-bright hover:border-brass transition-colors"
+      className="absolute top-3 right-3 z-40 flex h-11 w-11 items-center justify-center rounded-full border border-brass-dim/70 bg-black/50 text-brass hover:text-brass-bright hover:border-brass transition-colors"
     >
       <GearIcon className="w-4 h-4" />
     </button>
@@ -994,20 +999,26 @@ export default function App() {
           <p className="font-heading text-xs uppercase tracking-[0.3em] text-ash mb-3">{L.chooseDifficulty}</p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 mb-2">
             {(["EASY", "MEDIUM", "HARD"] as Difficulty[]).map((d) => (
-              <button
-                key={d}
-                onClick={() => {
-                  click();
-                  dispatch({ type: "SET_DIFFICULTY", difficulty: d });
-                }}
-                className={`px-4 py-2.5 border font-heading uppercase text-xs tracking-[0.2em] transition-colors ${
-                  state.difficulty === d
-                    ? "bg-brass text-on-brass border-brass"
-                    : "border-brass-dim/70 text-bone hover:border-brass"
-                }`}
-              >
-                {DIFFICULTY_INFO[d].label}
-              </button>
+              <div key={d} className="flex flex-col">
+                <button
+                  aria-pressed={state.difficulty === d}
+                  aria-describedby={`rank-${d}`}
+                  onClick={() => {
+                    click();
+                    dispatch({ type: "SET_DIFFICULTY", difficulty: d });
+                  }}
+                  className={`px-4 py-2.5 border font-heading uppercase text-xs tracking-[0.2em] transition-colors ${
+                    state.difficulty === d
+                      ? "bg-brass text-on-brass border-brass"
+                      : "border-brass-dim/70 text-bone hover:border-brass"
+                  }`}
+                >
+                  {DIFFICULTY_INFO[d].label}
+                </button>
+                <p id={`rank-${d}`} className="mt-1 text-[0.8rem] italic text-ash">
+                  {L.difficultyRank[d]}
+                </p>
+              </div>
             ))}
           </div>
           <p className="text-ash text-sm italic mb-8 min-h-[2.5rem] px-2">{DIFFICULTY_INFO[state.difficulty].blurb}</p>
@@ -1200,13 +1211,16 @@ export default function App() {
                     {fill(L.bookTally, { withBook: withBook.length, of: visited.length })}
                   </p>
                   {away.length > 0 && (
-                    <ul className="list-disc pl-5 space-y-1 text-sm text-ink/90">
-                      {away.map((h) => (
-                        <li key={h.nodeId}>
-                          <span className="font-semibold">{def.content.nodes[h.nodeId].title}.</span> {L.inTheBook} {book.road[h.nodeId].note.charAt(0).toLowerCase() + book.road[h.nodeId].note.slice(1)}
-                        </li>
-                      ))}
-                    </ul>
+                    <>
+                      <p className="text-sm text-ink/90 mb-1">{L.bookAway}</p>
+                      <ul className="list-disc pl-5 space-y-1 text-sm text-ink/90">
+                        {away.map((h) => (
+                          <li key={h.nodeId}>
+                            <span className="font-semibold">{def.content.nodes[h.nodeId].title}.</span> {L.inTheBook} {afterColon(book.road[h.nodeId].note)}
+                          </li>
+                        ))}
+                      </ul>
+                    </>
                   )}
                 </div>
               );
@@ -1227,6 +1241,11 @@ export default function App() {
               onClick={() => {
                 click();
                 const text = summaryText(def, thisRun, ending.title);
+                // No clipboard outside a secure page (a downloaded copy opened from disk): say so, as for a refusal.
+                if (!navigator.clipboard?.writeText) {
+                  setCopyNote(L.copyFailed);
+                  return;
+                }
                 navigator.clipboard.writeText(text).then(
                   () => setCopyNote(L.summaryCopied),
                   () => setCopyNote(L.copyFailed),

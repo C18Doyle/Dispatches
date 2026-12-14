@@ -15,6 +15,15 @@ listed in tests/baseline/known-diffs.json (see docs/WORKFLOW.md).
 - **Medium has a little more edge** (begins one point down, strain half as much again) for both seats. A sensible player who misjudges the numbers still loses only about one run in sixty on Medium for the Count and one in ten for Mina; Hard costs the Count about one in five.
 - **Mina's weak choices are fixed.** All 62 choices that were worse than a neighbour on every reserve now have a gain or a cost (several of her safe options cost more now). Her Hard begins three points down.
 - CI runs the full layout check.
+- **Choosing a difficulty** now says which is gentler and which is harsher, under each name.
+### Fixed
+- **If you killed Harker at the castle,** the Court and Storm scenes no longer call Mina his wife, put him in bed beside her, or have her and Quincey speak to him. The ending on the pass counts four men, not five. Mina is "Mina" on the ending screen, and "Mrs Harker" is gone as a scene title.
+- **Continuity:** Lucy's mother dies when the wolf comes through the window, not when she takes the flowers down; the Court no longer loses a house in Piccadilly it never bought; the Quiet track no longer counts twenty-nine boxes when you shipped twenty; the captain's log on the fourth night no longer lists men you have not touched; Renfield is only in the hall at the end if you took him out of the asylum; Mina goes home with you by sea, as the scene says.
+- A sentence that said the same thing twice (Harker's last night), a garbled one in "The Long Sleep", a phrase from the next century on the Whitby steps, and inverted sentences left by the last prose pass.
+- The settings button no longer floats over the story text as you scroll on a phone.
+- **The ending screen:** the map marks where the ending happens, not the last scene; the Book's Road list says it is the scenes where you went your own way, and keeps a capital on names ("Mina finds Lucy").
+- Copy Summary says it could not copy, in place of doing nothing, where the browser has no clipboard (a downloaded copy opened from disk).
+- The help no longer says that some locks are hidden by difficulty (none are).
 
 ## 0.4.0 (2026-10-28)
 ### Changed
