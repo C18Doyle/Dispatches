@@ -151,7 +151,7 @@ export const caseNodes = [
         flags: ["bohemiaWatch"],
         who: "Your own notebook",
         says: "Three visitors, one cab, a maid with a basket. At four she looks twice at the same carriage.",
-        outcome: "You see a good deal and understand a little. At four a gentleman with a handsome, dark, aquiline face calls, and is gone in twenty minutes, and the lady, who is a great deal quicker than she looks, sees you at the end of it. She does not say anything. She only looks, once, directly, as one looks at a clock.",
+        outcome: "You see a good deal and understand a little. At four a gentleman with a dark, aquiline face calls, and is gone in twenty minutes, and the lady, who is a great deal quicker than she looks, sees you at the end of it. She does not say anything. She only looks, once, directly, as one looks at a clock.",
         next: "B3",
       }),
       opt({
@@ -211,7 +211,7 @@ export const caseNodes = [
       }),
       opt({
         label: "Wait Outside and Let Her Come Out.",
-        detail: "A woman who has something to hide moves it when she is frightened, and a woman who is frightened does not need your help.",
+        detail: "If she is frightened she will move what she is hiding, and you will see where it goes.",
         stamps: { hours: -1 },
         flags: ["bohemiaWaited"],
         who: "Your own notebook",
@@ -233,7 +233,7 @@ export const caseNodes = [
     [
       opt({
         label: "Read the Letter and Take Her Portrait in Place of the Photograph.",
-        detail: "She has beaten you fairly. She asks for nothing, and she promises the King nothing. It is the clean thing to do.",
+        detail: "She has beaten you fairly. She asks for nothing, and she promises the King nothing.",
         stamps: { standing: 1 },
         who: "Irene Adler",
         says: "My dear Mr Sherlock Holmes: you really did it very well. I had not a suspicion until after the alarm of fire. I have been trained as an actress myself. I love and am loved by a better man than he. The King may do what he likes without molestation from one whom he has cruelly wronged.",
@@ -299,7 +299,7 @@ export const caseNodes = [
       }),
       opt({
         label: "Ask What Her Stepfather Has, and What He Wants.",
-        detail: "A man who frightens a girl has a reason. Find the reason, and the means is generally at hand.",
+        detail: "Her stepfather frightens her for a reason. Find the reason, and the means is generally at hand.",
         stamps: { evidence: 2 },
         flags: ["bandLondon"],
         who: "Miss Stoner",
@@ -401,19 +401,19 @@ export const caseNodes = [
       }),
       opt({
         label: "Confront Dr Roylott at His Door and Warn Him Off.",
-        detail: "A man who is told that he is known will, in general, think better of what he has not yet done. It is a very bold stroke, and a very dangerous one.",
+        detail: "If Roylott knows that you are watching him, he may think better of it. It is a very bold stroke, and a very dangerous one.",
         stamps: { standing: -1, nerve: -2, evidence: 1 },
         flags: ["bandWarned"],
         who: "Dr Roylott",
         says: "You are Holmes, the meddler. Take care that you do not meddle with me. I have broken better men than you across my knee.",
-        outcome: "He is in the doorway before you have finished your sentence, a huge, red, furious figure, in a dressing-gown. He says nothing that a jury would hang him for. But he looks at your throat, and then at Watson's, and goes in again, and locks the door. For a long quarter of an hour you cannot hear anything at all. It is, perhaps, an advantage. It is certainly a warning.",
+        outcome: "He is in the doorway before you have finished your sentence, a huge, red figure, in a dressing-gown. He says nothing that a jury would hang him for. But he looks at your throat, and then at Watson's, and goes in again, and locks the door. For a long quarter of an hour you cannot hear anything at all. It is, perhaps, an advantage. It is certainly a warning.",
         next: "R4",
       }),
     ],
     [
       [flag("bandRope"), "The bell-rope is a dummy, tied to a hook above the ventilator. You look at it once, with your lantern, and then do not look at it again."],
       [flag("bandMilk"), "A saucer of milk is on the safe in the next room. You do not at all like the thought of what it is for."],
-      [flag("bandAnimals"), "From the lawn comes the faint grunt of the baboon. It is not the thing you are afraid of, but it does not help."],
+      [flag("bandAnimals"), "From the lawn comes the faint grunt of the baboon."],
       [flag("bandBend"), "A poker lies bent in a fireplace in the next room, as if it were made of wax. You do not intend to be in the next room."],
     ],
   ),
@@ -465,7 +465,7 @@ export const caseNodes = [
       }),
       opt({
         label: "Pull Miss Stoner Clear and Wait for the Constables in the Morning.",
-        detail: "She is not there. But you can leave the room, and the house, and let the law take a sleeping man in his bed. It is the safe way, and the dull one.",
+        detail: "She is not there. But you can leave the room, and the house, and let the law take a sleeping man in his bed.",
         stamps: { evidence: -1, standing: -1 },
         who: "Dr Watson",
         says: "We shall be the laughing-stock of Surrey, Holmes, if we take a man in his nightcap for owning a snake. But I think that we shall be alive.",
@@ -515,7 +515,7 @@ export const caseNodes = [
         flags: ["carbStone"],
         who: "Dr Watson",
         says: "You are scratching the window-pane, Holmes. It is the Countess of Morcar's carbuncle, and you are scratching Mrs Hudson's window with it.",
-        outcome: "It cuts a clean white line through the glass without effort. You lay it down on the table and look at it for a long minute. It is a large, pure, blue stone, and you can see in it, quite plainly, the entire history of a crime that is not yet a crime. 'It is a nice little case,' you say. 'There are four people in it, and none of them is a villain.'",
+        outcome: "It cuts a clean white line through the glass without effort. You lay it down on the table and look at it for a long minute. It is a large blue stone, and you can see in it, quite plainly, the entire history of a crime that is not yet a crime. 'It is a nice little case,' you say. 'There are four people in it, and none of them is a villain.'",
         next: "G2",
       }),
     ],
@@ -563,7 +563,7 @@ export const caseNodes = [
     "G3",
     "CARBUNCLE",
     "Covent Garden by Gaslight",
-    "Friday 27 December 1889, nine at night. The market is shutting, and the great flaring gas-jets are being turned down one by one. At the stall of Mr Breckinridge, in the poultry row, the salesman is counting out the last of his barrow, a stout man with a pair of sporting whiskers, and on the other side of the stall, in the shadow, a small, ferrety, frightened man in a long coat is asking the same question that you have come to ask. You have heard the question put twice. It is not a thing that a man asks idly. It is: where did the Brixton geese go?",
+    "Friday 27 December 1889, nine at night. The market is shutting, and the great flaring gas-jets are being turned down one by one. At the stall of Mr Breckinridge, in the poultry row, the salesman is counting out the last of his barrow, a stout man with a pair of sporting whiskers, and on the other side of the stall, in the shadow, a small, frightened man in a brown overcoat is asking the same question that you have come to ask. You have heard the question put twice. It is not a thing that a man asks idly. It is: where did the Brixton geese go?",
     [
       opt({
         label: "Bet the Salesman That He Is Wrong About His Geese.",
@@ -588,7 +588,7 @@ export const caseNodes = [
       }),
       opt({
         label: "Ask Plainly and Pay for the Answer.",
-        detail: "A direct question and a sovereign. It is the simplest way and the dearest.",
+        detail: "A direct question and a sovereign. It is the simplest way, and it costs the most.",
         stamps: { evidence: 1, hours: -1 },
         flags: ["carbPaid"],
         who: "Mr Breckinridge",
@@ -719,7 +719,7 @@ export const caseEndings = [
     "The Whistle Missed",
     "failure",
     "SECOND DEATH AT STOKE MORAN: A GUEST OF THE HOUSE",
-    "You were a half-second late, and a half-second is all that the thing requires. By the time the lantern is lit, the damage has been done. Nobody will ever know what you intended, or why a famous detective was in the bed, or why a doctor lay across the window-sill with his hands upon his face. The inquest is open for a week. Dr Roylott gives evidence in a soft, grave, grieving voice, and the coroner thanks him for his courage. You are not at all sure that you will ever be asked to take a country case again.",
+    "You were a half-second late, and a half-second is all that the thing requires. By the time the lantern is lit, the damage has been done. Nobody will ever know what you intended, or why a famous detective was in the bed, or why a doctor lay across the window-sill with his hands upon his face. The inquest is open for a week. Dr Roylott gives evidence in a soft, grieving voice, and the coroner thanks him for his courage. You are not at all sure that you will ever be asked to take a country case again.",
     [
       [flag("bandWarned"), "THE WHISTLE MISSED: HE WAS WAITING", "You told him that you were coming, and he waited. It is the oldest mistake in the world, and you made it with your eyes open. The Doctor gives his evidence in a soft, grave voice, and the coroner thanks him, and the house of Stoke Moran closes its doors upon you for good."],
     ],
@@ -752,7 +752,7 @@ export const caseEndings = [
     "HOTEL ATTENDANT COMMITTED FOR TRIAL: THE MORCAR JEWEL RECOVERED",
     "James Ryder is committed for trial at the Old Bailey in February, and pleads guilty, and is given seven years. The plumber is released with the apologies of the Yard. The stone goes back to the Countess, who sends you a note of thanks in a hand like a bundle of wires. It is the correct result, and the law is satisfied; but you notice that Watson, at breakfast, is a little quiet, and that the sixth of the January newspapers is open at a column you have not read.",
     [
-      [flag("carbFollow"), "THE LAW TAKES ITS COURSE: THE FERRET IN HENRIETTA STREET", "Ryder is committed in February, and pleads guilty, and goes down for seven years. You do not often think of him. But sometimes, in a crowd at a street corner, you see a thin, frightened man in a long coat, and your arm closes round a thing that is not there."],
+      [flag("carbFollow"), "THE LAW TAKES ITS COURSE: THE FERRET IN HENRIETTA STREET", "Ryder is committed in February, and pleads guilty, and goes down for seven years. You do not often think of him. But sometimes, in a crowd at a street corner, you see a thin, frightened man in a brown overcoat, and your arm closes round a thing that is not there."],
     ],
   ),
   end(

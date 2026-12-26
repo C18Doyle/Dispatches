@@ -49,7 +49,7 @@ export const mycroft = [
     "M2",
     B,
     "Whitehall Wires",
-    "Saturday, late afternoon. Whitehall in the dusk is a long, grey, hurrying street of lamps and clerks and shuttered windows, and behind every one of them a man is waiting to be told that something is not his department. Mycroft has given you a list of three doors. Behind the first is the Home Secretary's private secretary, who can sign a warrant that no magistrate may question. Behind the second is the Telegraph, which has the Professor's cables in a drawer. Behind the third is the Treasury, which can close an account with a single minute. You have time for one tonight.",
+    "Saturday, late afternoon. Whitehall in the dusk is a long, grey street of lamps and clerks and shuttered windows, and behind every one of them a man is waiting to be told that something is not his department. Mycroft has given you a list of three doors. Behind the first is the Home Secretary's private secretary, who can sign a warrant that no magistrate may question. Behind the second is the Telegraph, which has the Professor's cables in a drawer. Behind the third is the Treasury, which can close an account with a single minute. You have time for one tonight.",
     [
       opt({
         label: "Obtain the Home Secretary's Warrant.",
@@ -70,11 +70,11 @@ export const mycroft = [
           p: 0.5,
           scale: ["nerve", 0.04, 0.25, 0.85],
           ok: {
-            text: "By midnight you have the first key, and by four in the morning you have the second, and by dawn you can read a month of the Professor's private correspondence like a Sunday paper. It is cold, courteous, exact and very nearly illegible with malice. You have never in your life been so tired, and so pleased.",
+            text: "By midnight you have the first key, and by four in the morning you have the second, and by dawn you can read a month of the Professor's private correspondence like a Sunday paper. It is cold, courteous, exact and very nearly illegible with malice. You are as tired as you have ever been, and as pleased.",
             stamps: { evidence: 3, nerve: -1 },
           },
           bad: {
-            text: "You work all night, and the cipher does not give. At six the young man falls asleep on the table, and you rise with a headache like a hammer and a long, slow, ugly sense of having wasted the Government's time. It is a very small failure. It does not feel small.",
+            text: "You work all night, and the cipher does not give. At six the young man falls asleep on the table, and you rise with a headache like a hammer and a slow, ugly sense of having wasted the Government's time. It is a very small failure. It does not feel small.",
             stamps: { nerve: -3 },
           },
         },
@@ -96,7 +96,7 @@ export const mycroft = [
     "M3",
     B,
     "The Second Ledger",
-    "Sunday 26 April. Mycroft takes you down a stone stair in the old part of the building, past three locked doors and a sleeping commissionaire, and into a small bare room with a deal table and a green-shaded lamp. On the table lies a book. It is not the Professor's grey ledger. It is a smaller, older, tattier volume in black American cloth, taken in a raid on a Hatton Garden jeweller six years ago and never returned to the Yard. 'It was meant,' says Mycroft, 'to be burned.' He does not say who decided that it should not be.",
+    "Sunday 26 April. Mycroft takes you down a stone stair in the old part of the building, past three locked doors and a sleeping commissionaire, and into a small bare room with a deal table and a green-shaded lamp. On the table lies a book. It is not the Professor's grey ledger. It is an older, tattier volume in black American cloth, taken in a raid on a Hatton Garden jeweller six years ago and never returned to the Yard. 'It was meant,' says Mycroft, 'to be burned.' He does not say who decided that it should not be.",
     [
       opt({
         label: "Read It All.",
@@ -136,7 +136,7 @@ export const mycroft = [
     "M4",
     B,
     "Special Branch",
-    "Monday 27 April. Superintendent Greaves of Special Branch is a heavy, courteous, silent man with a grey moustache and the dull eye of one who has spent twenty years watching people who did not know they were watched. He sits in the corner of a bare room in Great Scotland Yard with a roll of paper on his knee, and he has thirty men. They are not policemen, quite; they do not wear uniforms, and they do not arrest anyone who is not on a list. He wishes to know, with great politeness, what you would like them to do. He would also like it understood that he does not ask why.",
+    "Monday 27 April. Superintendent Greaves of Special Branch is a heavy, silent man with a grey moustache and the dull eye of one who has spent twenty years watching people who did not know they were watched. He sits in the corner of a bare room in Great Scotland Yard with a roll of paper on his knee, and he has thirty men. They are not policemen, quite; they do not wear uniforms, and they do not arrest anyone who is not on a list. He wishes to know, with great politeness, what you would like them to do. He would also like it understood that he does not ask why.",
     [
       opt({
         label: "Strike the Professor's Own House With Special Branch.",
@@ -152,7 +152,7 @@ export const mycroft = [
             flags: ["specialBranch"],
           },
           bad: {
-            text: "The house is empty, and has been for three days, and the papers with it. Greaves's men stand about in the dawn with a faintly embarrassed air. It is a perfect, silent, professional failure. It is also, the Professor will see at once, the work of the Government rather than the Yard, and he will know precisely who is behind it.",
+            text: "The house is empty, and has been for three days, and the papers with it. Greaves's men stand about in the dawn with a faintly embarrassed air. It is a silent failure. It is also, the Professor will see at once, the work of the Government rather than the Yard, and he will know precisely who is behind it.",
             stamps: { evidence: -1, nerve: -1 },
           },
         },
@@ -160,7 +160,7 @@ export const mycroft = [
       }),
       opt({
         label: "Hold Greaves's Men in Reserve.",
-        detail: "A man in reserve is a man who can be used when it matters. It is slower, and it is wiser.",
+        detail: "Men held back can be used when it matters. It is slower, and it is wiser.",
         stamps: { nerve: 1 },
         axis: { trustMycroft: 1 },
         who: "Superintendent Greaves",
@@ -175,7 +175,7 @@ export const mycroft = [
         axis: { heart: 1 },
         who: "Superintendent Greaves",
         says: "I think, Mr Holmes, that he's the only man in England who was ever quite sure of himself. It's what makes him dangerous. It's also what'll hang him, if anything does.",
-        outcome: "Greaves talks for an hour, flatly, in a voice like a man reading an inventory. He has been following the Professor's people for six years, and has never been allowed to touch them. He has a drawer of names and a drawer of dates and a short, dry, unforgiving verdict on every one. When he has finished he asks whether he has been of any use. He has been of the greatest.",
+        outcome: "Greaves talks for an hour, flatly, in a voice like a man reading an inventory. He has been following the Professor's people for six years, and has never been allowed to touch them. He has a drawer of names and a drawer of dates and a short verdict on every one. When he has finished he asks whether he has been of any use. He has been of the greatest.",
         next: "M5",
       }),
     ],
@@ -185,7 +185,7 @@ export const mycroft = [
     "M5",
     B,
     "A Minister's Visit",
-    "Tuesday 28 April. He comes in a closed carriage, at nine in the evening, and refuses to give his name to Mrs Hudson, who nevertheless knows it. Lord Harcastle is an Under-Secretary of State, a tall, fair, handsome man of fifty with the weary courteous manner of a man who has never been refused anything, and he is plainly frightened. He sits on the edge of your sofa and turns his hat in his hands. He has heard, he says, that there is a book. He has heard that it contains a name. He has come, as a gentleman, to ask whether anything might be done.",
+    "Tuesday 28 April. He comes in a closed carriage, at nine in the evening, and refuses to give his name to Mrs Hudson, who nevertheless knows it. Lord Harcastle is an Under-Secretary of State, a tall, fair man of fifty with the weary courteous manner of a man who has never been refused anything, and he is plainly frightened. He sits on the edge of your sofa and turns his hat in his hands. He has heard, he says, that there is a book. He has heard that it contains a name. He has come, as a gentleman, to ask whether anything might be done.",
     [
       opt({
         label: "Take What He Knows as a Source, and Spare Him.",
@@ -204,13 +204,13 @@ export const mycroft = [
         stamps: { standing: 1, nerve: -1 },
         axis: { heart: 1 },
         who: "Lord Harcastle",
-        says: "You are very hard, Mr Holmes. I had been told that you were a man of reason. I see that I was misinformed. You are a man of principle, and it is a much more uncomfortable thing.",
+        says: "You are very hard, Mr Holmes. I had been told that you were a man of reason. I see that I was misinformed. You are a man of principle, which is much less comfortable.",
         outcome: "He rises, and puts on his hat, and says that he will think about it. He resigns on Thursday, on the ground of ill-health, and goes to his estate in the north. The newspapers say that it is a pity. You do not. You find, to your surprise, that you do not feel better, only cleaner.",
         next: "M6",
       }),
       opt({
         label: "Hold It Over Him and Take What He Can Give.",
-        detail: "A man who owes you is a useful man. You will not use it often. You will know that you can.",
+        detail: "He will owe you, and that is useful. You will not use it often. You will know that you can.",
         stamps: { evidence: 1, nerve: 1 },
         flags: ["ministerHeld"],
         axis: { heart: -2 },
@@ -227,7 +227,7 @@ export const mycroft = [
     "M6",
     B,
     "The Bank's Quiet Room",
-    "Wednesday 29 April. The Chief Cashier of the Bank of England receives you in a quiet, panelled room with a green carpet, a coal fire and a clock that ticks like a gentleman clearing his throat. He is a small, neat, grey man who has sat in the same chair for thirty years. He has received the Treasury's minute. He would like, he says, to ask what the Government wishes him to do about the Professor's money, which is large, elaborate, and, in his considered opinion, not entirely creditable.",
+    "Wednesday 29 April. The Chief Cashier of the Bank of England receives you in a quiet, panelled room with a green carpet, a coal fire and a clock that ticks like a gentleman clearing his throat. He is a small, neat man who has sat in the same chair for thirty years. He has received the Treasury's minute. He would like, he says, to ask what the Government wishes him to do about the Professor's money, which is large, elaborate, and, in his considered opinion, not entirely creditable.",
     [
       opt({
         label: "Freeze Every Account at Once.",
@@ -235,7 +235,7 @@ export const mycroft = [
         stamps: { evidence: 2, standing: 1 },
         who: "The Chief Cashier",
         says: "Every account, sir? Very good. It will be done by noon. I should add that in thirty years I have never been asked to do so much harm with so little noise.",
-        outcome: "At noon the Professor's bankers are told, one by one, that their drafts will not be honoured, and by two o'clock the City has heard of it. By four there are seventeen men in London who have not been paid, and who do not know why. The Chief Cashier smiles, for the first time, a small, pleased, dry smile, as of a man who has hit the nail.",
+        outcome: "At noon the Professor's bankers are told, one by one, that their drafts will not be honoured, and by two o'clock the City has heard of it. By four there are seventeen men in London who have not been paid, and who do not know why. The Chief Cashier smiles, a small, dry smile, as of a man who has hit the nail.",
         next: "M7",
       }),
       opt({
@@ -254,7 +254,7 @@ export const mycroft = [
         axis: { heart: 1 },
         who: "The Chief Cashier",
         says: "A very proper view, Mr Holmes. I shall do nothing at all. It is a thing I am very good at, and I assure you that it is a much more difficult thing than it looks.",
-        outcome: "The Chief Cashier shakes your hand with a gentle, dry, delighted grip. The money stays where it is. In the weeks to come it is the subject of three lawsuits and an inquiry, and the Professor's men are paid in the interim. It is a scrupulous decision, and a slow one, and you cannot quite make yourself believe it is the right one.",
+        outcome: "The Chief Cashier shakes your hand with a dry grip. The money stays where it is. In the weeks to come it is the subject of three lawsuits and an inquiry, and the Professor's men are paid in the interim. It is a scrupulous decision, and a slow one, and you cannot quite make yourself believe it is the right one.",
         next: "M7",
       }),
     ],
@@ -264,7 +264,7 @@ export const mycroft = [
     "M7",
     B,
     "Terms From the Other Side",
-    "Thursday 30 April. The solicitor comes to the Diogenes Club, which is itself a breach of every rule of the place, and is received by Mycroft in the Strangers' Room with a face as blank as a plate. He is a quiet, pleasant, elderly man named Thorne, who acts for a client who does not give his name. He has a document. It offers, in the most correct and dignified language, to surrender the original of the second ledger and every other paper in the Professor's possession, to leave England within the week, and never to return, in return for an assurance that no proceedings will be taken. Mycroft looks at you. He is, you realise, very much inclined to accept.",
+    "Thursday 30 April. The solicitor comes to the Diogenes Club, which is itself a breach of every rule of the place, and is received by Mycroft in the Strangers' Room with a face as blank as a plate. He is a pleasant, elderly man named Thorne, who acts for a client who does not give his name. He has a document. It offers, in the most correct and dignified language, to surrender the original of the second ledger and every other paper in the Professor's possession, to leave England within the week, and never to return, in return for an assurance that no proceedings will be taken. Mycroft looks at you. He is, you realise, very much inclined to accept.",
     [
       opt({
         label: "Back Your Brother: Accept the Immunity.",
@@ -296,7 +296,7 @@ export const mycroft = [
           p: 0.35,
           scale: ["evidence", 0.04, 0.15, 0.7],
           ok: {
-            text: "The reply comes back by midnight, in a very small, very neat, very cold hand: 'Agreed, on one condition. That Mr Sherlock Holmes shall conduct the prosecution himself.' It is the most arrogant paper you have ever read, and you find that you are smiling. You accept it at once, before you can think.",
+            text: "The reply comes back by midnight, in a small, cold hand: 'Agreed, on one condition. That Mr Sherlock Holmes shall conduct the prosecution himself.' It is the most arrogant paper you have ever read, and you find that you are smiling. You accept it at once, before you can think.",
             stamps: { evidence: 2, standing: 2 },
             flags: ["lawClause"],
           },
@@ -323,7 +323,7 @@ export const mycroft = [
         stamps: { standing: 1 },
         who: "The Prime Minister",
         says: "We should be very glad to have you, Mr Holmes. I will not say that we shall always agree. I will say that I have never yet been bored in the presence of a man who disagrees with me intelligently.",
-        outcome: "The commission is drawn up on the spot, by a clerk who has evidently done this before. It is a single sheet. It is entirely vague. It says that a Mr Sherlock Holmes of 221B Baker Street is to be given every assistance in the discharge of certain duties of a confidential nature, and it is signed at the foot by three persons, of whom one is your brother. You do not look at him as you sign.",
+        outcome: "The commission is drawn up on the spot, by a clerk who has evidently done this before. It is a single sheet, and entirely vague. It says that a Mr Sherlock Holmes of 221B Baker Street is to be given every assistance in the discharge of certain duties of a confidential nature, and it is signed at the foot by three persons, of whom one is your brother. You do not look at him as you sign.",
         next: "ENDING_HER_MAJESTYS_SERVICE",
       }),
       opt({

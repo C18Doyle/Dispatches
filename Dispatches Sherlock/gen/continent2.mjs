@@ -10,7 +10,7 @@ export const continent2 = [
     "C4B",
     B,
     "Letters at the Poste Restante",
-    "Tuesday 28 April. The poste restante at Brussels is a high, bare, echoing hall with a wooden counter and a clerk who regards the whole of mankind with a mild contempt. There are three letters for 'Mr Henri Dubois'. The first is in a square, honest, policeman's hand, and is four pages long. The second is in pencil, on the back of a handbill, with a great many capital letters. The third is a single sheet of heavy Foreign Office paper, folded very small, and it is the one you do not at once open. You have time to answer one of them before the afternoon train.",
+    "Tuesday 28 April. The poste restante at Brussels is a high, bare hall with a wooden counter and a clerk who regards the whole of mankind with a mild contempt. There are three letters for 'Mr Henri Dubois'. The first is in a square, honest, policeman's hand, and is four pages long. The second is in pencil, on the back of a handbill, with a great many capital letters. The third is a single sheet of heavy Foreign Office paper, folded very small, and it is the one you do not at once open. You have time to answer one of them before the afternoon train.",
     [
       opt({
         label: "Answer Lestrade at Length.",
@@ -39,7 +39,7 @@ export const continent2 = [
         axis: { company: -1 },
         who: "The clerk",
         says: "Monsieur wishes to burn his letters? Certainly. There is a stove behind the counter. Many gentlemen do. It is very instructive, the things a man will not keep.",
-        outcome: "The clerk hands you the poker without a word. The three letters burn with a small, clean, yellow light, the Foreign Office paper last of all, and you read the first line of it as it curls. It says: 'He has taken a special. M.' You stand a moment with the poker in your hand. It is not very much to have read, and it is a good deal more than you wished to know.",
+        outcome: "The clerk hands you the poker without a word. The three letters burn with a small yellow light, the Foreign Office paper last of all, and you read the first line of it as it curls. It says: 'He has taken a special. M.' You stand a moment with the poker in your hand. It is not very much to have read, and it is a good deal more than you wished to know.",
         next: "C5",
       }),
     ],
@@ -100,7 +100,7 @@ export const continent2 = [
     "C6B",
     B,
     "The Steamer on the Lake of Thun",
-    "Saturday 2 May. The little steamer goes up the lake in the thin spring sunshine, with a ripple of white at her bow and a smell of coal-smoke and fresh water. The snow-peaks stand about the lake like a company of old men at a funeral, and the passengers lean on the rail and say 'ach' and 'oh' and 'ravishing'. For two hours, for the first time since January, nobody is following you. Watson sits on a coil of rope, with his hat tilted over his eyes, and says nothing, and it is the best thing that has happened in three months.",
+    "Saturday 2 May. The little steamer goes up the lake in the thin spring sunshine, with a ripple of white at her bow and a smell of coal-smoke and fresh water. The snow-peaks stand about the lake like a company of old men at a funeral, and the passengers lean on the rail and say 'ach' and 'oh' and 'ravishing'. For two hours nobody is following you. Watson sits on a coil of rope, with his hat tilted over his eyes, and says nothing, and it is the best thing that has happened in three months.",
     [
       opt({
         label: "Tell Him What You Intend if It Comes to the End.",
@@ -176,7 +176,7 @@ export const continent2 = [
       }),
       opt({
         label: "Rest. You Will Need Every Ounce of It Tomorrow.",
-        detail: "A man who goes to a struggle already tired has half lost it. You have not slept properly since Geneva.",
+        detail: "You are already tired, and tomorrow will be a struggle. You have not slept properly since Geneva.",
         stamps: { nerve: 2 },
         who: "Dr Watson",
         says: "Good, Holmes. I shall sit by the window with my book, and when you start to talk in your sleep I shall make a note. Go on, now.",
@@ -206,7 +206,7 @@ export const continent2 = [
     [
       opt({
         label: "Tell No One. Let the World Think It True.",
-        detail: "A man who is dead is hard to hunt. Every friend you tell is a friend who might be made to speak.",
+        detail: "While the world thinks you dead, nobody hunts you. Every friend you tell is a friend who might be made to speak.",
         stamps: { nerve: -1 },
         flags: ["tellNoOne"],
         axis: { heart: -2, company: -2 },
@@ -217,7 +217,7 @@ export const continent2 = [
       }),
       opt({
         label: "Write to Your Brother, and to Him Alone.",
-        detail: "Mycroft keeps secrets as a cellar keeps wine. He will send money, and he will tell no one. It is a measured sort of trust.",
+        detail: "Mycroft keeps secrets as a cellar keeps wine. He will send money, and he will tell no one.",
         stamps: { standing: 1 },
         flags: ["mycroftKnows"],
         axis: { trustMycroft: 2 },
@@ -230,7 +230,7 @@ export const continent2 = [
         label: "Write to Watson and Risk the Colonel Seeing It.",
         detail: "He has been sitting in a dark room, mourning you. A single line would give him back the world. It might also give the Colonel your address.",
         who: "Dr Watson",
-        says: "I have your note, Holmes. I have read it fourteen times. I do not care who is watching me. I should only like you to know that I have never in my life been so glad of a piece of paper.",
+        says: "I have your note, Holmes. I have read it fourteen times. I do not care who is watching me. I should only like you to know that I have never been so glad of a piece of paper.",
         roll: {
           p: 0.5,
           scale: ["nerve", 0.03, 0.3, 0.8],
@@ -260,7 +260,7 @@ export const continent2 = [
     [
       opt({
         label: "Study With the Lamas and Learn to Sit Still.",
-        detail: "A man who can do nothing for an hour can do a great deal more than he could. It is a hard school.",
+        detail: "The lamas can teach you to do nothing for an hour, which you have never managed. It is a hard school.",
         stamps: { nerve: 3 },
         axis: { heart: 1 },
         who: "The old lama",
@@ -296,7 +296,7 @@ export const continent2 = [
     "H3",
     H,
     "The Coal-Tar Laboratory",
-    "1893. The laboratory at Montpellier is a long white room with a high ceiling and a row of north windows, and it smells of benzene, hot glass and good cigars. You have been at work there for eight months on the derivatives of coal-tar, under a name that nobody has asked about. It is, you suppose, the happiest period of your life, and you are aware of it as one is aware of a held breath. A letter reaches you in the autumn, forwarded by your brother, in his hand, with four lines. A grievous loss has fallen on Watson. He is not well. He is very much alone.",
+    "1893. The laboratory at Montpellier is a long white room with a high ceiling and a row of north windows, and it smells of benzene, hot glass and good cigars. You have been at work there for eight months on the derivatives of coal-tar, under a name that nobody has asked about. It is, you suppose, the happiest period of your life, and you know that it cannot last. A letter reaches you in the autumn, forwarded by your brother, in his hand, with four lines. A grievous loss has fallen on Watson. He is not well. He is very much alone.",
     [
       opt({
         label: "Go to Him at Once, Whatever It Costs.",
@@ -326,7 +326,7 @@ export const continent2 = [
         axis: { heart: -2, company: -1 },
         who: "Your own conscience",
         says: "You have always preferred the sum to the answer, and the answer to the man. It has been a long time since I thought it a virtue.",
-        outcome: "You stay, and you work, and in the spring the monograph is finished. It is a very good piece of research, and it will never carry your name. You have it bound in morocco and put on a shelf. When you look at it, there is, in the corner of your mind, a small, bright, accusing light.",
+        outcome: "You stay, and you work, and in the spring the monograph is finished. It is a very good piece of research, and it will never carry your name. You have it bound in morocco and put on a shelf. When you look at it, there is, in the corner of your mind, a small, bright light.",
         next: "H4",
       }),
     ],

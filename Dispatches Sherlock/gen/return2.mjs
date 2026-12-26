@@ -9,7 +9,7 @@ export const returnYard = [
     "E6",
     "RETURN",
     "Lestrade at the Yard",
-    "Wednesday 4 April 1894, nine in the morning. Scotland Yard has not changed in three years: the same cold stair, the same smell of wet umbrellas, the same sergeant who looks through you when you are not in uniform. Lestrade's door is at the end of the second passage. He is at his desk with a pipe that has gone out and the Adair papers in three untidy heaps in front of him. He has aged. He is a good, dogged, honest officer, and the one man at the Yard who ever admitted that you were of use. You must decide what he is to be told.",
+    "Wednesday 4 April 1894, nine in the morning. Scotland Yard has not changed in three years: the same cold stair, the same smell of wet umbrellas, the same sergeant who looks through you when you are not in uniform. Lestrade's door is at the end of the second passage. He is at his desk with a pipe that has gone out and the Adair papers in three untidy heaps in front of him. He has aged. He is a dogged, honest officer, and the one man at the Yard who ever admitted that you were of use. You must decide what he is to be told.",
     [
       opt({
         label: "Tell Him Who You Are and Ask for His Help.",
@@ -186,7 +186,7 @@ export const returnStreet = [
         label: "Send for the Whole Lot and Pay Them.",
         detail: "Ten pairs of eyes will see more of London than any detective, and they will tell nobody for a shilling a day. You must expect that the Colonel will be spoken of, a little, in the public houses.",
         stamps: { hands: 2 },
-        cost: 2,
+        cost: 5,
         flags: ["retBoys"],
         axis: { trustWiggins: 1 },
         who: "Wiggins",
@@ -236,7 +236,7 @@ export const returnStreet = [
       }),
       opt({
         label: "Count the Men Who Watch Your Own House.",
-        detail: "Anyone who is watching a house is himself watched by the boys who have nothing to do. Count them, and see when they change.",
+        detail: "The street boys see everyone who watches a house. Count them, and see when they change.",
         stamps: { evidence: 1, wires: 1 },
         flags: ["retWatchers"],
         who: "Wiggins",
@@ -248,7 +248,7 @@ export const returnStreet = [
         label: "Take a Room Across the Street and Watch for a Day.",
         detail: "A room has a view, and a view has a use. You will be seen from nowhere, and you will see the whole of the house.",
         stamps: { evidence: 1, hours: -1 },
-        cost: 3,
+        cost: 4,
         flags: ["retFront"],
         who: "Your own notebook",
         says: "A first-floor room over a bootmaker's, with a blind. From it I can see the corner, the pillar-box, the gate and the whole of Camden House. At six, a lamp is lit in the empty house, for a minute, and put out.",
@@ -291,7 +291,7 @@ export const returnStreet = [
         flags: ["retParkerFollowed"],
         who: "Wiggins",
         says: "He went to a house in Conduit Street, sir, and a gentleman let him in with his own key. Number twelve, the third bell. The gentleman had a moustache like a hedge.",
-        outcome: "He is back at ten with a face full of satisfaction, and a pencil-note in a hand that is better than you expected. The Colonel lives on the second floor. He has a cab at the door by nine, and a long, narrow, leather case that is never left in the hall.",
+        outcome: "He is back at ten with a face full of satisfaction, and a pencil-note in a hand that is better than you expected. The Colonel lives on the second floor. He has a cab at the door by nine, and a long leather case that is never left in the hall.",
         next: "E13",
       }),
       opt({
@@ -315,6 +315,7 @@ export const returnStreet = [
       opt({
         label: "Have the Boys Watch His Door Through Saturday.",
         detail: "A creature of habit does the same thing every night, and does it on Saturday. The boys will tell you when he goes out, and how.",
+        cost: 2,
         stamps: { evidence: 1, hands: -1 },
         flags: ["retRoutine"],
         who: "Wiggins",
@@ -325,6 +326,7 @@ export const returnStreet = [
       opt({
         label: "Look in at His Window as a Lamplighter.",
         detail: "A man's rooms say more than his habits. A lamplighter with a ladder is a thing that nobody sees, and that everybody lets pass.",
+        cost: 2,
         who: "Your own notebook",
         says: "Two rooms and a dressing-room, a stand of rifles, a rack of tiger-skins, a long case with a brass lock. A shelf of Indian books. The man is as tidy as a prayer.",
         roll: {
@@ -387,7 +389,7 @@ export const returnQuiet = [
       }),
       opt({
         label: "Cross-Question Mycroft's Clerk on Whom He Has Seen in Pall Mall.",
-        detail: "A clerk who watches the pavement sees more than a spy. He will have noticed who is on it day after day, and who is not.",
+        detail: "Mycroft's clerk has watched the pavement for years. He will have noticed who is on it day after day, and who is not.",
         stamps: { wires: 1 },
         flags: ["retClerk"],
         who: "Mycroft Holmes",
@@ -406,6 +408,7 @@ export const returnQuiet = [
       opt({
         label: "Find Von Herder's Old Workshop in Soho.",
         detail: "A blind man leaves his work behind, and a workshop has a ledger. It is a dingy street, and the man is dead, but his daughter is not.",
+        cost: 3,
         who: "Von Herder's daughter",
         says: "My father made it for a gentleman who had no name, mein Herr, and a second one, for the same. I have the drawing. I did not know that there had been a second.",
         roll: {
@@ -448,7 +451,7 @@ export const returnQuiet = [
     "E16",
     "RETURN",
     "The Anglo-Indian Club",
-    "Thursday 5 April 1894, the afternoon. The Anglo-Indian Club is a long, high, cool room in St James's Street, full of leather chairs and elderly officers and the smell of old tobacco. You have come as a retired army surgeon, with a limp, a stethoscope in your coat-pocket and a very large moustache that does not belong to you. At the far window two white-whiskered gentlemen are quarrelling, in a low voice, about the Afghan campaign. The Colonel's name has been mentioned twice since you sat down. Nobody has yet mentioned the cards.",
+    "Thursday 5 April 1894, the afternoon. The Anglo-Indian Club is a high, cool room in St James's Street, full of leather chairs and elderly officers and the smell of old tobacco. You have come as a retired army surgeon, with a limp, a stethoscope in your coat-pocket and a very large moustache that does not belong to you. At the far window two white-whiskered gentlemen are quarrelling, in a low voice, about the Afghan campaign. The Colonel's name has been mentioned twice since you sat down. Nobody has yet mentioned the cards.",
     [
       opt({
         label: "Dine with Them and Draw Out the Tiger Stories.",
@@ -495,7 +498,7 @@ export const returnQuiet = [
         flags: ["retBustReady"],
         who: "Mrs Hudson",
         says: "It's the very image of you, Mr Holmes, and I don't like it. I'll do as you say, but I'll have it covered when I dust.",
-        outcome: "You turn the head to the lamp, and look at the chin, and the ears, and the long, thin, humorous mouth. Monsieur Meunier has worked from a photograph, a silhouette and your brother's complaints, and he has done well. You put a dressing-gown round the shoulders. The effect is unpleasantly good.",
+        outcome: "You turn the head to the lamp, and look at the chin, and the ears, and the thin, humorous mouth. Monsieur Meunier has worked from a photograph, a silhouette and your brother's complaints, and he has done well. You put a dressing-gown round the shoulders. The effect is unpleasantly good.",
         next: "E18",
       }),
       opt({
@@ -506,7 +509,7 @@ export const returnQuiet = [
         flags: ["retBust"],
         who: "Your own notebook",
         says: "A plaster head, a wig of Mrs Hudson's, and a nose that is not at all right. By lamplight, from the opposite side of the street, it is not worse than I deserve.",
-        outcome: "It takes you till three. By then the kitchen is full of plaster and candle-ends, and Mrs Hudson has made four pots of tea and said nothing at all. At last the thing looks back at you with a faint, blind, sarcastic expression, and you find, to your annoyance, that it is rather like.",
+        outcome: "It takes you till three. By then the kitchen is full of plaster and candle-ends, and Mrs Hudson has made four pots of tea and said nothing at all. At last the thing looks back at you with a faint, sarcastic expression, and you find, to your annoyance, that it is rather like.",
         next: "E18",
       }),
       opt({

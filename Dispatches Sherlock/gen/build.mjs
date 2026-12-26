@@ -124,7 +124,7 @@ retarget("C7", "C8", "C7B");
   const o = optionBy("C10", "Go Down the Cliff in the Dark");
   o.roll.success.nextNodeId = "H1";
   o.nextNodeId = "H1";
-  o.detail = "A ledge, a ledge, and another. You know it from a hundred yards of looking. It is the only way to live, and the long way round.";
+  o.detail = "A ledge, a ledge, and another. You know it from a hundred yards of looking.";
   addOption(
     "C10",
     opt({
@@ -206,7 +206,7 @@ addOption(
     only: HARD,
     who: "A collector",
     says: "I shall keep it under glass, Mr Holmes, and never let it out of the house. I am told that a good detective's notes are better than a good novel. I shall be glad to put it to the test.",
-    outcome: "The collector counts out eight pounds in gold, and carries away the third volume of your case-books with the air of a man who has been given the Crown Jewels. You do not look back at the shelf. It is a short, sharp, shameful transaction, and you will make a very great effort to forget it.",
+    outcome: "The collector counts out eight pounds in gold, and carries away the third volume of your case-books with the air of a man who has been given the Crown Jewels. You do not look back at the shelf. It is a shameful transaction, and you will make a very great effort to forget it.",
     next: "10",
   }),
 );
@@ -295,7 +295,7 @@ echo("S1", flag("yardLearned"), "The cab-yard in Kentish Town is not a stranger 
 echo("S1", flag("dogcart"), "The dog-cart with the yellow wheels is on the map in red chalk, with a small neat note: 'GREEN DOOR, CAMDEN TOWN'.");
 echo("Y9B", flag("roofWatch"), "Somewhere above you a very small whistle passes from slate to slate. The boys have seen it too.");
 echo("Y9C", flag("canalOnly"), "You are standing at the canal and nowhere else. If you have read the study wrong, the whole of the night is lost.");
-echo("S8B", flag("byWater"), "The lighterman's boat is tied below the water-stairs, with its oars shipped and its lantern covered. It is a quiet way out.");
+echo("S8B", flag("byWater"), "The lighterman's boat is tied below the water-stairs, with its oars shipped and its lantern covered.");
 echo("S8B", flag("byRoof"), "You hang from a joist in the roof, with the rope round your wrist and the whole of the floor beneath you.");
 echo("S8B", flag("openQuay"), "You came by the front, with a lantern. Everyone in the building knows it.");
 echo("C6", flag("strangerShaken"), "The man in the green hat is somewhere behind you on the line. You wonder how much he told, and to whom.");
@@ -324,7 +324,7 @@ echo("Y9", flag("adlerBait"), "There is a cheque, somewhere in a bank in Lombard
 echo("M7", flag("knowsDeparture"), "On Tuesday a ship called the Teutonic will leave Southampton, with a gentleman aboard under another name. You know, because he told you himself, in a mild voice, in your brother's club.");
 echo("M7", flag("mycroftAlone"), "Mycroft has been alone with the solicitor since the morning, and it shows: he is paler than usual, and a little more precise.");
 echo("M8", flag("cipherBroken"), "In your breast-pocket is a key that fits four hundred and nine locks. It weighs nothing at all.");
-echo("11", flag("dsPriest"), "A priest's black hangs on the door of the back bedroom, and there is a faint, rather holy smell of camphor.");
+echo("11", flag("dsPriest"), "A priest's black hangs on the door of the back bedroom, and there is a faint, holy smell of camphor.");
 echo("11", flag("dsSailor"), "A pea-jacket hangs on the door, and a beard lies on the washstand, looking dead.");
 echo("11", flag("dsClerk"), "A bowler sits on the hall table, and a clerk's coat hangs by it, with chalk on the cuffs.");
 echo("MX1", flag("lawClause"), "You carry into the cable room a clause that you would not give up, and Mr Fenn, who has not seen one before, looks at it with great respect.");
@@ -397,9 +397,9 @@ const extraInterludes = [
 extraInterludes.push(
   {
     id: "CRISIS_HOURS",
-    source: "Bradshaw's Railway Guide",
-    headline: "THE LAST TRAIN IS GONE",
-    bodyText: "DOWN TRAINS. Victoria to Dover, 9.45 a.m., 12.30 p.m., 4.15 p.m. Passengers are requested to observe that the last connection of the day leaves at a quarter past four, and that no train is held for any person whatever.\n\nThere was always one more thing to do. You did it, and then another, and by the time you looked up the afternoon had gone. Whatever you are late for, you are late for it now.",
+    source: "Your Own Notebook",
+    headline: "TOO LATE, AGAIN",
+    bodyText: "Called at ten: he had gone at nine. Called at four: the office shut at three. Wired at six: the answer came at eight, and the thing was done by seven.\n\nThere was always one more thing to do. You did it, and then another, and by the time you looked up the afternoon had gone. Whatever you are late for, you are late for it now.",
     kind: "crisis",
   },
   {
@@ -428,7 +428,7 @@ const strandEnding = {
   headline: "THE GREAT DETECTIVE OUT OF MEANS: THE PROFESSOR UNTOUCHED",
   text: "It is not one thing but the three that hold a campaign up, and you have let one of them go. The Professor has not beaten you. He has merely outlasted you, as a tide outlasts a man with a spade.",
   variants: [
-    { when: { resource: "hours", op: "<=", value: -8 }, headline: "TOO LATE: THE MONDAY COMES AND GOES", text: "There was always one more thing to do, and you did it, and then another, and by the time the last of them was done the thing it was for had already happened. The raids go off without you, or the train leaves, or the page is turned by someone else's hand. You were never wrong about anything. You were merely late for all of it, and the Professor, who has never in his life been in a hurry, has been waiting for exactly that." },
+    { when: { resource: "hours", op: "<=", value: -8 }, headline: "TOO LATE: THE MONDAY COMES AND GOES", text: "There was always one more thing to do, and you did it, and then another, and by the time the last of them was done the thing it was for had already happened. The raids go off without you, or the train leaves, or the page is turned by someone else's hand. You were never wrong about anything. You were merely late for all of it, and the Professor, who is never in a hurry, has been waiting for exactly that." },
     { when: { resource: "hands", op: "<=", value: -8 }, headline: "AN EMPTY ROOM IN BAKER STREET", text: "At the end there is nobody left to send. Lestrade has stopped answering, the boys have been told to stay at home, Watson looks at you with a gentleness that is much worse than anger, and your brother has stopped writing. A detective is not one man. He is a system of other people's eyes and legs, and you have used them up or driven them off. You sit in a room full of the right conclusions, with no one to carry them anywhere." },
     { when: { resource: "wires", op: "<=", value: -8 }, headline: "THE LINES ARE DOWN", text: "It is a small silence at first: a telegram that is not answered, a letter that is not sent, a newspaper that does not call. Then it is a large one. You know a great deal, and nobody knows that you know it. The Professor has not so much cut your wires as made them irrelevant, and you sit in the middle of London with the answer in your head, as remote from the world as a man in a lighthouse." },
   ],
@@ -518,7 +518,7 @@ const config = {
   difficulties: {
     EASY: { showPreview: true, enforceMoney: false, startingMoney: 0, adviceEnabled: false },
     MEDIUM: { showPreview: false, enforceMoney: false, startingMoney: 0, adviceEnabled: true },
-    HARD: { showPreview: false, enforceMoney: true, startingMoney: 30, adviceEnabled: true },
+    HARD: { showPreview: false, enforceMoney: true, startingMoney: 10, adviceEnabled: true },
   },
   defaultDifficulty: "MEDIUM",
   startBranch: "WEB",
@@ -630,7 +630,7 @@ const strandLines = {
   wires: [
     "Nobody has answered a wire of ours in a day and a half. We are working in the dark, Holmes, and the world is a good deal further off than it was.",
     "I have been to the post office twice this morning and have been told nothing at all, very civilly, both times. I do not at all like it.",
-    "The newspapers have not telephoned, the clerks have not written, and the street has gone quiet. It is a poor sort of quiet.",
+    "The newspapers have not telephoned, the clerks have not written, and the street has gone quiet.",
   ],
   plenty: [
     "I must say, Holmes, that for once we are very well supplied. The boys, the wires, the hours: I do not think I have seen it so since the Jeremy affair. Do not waste it.",

@@ -55,7 +55,7 @@ export const moreNodes = [
     [
       opt({
         label: "Read the Chalk Marks on the Bollards.",
-        detail: "Three crosses and a bar, on every post from the stairs to the gate. It is not a child's game. It is the way that a thing is laid out in the dark.",
+        detail: "Three crosses and a bar, on every post from the stairs to the gate. It is not a child's game.",
         stamps: { evidence: 1 },
         flags: ["wharfMarks"],
         who: "Wiggins",
@@ -70,12 +70,12 @@ export const moreNodes = [
         flags: ["wharfOil"],
         who: "Alf",
         says: "Forty-one, Mr Holmes, and I counted twice. And the ones at the back haven't got any of them tops on. I think they've been took off. They stink something dreadful.",
-        outcome: "You do not need to count them. You smell them from the far side of the lane, a sweet, rank, greasy smell that goes into the back of the throat. There is a good deal more of it than a respectable warehouse would keep, and the casks have been moved, since Saturday, from the back of the building to the front. Somebody is not intending to leave the place as he found it. You write down forty-one, and underline it, and decide that you will need to know where the hoist-chain is.",
+        outcome: "You do not need to count them. You smell them from the far side of the lane, a sweet, greasy smell that goes into the back of the throat. There is a good deal more of it than a respectable warehouse would keep, and the casks have been moved, since Saturday, from the back of the building to the front. Somebody is not intending to leave the place as he found it. You write down forty-one, and underline it, and decide that you will need to know where the hoist-chain is.",
         next: "S8",
       }),
       opt({
         label: "Follow the Carter Who Brings the Bread.",
-        detail: "A man who brings bread to an empty warehouse every day at noon is feeding somebody. He may be feeding the man you want.",
+        detail: "Bread goes into an empty warehouse every day at noon, so somebody inside is eating it. He may be feeding the man you want.",
         who: "The carter",
         says: "Gov'nor? I just brings the bread. A gentleman pays me a shilling at the Prince of Wales in Cable Street, and he's never said what he wants it for.",
         roll: {
@@ -190,7 +190,7 @@ export const moreNodes = [
     "AC",
     "CONTINENT",
     "The Lady in Grey",
-    "Sunday 3 May, ten at night. A knock at the door of your room at the Englischer Hof, and it is not the knock of a servant. It is a short, rapid, businesslike rap, and when you open the door there is a lady in a grey travelling-dress, with a veil put back, who says that she is very sorry to disturb you and not at all sorry to have found you. You last saw her at Briony Lodge, on the day she burned a packet in a pair of tongs. She is paler, and a little thinner, and she has the air of having walked a great way in order to say a thing that she has been a long time rehearsing. It is Mrs Norton, and she has not come for the view.",
+    "Sunday 3 May, ten at night. A knock at the door of your room at the Englischer Hof, and it is not the knock of a servant. It is a short, businesslike rap, and when you open the door there is a lady in a grey travelling-dress, with a veil put back, who says that she is very sorry to disturb you and not at all sorry to have found you. You last saw her at Briony Lodge, on the day she burned a packet in a pair of tongs. She is paler, and a little thinner, and she has the air of having walked a great way in order to say a thing that she has been a long time rehearsing. It is Mrs Norton, and she has not come for the view.",
     [
       opt({
         label: "Hear Her Warning About a Message.",
@@ -252,7 +252,7 @@ export const moreNodes = [
         axis: { trustAdler: 1, heart: 1 },
         who: "Mrs Norton",
         says: "You are trying to protect me. It is rather sweet, and quite useless, but I shall do as you ask. I shall be on the Continent by Saturday, and I shall be extremely hard to find. You may tell Mr Lestrade that I am sorry to have wasted his chair.",
-        outcome: "She rises, shakes hands with the Inspector, who has never in his life shaken the hand of a lady in a Scotland Yard office and is plainly not sure what to do with his thumb, and goes out. You see her to a cab. In the doorway she turns, and says that she has a feeling that you are going to be unhappy for a little time, and that she would very much like it if you did not do it alone. Then the cab goes, and the rain.",
+        outcome: "She rises, shakes hands with the Inspector, who has never before shaken the hand of a lady in a Scotland Yard office and is plainly not sure what to do with his thumb, and goes out. You see her to a cab. In the doorway she turns, and says that she has a feeling that you are going to be unhappy for a little time, and that she would very much like it if you did not do it alone. Then the cab goes, and the rain.",
         next: "Y9",
       }),
       opt({
@@ -288,7 +288,7 @@ export const moreNodes = [
     "Y9D",
     "YARD",
     "The Chase Along the Towpath",
-    "Saturday 20 June, half past three in the morning. The net has not closed. At the last moment the tall, stooping figure on the towpath has seen the lantern on the bridge, and has turned and gone along the cut at a great pace, with his head thrust forward and his coat flying, and is already a hundred yards off. It is a black, narrow, wet night, with the towpath running between a high wall and the water, and every second that you stand here is a second in which he is further away. This is not the end. It is the last thing that you can do. Whatever you have prepared in the last two months will be needed in the next ten minutes.",
+    "Saturday 20 June, half past three in the morning. The net has not closed. At the last moment the tall, stooping figure on the towpath has seen the lantern on the bridge, and has turned and gone along the cut at a great pace, with his head thrust forward and his coat flying, and is already a hundred yards off. It is a black, wet night, with the towpath running between a high wall and the water, and every second that you stand here is a second in which he is further away. This is not the end. It is the last thing that you can do. Whatever you have prepared in the last two months will be needed in the next ten minutes.",
     [
       opt({
         label: "Send the Constables Ahead to the Lock.",
@@ -312,7 +312,7 @@ export const moreNodes = [
       }),
       opt({
         label: "Run Him Down Yourself.",
-        detail: "A hundred yards in the dark, on a wet towpath, after a man ten years older than you. It is the kind of thing that you do rather well.",
+        detail: "A hundred yards in the dark, on a wet towpath, after a man ten years older than you.",
         who: "Professor Moriarty",
         says: "You are very persistent, Mr Holmes. It is a fault in the young, and a virtue, I am told, in the dog.",
         roll: {
@@ -353,7 +353,7 @@ export const moreNodes = [
         needFlag: ["wharfOil", "Needs the oil counted on Monday"],
         who: "Alf",
         says: "The chain, Mr Holmes! The one with the hook! It's up on the roof by the winch!",
-        outcome: "You are on the gantry before you have finished the thought, and the chain parts under the third blow of the iron bar. The front of the loft goes over into the river with a long, slow, shuddering crash, and a great cloud of smoke and steam, and the fire, which had the floor in its hand a moment before, is suddenly a small, sullen thing in a corner. Wiggins has the boys out of the water-door before you have taken a second breath. When the Professor looks round for his exit, there are four constables standing in it.",
+        outcome: "You are on the gantry before you have finished the thought, and the chain parts under the third blow of the iron bar. The front of the loft goes over into the river with a long, shuddering crash, and a great cloud of smoke and steam, and the fire, which had the floor in its hand a moment before, is suddenly a small, sullen thing in a corner. Wiggins has the boys out of the water-door before you have taken a second breath. When the Professor looks round for his exit, there are four constables standing in it.",
         next: "ENDING_PRIVATE_WAR",
       }),
       opt({
@@ -363,12 +363,12 @@ export const moreNodes = [
         needs: [res("hands", ">=", 1), "Needs Hands in hand"],
         who: "Wiggins",
         says: "This way! Single file, and don't push! Alf, you're last, and you hold the rope! I said single file, Dickie!",
-        outcome: "They go out through the smoke by the water-stair in a long, silent, orderly line, each with a hand on the shoulder in front, and they are standing in the wet on the foreshore, coughing, before the beams begin to go. Not one is missing. By the time that the Professor has come to the end of his own plan, he finds that the ground on which he is standing has been taken by the thing that he forgot to count, which is a quantity of very small and very angry people.",
+        outcome: "They go out through the smoke by the water-stair in a long, silent line, each with a hand on the shoulder in front, and they are standing in the wet on the foreshore, coughing, before the beams begin to go. Not one is missing. By the time that the Professor has come to the end of his own plan, he finds that the ground on which he is standing has been taken by the thing that he forgot to count, which is a quantity of very small and very angry people.",
         next: "ENDING_PRIVATE_WAR",
       }),
       opt({
         label: "Go Back In for the Professor.",
-        detail: "A man who has set fire to his own house does not generally intend to be in it. But he may be, and you would rather not know.",
+        detail: "The Professor set the fire, and he will hardly have meant to stay in it. But he may be, and you would rather not know.",
         who: "Professor Moriarty",
         says: "You should not have come in, Mr Holmes. I had made provision for most things, but not, I think, for you.",
         roll: {
@@ -393,7 +393,7 @@ export const moreNodes = [
         stamps: { nerve: -1 },
         who: "Wiggins",
         says: "Mr Holmes, we've all got out. Every one. We've not got him, but we've got the boys.",
-        outcome: "You do the only thing that a man can do, and you do it without hesitation, and the Professor, in the smoke, has gone. When the fire has burnt down, there is nothing in the ruin of the warehouse but a quantity of charred oak and a small, neat, empty chair, in the middle of the floor, that no fire has touched.",
+        outcome: "You do the only thing that a man can do, and you do it without hesitation, and the Professor, in the smoke, has gone. When the fire has burnt down, there is nothing in the ruin of the warehouse but a quantity of charred oak and a small, empty chair, in the middle of the floor, that no fire has touched.",
         next: "ENDING_BAKER_STREET_BURNS",
       }),
     ],
@@ -493,14 +493,14 @@ export const moreOptions = [
   })],
   ["C8", opt({
     label: "Show Watson Mrs Norton's Warning.",
-    detail: "A lady who knows what she heard is a better witness than a form. He will believe her because he will not believe that she is lying.",
+    detail: "Mrs Norton knows what she heard, and that is worth more than any form. He will believe her because he will not believe that she is lying.",
     stamps: { nerve: 1 },
     needFlag: ["adlerWarned", "Needs Mrs Norton's warning"],
     flags: ["watsonWarned"],
     axis: { trustWatson: 1, trustAdler: 1 },
     who: "Dr Watson",
     says: "She came all this way, Holmes, in a wet dress, to tell you that. I do not at all know what to say to her. I think that I shall say thank you.",
-    outcome: "He goes down to the hall, in his shirt-sleeves, and thanks her very gravely, with a small stiff bow, and she is, for the first time in your acquaintance, extremely surprised. Then he comes back up the stairs, and sits down on the end of your bed, and says that it is a very peculiar thing to be saved by a woman whom one has met twice.",
+    outcome: "He goes down to the hall, in his shirt-sleeves, and thanks her very gravely, with a small stiff bow, and she is, for once, surprised. Then he comes back up the stairs, and sits down on the end of your bed, and says that it is a very peculiar thing to be saved by a woman whom one has met twice.",
     next: "C9",
   })],
   ["C10", opt({

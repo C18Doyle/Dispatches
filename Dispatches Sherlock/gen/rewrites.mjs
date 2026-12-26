@@ -11,7 +11,6 @@ export const REWRITES = [
   ["with the odd, light feeling of a man who has put down a small, shameful thing.", "with the odd, light feeling of having put down a small, shameful thing."],
   ["says, with the air of a man who has done his duty, that there is evidently some mistake.", "says, dutifully, that there is evidently some mistake."],
   ["Greaves takes it with the quiet delight of a man who has been waiting years to be given a thing to do.", "Greaves takes it with quiet delight. He has waited years to be given a thing to do."],
-  ["the faint, foolish feeling of a man who has been looked after.", "the faint, foolish feeling of having been looked after."],
   ["It is the first sign you have seen of a man who is, after all, in a hurry.", "At last there is a sign that he is, after all, in a hurry."],
   ["with the slow, laboured dignity of a man who dislikes every one of them.", "with slow, laboured dignity, disliking every one of them."],
   ["goes down the seventeen steps with the grim step of a man who has just lost a game he did not know he was playing.", "goes down the seventeen steps grimly, having lost a game he did not know he was playing."],
@@ -29,7 +28,7 @@ export const REWRITES = [
   ["A man who talks in a taproom is a man who may be heard.", "Talk in a taproom may be overheard."],
   ["A man in a bowler waiting for an omnibus that does not come is a man whom nobody remembers.", "A man in a bowler waiting for an omnibus that does not come is remembered by nobody."],
   ["A man who has been buying letters for the Professor is a man who will be found at the bank on a Thursday.", "Whoever has been buying letters for the Professor will be found at the bank on a Thursday."],
-  ["A man who chases with a special train is a man who cannot know where you are.", "Someone chasing by special train cannot know where you are."],
+  ["A man who chases with a special train is a man who cannot know where you are.", "The special train behind you cannot know which carriage you are in."],
   ["A man who looks like an old sea-dog is a man whom nobody troubles with questions.", "Nobody troubles an old sea-dog with questions."],
   ["A man who comes out of hiding too soon undoes everything that hiding has done.", "Coming out of hiding too soon undoes everything that hiding has done."],
   // ── "It is the first / most / only / best ..."

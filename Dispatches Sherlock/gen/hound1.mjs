@@ -19,7 +19,7 @@ export const houndAct1 = [
         flags: ["hdStick"],
         who: "Dr Mortimer",
         says: "Remarkable, Mr Holmes. The hospital was Charing Cross, the year was my leaving, and the dog is a curly-haired spaniel. I had been told that you were exact. I had not expected to be undressed in the doorway.",
-        outcome: "He is delighted, and so is the spaniel. Dr Mortimer is a tall, thin, shambling man of thirty or so, with a long nose and kind eyes, and he has come two hundred miles with something in his breast-pocket that he is afraid of. You get him into the armchair, and he takes out a roll of yellowed paper.",
+        outcome: "He is delighted, and so is the spaniel. Dr Mortimer is a tall, shambling man of thirty or so, with a long nose and kind eyes, and he has come two hundred miles with something in his breast-pocket that he is afraid of. You get him into the armchair, and he takes out a roll of yellowed paper.",
         next: "D2",
       }),
       opt({
@@ -52,12 +52,12 @@ export const houndAct1 = [
     [
       opt({
         label: "Ask Whether He Believes a Word of It.",
-        detail: "A person who has brought you a ghost story had better say whether he is frightened of the ghost or of what the ghost is for.",
+        detail: "Dr Mortimer should say whether he fears the ghost or the man who might use it.",
         stamps: { nerve: 1 },
         flags: ["hdLegend"],
         who: "Dr Mortimer",
         says: "As a man of science, no. As someone who has walked that moor at night, Mr Holmes, I would not care to say. Sir Charles believed it. It was the death of him, I think, whatever the coroner found.",
-        outcome: "He takes off his glasses and wipes them for a long time. He is a good, plain, honest doctor, and he has been ashamed for two months of what he has been thinking. You put the paper down and tell him that the shame is a waste of his time.",
+        outcome: "He takes off his glasses and wipes them for a long time. He is a plain, honest doctor, and he has been ashamed for two months of what he has been thinking. You put the paper down and tell him that the shame is a waste of his time.",
         next: "D3",
       }),
       opt({
@@ -139,7 +139,7 @@ export const houndAct1 = [
       }),
       opt({
         label: "Ask Sir Henry What Enemies a Man from Canada Can Have.",
-        detail: "Someone who has never been in England has made few enemies here. The ones that he has made, he will not have made on purpose.",
+        detail: "Sir Henry has never been in England, so he can have made few enemies here. The ones that he has made, he will not have made on purpose.",
         stamps: { standing: 1 },
         flags: ["hdHenry"],
         axis: { trustWatson: 1 },
@@ -150,7 +150,7 @@ export const houndAct1 = [
       }),
       opt({
         label: "Send Cartwright to Every Hotel Near Charing Cross for a Torn Times.",
-        detail: "A person who cuts a leading article leaves the rest of the paper behind him. It is in a waste-paper basket within a mile of the Strand, and a boy can be paid to look.",
+        detail: "Whoever cut up the leading article left the rest of the Times behind. It is in a waste-paper basket within a mile of the Strand, and a boy can be paid to look.",
         stamps: { hands: 1, wires: 1 },
         flags: ["hdCartwright"],
         who: "Your own notebook",
@@ -172,7 +172,7 @@ export const houndAct1 = [
         stamps: { evidence: 1, hours: -1 },
         who: "",
         says: "",
-        outcome: "You take a cab to Shipley Yard in Southwark with the number in your notebook and a half-sovereign in your waistcoat. It is a long, wet, uncomfortable ride, and you spend it thinking about beards.",
+        outcome: "You take a cab to Shipley Yard in Southwark with the number in your notebook and a half-sovereign in your waistcoat. It is a long, wet ride, and you spend it thinking about beards.",
         next: "D5A",
       }),
       opt({
@@ -203,7 +203,7 @@ export const houndAct1 = [
     [
       opt({
         label: "Ask the Name and Let Him Say It.",
-        detail: "Someone who gives his name to a cabman has given it for a purpose. It is the purpose that is worth having, and it is generally in the name.",
+        detail: "The bearded man gave his name to the cabman for a purpose. It is the purpose that is worth having, and it is generally in the name.",
         stamps: { evidence: 2 },
         flags: ["hdCabName"],
         who: "Clayton",
@@ -213,8 +213,8 @@ export const houndAct1 = [
       }),
       opt({
         label: "Hire Clayton for a Week to Find the Bearded Man Again.",
-        detail: "A cabman who has been paid twice is a cabman who looks about him. It is a poor, slow, honest way, and it is the only way that will not alarm the quarry.",
-        cost: 2,
+        detail: "A cabman who has been paid twice is a cabman who looks about him. It is a slow, honest way, and it is the only way that will not alarm the quarry.",
+        cost: 3,
         stamps: { hands: 1, hours: -1 },
         flags: ["hdClayton"],
         who: "Clayton",
@@ -267,7 +267,7 @@ export const houndAct1 = [
         flags: ["hdBootsKept"],
         who: "Sir Henry Baskerville",
         says: "I'll tell you what it is, Mr Holmes. I came from a country where a man's boots are his own business, and I mean to keep them so. Whoever has them is welcome to the rest.",
-        outcome: "He laughs, shakily, and lays down a sovereign for the porter. It is a pleasant, courageous, entirely foolish gesture, and it makes you like him the better. You do not like to think what it will mean on the moor.",
+        outcome: "He laughs, shakily, and lays down a sovereign for the porter. It is a brave and foolish gesture, and it makes you like him the better. You do not like to think what it will mean on the moor.",
         next: "D6",
       }),
     ],
@@ -276,7 +276,7 @@ export const houndAct1 = [
     "D5C",
     "HOUND",
     "The Grimpen Telegram",
-    "Friday 11 October 1889, five in the afternoon. The wire to the post-office at Grimpen says, in the plainest words that you could devise, that you wish to know whether the message to Mr Barrymore of Baskerville Hall has been delivered to him in person. It takes three hours to get an answer. It is a single, short, official sentence, signed by the postmistress, and it says that the message was given by the postmaster's boy into Mr Barrymore's own hands at the Hall. It is not what you had hoped for. It is not what you had feared. It is something that looks, to a hasty eye, very much like the end of a thread.",
+    "Friday 11 October 1889, five in the afternoon. The wire to the post-office at Grimpen says, in the plainest words that you could devise, that you wish to know whether the message to Mr Barrymore of Baskerville Hall has been delivered to him in person. It takes three hours to get an answer. It is a single official sentence, signed by the postmistress, and it says that the message was given by the postmaster's boy into Mr Barrymore's own hands at the Hall. To a hasty eye it looks very much like the end of a thread.",
     [
       opt({
         label: "Ask Whether the Boy Saw the Butler's Face.",
@@ -318,18 +318,18 @@ export const houndAct1 = [
     [
       opt({
         label: "Send Watson Alone and Let Everyone Think You Are in London.",
-        detail: "Nobody guards against someone who is thought to be in the Strand. It is Watson's pen that will tell you everything, and your own two feet that will do what it cannot.",
+        detail: "Nobody on the moor will guard against you while you are thought to be in London. It is Watson's pen that will tell you everything, and your own two feet that will do what it cannot.",
         stamps: { hands: 1, nerve: 1 },
         flags: ["hdWatsonAlone"],
         axis: { trustWatson: 1 },
         who: "Dr Watson",
         says: "I shall write to you every day, Holmes, and I shall tell you everything that I see. I shall say nothing that I do not know. You will have to be the judge of the rest.",
-        outcome: "He puts his revolver in the pocket of his travelling coat, as if he were not doing it, and says that he would be glad of the exercise. You press his hand. He is the best man in England for this work, and the least likely to take it as a compliment.",
+        outcome: "He puts his revolver in the pocket of his travelling coat, as if he were not doing it, and says that he would be glad of the exercise. You press his hand. He is the best man in England for this work.",
         next: "D7",
       }),
       opt({
         label: "Send Watson and Give Him Cartwright as a Runner.",
-        detail: "A boy who can carry a message across a moor is a boy who can carry food to a hut. It is a thread that you will want, if the thing goes as you think it must.",
+        detail: "Cartwright can carry messages across the moor, and food to a hut. It is a thread that you will want, if the thing goes as you think it must.",
         stamps: { hands: 2 },
         flags: ["hdCartwrightGoes"],
         who: "Cartwright",
@@ -379,7 +379,7 @@ export const houndAct1 = [
       }),
       opt({
         label: "Tell Him to Say Nothing of You to Anyone, and to Mean It.",
-        detail: "Someone who thinks that you are in London will not look for you on the moor. The surest way to hide a thing is to let a friend believe in it.",
+        detail: "If they think you are in London, nobody will look for you on the moor. The surest way to hide a thing is to let a friend believe in it.",
         stamps: { nerve: 1, hours: 1 },
         flags: ["hdSecret"],
         who: "Dr Watson",

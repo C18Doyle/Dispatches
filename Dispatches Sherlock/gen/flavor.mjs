@@ -81,7 +81,7 @@ export const flavor = {
   ],
   epilogueReadings: {
     pos_pos: { label: "Watson's Holmes", epilogue: "In the years that follow, the world remembers a man who kept his friends about him, and who was kinder than he allowed. Those who knew him say that the cold manner was only a coat, worn in public, and that Dr Watson alone was permitted to see what lay beneath." },
-    pos_neutral: { label: "The Gentleman of Baker Street", epilogue: "He is remembered as a gentleman first and a detective second: courteous to clients, patient with the Yard, tender with the young. It is the kind of reputation that does not make a legend, and makes a great many friends." },
+    pos_neutral: { label: "The Gentleman of Baker Street", epilogue: "He is remembered as a gentleman first and a detective second: courteous to clients, patient with the Yard, tender with the young. It makes a great many friends, and no legend." },
     pos_neg: { label: "The Kind Recluse", epilogue: "He is remembered as a man who cared a great deal, and said so to nobody. He sent anonymous cheques to the families of the dead, and refused every dinner. The few who guessed the truth said it was the loneliest kindness in London." },
     neutral_pos: { label: "The Man With Friends", epilogue: "He is remembered as a man who knew how to work with others: a Doctor, a Brother, an Inspector, a Boy. It was said that he could not do the thing alone, and the saying was true, and he never minded hearing it." },
     neutral_neutral: { label: "The Consulting Detective", epilogue: "He is remembered as the world prefers to remember him: sharp, odd, brilliant and a little aloof. A great reasoner, in the newspapers' phrase, and no more explained than that." },

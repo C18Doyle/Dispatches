@@ -60,7 +60,7 @@ export function rework({ need, addOption, echo }) {
       id,
       opt({
         label: london ? "Take a Night at Watson's Fireside." : "Lie By for a Day and Do Nothing Whatever.",
-        detail: "Not a decision, a repair. You can do it once. You will come back to this scene a little less ragged, and a little behind.",
+        detail: "A night's rest, and you can take it once. You will come back to this scene less ragged, and a little behind.",
         stamps: { nerve: 4 },
         flags: ["restTaken"],
         axis: { trustWatson: 1, company: 1 },
@@ -70,7 +70,7 @@ export function rework({ need, addOption, echo }) {
           ? "You are to sit in that chair, Holmes, and you are not to speak of the case. Mary has made a pie. I do not propose to argue."
           : "Not a word about the Professor until tomorrow. I have asked the landlord for a fire and a bottle of something Swiss, and I shall sit up, and you shall sleep.",
         outcome: london
-          ? "You sleep in the armchair, in your boots, with a rug that smells of lavender over your knees. You wake at dawn with a stiff neck, a clear head, and the faint, foolish feeling of a man who has been looked after."
+          ? "You sleep in the armchair, in your boots, with a rug that smells of lavender over your knees. You wake at dawn with a stiff neck, a clear head, and a foolish sense of having been looked after."
           : "You sleep for fourteen hours in a feather bed in a room that smells of wood-smoke, and wake to rain on the shutters and the sound of Watson turning the pages of a very old Baedeker. For the first time in a week you are hungry.",
         next: id,
       }),
@@ -128,7 +128,7 @@ export function rework({ need, addOption, echo }) {
     axis: { trustWiggins: 1 },
     who: "Wiggins",
     says: "Leave it to me, Mr Holmes. We've done it before, in a cellar in Bermondsey, and nobody got hurt but a pig. I'll have the Colonel's gun off him before he's had time to be surprised.",
-    outcome: "Wiggins goes up the wall like a cat, and the boys go after him in a stream. There is a short, silent, comic struggle on the gantry, a fall of tarpaulin, and a very large man sitting on a very small boy. The air-gun is passed down the line like a bucket at a fire.",
+    outcome: "Wiggins goes up the wall like a cat, and the boys go after him in a stream. There is a short, silent struggle on the gantry, a fall of tarpaulin, and a very large man sitting on a very small boy. The air-gun is passed down the line like a bucket at a fire.",
     next: "S8C",
   }));
   addOption("C8", opt({
@@ -193,7 +193,7 @@ export function rework({ need, addOption, echo }) {
   }));
   addOption("C10", opt({
     label: "Follow Your Brother's Plan: a Boat Below the Gorge.",
-    detail: "A rope, a ledge, and a man with a boat on the Aare, paid by Mycroft since Thursday. It is the careful way, and it needs both of you to have thought of it.",
+    detail: "A rope, a ledge, and a man with a boat on the Aare, paid by Mycroft since Thursday.",
     stamps: { nerve: -1 },
     needs: [all(flag("ledgeKnown"), ax("trustMycroft", 2)), "Needs the ledge scouted and your brother's trust"],
     axis: { trustMycroft: 1 },

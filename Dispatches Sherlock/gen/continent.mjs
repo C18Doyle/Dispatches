@@ -226,7 +226,7 @@ export const continent = [
         stamps: { nerve: -1 },
         who: "Dr Watson",
         says: "I have packed the bags, Holmes. I wish I had been told that we were leaving. I had begun to look forward to the cutlets.",
-        outcome: "You leave by a side door at one in the morning, and change at Kehl and again at Basel, and take a third train in the wrong direction. By the morning you are in a village you cannot find on any map, with a rolled umbrella and a blister on your heel. It is a very tiring way to be safe.",
+        outcome: "You leave by a side door at one in the morning, and change at Kehl and again at Basel, and take a third train in the wrong direction. By the morning you are in a village you cannot find on any map, with a rolled umbrella and a blister on your heel.",
         next: "C6",
       }),
       opt({
@@ -251,7 +251,7 @@ export const continent = [
     [
       opt({
         label: "Rest for Two Days. The Chase Can Wait.",
-        detail: "A man who cannot hold a pistol steady is no use to anyone. But you will lose a day, and the Professor will gain one.",
+        detail: "You cannot hold a pistol steady yet. But you will lose a day, and the Professor will gain one.",
         stamps: { nerve: 3, evidence: -1 },
         axis: { heart: 1 },
         who: "Dr Watson",
@@ -261,7 +261,7 @@ export const continent = [
       }),
       opt({
         label: "Push On Over the Pass to Interlaken Without Delay.",
-        detail: "A guide, two mules, and the best part of a day's climb. It is the road a hunted man would not choose, and so the best.",
+        detail: "A guide, two mules, and the best part of a day's climb. A hunted man would not choose it.",
         stamps: { nerve: -1, evidence: 1 },
         who: "A mountain guide",
         says: "The Gemmi in this weather, monsieur? It is not a path for gentlemen. But for a gentleman who pays in advance, it is a path like any other.",
@@ -467,7 +467,7 @@ export const continent = [
           p: 0.6,
           scale: ["nerve", 0.03, 0.3, 0.85],
           ok: {
-            text: "You fire, and Watson fires, and the Colonel, who has never in his life been shot at by two men at once, flinches. A shot goes wide. A second goes wider. And then the guides' lamps are coming up the valley with a noise of shouting, and Moran swears like a trooper, and is gone. You and Watson sit on the wet rock, side by side, laughing until you are sick.",
+            text: "You fire, and Watson fires, and the Colonel, who has never been shot at by two men at once, flinches. A shot goes wide. A second goes wider. And then the guides' lamps are coming up the valley with a noise of shouting, and Moran swears like a trooper, and is gone. You and Watson sit on the wet rock, side by side, laughing until you are sick.",
             stamps: { nerve: -1, standing: 1 },
           },
           bad: {

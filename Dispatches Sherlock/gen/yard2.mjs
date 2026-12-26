@@ -9,7 +9,7 @@ export const yard2 = [
     "Y2B",
     B,
     "The Press at the Door",
-    "Saturday evening. A reporter has been loitering in the corridor outside the long room since four, a plump, eager young man named Alderson from the Standard, with a pencil behind his ear and a hat that has seen a great many doors. He knows that something is afoot. He knows it as a dog knows a storm. Eleven warrants, forty constables and a Chief Inspector who has not been seen to smile in two days are hard to hide from a man whose living is made by asking. If a single word reaches the Professor's friends before Monday, the net is empty.",
+    "Saturday evening. A reporter has been loitering in the corridor outside the long room since four, an eager young man named Alderson from the Standard, with a pencil behind his ear and a hat that has seen a great many doors. He knows that something is afoot. He knows it as a dog knows a storm. Eleven warrants, forty constables and a Chief Inspector who has not been seen to smile in two days are hard to hide from a man whose living is made by asking. If a single word reaches the Professor's friends before Monday, the net is empty.",
     [
       opt({
         label: "Give Him a Statement That Says Nothing at Great Length.",
@@ -37,7 +37,7 @@ export const yard2 = [
         axis: { trustLestrade: -1 },
         who: "Inspector Lestrade",
         says: "I don't like it, Mr Holmes. A man's a man, even if he writes for the papers. But I suppose he'll thank us for the sleep. I'll put him in the records room with a pot of tea.",
-        outcome: "Alderson is invited, with every civility, to look at a very rare set of ledgers in the records room, and is somehow forgotten. He sits among the dust and the files until Tuesday morning. He is furious, and he writes a short, sour piece about the Yard's hospitality, and you learn that a man who is locked up for a good cause can still hold a grudge.",
+        outcome: "Alderson is invited, with every civility, to look at a very rare set of ledgers in the records room, and is somehow forgotten. He sits among the dust and the files until Tuesday morning. He is furious, and he writes a sour piece about the Yard's hospitality, and you learn that a man who is locked up for a good cause can still hold a grudge.",
         next: "Y3",
       }),
       opt({
@@ -58,7 +58,7 @@ export const yard2 = [
     "Y5B",
     B,
     "The Prisoners' Corridor",
-    "Monday afternoon, a long, low corridor beneath the Yard, smelling of wet stone and carbolic. Thirty-one prisoners have been brought in from eleven addresses, and they sit in a row of cells with their coats over their knees and the stunned, affronted faces of people who have never in their lives been told what to do. Lestrade has a list. Three of the names on it are worth your afternoon: the bishop's secretary, a mild, grey, scrupulous man named Lyle; a lady pawnbroker in Lambeth called Mrs Venn; and a retired Colonel of Marines who is shouting for a lawyer. You have time to speak to one.",
+    "Monday afternoon, a long, low corridor beneath the Yard, smelling of wet stone and carbolic. Thirty-one prisoners have been brought in from eleven addresses, and they sit in a row of cells with their coats over their knees and the stunned, affronted faces of people who have never in their lives been told what to do. Lestrade has a list. Three of the names on it are worth your afternoon: the bishop's secretary, a mild, scrupulous man named Lyle; a lady pawnbroker in Lambeth called Mrs Venn; and a retired Colonel of Marines who is shouting for a lawyer. You have time to speak to one.",
     [
       opt({
         label: "Speak to the Bishop's Secretary.",
@@ -181,7 +181,7 @@ export const yard2 = [
     "YX3",
     B,
     "The Deduction in the Study",
-    "Monday, six o'clock. The lamp is lit, and the Chief Inspector has come in with his hat still on, and Lestrade stands in the doorway with his arms folded. They want to know where the Professor has gone. You have the traces laid out in a row on the writing-table, and you are very tired, and you are, for the first time since January, a little afraid that you have missed the obvious. It is, a question of what you saw, and what you were willing to see.",
+    "Monday, six o'clock. The lamp is lit, and the Chief Inspector has come in with his hat still on, and Lestrade stands in the doorway with his arms folded. They want to know where the Professor has gone. You have the traces laid out in a row on the writing-table, and you are very tired, and you are a little afraid that you have missed the obvious. It is, a question of what you saw, and what you were willing to see.",
     [
       opt({
         label: "Name His Road: Through the Party Wall, Then by Canal to Hackney.",
@@ -192,7 +192,7 @@ export const yard2 = [
         axis: { trustLestrade: 1 },
         who: "Inspector Lestrade",
         says: "Through the next house? It never occurred to me, Mr Holmes. I'd have sworn the wall was solid. Give me a man with a mallet and I'll tell you in ten minutes.",
-        outcome: "Lestrade's man with a mallet takes eight minutes, and the panel is exactly where you said it would be. The next house has a gate to a lane, and the lane has a mark of wheels. The Professor has been in Hackney for two days. It is a very small piece of the puzzle, and for the first time since January the whole of it seems to lean in your direction.",
+        outcome: "Lestrade's man with a mallet takes eight minutes, and the panel is exactly where you said it would be. The next house has a gate to a lane, and the lane has a mark of wheels. The Professor has been in Hackney for two days. It is a very small piece of the puzzle, and at last the whole of it seems to lean your way.",
         next: "Y7",
       }),
       opt({
@@ -221,7 +221,7 @@ export const yard2 = [
     "Y7B",
     B,
     "The Witness for the Crown",
-    "Tuesday 9 June, the evening before the Crown calls its principal witness. The Crown has one: a single, fragile, indispensable person whose account ties the whole ledger to the whole gang. It is a scared man or a grieving woman, depending on how the spring has gone, and in either case a person who has come a long way to say a hard thing in a public room. The defence will try to break them in an hour. The Crown's counsel is a decent, dry man, with no instinct whatever for the human being at the centre of his case.",
+    "Tuesday 9 June, the evening before the Crown calls its principal witness. The Crown has one: a single person whose account ties the whole ledger to the whole gang. It is a scared man or a grieving woman, depending on how the spring has gone, and in either case a person who has come a long way to say a hard thing in a public room. The defence will try to break them in an hour. The Crown's counsel is a decent, dry man, with no instinct whatever for the human being at the centre of his case.",
     [
       opt({
         label: "Sit With the Witness Through the Night.",
@@ -235,7 +235,7 @@ export const yard2 = [
       }),
       opt({
         label: "Rehearse a Hostile Cross-Examination With Lestrade Playing Counsel.",
-        detail: "Hard questions, put roughly, in an empty room. It is a rough way to prepare a witness, and a good one.",
+        detail: "Hard questions, put roughly, in an empty room.",
         stamps: { standing: 1, evidence: 2, nerve: -1 },
         axis: { trustLestrade: 1 },
         who: "Inspector Lestrade",
@@ -310,7 +310,7 @@ export const yard2 = [
     "Y9B",
     B,
     "The Cab at the Corner",
-    "Saturday 20 June, two in the morning. A single lamp comes on in the lower window, and goes out. A moment later a cab, which has been standing in the next street with its horse in a nosebag, begins very quietly to move. Nobody has been seen to enter it. Nobody has been seen to leave the house. But something has shifted in the dark, in the way a cat shifts on a chair, and you know, with a sudden dry certainty, that the Professor is not in the villa. He is in that cab, and the cab is turning the corner towards the Cambridge Road.",
+    "Saturday 20 June, two in the morning. A single lamp comes on in the lower window, and goes out. A moment later a cab, which has been standing in the next street with its horse in a nosebag, begins very quietly to move. Nobody has been seen to enter it. Nobody has been seen to leave the house. But a shadow has moved behind the cab's blind, and you know at once that the Professor is not in the villa. He is in that cab, and the cab is turning the corner towards the Cambridge Road.",
     [
       opt({
         label: "Block the Cab at the Junction With Lestrade's Van.",
@@ -321,7 +321,7 @@ export const yard2 = [
           p: 0.55,
           scale: ["standing", 0.03, 0.3, 0.85],
           ok: {
-            text: "The van swings out of the dark across the Cambridge Road, a heavy, ugly, unanswerable bulk of a thing, and the cab pulls up with a scream of iron. The driver puts up his hands. Inside, a tall figure sits very still, with a hat on his knee, and does not so much as lift his head. He has, you reflect, never been in a position he could not think his way out of before.",
+            text: "The van swings out of the dark across the Cambridge Road, a heavy bulk of a thing, and the cab pulls up with a scream of iron. The driver puts up his hands. Inside, a tall figure sits very still, with a hat on his knee, and does not so much as lift his head. He has, you reflect, never been in a position he could not think his way out of before.",
             stamps: { standing: 1 },
             flags: ["cabStopped"],
           },
@@ -334,7 +334,7 @@ export const yard2 = [
       }),
       opt({
         label: "Follow in a Hansom With the Bishop's Secretary's Knowledge of the Cab-Yards.",
-        detail: "A man who knows which cab-yard a particular cab belongs to knows where it will be at dawn.",
+        detail: "The secretary knows which yard the cab belongs to, and so where it will be at dawn.",
         stamps: { evidence: 1 },
         flags: ["cabStopped"],
         needs: [any(flag("secretaryTalks"), flag("pawnbrokerTalks")), "Needs a prisoner's knowledge of the cab-yards"],
@@ -385,7 +385,7 @@ export const yard2 = [
             next: "ENDING_NET_CLOSES",
           },
           bad: {
-            text: "The gap was exactly where he thought it was. A shadow goes under the bridge, and a boat noses out of the reeds, and by the time Lestrade's whistle has finished sounding there is a long, black, quiet reach of water and nothing on it. The Professor has gone, again, as a thought goes.",
+            text: "The gap was exactly where he thought it was. A shadow goes under the bridge, and a boat noses out of the reeds, and by the time Lestrade's whistle has finished sounding there is a long reach of water and nothing on it. The Professor has gone, again, as a thought goes.",
             stamps: { evidence: -2 },
             next: "ENDING_NAPOLEON_ESCAPES",
           },

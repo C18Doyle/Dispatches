@@ -62,7 +62,7 @@ export const returnAct1 = [
       }),
       opt({
         label: "Ask Whether She Has Seen Anyone Watching the House.",
-        detail: "Someone who has been dead for three years has no right to expect that nobody is looking for him. Somebody was, and has not stopped.",
+        detail: "You have been dead for three years, and somebody may still be watching for you. Somebody was, and has not stopped.",
         stamps: { evidence: 1 },
         flags: ["retSentinel"],
         who: "Mrs Hudson",
@@ -134,7 +134,7 @@ export const returnAct1 = [
         label: "Draw on Mycroft's Purse and Take a Bank Draft.",
         detail: "The Professor's gang has money, and anyone who hunts them with an empty pocket is hunting with one hand. Your brother has kept your account full, and does not ask for an account of it.",
         stamps: { wires: 1 },
-        gain: 20,
+        gain: 2,
         flags: ["retMoney"],
         who: "Mycroft Holmes",
         says: "I have kept it as you left it, with the interest. I would be obliged if you did not spend it all on a single cab.",
@@ -190,7 +190,7 @@ export const returnAct1 = [
         flags: ["retWindow"],
         who: "Your own notebook",
         says: "The crocuses are undisturbed. There is no pipe and no ledge. The wall is flat for forty feet. No man climbed to that window, and no man stood in the street below it.",
-        outcome: "You stand with your back to the railing, with a hand to your ear as if you were deaf, and look at the window for a long time. When you turn to leave, you have a picture of the house in your head, and of what is in front of it. It is a long, open, empty street, and on the other side of it a row of houses with a good many windows.",
+        outcome: "You stand with your back to the railing, with a hand to your ear as if you were deaf, and look at the window for a long time. When you turn to leave, you have a picture of the house in your head, and of what is in front of it. It is a long, empty street, and on the other side of it a row of houses with a good many windows.",
         next: "E4",
       }),
       opt({
@@ -226,7 +226,7 @@ export const returnAct1 = [
     "E4",
     "RETURN",
     "The Man with the Jew's-Harp",
-    "Tuesday 3 April 1894, late in the afternoon. You come into Baker Street from the Marylebone Road end, with your hump and your bundle, and walk slowly down the western pavement. At No. 221B the blinds are drawn. At the corner by the pillar-box Parker, a garroter whom you know by sight, is leaning on the railings in a billycock hat with a jew's-harp in his mouth. He plays two bars, takes it out, and looks up at the first-floor window. He ignores you, and you ignore him. It is a thing that can be done only by two professionals. Opposite, Camden House has the shuttered, damp, sightless look of a house that has stood empty for a year.",
+    "Tuesday 3 April 1894, late in the afternoon. You come into Baker Street from the Marylebone Road end, with your hump and your bundle, and walk slowly down the western pavement. At No. 221B the blinds are drawn. At the corner by the pillar-box Parker, a garroter whom you know by sight, is leaning on the railings in a billycock hat with a jew's-harp in his mouth. He plays two bars, takes it out, and looks up at the first-floor window. He ignores you, and you ignore him. It is a thing that can be done only by two professionals. Opposite, Camden House has the shuttered look of a house that has stood empty for a year.",
     [
       opt({
         label: "Follow the Watcher to His Public House.",
@@ -240,7 +240,7 @@ export const returnAct1 = [
       }),
       opt({
         label: "Walk Past with Your Collar Up and Say Nothing.",
-        detail: "Someone who has been dead for three years has no business to be seen looking at his own house. Let him watch, and think that nobody is watching him.",
+        detail: "You are supposed to be dead, and a dead man should not be seen looking at his own house. Let him watch, and think that nobody is watching him.",
         stamps: { nerve: 1 },
         flags: ["retHidden"],
         who: "Your own notebook",

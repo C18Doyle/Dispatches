@@ -52,6 +52,23 @@ function intensifiers(text, key) {
     bump("good deal");
     return "much " + w;
   });
+  // "the whole of the X": "the whole X" two times in three (it was on 140 lines); "the whole of it", "of London" and "of his" are left
+  t = t.replace(/\b([Tt])he whole of the (?=[a-z])/g, (m, T) => {
+    if (hash(key + m) % 3 === 0) return m;
+    bump("whole of");
+    return `${T}he whole `;
+  });
+  // "a small, dry smile": "small" opening a pair of adjectives is dropped ("small" was on 174 lines)
+  t = t.replace(/\b([Aa]n?) small, (\w+) /g, (m, a, next) => {
+    bump("small");
+    return `${withArticle(a, next)}${next} `;
+  });
+  // "nothing at all": "nothing" half the time
+  t = t.replace(/\b([Nn])othing at all\b/g, (m, N) => {
+    if (hash(key + m) % 2 === 0) return m;
+    bump("at all");
+    return `${N}othing`;
+  });
   t = t.replace(/\ba good deal of (\S+)/g, (m, next) => {
     const pick = hash(key + m) % 4;
     if (pick === 0) return m;

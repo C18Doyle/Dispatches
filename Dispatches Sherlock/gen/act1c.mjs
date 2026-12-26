@@ -70,7 +70,7 @@ export const act1c = [
         axis: { trustMycroft: 1 },
         who: "Mycroft Holmes",
         says: "Greaves has watched the Professor's people for six years, Sherlock, and has not once been permitted to touch them. He will be extremely glad to be asked. He will conceal it perfectly.",
-        outcome: "Mycroft writes four words on a Club card, blots it with the ceremony of a man signing a treaty, and hands it across. It says only 'You may trust him. M.' You have never in your life seen your brother so brief, or so exact.",
+        outcome: "Mycroft writes four words on a Club card, blots it with the ceremony of a man signing a treaty, and hands it across. It says only 'You may trust him. M.' You have never seen your brother so brief, or so exact.",
         next: "MB",
       }),
       opt({
@@ -99,7 +99,7 @@ export const act1c = [
     "MB",
     B,
     "The Quiet Errand",
-    "Monday 2 March. Whitehall pays in work. Mycroft's first request arrives by messenger, in a plain cover, and it is a small, odd, unattractive piece of business: a clerk in the Foreign Office who has been seen in a certain public-house in Pimlico with a gentleman of the City, and who has recently, and for no apparent reason, begun to wear a better coat. It may be nothing. It may be the Professor's first foothold in the Government. It is yours to look into, quietly, and it is to be done in a week.",
+    "Monday 2 March. Whitehall pays in work. Mycroft's first request arrives by messenger, in a plain cover, and it is an odd piece of business: a clerk in the Foreign Office who has been seen in a certain public-house in Pimlico with a gentleman of the City, and who has recently, and for no apparent reason, begun to wear a better coat. It may be nothing, or it may be the Professor's first foothold in the Government. It is yours to look into, quietly, and it is to be done in a week.",
     [
       opt({
         label: "Follow the Clerk Yourself for a Week.",

@@ -10,7 +10,7 @@ export const houndAct2 = [
     "D8",
     "HOUND",
     "The First Report",
-    "Sunday 13 October 1889, the morning post. A fat envelope with a Grimpen postmark lies beside your plate, and the breakfast goes cold. Watson writes as he talks, in a long, honest, unhurried hand, and he has told you everything that he has seen and nothing that he has guessed. You read it twice, and then you put it down and walk to the window. There is a convict on the moor, a butler who has a wife who cries, a naturalist who knew Watson's name, and a long, low cry from the Mire. You can follow one thing from London today. It will have to be the thing that will tell you the most.",
+    "Sunday 13 October 1889, the morning post. A fat envelope with a Grimpen postmark lies beside your plate, and the breakfast goes cold. Watson writes as he talks, in a long, unhurried hand, and he has told you everything that he has seen and nothing that he has guessed. You read it twice, and then you put it down and walk to the window. There is a convict on the moor, a butler who has a wife who cries, a naturalist who knew Watson's name, and a long, low cry from the Mire. You can follow one thing from London today. It will have to be the thing that will tell you the most.",
     [
       opt({
         label: "Go to the Yard and Read Selden's File.",
@@ -46,11 +46,11 @@ export const houndAct2 = [
     "D9",
     "HOUND",
     "Selden's File",
-    "Monday 14 October 1889, the forenoon. The file on Selden is thick, grey and dull, and Lestrade has put it in front of you like someone giving away a tooth. Selden was a street-robber of the worst kind. He beat an old woman to death in Notting Hill in 1881 and was taken by a constable in the dark, and the Home Office, in an hour of doubt, put off the rope on the plea that he was not in his right mind. He has been in Princetown for eight years. He is, the file says, a coarse, strong, cunning brute, and he has a sister, married to a butler in the West of England.",
+    "Monday 14 October 1889, the forenoon. The file on Selden is thick, grey and dull, and Lestrade has put it in front of you like someone giving away a tooth. Selden was a street-robber of the worst kind. He beat an old woman to death in Notting Hill in 1881 and was taken by a constable in the dark, and the Home Office, in an hour of doubt, put off the rope on the plea that he was not in his right mind. He has been in Princetown for eight years. He is, the file says, a strong, cunning brute, and he has a sister, married to a butler in the West of England.",
     [
       opt({
         label: "Ask Lestrade to Double the Warders on the Moor Road.",
-        detail: "A person who has been loose for a week will be wanted back. A road that is watched is a road that he will not cross, and he will go where he is not seen.",
+        detail: "Selden has been loose for a week, and the prison wants him back. A road that is watched is a road that he will not cross, and he will go where he is not seen.",
         stamps: { standing: 1, hands: -1 },
         flags: ["hdWarders"],
         who: "Inspector Lestrade",
@@ -60,7 +60,7 @@ export const houndAct2 = [
       }),
       opt({
         label: "Ask Whether He Could Be Given Up Quietly to His Sister.",
-        detail: "Anyone who has been eight years in a cell and a week on a moor has had enough of both. It would be a thing for the Home Office, and a thing for a very careful word.",
+        detail: "Selden has had eight years in a cell and a week on the moor, and he has had enough of both. It would be a thing for the Home Office, and a thing for a very careful word.",
         stamps: { standing: -1, nerve: 1 },
         flags: ["hdSeldenTerms"],
         who: "Inspector Lestrade",
@@ -84,11 +84,11 @@ export const houndAct2 = [
     "D10",
     "HOUND",
     "The Schoolmaster",
-    "Monday 14 October 1889, afternoon. The scholastic agency in Chancery Lane has been a clearing-house for the unsuccessful schoolmasters of England for forty years, and its head clerk is a small, damp, anxious man with a ledger. You have given him a short description of a naturalist, a collector of butterflies and moths, of about forty, and a wife or sister, and you have said that he is now on Dartmoor. The clerk turns the ledger over. A school in the North of England failed in 1884 for lack of boys. A man of that kind had it. He has a name, and a great deal of debt.",
+    "Monday 14 October 1889, afternoon. The scholastic agency in Chancery Lane has been a clearing-house for the unsuccessful schoolmasters of England for forty years, and its head clerk is a small, anxious man with a ledger. You have given him a short description of a naturalist, a collector of butterflies and moths, of about forty, and a wife or sister, and you have said that he is now on Dartmoor. The clerk turns the ledger over. A school in the North of England failed in 1884 for lack of boys. A man of that kind had it. He has a name, and a great deal of debt.",
     [
       opt({
         label: "Ask the Name and the Name of the School.",
-        detail: "Someone who has failed at a school has left a name behind him, and a name can be written to. A school that failed has a creditor, and a creditor has a memory.",
+        detail: "A failed school leaves a name behind it, and a name can be written to. A school that failed has a creditor, and a creditor has a memory.",
         stamps: { evidence: 2 },
         flags: ["hdVandeleur"],
         who: "Your own notebook",
@@ -98,7 +98,7 @@ export const houndAct2 = [
       }),
       opt({
         label: "Ask Whether a Baskerville Was Ever Connected with the School.",
-        detail: "Anyone who is in debt and has a collector's passion may also have a family. It is the family that you would like to know about, and the agent may have heard.",
+        detail: "A man in debt with a collector's passion may also have a family worth knowing about. It is the family that you would like to know about, and the agent may have heard.",
         stamps: { evidence: 1, wires: 1 },
         flags: ["hdSchoolKin"],
         who: "The head clerk",
@@ -108,7 +108,7 @@ export const houndAct2 = [
       }),
       opt({
         label: "Say That It Is Enough to Know the Failure and Leave the Rest.",
-        detail: "Someone who is poor and has a reason to be on a moor has a motive. You need only to have been told that he has debts, and you can leave the name to the Yard.",
+        detail: "Poverty and a reason to be on the moor make a motive. You need only to have been told that he has debts, and you can leave the name to the Yard.",
         stamps: { hours: 1, nerve: 1 },
         flags: ["hdDebtsOnly"],
         who: "Your own notebook",
@@ -146,7 +146,7 @@ export const houndAct2 = [
       }),
       opt({
         label: "Ask the Boy Who Sweeps the Yard.",
-        detail: "A boy knows what is sold, and to whom, long before his master will say. It will cost a shilling and a little patience, and he will say less than the truth and more than he knows.",
+        detail: "A boy knows what is sold, and to whom, long before his master will say. It will cost a sovereign and a little patience, and he will say less than the truth and more than he knows.",
         cost: 1,
         stamps: { evidence: 1, wires: 1 },
         flags: ["hdDogBoy"],
@@ -201,11 +201,11 @@ export const houndAct2 = [
     "D13",
     "HOUND",
     "The Barrymores' Plea",
-    "Friday 18 October 1889, ten at night. The trunk is half packed, and a wire comes up the stairs. It is a small, painful, humane problem, and it has been set before you by Watson, in three lines. Barrymore wishes to send a convict, who is his wife's only brother, out of England by a ship from Plymouth, and he has asked Sir Henry to give him a suit of clothes. It is, he says, to be an old one, of the sort that Sir Henry has no more use for. The warders will be looking for a man in grey. They will not be looking for a gentleman in tweed. It is an act of pure compassion, and a very great risk.",
+    "Friday 18 October 1889, ten at night. The trunk is half packed, and a wire comes up the stairs. It is a small, painful problem, and it has been set before you by Watson, in three lines. Barrymore wishes to send a convict, who is his wife's only brother, out of England by a ship from Plymouth, and he has asked Sir Henry to give him a suit of clothes. It is, he says, to be an old one, of the sort that Sir Henry has no more use for. The warders will be looking for a man in grey. They will not be looking for a gentleman in tweed. It is an act of pure compassion, and a very great risk.",
     [
       opt({
         label: "Let Sir Henry Give the Old Suit.",
-        detail: "A person who has been eight years in a cell will not be recognised in a good coat, and a sister who has sat up for a week will be kinder for the thing being done. The clothes will smell of Sir Henry.",
+        detail: "In a good coat the convict will not be recognised, and his sister has sat up for a week waiting. The clothes will smell of Sir Henry.",
         stamps: { standing: -1, hands: -1 },
         flags: ["hdCoatGiven"],
         who: "Sir Henry Baskerville",
@@ -215,7 +215,7 @@ export const houndAct2 = [
       }),
       opt({
         label: "Have Selden Held in the Hall Until a Ship Is Ready.",
-        detail: "A convict who is kept in a cellar is a convict who is safe, and a convict who is safe is not a convict who wears a gentleman's coat. It is a harder thing for the Barrymores, and a better one for everyone else.",
+        detail: "A convict who is kept in a cellar is a convict who is safe, and a convict who is safe is not a convict who wears a gentleman's coat. It is hard on the Barrymores.",
         stamps: { hands: 1, nerve: -1 },
         flags: ["hdSeldenHeld"],
         who: "Dr Watson",
@@ -225,7 +225,7 @@ export const houndAct2 = [
       }),
       opt({
         label: "Tell Watson to Look the Other Way and Say Nothing.",
-        detail: "Anyone who sees nothing cannot be asked. It is a poor kind of mercy, and it leaves the matter where it was: in the hands of the Barrymores and the weather.",
+        detail: "If Watson sees nothing, nobody can ask him what he saw. It leaves the matter where it was: in the hands of the Barrymores and the weather.",
         stamps: { nerve: 1 },
         flags: ["hdLookAway"],
         who: "Dr Watson",
@@ -244,7 +244,7 @@ export const houndAct2 = [
       opt({
         label: "Send Cartwright Up to the Moor with a Rucksack and a Blanket.",
         detail: "A boy can sleep in a hole, and carry bread, and say that he is looking for a lost dog. He will come back with a great deal more than he went with.",
-        cost: 1,
+        cost: 2,
         stamps: { hands: 1, hours: -1 },
         needFlag: ["hdCartwrightGoes", "Needs Cartwright to be on his way to the Hall"],
         flags: ["hdCartwrightTor"],
@@ -255,17 +255,17 @@ export const houndAct2 = [
       }),
       opt({
         label: "Tell Watson to Leave the Man Alone and Watch Him from the Hall.",
-        detail: "A person who is chased runs, and a person who runs knows. It is better to know him, and to be let alone, and to let him think that he is not seen.",
+        detail: "If Watson chases the man, he will run, and then he will know he has been seen. It is better to know him, and to be let alone, and to let him think that he is not seen.",
         stamps: { nerve: 1 },
         flags: ["hdLeaveTor"],
         who: "Dr Watson",
         says: "Leave him, Holmes? When he is a hundred yards from the door? It is the hardest advice that you have ever given me. I shall follow it, and I shall keep a good look-out.",
-        outcome: "It is a quiet, patient, unsatisfactory sort of reply, and you are not surprised that Watson does not like it. But the man on the tor will be there tomorrow night, and the night after, and the longer that he stays, the plainer he will be.",
+        outcome: "It is a patient, unsatisfactory sort of reply, and you are not surprised that Watson does not like it. But the man on the tor will be there tomorrow night, and the night after, and the longer that he stays, the plainer he will be.",
         next: "D16",
       }),
       opt({
         label: "Make Up Your Mind to Go Down to Devonshire Yourself.",
-        detail: "Anyone who is on the moor can be found there. You will go quietly, by a different station, and take a room in a village that is not Grimpen.",
+        detail: "Whoever is on the moor can be found there. You will go quietly, by a different station, and take a room in a village that is not Grimpen.",
         stamps: { hours: -1, nerve: 1 },
         flags: ["hdGoDown"],
         who: "Your own notebook",
@@ -279,11 +279,11 @@ export const houndAct2 = [
     "D15",
     "HOUND",
     "Mortimer on Laura Lyons",
-    "Wednesday 16 October 1889, late. Dr Mortimer's reply is short, and accurate, and a little shocked. Laura Lyons is the daughter of old Mr Frankland of Lafter Hall, and she married an artist called Lyons who deserted her. Her father has refused to see her since, and she lives in a small house at Coombe Tracey, where she earns a poor living with a typewriter. She is, says the doctor, a pretty, quick, unhappy woman, and Sir Charles gave her charity. He does not say what else. He adds, almost as an afterthought, that Sir Charles had a letter from her in his pocket on the night of his death.",
+    "Wednesday 16 October 1889, late. Dr Mortimer's reply is short, and accurate, and a little shocked. Laura Lyons is the daughter of old Mr Frankland of Lafter Hall, and she married an artist called Lyons who deserted her. Her father has refused to see her since, and she lives in a small house at Coombe Tracey, where she earns a poor living with a typewriter. She is, says the doctor, a pretty, unhappy woman, and Sir Charles gave her charity. He does not say what else. He adds, almost as an afterthought, that Sir Charles had a letter from her in his pocket on the night of his death.",
     [
       opt({
         label: "Ask Whether Anyone Has Spoken to Her About the Letter.",
-        detail: "A woman who wrote a note to a dead man has been asked a question, or has not. If she has not, it is because someone has been careful.",
+        detail: "Laura Lyons wrote to Sir Charles on the day he died, and someone may have asked her about it. If she has not, it is because someone has been careful.",
         stamps: { evidence: 1 },
         flags: ["hdLauraKnown"],
         who: "Dr Mortimer",
@@ -293,7 +293,7 @@ export const houndAct2 = [
       }),
       opt({
         label: "Ask Whether She Has Any Claim on the Baskerville Money.",
-        detail: "A woman who has been a charity case may have been a letter-writer for gain. It is a hard thing to ask, and it must be asked.",
+        detail: "Sir Charles helped her with money, and she may have written to him for more.",
         stamps: { evidence: 1, standing: -1 },
         flags: ["hdLauraMoney"],
         who: "Dr Mortimer",
@@ -308,7 +308,7 @@ export const houndAct2 = [
         flags: ["hdLauraWrote"],
         who: "Your own notebook",
         says: "Madam, I am an inquirer into the death of Sir Charles Baskerville, and I should be grateful for a quarter of an hour of your time. I enclose a stamped envelope. I am, madam, your obedient servant.",
-        outcome: "You sign it with a name that is not your own, and post it yourself. It is a plain, civil, desperate little note, and you are fairly sure that it will frighten her. It may also, which is the point of it, persuade her to say something.",
+        outcome: "You sign it with a name that is not your own, and post it yourself. It is a civil, desperate little note, and you are fairly sure that it will frighten her. It may also, which is the point of it, persuade her to say something.",
         next: "D16",
       }),
     ],
@@ -321,7 +321,7 @@ export const houndAct2 = [
     [
       opt({
         label: "Write to Frankland and Ask What His Telescope Has Seen.",
-        detail: "Someone who watches the moor all day with a glass has seen more than the constable. He will not like to be asked, and he will be delighted to tell.",
+        detail: "Frankland watches the moor all day with a telescope, and he has seen more than the constable. He will not like to be asked, and he will be delighted to tell.",
         stamps: { wires: 1 },
         who: "",
         says: "",
@@ -330,7 +330,7 @@ export const houndAct2 = [
       }),
       opt({
         label: "Ask Lestrade What Evidence Would Hold a Warrant.",
-        detail: "A person who has done what you think this man has done will have to be arrested, one day, by someone who has been told what for.",
+        detail: "If this man did it, Lestrade will one day have to arrest him, and he will need to know what for.",
         stamps: { standing: 1, hours: -1 },
         who: "",
         says: "",
@@ -356,11 +356,11 @@ export const houndAct2 = [
     "D17",
     "HOUND",
     "Frankland's Telescope",
-    "Friday 18 October 1889, the afternoon. Mr Frankland of Lafter Hall is an old, red, quarrelsome gentleman who has been to law about a right of way, a spring and a rabbit warren, and has lost nearly every time. He has a telescope on the roof of his house, and has used it, with great industry, to observe the movements of his neighbours. His reply is eleven pages long. It says that a convict is hiding on the moor, which he discovered himself, and that a boy goes every day to the tor with a basket. It says, in the fourth paragraph, that he has seen a gentleman at Merripit House who has no business there.",
+    "Friday 18 October 1889, the afternoon. Mr Frankland of Lafter Hall is an old, quarrelsome gentleman who has been to law about a right of way, a spring and a rabbit warren, and has lost nearly every time. He has a telescope on the roof of his house, and has used it, with great industry, to observe the movements of his neighbours. His reply is eleven pages long. It says that a convict is hiding on the moor, which he discovered himself, and that a boy goes every day to the tor with a basket. It says, in the fourth paragraph, that he has seen a gentleman at Merripit House who has no business there.",
     [
       opt({
         label: "Ask Which Gentleman at Merripit and When.",
-        detail: "Someone who is seen at Merripit House is seen by the one who owns it, and a person who is a gentleman is not a servant. Frankland may have said more than he knows.",
+        detail: "Anyone seen at Merripit House is seen by Stapleton, and the visitor was a gentleman, not a servant. Frankland may have said more than he knows.",
         stamps: { evidence: 2 },
         flags: ["hdFrankland"],
         who: "Mr Frankland",
@@ -370,7 +370,7 @@ export const houndAct2 = [
       }),
       opt({
         label: "Ask About the Boy with the Basket.",
-        detail: "A boy who carries food to a tor is carrying it to someone. If the boy is your own, the old man has seen him. If he is not, you have a rival.",
+        detail: "The boy is carrying food up the tor to someone. If the boy is your own, the old man has seen him. If he is not, you have a rival.",
         stamps: { evidence: 1 },
         flags: ["hdFranklandBoy"],
         who: "Mr Frankland",
@@ -380,7 +380,7 @@ export const houndAct2 = [
       }),
       opt({
         label: "Thank Him and Say Nothing of Your Own Plans.",
-        detail: "A gentleman who writes eleven pages to a stranger will write twelve to the neighbours. It is wise not to feed his enthusiasm, and wiser to leave him wondering.",
+        detail: "Frankland wrote you eleven pages, and he will write twelve to the neighbours. It is wise not to feed his enthusiasm, and wiser to leave him wondering.",
         stamps: { nerve: 1, hours: 1 },
         flags: ["hdFranklandQuiet"],
         who: "Your own notebook",
@@ -398,7 +398,7 @@ export const houndAct2 = [
     [
       opt({
         label: "Ask What a Magistrate Would Take from Laura Lyons.",
-        detail: "A woman who has been the last to speak to a dead man is a witness, and a witness who has something to lose can be persuaded. Lestrade knows how it is done.",
+        detail: "Laura Lyons was the last to speak to Sir Charles, and she has something to lose. Lestrade knows how it is done.",
         stamps: { evidence: 1, standing: 1 },
         needFlag: ["hdLauraKnown", "Needs what Mortimer said about Laura Lyons"],
         flags: ["hdLauraWarrant"],
@@ -409,7 +409,7 @@ export const houndAct2 = [
       }),
       opt({
         label: "Ask for Men to Be Posted at Coombe Tracey and Grimpen Station.",
-        detail: "A person who wants to leave the moor will go by one of two roads. It is a heavy way of using the Yard's men, and a sure one, if it is done without noise.",
+        detail: "There are two roads off the moor. It takes a lot of the Yard's men, and it must be done without noise.",
         stamps: { hands: 1, standing: -1 },
         needFlag: ["hdLestradeReady", "Needs the men you asked Lestrade to hold at Exeter"],
         flags: ["hdStationMen"],
@@ -434,7 +434,7 @@ export const houndAct2 = [
     "D19",
     "HOUND",
     "Rodger Baskerville",
-    "Friday 18 October 1889, five in the afternoon. The Baskervilles had three brothers. Sir Charles, who is dead, and Henry, the young man's father, who is also dead, and Rodger, the youngest, who was a black sheep and fled to Central America in 1876, and who is said to have died of yellow fever, unmarried. It is Dr Mortimer's belief, and the Baskerville tradition. You have no reason to doubt it, except that you have never in your life met an heir who was as convenient as that. Anyone who has died abroad cannot be asked.",
+    "Friday 18 October 1889, five in the afternoon. The Baskervilles had three brothers. Sir Charles, who is dead, and Henry, the young man's father, who is also dead, and Rodger, the youngest, who was a black sheep and fled to Central America in 1876, and who is said to have died of yellow fever, unmarried. It is Dr Mortimer's belief, and the Baskerville tradition. You have no reason to doubt it, except that you have never met so convenient an heir. Anyone who has died abroad cannot be asked.",
     [
       opt({
         label: "Ask Mycroft for the Consular Records from Central America.",
@@ -453,7 +453,7 @@ export const houndAct2 = [
         flags: ["hdPapers"],
         who: "Dr Mortimer",
         says: "I will look, Mr Holmes, but I confess that I have not liked to turn out the library. There are a great many letters in it, and Sir Charles destroyed the worst of them before he died. I shall do what I can.",
-        outcome: "He will take a week, and be honest about it. It is the slow, scrupulous, unremarkable way. You would have preferred Mycroft's, but you have been waiting for the doctor's help since Wednesday, and you would not wish him to think that you had overlooked it.",
+        outcome: "He will take a week, and be honest about it. It is the slow, scrupulous way. You would have preferred Mycroft's, but you have been waiting for the doctor's help since Wednesday, and you would not wish him to think that you had overlooked it.",
         next: "D20",
       }),
       opt({
@@ -476,7 +476,7 @@ export const houndAct2 = [
     [
       opt({
         label: "Go Down by Night, Alone, and Tell Nobody on the Moor.",
-        detail: "A person who arrives in the dark by a different station can be anyone. You will take a room at a farm, or a cave, and be a rumour before you are a face.",
+        detail: "Arrive in the dark, by another station, and nobody will know you. You will take a room at a farm, or a cave, and be a rumour before you are a face.",
         stamps: { nerve: 1, hours: -1 },
         flags: ["hdSecretDown"],
         who: "Your own notebook",
@@ -485,24 +485,25 @@ export const houndAct2 = [
         next: "D13",
       }),
       opt({
-        label: "Go Down Openly and Put up at the Hall.",
-        detail: "Anyone who is expected is not suspected, and someone who is at the Hall can be near Sir Henry. It will tell the neighbours that you are interested.",
+        label: "Wire Sir Henry That You Are Coming, and Let the Moor Know It.",
+        detail: "Whoever is on the moor will hear of it and have to change his plans, and you may see him change them. It will also tell him to be careful.",
         stamps: { standing: 1, nerve: -1 },
         flags: ["hdOpenDown"],
         who: "Sir Henry Baskerville",
-        says: "Come, Mr Holmes! I'd have been glad to have you on the first day. The place wants a bit of London in it. Bring your pipe, and your boots, and I'll have a room aired.",
-        outcome: "You send a wire in the morning, and Sir Henry replies in an hour, with a cheerful abruptness that you find a relief after a week of Watson's anxiety. The whole of Dartmoor will know within a day that the great detective has come, and the one person whom you wish to know it will be the first.",
+        says: "Come, Mr Holmes! I'd have been glad to have you on the first day. The place wants a bit of London in it. I'll have a room aired, whether you sleep in it or not.",
+        outcome: "You send a wire in the morning, and Sir Henry replies in an hour, with a cheerful abruptness that you find a relief after a week of Watson's anxiety. The whole of Dartmoor will know within a day that the great detective is coming, and the one person whom you wish to know it will be the first. You will show yourself at the Hall once, and then go up onto the moor.",
         next: "D13",
       }),
       opt({
-        label: "Go Down with Lestrade's Two Men and Stay at Princetown.",
-        detail: "A prison town has a doctor, a chaplain, a governor, and a great many men who are trained to watch a moor. It is a safe, official, uncomfortable base, and a bad one for anyone who wants to go unnoticed.",
+        label: "Go Down with Lestrade's Two Men and Use Princetown as a Base.",
+        detail: "A prison town has a doctor, a chaplain, a governor, and a great many men who are trained to watch a moor. It is a safe, uncomfortable base, and a bad one for anyone who wants to go unnoticed.",
+        cost: 3,
         stamps: { hands: 1, standing: 1, nerve: -1 },
         needFlag: ["hdLestradeReady", "Needs the men you asked Lestrade to hold at Exeter"],
         flags: ["hdPrincetown"],
         who: "Inspector Lestrade",
         says: "Princetown, Mr Holmes, it is. I'll have a room at the governor's, and we'll all be most proper. If your man's on the moor, he'll know within a day.",
-        outcome: "It is a slow, solid, sensible plan, and it is the one that the Yard would approve. It has the great merit that nobody can be blamed for it. You note, with a faint melancholy, that this is its only merit.",
+        outcome: "It is a slow, sensible plan, and it is the one that the Yard would approve. It has the great merit that nobody can be blamed for it. You note, with a faint melancholy, that this is its only merit.",
         next: "D13",
       }),
     ],

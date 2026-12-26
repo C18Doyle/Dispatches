@@ -39,7 +39,7 @@ export const profAct2 = [
         flags: ["pfCabThread"],
         who: "Your own notebook",
         says: "Rudd's Yard in Southwark has a cab with a crooked lamp, and a master with a mortgage that was paid off in January. It is the one place in London where the Lauder cab and the Old Bailey cabman might have met. It is a real thread. I have no reason to think that it is the right one.",
-        outcome: "You take the wall down, in your head, and put the cab-yard in the middle, and all the strings lead to it. It is wonderfully neat. It fills the room with a clear, cold, satisfying sense of a case at last explained, and you feel it, with a distant uneasiness, as one feels the warm weather before a storm.",
+        outcome: "You take the wall down, in your head, and put the cab-yard in the middle, and all the strings lead to it. It is wonderfully neat. It fills the room with a cold, satisfying sense of a case at last explained, and yet you are uneasy.",
         next: "P11",
       }),
       opt({
@@ -48,7 +48,7 @@ export const profAct2 = [
         stamps: { nerve: -1, standing: -2 },
         who: "Dr Watson",
         says: "You are pale, Holmes. You have been looking at that wall for a month. Four things have happened in London in January, and each has a cause, and none of the causes need be the same. Go to bed.",
-        outcome: "You do not argue. You take the cards down, one at a time, and put them in a drawer, and the brown paper on the wall is blank. The lamp is out by midnight. It is the sensible, tired, honest thing to do. It will be a long time before you forgive yourself for it.",
+        outcome: "You do not argue. You take the cards down, one at a time, and put them in a drawer, and the brown paper on the wall is blank. The lamp is out by midnight. It will be a long time before you forgive yourself for it.",
         next: "ENDING_THE_LOST_WINTER",
       }),
     ],
@@ -63,7 +63,7 @@ export const profAct2 = [
     "P10",
     "PROFESSOR",
     "The Same Hand",
-    "Tuesday 1 February 1887. The name is on the table in front of you in a clean, firm schoolmaster's script, four times, on four kinds of paper, and a quarter of London has seen it. It is not in the Directory. It is not in Who's Who, or the Army List, or the Medical Register. It is the name of someone who has, with a very deliberate hand, put himself at the bottom of a number of pages that other people have forgotten to look at. You have the morning, and a table full of the ways in which a man may be looked for. Three of them are good, and the fourth is the Yard.",
+    "Tuesday 1 February 1887. The name is on the table in front of you in a clean, firm schoolmaster's script, four times, on four kinds of paper, and a quarter of London has seen it. It is not in the Directory, or Who's Who, or the Army List, or the Medical Register. It is the name of someone who has, with a very deliberate hand, put himself at the bottom of a number of pages that other people have forgotten to look at. You have the morning, and a table full of the ways in which a man may be looked for. Three of them are good, and the fourth is the Yard.",
     [
       opt({
         label: "Write to the Provincial University Named on the Testimonial.",
@@ -72,7 +72,7 @@ export const profAct2 = [
         flags: ["pfWrote"],
         who: "Your own notebook",
         says: "To the Registrar. Sir, I should be obliged for the dates of the tenure of the late Professor J. Moriarty, and the reason of its ending. I enclose a stamped envelope, and a card. You will understand that I wish to be discreet.",
-        outcome: "It is a plain, civil letter, and you put it in the first post. It will be answered by return, or it will not be answered, and either way will tell you what you want. A person who has been removed from a chair in his twenties has a history, and a history is a thing that a college does not forget.",
+        outcome: "It is a plain, civil letter, and you put it in the first post. It will be answered by return, or it will not be answered, and either way will tell you what you want.",
         next: "P12",
       }),
       opt({
@@ -102,11 +102,11 @@ export const profAct2 = [
     "P11",
     "PROFESSOR",
     "The Wrong Thread",
-    "Tuesday 1 February 1887, the forenoon. Rudd's Yard in Southwark is a long, dank, cobbled place with a dozen cabs under a lean-to and a smell of horses and wet straw. The master is a broad, stolid, defensive man in a leather apron, who has been expecting you for a week and has decided to be offended. He has a ledger. He has a cabman who was seen last on the morning of the trial. He has a windfall that he says was a legacy. He looks at you with an air of virtuous obstinacy, and you realise, very slowly, that you have no case against him at all.",
+    "Tuesday 1 February 1887, the forenoon. Rudd's Yard in Southwark is a long, cobbled place with a dozen cabs under a lean-to and a smell of horses and wet straw. The master is a broad, defensive man in a leather apron, who has been expecting you for a week and has decided to be offended. He has a ledger. He has a cabman who was seen last on the morning of the trial. He has a windfall that he says was a legacy. He looks at you with an air of virtuous obstinacy, and you realise, very slowly, that you have no case against him at all.",
     [
       opt({
         label: "Take Rudd to the Yard and Make Him Talk.",
-        detail: "Someone who has a windfall and a vanished cabman has a story. A night in the cells will make it plain, and Lestrade will be glad to have it.",
+        detail: "Rudd has a windfall and a vanished cabman, and there is a story in that. A night in the cells will make it plain, and Lestrade will be glad to have it.",
         stamps: { standing: -3, nerve: -1 },
         who: "Inspector Lestrade",
         says: "You've brought me a cab-yard owner with a legacy and a clean book, Mr Holmes. I'll put him in a cell, if you like. I'd as soon put the Archbishop of Canterbury in one.",
@@ -120,12 +120,12 @@ export const profAct2 = [
         flags: ["pfLostTime"],
         who: "Your own notebook",
         says: "I have lost a day on a cab-yard, and somebody has meant me to. It is a piece of tidy work. Somebody who knew that I should look for a thread has left me one, and a very good one.",
-        outcome: "You walk out of the yard with your hands in your pockets and a distinct, slightly absurd sense of being watched from the roofs. It is a long, silent, tired walk to the river. You stand on the bridge for a while, and then you take a cab home, and begin the whole of it again. For the rest of the day you read every paper in the four cases again, from the first line, and by lamplight a name comes up out of them that you passed over the first time.",
+        outcome: "You walk out of the yard with your hands in your pockets and an absurd sense of being watched from the roofs. It is a long, silent walk to the river. You stand on the bridge for a while, and then you take a cab home, and begin the whole of it again. For the rest of the day you read every paper in the four cases again, from the first line, and by lamplight a name comes up out of them that you passed over the first time.",
         next: "P10",
       }),
       opt({
         label: "Go Back to the Four Names and Look at Them Again.",
-        detail: "A person who has been led astray by a cab-yard has the names still. They are in the drawer, in the same ink, and there are enough of them to read.",
+        detail: "The cab-yard led you astray, but you still have the names. They are in the drawer, in the same ink, and there are enough of them to read.",
         stamps: { nerve: 1, hours: -1 },
         needs: [MARKS3, "Needs the name in three of the four cases"],
         flags: ["pfRecovered"],
@@ -144,13 +144,13 @@ export const profAct2 = [
     [
       opt({
         label: "Go to the Provincial University and Find Out Why He Left.",
-        detail: "Anyone who is removed from a chair at twenty-five has done something. A college will keep the story in an old man's head, not in a register.",
-        cost: 2,
+        detail: "A professor is not removed from his chair at twenty-five for nothing. A college will keep the story in an old man's head, not in a register.",
+        cost: 3,
         stamps: { hours: -1, nerve: 1 },
         flags: ["pfNorth"],
         who: "Your own notebook",
         says: "It is the one thing in the whole career that is not in print. A mathematician of genius, and a chair, and a resignation in a single term. I shall go by the night mail, and I shall not tell my landlady where.",
-        outcome: "You take the night train to the North, in a second-class carriage, with a rug and a pipe. The ground lies white and flat under the moon, and you think about the sort of man who is the cleverest in a room and does not tell anybody. You sleep very little, and arrive at the grey, cold, dripping college at eight.",
+        outcome: "You take the night train to the North, in a second-class carriage, with a rug and a pipe. The ground lies white and flat under the moon, and you think about the sort of man who is the cleverest in a room and does not tell anybody. You sleep very little, and arrive at the grey, dripping college at eight.",
         next: "P13",
       }),
       opt({
@@ -165,7 +165,7 @@ export const profAct2 = [
       }),
       opt({
         label: "Take a Cab to His Suburb and Look at the House.",
-        detail: "Someone who lives in a modest house in a modest street has a front door, and a front door has a number of small faces behind it. You need only to see them go in and out.",
+        detail: "A modest house in a modest street has neighbours, and neighbours watch front doors. You need only to see them go in and out.",
         stamps: { nerve: -1, evidence: 1 },
         flags: ["pfHouse"],
         who: "Your own notebook",
@@ -183,7 +183,7 @@ export const profAct2 = [
     "P13",
     "PROFESSOR",
     "The Provincial University",
-    "Thursday 3 February 1887, morning. The college has a tower, a quad, a porter's lodge and a fine drizzle, and every one of them is grey. The Registrar's letter has not come. The Dean is at a meeting. An old porter in a green apron has been standing at the lodge door for forty years, and he has a long memory and a short temper, and he has been told that you are a gentleman from the Ecclesiastical Commissioners. He looks at your boots. He says that he remembers Professor Moriarty. He says it as one speaks of someone who has been dead a long time, and who is not.",
+    "Thursday 3 February 1887, morning. The college has a tower, a quad, a porter's lodge and a fine drizzle, and every one of them is grey. The Registrar's letter has not come. The Dean is at a meeting. An old porter in a green apron has been standing at the lodge door for forty years, and he has a long memory and a short temper, and he has been told that you are a gentleman from the Ecclesiastical Commissioners. He looks at your boots. He says that he remembers Professor Moriarty. He speaks of him as of a man long dead, and he is not dead.",
     [
       opt({
         label: "Ask the Old Porter What Became of the Student.",
@@ -193,7 +193,7 @@ export const profAct2 = [
         flags: ["pfUniversity"],
         who: "The old porter",
         says: "There was a lad, sir, a nice quiet lad, in his second year. The Professor was very fond of him. He was found drowned in the canal in the March of 'seventy-nine, and the Professor never lectured again. They said it was a dark rumour, and I'll say no more.",
-        outcome: "He says it in a low, dry, careful voice, and pulls his apron straight. It is the story that is not in print. A student, a death, a resignation and a rumour that is better forgotten. You thank him, and he does not look at the half-sovereign, and takes it. That is the first time that you have felt anything like pity for the man whom you have been hunting.",
+        outcome: "He says it in a low, careful voice, and pulls his apron straight. It is the story that is not in print. A student, a death, a resignation and a rumour that is better forgotten. You thank him, and he does not look at the half-sovereign, and takes it. That is the first time that you have felt anything like pity for the man whom you have been hunting.",
         next: "P14",
       }),
       opt({
@@ -208,7 +208,7 @@ export const profAct2 = [
       }),
       opt({
         label: "Go Away and Say That You Have Not Been.",
-        detail: "A person who comes and goes without leaving a name has spoken to nobody. It is a clean, cowardly, prudent course, and it spares you the rumour.",
+        detail: "Leave no name, and you have spoken to nobody. It is a cowardly, prudent course, and it spares you the rumour.",
         stamps: { hours: 1, nerve: 1 },
         flags: ["pfNorthSilent"],
         who: "Your own notebook",
@@ -233,7 +233,7 @@ export const profAct2 = [
           p: 0.5,
           scale: ["nerve", 0.04, 0.3, 0.8],
           ok: {
-            text: "She is silent for a minute, and then she begins to speak, in a dry, quick, low voice, as if it were a thing that she had said many times to the wall. A tall gentleman in a tall hat, who gave her thirty pounds and a testimonial. A colonel with a huge moustache who sat by the bed for ten minutes in the dark. And in the morning, a woman who had died in her sleep.",
+            text: "She is silent for a minute, and then she begins to speak, in a dry, low voice, as if it were a thing that she had said many times to the wall. A tall gentleman in a tall hat, who gave her thirty pounds and a testimonial. A colonel with a huge moustache who sat by the bed for ten minutes in the dark. And in the morning, a woman who had died in her sleep.",
             stamps: { evidence: 2 },
             flags: ["pfNurse", "pfMoranMentioned"],
           },
@@ -247,18 +247,18 @@ export const profAct2 = [
       }),
       opt({
         label: "Offer Her a Passage and a Little Money to Say Nothing to Anyone Else.",
-        detail: "A frightened witness who is paid to go away is a witness who is safe. It is an ugly way of keeping a person, and it will keep her alive.",
+        detail: "A frightened witness who is paid to go away is a witness who is safe. It will keep her alive.",
         cost: 6,
         stamps: { hands: -1, standing: -1 },
         flags: ["pfNurse", "pfNurseSent"],
         who: "Mrs Dunbar",
         says: "I'll tell you all of it, sir, if you'll take me out of the country. I've been three weeks in this room with a trunk, waiting for a knock, and I've never had such a thing in my life. Is it true that you're paid by nobody?",
-        outcome: "You say that it is wholly true. She tells it in an hour, with her hands folded, and when she has done, you arrange for a berth on a Liverpool boat. She will be in New York by the end of the month. It is a bad, sad, practical bargain, and you are not in the least proud of it, and you are fairly sure that it is the right one.",
+        outcome: "You say that it is wholly true. She tells it in an hour, with her hands folded, and when she has done, you arrange for a berth on a Liverpool boat. She will be in New York by the end of the month. It is a bad, practical bargain, and you are not in the least proud of it, and you are fairly sure that it is the right one.",
         next: "P15",
       }),
       opt({
         label: "Leave Her to Her Trunk and Her Bolt.",
-        detail: "A woman who is frightened and in hiding is safe where she is, and a visit may bring somebody after you. It is an unkind prudence, and a considered one.",
+        detail: "She is safe where she is, and a visit may bring somebody after you. It is an unkind prudence, and a considered one.",
         stamps: { nerve: 1 },
         flags: ["pfNurseLeft"],
         who: "Your own notebook",
@@ -272,11 +272,11 @@ export const profAct2 = [
     "P15",
     "PROFESSOR",
     "The Colonel at Cards",
-    "Monday 7 February 1887, nine in the evening. Colonel Sebastian Moran, late of the Indian Army, has the end table at the Bagatelle Card Club, where he has had it for three winters. He is a lean, brown, grizzled man with a bald forehead and a huge moustache, and he plays whist with the placid, patient, absent air of a tiger on a branch. You have been shown to the gallery by a steward who has a very good memory for faces, and none at all for what they are doing. Nothing on earth is more ordinary than a retired officer playing cards. You have a note in your pocket that says that he has been paid every month for four years by a firm of agents in Lincoln's Inn.",
+    "Monday 7 February 1887, nine in the evening. Colonel Sebastian Moran, late of the Indian Army, has the end table at the Bagatelle Card Club, where he has had it for three winters. He is a lean, grizzled man with a bald forehead and a huge moustache, and he plays whist with the placid, absent air of a tiger on a branch. You have been shown to the gallery by a steward who has a very good memory for faces, and none at all for what they are doing. Nothing on earth is more ordinary than a retired officer playing cards. You have a note in your pocket that says that he has been paid every month for four years by a firm of agents in Lincoln's Inn.",
     [
       opt({
         label: "Watch the Colonel and the Man Who Joins Him After Midnight.",
-        detail: "Someone who is paid by an agent meets a person who is paid by a principal. There is somebody who will come to the table at one, and somebody who will leave with him.",
+        detail: "The Colonel is paid by somebody, and somebody pays the man who joins him. There is somebody who will come to the table at one, and somebody who will leave with him.",
         stamps: { evidence: 2, hours: -1 },
         flags: ["pfMoranTies"],
         who: "Your own notebook",
@@ -296,7 +296,7 @@ export const profAct2 = [
       }),
       opt({
         label: "Go Down and Sit at the Colonel's Table.",
-        detail: "A person who sits down opposite a tiger is not safe, and is within reach. It is the one way to see his hands, and to know whether he cheats.",
+        detail: "At the Colonel's table you are within his reach, and he is within yours. It is the one way to see his hands, and to know whether he cheats.",
         cost: 4,
         stamps: { nerve: -1, evidence: 1 },
         flags: ["pfCardsSat"],
@@ -312,21 +312,21 @@ export const profAct2 = [
     "P16",
     "PROFESSOR",
     "Mycroft's Warning",
-    "Tuesday 8 February 1887, ten at night. The Strangers' Room of the Diogenes Club is cold, and the fire has not been lit. Mycroft is sitting very upright in his chair with a file on his knee that he has not opened. He has been told by a friend of a friend that you have been seen at the Bagatelle, and in Leith, and in front of a house in Kensington. He has been told it by three people, in three days, in three different forms. He looks at you with a long, grave, familiar sorrow, as at a boy who has found a snake in the garden.",
+    "Tuesday 8 February 1887, ten at night. The Strangers' Room of the Diogenes Club is cold, and the fire has not been lit. Mycroft is sitting very upright in his chair with a file on his knee that he has not opened. He has been told by a friend of a friend that you have been seen at the Bagatelle, and in Leith, and in front of a house in Kensington. He has been told it by three people, in three days, in three different forms. He looks at you with a familiar sorrow, as at a boy who has found a snake in the garden.",
     [
       opt({
         label: "Ask Him to Open the File.",
-        detail: "Anyone who has a file of four small matters at the Foreign Office has more than a hunch. He has a pattern, and a pattern is a thing that he does not lend.",
+        detail: "Mycroft keeps a file of four small matters, so he has more than a hunch. He has a pattern, and a pattern is a thing that he does not lend.",
         stamps: { evidence: 1, wires: 1 },
         flags: ["pfFile"],
         who: "Mycroft Holmes",
         says: "There have been four matters, Sherlock. A despatch copied, a cipher changed, a clerk who left, a minister who was told something that he should not have been. Each was done by a different hand. I do not believe that they were different.",
-        outcome: "He opens it, and you read it on your knee. It is a dry, short, anxious little file, in his small hand. There is nothing in it that would convince a jury, and it has exactly the shape of your own wall. He says, stiffly, that he is relieved that somebody else can see it.",
+        outcome: "He opens it, and you read it on your knee. It is a dry, anxious little file, in his small hand. There is nothing in it that would convince a jury, and it has exactly the shape of your own wall. He says, stiffly, that he is relieved that somebody else can see it.",
         next: "P17",
       }),
       opt({
         label: "Ask Him to Keep Out of It and Let You Work Alone.",
-        detail: "Someone who is known to be Mycroft's brother is watched. If the Professor sees that the Government is looking, he will go quiet, and a quiet professor is no use to anyone.",
+        detail: "As Mycroft's brother you are watched. If the Professor sees that the Government is looking, he will go quiet, and a quiet professor is no use to anyone.",
         stamps: { nerve: 1, hands: -1 },
         flags: ["pfAlone"],
         who: "Mycroft Holmes",
@@ -354,7 +354,7 @@ export const profAct2 = [
     [
       opt({
         label: "Accept at Once.",
-        detail: "A person who has been watched for six weeks and has sent a card has given up the first move. It is bad manners to refuse, and bad tactics, and you have been wanting to see his face.",
+        detail: "He has watched you for six weeks, and by sending a card he has given up the first move. It is bad manners to refuse, and bad tactics, and you have been wanting to see his face.",
         stamps: { nerve: 1 },
         flags: ["pfAccepted"],
         who: "Mrs Hudson",
@@ -365,17 +365,17 @@ export const profAct2 = [
       opt({
         label: "Accept and Have the Messenger Followed.",
         detail: "A boy with a clean collar goes back to the man who sent him. A boy who is followed by a good man will lead you to a door, and a door is a thing that you can open.",
-        cost: 1,
+        cost: 2,
         stamps: { hands: 1, hours: -1 },
         flags: ["pfFollowed"],
         who: "Wiggins",
         says: "He went to a house in Kensington, sir, with a monkey-puzzle tree, and in at the area. He never looked behind him.",
-        outcome: "Wiggins is a small, quick, ragged figure in the street, and you have never been so glad of him. It is the same house that you sat in front of in a cab. The boy goes in by the area steps, and does not come out. It is the whole of the information that you will have, and it is exactly what you wanted to know: he lives where he works.",
+        outcome: "Wiggins is a small, ragged figure in the street, and you have never been so glad of him. It is the same house that you sat in front of in a cab. The boy goes in by the area steps, and does not come out. It is the whole of the information that you will have, and it is exactly what you wanted to know: he lives where he works.",
         next: "P18",
       }),
       opt({
         label: "Send the Card Back Unanswered.",
-        detail: "Anyone who has sent a card has made a request. If you do not answer, you have said that you are not to be summoned, and you will be sought out in some other way.",
+        detail: "A card is a request. If you do not answer, you have said that you are not to be summoned, and you will be sought out in some other way.",
         stamps: { nerve: -1, standing: 1 },
         flags: ["pfRefused"],
         who: "Your own notebook",
@@ -397,7 +397,7 @@ export const profAct2 = [
     [
       opt({
         label: "Go as Yourself, at Four, with Your Card.",
-        detail: "Someone who sends a card and gets a card has been treated as an equal. It is the simplest of all courses, and it is the one that has the least to hide.",
+        detail: "Send your own card in return, and you meet him as an equal. It is the simplest of all courses, and it is the one that has the least to hide.",
         stamps: { nerve: 1 },
         flags: ["pfCall"],
         who: "Your own notebook",
@@ -407,17 +407,17 @@ export const profAct2 = [
       }),
       opt({
         label: "Hear Him Lecture First, in a Borrowed Gown.",
-        detail: "Anyone who lectures has a manner, and a manner is a thing that you may study from the back of a hall. It is a quiet, disreputable, useful way of meeting an enemy.",
+        detail: "From the back of a lecture hall you can study his manner. It is a disreputable, useful way of meeting an enemy.",
         stamps: { evidence: 1, hours: -1 },
         flags: ["pfLectureGoer"],
         who: "Your own notebook",
         says: "A back seat in a hired gown, with a note-book on my knee and a very bad cold in my head. The Professor lectures at eleven, in a hall behind a church, to nine young men and a pot-boy. I am the tenth, and I shall take notes in a hand that is not mine.",
-        outcome: "It is a small, chilly, dusty room, with rows of benches and a blackboard. At eleven, exactly, a tall, thin, stooping figure comes in at the side door, and a hush falls. He does not look at the class. He looks at the clock, and then at the back row, and for an instant at you.",
+        outcome: "It is a small, dusty room, with rows of benches and a blackboard. At eleven, exactly, a tall, stooping figure comes in at the side door, and a hush falls. He does not look at the class. He looks at the clock, and then at the back row, and for an instant at you.",
         next: "P19",
       }),
       opt({
         label: "Go with Lestrade Waiting at the Corner.",
-        detail: "Someone who goes to tea with a murderer is wise to have a policeman in the next street. He will be there, and silent, and ready to knock.",
+        detail: "If you take tea with a murderer, it is wise to have a policeman in the next street. He will be there, and silent, and ready to knock.",
         stamps: { standing: 1, hands: 1 },
         needFlag: ["pfHeld", "Needs the favour that you asked of Lestrade at the river"],
         flags: ["pfBacked"],

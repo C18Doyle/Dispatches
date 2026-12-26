@@ -212,7 +212,7 @@
     },
     "pos_neutral": {
       "label": "The Gentleman of Baker Street",
-      "epilogue": "He is remembered as a gentleman first and a detective second: courteous to clients, patient with the Yard, tender with the young. It is the kind of reputation that does not make a legend, and makes a great many friends."
+      "epilogue": "He is remembered as a gentleman first and a detective second: courteous to clients, patient with the Yard, tender with the young. It makes a great many friends, and no legend."
     },
     "pos_neg": {
       "label": "The Kind Recluse",
@@ -293,7 +293,7 @@
     "strand_wires": [
       "Nobody has answered a wire of ours in a day and a half. We are working in the dark, Holmes, and the world is a good deal further off than it was.",
       "I have been to the post office twice this morning and have been told nothing at all, very civilly, both times. I do not at all like it.",
-      "The newspapers have not telephoned, the clerks have not written, and the street has gone quiet. It is a poor sort of quiet."
+      "The newspapers have not telephoned, the clerks have not written, and the street has gone quiet."
     ],
     "strand_plenty": [
       "I must say, Holmes, that for once we are very well supplied. The boys, the wires, the hours: I do not think I have seen it so since the Jeremy affair. Do not waste it.",

@@ -543,7 +543,7 @@ const CARD_KIND: Record<string, string> = {
   TRANSITION_CARBUNCLE: "card-note",
   TRANSITION_REICHENBACH: "card-guide",
   CRISIS_NERVE: "card-journal",
-  CRISIS_HOURS: "card-guide",
+  CRISIS_HOURS: "card-journal",
   CRISIS_HANDS: "card-note",
   CRISIS_WIRES: "card-telegram",
   DEADLINE_RAIDS_LATE: "card-telegram",

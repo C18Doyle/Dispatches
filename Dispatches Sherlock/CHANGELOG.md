@@ -2,7 +2,7 @@
 
 Player-facing and rules-facing changes only. Newest first. Add an entry in the same commit as the change.
 
-## 0.8.0 (unreleased)
+## 0.8.0 (2026-12-26)
 ### Changed
 - **The game is called Dispatches: Sherlock.** The title screen, the browser tab, the README, the copied ending summary and the itch page no longer call it The Final Problem, which is now only the name of the major case on the shelf.
 - **Begin goes straight to the Case-Book.** The journal page and the difficulty card are gone from the start. Difficulty is a row on the Case-Book (it starts on the middle setting; Change opens the three). Each volume is a title until it is tapped, then it opens to its summary, and a second tap opens the case. Returning players find "Skip to the Monday Plan" inside the open Final Problem card.
@@ -26,6 +26,12 @@ Player-facing and rules-facing changes only. Newest first. Add an entry in the s
 - **Balance.** Evidence filled up by the middle of The Hound and The Professor (97% and 100% of careful runs reached +8 before the last act). Every Evidence gain in both cases is one point smaller, as The Final Problem's already were; the Mire ending no longer costs Standing; arresting the cab-yard owner costs more; starting again from the cab-yard leads back to the Board's name scene. The Professor's mild-man ending is now the common careful ending, not the wrong-man one.
 - **Hard mode costs money in the new cases.** Hiring a cabman, sending Cartwright to the moor, wiring Lestrade, a passage abroad and a seat at the Colonel's table all cost from £1 to £6.
 - **A writing pass** against `docs/WRITING.md`: "in the end" and "what follows is" are gone, a dozen stock words are replaced, 29 doubled phrases left by an earlier rewrite ("a person who is chased is anyone who runs") are made single, a game term in the story ("your Standing") is taken out, and Watson no longer asks after Mary in 1887, before he has met her.
+### Changed (the second review: writing, logic and flow)
+- **Hard mode: money is thin now, as the page promised.** In 1,200 hard runs no choice had ever been shut for want of money, and players ended with the £30 they began with. The purse starts at £10, the costs in the four major cases are a little higher, and Mycroft's draft in The Return is £2 instead of £20, so that a player who pays for everything runs short before the end. The boy in the Hound's yard costs a sovereign, which is what he charges (the text said a shilling).
+- **The text reads less like a machine wrote it.** About 130 stacked adjectives ("a mild, grey, scrupulous man") cut to one or two; 112 choice descriptions that opened on a maxim ("A person who is chased runs, and a person who runs knows") rewritten as plain statements about the scene; about 50 closing morals ("It is the safe way, and the dull one") cut; repeated sentence openings, "as one…" similes, "for the first time since January" and "never in his life" thinned; and new house rules in `gen/polish.mjs` for "the whole of the", "nothing at all" and "a small, dry …".
+- **Scenes follow from one another.** In The Hound the open road no longer contradicts the next scene (you show yourself at the Hall once and go up to the hut), the convict's ending no longer repeats the last choice, and Holmes no longer remembers the Alps in 1889. In The Return the ending and the bullet no longer mention the wax bust when it was the hat and coat in the window. In The Professor a line no longer knows about the lost chair before you have found it, and four endings no longer repeat the sentence before them.
+- **The time-crisis card fits every case**: it was a Bradshaw's timetable for the Dover train, shown on Dartmoor and in Kensington; it is now a page of your own notebook.
+- **Endings and cards say what happened, not what kind of ending it is** ("It is the right ending, and it is not a happy one" and two like it are gone), and no line explains the game ("that is what makes every choice below possible").
 
 ## 0.7.0
 ### Changed
@@ -41,7 +47,7 @@ Player-facing and rules-facing changes only. Newest first. Add an entry in the s
 - **A layout check** in a real browser (`npm run check:layout`; not in `npm test`, it needs Chromium): 13 screens at 320, 375 and 600 px, failing on horizontal scroll, overflow, small tap targets and tiny text, with screenshots and a recorded height per screen.
 - **Transcripts**: `npx tsx scripts/transcripts.ts 30 0` writes readable random playthroughs to `tests/transcripts/` for a person to read for contradictions.
 
-## 0.6.0 (unreleased)
+## 0.6.0 (2026-10-27)
 ### Added
 - **Hours are a real deadline.** The story's dated moments come whether or not you are ready: the Monday raids (Yard), the tide on the Tuesday (street), the Professor's arrival at Meiringen (flight) and the Cabinet's sitting (Whitehall). With Hours short a card says what you lost; with Hours in hand, a card says what you gained. Each shows its cost on the card.
 - **The Professor answers a cut.** Five arms of his web (the cab-yard, the Yard's man, the bank, the printer, the cipher) answer in the story, with a card and a cost, unless you made ready beforehand (a watch set, warrants sworn, the route known, the boys in place, the law written into the terms). The board says which answered and which came to nothing.

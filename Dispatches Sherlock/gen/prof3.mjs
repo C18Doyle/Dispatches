@@ -19,7 +19,7 @@ export const profAct3 = [
     [
       opt({
         label: "Ask a Question from the Back Bench.",
-        detail: "A person who is asked a question in his own lecture-room must answer it. The way that he does so will tell you more than anything that he says, and he will remember your face.",
+        detail: "In his own lecture-room he must answer a question. The way that he does so will tell you more than anything that he says, and he will remember your face.",
         stamps: { nerve: -1, evidence: 1 },
         flags: ["pfQuestion"],
         who: "Professor Moriarty",
@@ -39,7 +39,7 @@ export const profAct3 = [
       }),
       opt({
         label: "Slip Out Before the Bell.",
-        detail: "Anyone who has seen the lecturer has seen enough, and someone who is recognised has been marked. It is a cold, quick, prudent thing to do, and it will keep your face a secret for a few hours more.",
+        detail: "You have seen enough of him, and if he recognises you, you are marked. It is a cold, prudent thing to do, and it will keep your face a secret for a few hours more.",
         stamps: { nerve: 1, hours: 1 },
         flags: ["pfUnseen"],
         who: "Your own notebook",
@@ -61,7 +61,7 @@ export const profAct3 = [
     [
       opt({
         label: "Tell Him That You Have Looked into Four Small Matters.",
-        detail: "Someone who names the four cases has laid down his cards. He will see how much you know, and how much you do not, and you will see whether he is moved.",
+        detail: "Name the four cases, and you have laid down your cards. He will see how much you know, and how much you do not, and you will see whether he is moved.",
         stamps: { nerve: -1 },
         flags: ["pfConfront"],
         who: "Professor Moriarty",
@@ -71,12 +71,12 @@ export const profAct3 = [
       }),
       opt({
         label: "Say Nothing of the Cases and Ask About the Asteroid.",
-        detail: "A person who is asked about his book will be pleased. He may be pleased into saying something that he meant to keep, and you will have learned the manner of his mind.",
+        detail: "He will be pleased to be asked about his book. He may be pleased into saying something that he meant to keep, and you will have learned the manner of his mind.",
         stamps: { hours: -1, evidence: 1 },
         flags: ["pfSilent"],
         who: "Professor Moriarty",
         says: "You have read it, Mr Holmes? I am told that six men in Europe have, and that three of them are mistaken. There is nothing in the world so restful as a problem which has no consequences.",
-        outcome: "He smiles at last, a small, dry, delighted smile, and speaks for twenty minutes. It is a most agreeable twenty minutes. At the end you know a great deal about the perturbations of the minor planets, and you have not the least idea what he thinks of you. You suspect that he has done exactly this to a great many people.",
+        outcome: "He smiles at last, a small, delighted smile, and speaks for twenty minutes. It is a most agreeable twenty minutes. At the end you know a great deal about the perturbations of the minor planets, and you have not the least idea what he thinks of you. You suspect that he has done exactly this to a great many people.",
         next: "P21",
       }),
       opt({
@@ -99,11 +99,11 @@ export const profAct3 = [
     "P21",
     "PROFESSOR",
     "What Is Said",
-    "Friday 25 February 1887, a little before five. The tea has been drunk, and the light is going. The Professor has not raised his voice, and he has not moved from the window. He speaks of the Metropolis as one speaks of a clock that is running slightly fast, and of the police as a part of the machinery, and of crime as a thing of which a very great deal is only waste. There is not a threat in anything that he says. He is explaining, in a plain, patient, reasonable manner, how London might be better arranged, and who might arrange it.",
+    "Friday 25 February 1887, a little before five. The tea has been drunk, and the light is going. The Professor has not raised his voice, and he has not moved from the window. He speaks of the Metropolis as one speaks of a clock that is running slightly fast, and of the police as a part of the machinery, and of crime as a thing of which a very great deal is only waste. There is not a threat in anything that he says. He is explaining, in a patient, reasonable manner, how London might be better arranged, and who might arrange it.",
     [
       opt({
         label: "Refuse and Tell Him That the Yard Is Close.",
-        detail: "Anyone who is told that the police are near has the choice of being frightened or of being amused. He will choose one, and you will see which.",
+        detail: "Told that the police are near, he may be frightened, or amused. He will choose one, and you will see which.",
         stamps: { standing: 1, nerve: -1 },
         flags: ["pfWarn"],
         who: "Professor Moriarty",
@@ -113,17 +113,17 @@ export const profAct3 = [
       }),
       opt({
         label: "Hear the Offer to the End.",
-        detail: "Someone who proposes a bargain has told you what he fears. It may be a trap, and it will certainly be a lesson, and you may never have the chance again.",
+        detail: "A bargain tells you what he fears. It may be a trap, and it will certainly be a lesson, and you may never have the chance again.",
         stamps: { evidence: 1, hours: -1 },
         flags: ["pfOffered"],
         who: "Professor Moriarty",
         says: "I should be glad to retain you, Mr Holmes, at two thousand a year, to consult on method. I should ask nothing that a gentleman could not do. It is a waste that your abilities should serve the Yard.",
-        outcome: "It is a quiet, entirely sincere proposal, and it is the more dangerous for that. He is offering you, with all the courtesy in the world, the one thing that you have never had, a mind as large as your own. You say that you will consider it. You do not say what you will consider. That is the first time that you have been tempted, and you are tempted by the compliment.",
+        outcome: "It is a sincere proposal, and it is the more dangerous for that. He is offering you, with all the courtesy in the world, the one thing that you have never had, a mind as large as your own. You say that you will consider it. You do not say what you will consider. That is the first time that you have been tempted, and you are tempted by the compliment.",
         next: "P22",
       }),
       opt({
         label: "Say Nothing and Rise.",
-        detail: "A person who has said a great deal has told you more than he intended. Silence is the one reply that cannot be quoted, and a person who has been silent has kept his hand.",
+        detail: "He has said a great deal, and more than he intended. Silence is the one reply that cannot be quoted, and a person who has been silent has kept his hand.",
         stamps: { nerve: 1 },
         flags: ["pfRose"],
         who: "Professor Moriarty",
@@ -137,11 +137,11 @@ export const profAct3 = [
     "P22",
     "PROFESSOR",
     "The Street Afterwards",
-    "Friday 25 February 1887, half-past five. A thin rain has set in, and the lamps are lit all down the street. You stand at the gate of the house with your collar up and your stick under your arm, and breathe. A crooked-lamped cab is at the corner, and a boy in a clean collar is sheltering under an awning. A man in a tall hat is reading a newspaper at the next lamp. This is the most ordinary street in the world, and every one of them is looking at you, as one looks at someone who has come out of a very long interview with something in his pocket.",
+    "Friday 25 February 1887, half-past five. A thin rain has set in, and the lamps are lit all down the street. You stand at the gate of the house with your collar up and your stick under your arm, and breathe. A crooked-lamped cab is at the corner, and a boy in a clean collar is sheltering under an awning. A man in a tall hat is reading a newspaper at the next lamp. This is the most ordinary street in the world, and every one of them is looking at you.",
     [
       opt({
         label: "Walk to the Next Lamp and Write Down Everything That Was Said.",
-        detail: "A conversation that is written down within an hour is a conversation that can be sworn to. It is a plain, mechanical, useful thing to do.",
+        detail: "A conversation that is written down within an hour is a conversation that can be sworn to. It is a mechanical, useful thing to do.",
         stamps: { evidence: 2, hours: -1 },
         flags: ["pfRecord"],
         who: "Your own notebook",
@@ -151,7 +151,7 @@ export const profAct3 = [
       }),
       opt({
         label: "Let Yourself Be Followed Home and See How It Is Done.",
-        detail: "Anyone who is followed by experts can learn the method. They will be good, and quiet, and unworried. You will watch them as you would watch a conjuror.",
+        detail: "Let experts follow you, and you can learn their method. They will be good, and quiet, and unworried. You will watch them as you would watch a conjuror.",
         stamps: { evidence: 1, nerve: -1 },
         flags: ["pfFollowedHome"],
         who: "Your own notebook",
@@ -161,7 +161,7 @@ export const profAct3 = [
       }),
       opt({
         label: "Go Straight to Lestrade's Corner.",
-        detail: "Someone who has said that he will be there is there. He will ask what was said, and what was left unsaid, and it will be a relief to tell somebody who has a pencil.",
+        detail: "Lestrade said that he would be there, and he is. He will ask what was said, and what was left unsaid, and it will be a relief to tell somebody who has a pencil.",
         stamps: { hands: 1, standing: 1 },
         needFlag: ["pfBacked", "Needs Lestrade waiting at the corner"],
         flags: ["pfLestradeTold"],
@@ -180,7 +180,7 @@ export const profAct3 = [
     [
       opt({
         label: "Offer Him the Door and the Warrant: Leave England or Be Tried.",
-        detail: "Anyone who is shown the whole of the case against him, in the nurse's own words, with the porter's rumour and the Colonel's cheque, may choose to go. He will not be tried, and he will not come back.",
+        detail: "Show him the whole case, in the nurse's words, with the porter's rumour and the Colonel's cheque, and he may choose to go. He will not be tried, and he will not come back.",
         stamps: { standing: 2, nerve: -1 },
         needs: [STRONG, "Needs the name in three places, the college, and the nurse or the Colonel's paymaster"],
         who: "Professor Moriarty",
@@ -190,36 +190,36 @@ export const profAct3 = [
       }),
       opt({
         label: "Take the Retainer That He Offered.",
-        detail: "Someone who is on the inside of the web can see its threads. You may learn how the whole is made, and you may be able to cut it, if you do not become a thread yourself.",
+        detail: "From inside, you would see how it is arranged. You may learn how the whole is made, and you may be able to cut it, if you do not become a thread yourself.",
         stamps: { standing: -2, evidence: 1 },
         needFlag: ["pfOffered", "Needs the offer that he made at tea"],
         who: "Your own notebook",
         says: "I shall consult for him, and I shall be paid, and I shall learn. It is a reasonable plan, with one defect. A person who takes money from a murderer has taken it, whatever he thinks that he is doing.",
-        outcome: "You write a short note of acceptance, in your own hand, and it is answered in an hour. The first cheque is for five hundred pounds. It is a delicate, easy, comfortable arrangement, and it is a year before you can bring yourself to look at the bank book. By then you have learned a great deal, and you are the Professor's man, and the Yard knows it.",
+        outcome: "You write a short note of acceptance, in your own hand, and it is answered in an hour. The first cheque is for five hundred pounds. It is an easy arrangement, and it is a year before you can bring yourself to look at the bank book. By then you have learned a great deal, and you are the Professor's man, and the Yard knows it.",
         next: "ENDING_THE_OFFER",
       }),
       opt({
         label: "Let Him Know That You Know and Will Not Stop.",
-        detail: "Anyone who has been warned by a person of his own size will change his habits, and a changed habit may be seen. It will make him careful, and it will make him yours.",
+        detail: "Warned by an equal, he will change his habits, and a changed habit can be seen. It will make him careful, and it will make him yours.",
         stamps: { nerve: 1, standing: 1 },
         needs: [any(flag("pfConfront"), flag("pfStraight"), flag("pfWarn")), "Needs you to have said something to him at tea"],
         who: "Your own notebook",
-        says: "I shall write him a short note, to say that I am watching, and I shall sign it with my own name. It is not a threat. It is a courtesy, of the sort that an honest man pays to another. It is also the worst thing that I could do.",
+        says: "I shall write him a short note, to say that I am watching, and I shall sign it with my own name. I say it as a courtesy, of the sort that an honest man pays to another. It is also the worst thing that I could do.",
         outcome: "He receives it with the same calm, and replies by return, that he is obliged. It is the end of the interview, and the beginning of the war. From that morning there is a hand at the back of every crime in London, and it is no longer a careless one. It will be four years before the end of it, and you will not forget that you were the first to say so.",
         next: "ENDING_THE_FIRST_WARNING",
       }),
       opt({
         label: "Say Nothing and Keep a File.",
-        detail: "Someone who has a file has a record. If the Professor is as careful as he seems, he will make a mistake in five years, and a file that is five years old is a very sharp thing.",
+        detail: "A file is a record. If the Professor is as careful as he seems, he will make a mistake in five years, and a file that is five years old is a very sharp thing.",
         stamps: { nerve: 1, hours: 1 },
         who: "Dr Watson",
         says: "You are going to leave him alone, Holmes. I have never known you so patient, and I do not like it. I only hope that the file is a long one.",
-        outcome: "You put four cards in a drawer, and a name in a book, and shut both. It is the sort of act that nobody sees, and it is, the one that matters. A mild gentleman goes on coaching young men for the Army in a modest house in Kensington. You buy a new notebook, and write on the first page, in a plain hand, his name.",
+        outcome: "You put four cards in a drawer, and a name in a book, and shut both. Then you buy a new notebook, and write on the first page, in a plain hand, his name.",
         next: "ENDING_THE_MILD_MAN",
       }),
       opt({
         label: "Lay What You Have Before the Yard.",
-        detail: "A person who has four cases and a name has a thing to show. It may not be a prosecution, and it may be enough for a magistrate to open a file.",
+        detail: "Four cases and a name are something to show. It may not be a prosecution, and it may be enough for a magistrate to open a file.",
         stamps: { standing: -1 },
         who: "Inspector Lestrade",
         says: "I'll look at it, Mr Holmes, because it's you. But I've had a letter this morning from a Professor Moriarty, who says that you've been unwell, and that he's concerned.",
@@ -253,7 +253,7 @@ export const profEndings = [
     "The Professor Stopped",
     "narrative",
     "A MATHEMATICIAN GONE ABROAD: NO FORWARDING ADDRESS",
-    "He sails on the Thursday boat, under a name that is not his, with four trunks and a boy and no explanation. A house in Kensington is let to a retired solicitor. A firm of agents in Lincoln's Inn is wound up, without a sound. Colonel Moran takes a passage to India, and then does not use it. The nurse sends a card from New York. It is a quiet winter. In 1891 nobody in London is going to fall into a waterfall. You are not sure that you have done a good thing, for a man of that size does not vanish. He goes somewhere else, and the world is, in some small way, never the shape that it was.",
+    "He sails on the Thursday boat, under a name that is not his, and leaves no explanation. A house in Kensington is let to a retired solicitor. A firm of agents in Lincoln's Inn is wound up, without a sound. Colonel Moran takes a passage to India, and then does not use it. The nurse sends a card from New York. It is a quiet winter. In 1891 nobody in London is going to fall into a waterfall. You are not sure that you have done a good thing, for a man of that size does not vanish. He goes somewhere else, and the world is, in some small way, never the shape that it was.",
     [
       [flag("pfNurseSent"), "A MATHEMATICIAN GONE ABROAD: THE NURSE'S CARD FROM NEW YORK", "He sails on the Thursday boat, under a name that is not his. A house in Kensington is let to a retired solicitor. The nurse, who was put on a Liverpool steamer in February, sends a card from New York with a picture of a bridge. She says that it is a very large city, and that nobody there has heard of Lauder. You keep it in the drawer with the wall."],
     ],
@@ -263,21 +263,21 @@ export const profEndings = [
     "The First Warning",
     "narrative",
     "A QUIET GENTLEMAN IN KENSINGTON: A GREAT DEAL OF CARE",
-    "He thanks you for the note, and is more careful than before. The next four years are a long, tidy, cold dream. Whatever is done in London is done by a hand that leaves no print. Nothing can be proved, and nobody is hanged. The Yard, which is sorry for you, is the first to notice that Mr Holmes is not what he was. In the spring of 1891, in a sitting-room with a cold fire, you will tell a friend that you have been conscious for years of a power behind the malefactors. You will say it as if you had only just learned it. It will be the first word of the last case, and you will have written the whole of the first chapter in a Kensington drawing-room, over tea.",
+    "He thanks you for the note, and is more careful than before. The next four years are a long, cold dream. Whatever is done in London is done by a hand that leaves no print. Nothing can be proved, and nobody is hanged. The Yard, which is sorry for you, is the first to notice that Mr Holmes is not what he was. In the spring of 1891, in a sitting-room with a cold fire, you will tell a friend that you have been conscious for years of a power behind the malefactors. You will say it as if you had only just learned it. It will be the first word of the last case, and you will have written the whole of the first chapter in a Kensington drawing-room, over tea.",
   ),
   end(
     "ENDING_THE_MILD_MAN",
     "The Mild Man",
     "narrative",
     "A MILD GENTLEMAN IN KENSINGTON: NOTHING TO REPORT",
-    "He goes on coaching young men for the Army. A mild, tall, scholarly man, with a bad stoop and an interest in the minor planets, who is never seen in a public house and never mentioned in a police court. You keep a file. Over four years it grows to eleven volumes, and nothing that is in it would convince a jury. In the spring of 1891 you put the whole of it on a table in front of Lestrade, and he reads it standing, and sits down, and says that he would never have believed it, and that he does not believe it now. It is the right ending, and it is not a happy one.",
+    "He goes on coaching young men for the Army. A mild, tall, scholarly man, with a bad stoop and an interest in the minor planets, who is never seen in a public house and never mentioned in a police court. You keep a file. Over four years it grows to eleven volumes, and nothing that is in it would convince a jury. In the spring of 1891 you put the whole of it on a table in front of Lestrade, and he reads it standing, and sits down, and says that he would never have believed it, and that he does not believe it now.",
   ),
   end(
     "ENDING_THE_OFFER",
     "The Offer",
     "failure",
     "MR SHERLOCK HOLMES: AN APPOINTMENT",
-    "The Strand has the news in a paragraph, and the paragraph is wrong in no detail. Mr Sherlock Holmes has accepted a consultancy with a private firm of agents. His name is on the paper. His cheques are on the bank's books. He is, from that month, a man whom a jury will not believe, and a friend whom a policeman will not trust. It takes four years to get out of it. You do not tell Watson why, and he does not ask, and you spend a very great deal of the next decade explaining to yourself that you did it for the best. It is a thing that nobody forgives, and you are not the man to forgive it.",
+    "The Strand has the news in a paragraph, and the paragraph is wrong in no detail. Mr Sherlock Holmes has accepted a consultancy with a private firm of agents. His name is on the paper. His cheques are on the bank's books. He is, from that month, a man whom a jury will not believe, and a friend whom a policeman will not trust. It takes four years to get out of it. You do not tell Watson why, and he does not ask, and you spend a very great deal of the next decade explaining to yourself that you did it for the best. You do not forgive it.",
   ),
   end(
     "ENDING_A_NOTE_ON_THE_TABLE",
@@ -298,7 +298,7 @@ export const profEndings = [
     "The Lost Winter",
     "failure",
     "FOUR CASES, AND NOTHING TO CONNECT THEM",
-    "You take down the cards, and put them in a drawer, and say that you have been working too hard. In the spring a bank has a second clerk drowned, and an astronomer in Greenwich has a second study robbed, and a widow in Fife dies in her sleep. Nobody looks for a pattern. It is a very good year for a mathematician who does not wish to be noticed. It will be four years before you hear his name, and by then there will be no way of undoing what has been done. You never forget the cards. You never look in the drawer.",
+    "You tell Watson that you have been working too hard. In the spring a bank has a second clerk drowned, and an astronomer in Greenwich has a second study robbed, and a widow in Fife dies in her sleep. Nobody looks for a pattern. It is a very good year for a mathematician who does not wish to be noticed. It will be four years before you hear his name, and by then there will be no way of undoing what has been done. You never forget the cards. You never look in the drawer.",
   ),
 ];
 

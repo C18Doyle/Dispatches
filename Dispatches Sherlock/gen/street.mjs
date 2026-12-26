@@ -54,7 +54,7 @@ export const street = [
     "S2",
     B,
     "Disguise at the Docks",
-    "Sunday 26 April, a raw dawn. The public-house in Wapping is called the Anchor and Hope, and it is the only place in London where the Professor's lieutenants meet without their hats off. A hundred yards of mud and rope divide you from its window. You have a sailor's jacket, a cap, a week's growth of beard, and the memory of a lifetime's study of how men walk when they are old and drunk and lost. You are a master of disguise, and you have never in your life been more afraid of being seen.",
+    "Sunday 26 April, a raw dawn. The public-house in Wapping is called the Anchor and Hope, and it is the only place in London where the Professor's lieutenants meet without their hats off. A hundred yards of mud and rope divide you from its window. You have a sailor's jacket, a cap, a week's growth of beard, and the memory of a lifetime's study of how men walk when they are old and drunk and lost. You are a master of disguise, and you have never been more afraid of being seen.",
     [
       opt({
         label: "Go In Yourself as an Old Sailor.",
@@ -156,7 +156,7 @@ export const street = [
     [
       opt({
         label: "Drop the Work and Find the Boy.",
-        detail: "A day lost, and more besides. It is not strategy. It is the right thing to do.",
+        detail: "A day lost, and more besides. It is not strategy.",
         stamps: { evidence: -1, nerve: -1 },
         flags: ["boyFound"],
         axis: { heart: 2 },

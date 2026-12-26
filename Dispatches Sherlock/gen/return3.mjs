@@ -36,7 +36,7 @@ const stand = (next) => [
   }),
   opt({
     label: "Wait Alone, Still, and Let the Colonel Come.",
-    detail: "A man alone makes no noise and leaves no shadow. It is an old way, and a hard one, and it is the one that suits the Colonel's own.",
+    detail: "A man alone makes no noise and leaves no shadow. It is the way the Colonel himself would choose.",
     stamps: { nerve: 1 },
     flags: ["retAlone"],
     who: "Your own notebook",
@@ -152,10 +152,10 @@ export const returnAct3 = [
     "E20",
     "RETURN",
     "The Wait",
-    "Saturday 7 April 1894, eleven at night. The room on the first floor of Camden House is large and square and empty, with shadows in the corners and a faint wash of light from the street across the middle of the floor. The window is thick with dust. You can see the lit blind of your own sitting-room, and the figure in it, and below it the pavement and a lamp. The wind has risen. Men go by in coats and mufflers. Two of them have been standing for a long time in a doorway up the street. It is a long, cold, dark business, and a man must decide how to stand in it.",
+    "Saturday 7 April 1894, eleven at night. The room on the first floor of Camden House is large and square and empty, with shadows in the corners and a faint wash of light from the street across the middle of the floor. The window is thick with dust. You can see the lit blind of your own sitting-room, and the figure in it, and below it the pavement and a lamp. The wind has risen. Men go by in coats and mufflers. Two of them have been standing for a long time in a doorway up the street. It is a long, cold business, and a man must decide how to stand in it.",
     stand("E21"),
     [
-      [flag("retDecoyGood"), "The figure in the window turns, an inch at a time. It is a very fine piece of work, and it is a hundred feet away, and it is the bait."],
+      [flag("retDecoyGood"), "The figure in the window turns, an inch at a time. It is a hundred feet away, and it is the bait."],
       [flag("retDecoyPoor"), "The figure in the window has not moved since ten. It is a hat and a coat, and it does not turn."],
     ],
   ),
@@ -167,7 +167,7 @@ export const returnAct3 = [
     [
       opt({
         label: "Spring on His Back as He Aims.",
-        detail: "He has put the lever down, and the gun is to his shoulder, and his eye is on the figure in the window. He will not hear you until you are on him. It is the old way, and it has to be done now.",
+        detail: "He has put the lever down, and the gun is to his shoulder, and his eye is on the figure in the window. He will not hear you until you are on him. It has to be done now.",
         who: "Colonel Moran",
         says: "You fiend. You clever, clever fiend. I should have known that it was you, and I should have known that you would be alive.",
         roll: {
@@ -237,7 +237,7 @@ export const returnAct3 = [
     [
       opt({
         label: "Put the Figure Away and Go Home.",
-        detail: "He was not deceived, and he was not fooled. It is a thing that happens to every hunter, and it is not the moment to feel it.",
+        detail: "He was not deceived, and he was not fooled.",
         stamps: { standing: -1 },
         who: "Your own notebook",
         says: "Nobody is coming. I have been two hours in a cold room, and the only thing that has happened to me is the cramp. He was told, or he guessed, and I have been a fool.",
@@ -246,7 +246,7 @@ export const returnAct3 = [
       }),
       opt({
         label: "Rehang the Figure and Wait Another Night.",
-        detail: "Someone who has been warned will wait a day for the wind to change, and a shikari will wait two. It is a cost in hours, and a risk of being seen to wait.",
+        detail: "The Colonel has been warned, and an old shikari will wait two days for the wind to change. It is a cost in hours, and a risk of being seen to wait.",
         stamps: { hours: -2, nerve: -1 },
         gate: ["hours", -4],
         flags: ["retSecondNight"],
@@ -338,7 +338,7 @@ export const returnAct3 = [
     [
       opt({
         label: "Let Lestrade Charge Him with the Park Lane Murder and Keep Out of It.",
-        detail: "The credit goes to the Yard, and the name stays with Lestrade. You are not in it. It is the plain way, and it will hold, if the case has been built.",
+        detail: "The credit goes to the Yard, and the name stays with Lestrade. You are not in it. It will hold, if the case has been built.",
         stamps: { standing: 1 },
         needs: [STRONG, "Needs evidence that would hold in court"],
         who: "Inspector Lestrade",
@@ -348,7 +348,7 @@ export const returnAct3 = [
       }),
       opt({
         label: "Give the Evidence Yourself in Open Court and Let London Know.",
-        detail: "A dead man who walks into the Old Bailey is a thing that the papers will not stop talking about. It is a stronger case, and the end of your quiet, and the Professor's friends will know where to find you.",
+        detail: "A dead man who walks into the Old Bailey is a thing that the papers will not stop talking about. The Professor's friends will know where to find you.",
         stamps: { standing: 2, nerve: -1 },
         needs: [STRONG, "Needs evidence that would hold in court"],
         who: "Inspector Lestrade",
@@ -386,9 +386,10 @@ export const returnAct3 = [
       }),
     ],
     [
-      [flag("retTakenAlive"), "He was taken alive, and that is what makes every choice below possible."],
+      [flag("retTakenAlive"), "He was taken alive."],
       [flag("retWatsonBeside"), "Watson is sitting on the other side of the fire with a bandage and a cigar. He looks like someone who would like to be asked."],
-      [flag("retShotFired"), "The bullet from the bust is on the table in front of you, flattened against the wall of your own sitting-room."],
+      [all(flag("retShotFired"), flag("retDecoyGood")), "The bullet from the bust is on the table in front of you, flattened against the wall of your own sitting-room."],
+      [all(flag("retShotFired"), not(flag("retDecoyGood"))), "The bullet that went through your hat is on the table in front of you, flattened against the wall of your own sitting-room."],
     ],
   ),
 ];
@@ -405,10 +406,10 @@ export const returnEndings = [
     "The Tiger Taken",
     "narrative",
     "THE PARK LANE MYSTERY: ARREST OF COLONEL MORAN",
-    "Colonel Sebastian Moran, late of the Indian Army, is arrested at midnight in an empty house in Baker Street on a charge of the wilful murder of the Honourable Ronald Adair. The credit is Inspector Lestrade's, who has asked for once to be thanked in public. You are not mentioned. By three you are in your own armchair in your own sitting-room, in the dressing-gown that was on the bust, with a pipe, and the air-gun is in a box at the Yard. London does not know that you are alive. It will take the Colonel's trial to tell it, and you mean to be elsewhere.",
+    "Colonel Sebastian Moran, late of the Indian Army, is arrested at midnight in an empty house in Baker Street on a charge of the wilful murder of the Honourable Ronald Adair. The credit is Inspector Lestrade's, who has asked for once to be thanked in public. You are not mentioned. By three you are in your own armchair in your own sitting-room, in your old dressing-gown, with a pipe, and the air-gun is in a box at the Yard. London does not know that you are alive. It will take the Colonel's trial to tell it, and you mean to be elsewhere.",
     [
-      [flag("retWatsonBeside"), "THE PARK LANE MYSTERY: AN ARREST IN BAKER STREET", "Colonel Sebastian Moran is arrested at midnight in an empty house in Baker Street, with a gun in his hand. The credit is Lestrade's. By three you are in your own armchair, in the dressing-gown that was on the bust, and Watson is in the other, with his revolver on the table and a cigar that you gave him. He has asked for a very full explanation. You give it. It takes you until five."],
-      [flag("retShotFired"), "THE PARK LANE MYSTERY: A BULLET IN THE WALL", "The Colonel is arrested at midnight in an empty house, with the gun in his hand and the whistle still in the street. The bullet has gone through the head of a wax figure in the window of 221B and flattened itself on the wall. Mrs Hudson has picked it up from the carpet, and says that she has been shot at, and expects a rise."],
+      [flag("retWatsonBeside"), "THE PARK LANE MYSTERY: AN ARREST IN BAKER STREET", "Colonel Sebastian Moran is arrested at midnight in an empty house in Baker Street, with a gun in his hand. The credit is Lestrade's. By three you are in your own armchair, in your old dressing-gown, and Watson is in the other, with his revolver on the table and a cigar that you gave him. He has asked for a very full explanation. You give it. It takes you until five."],
+      [all(flag("retShotFired"), flag("retDecoyGood")), "THE PARK LANE MYSTERY: A BULLET IN THE WALL", "The Colonel is arrested at midnight in an empty house, with the gun in his hand and the whistle still in the street. The bullet has gone through the head of a wax figure in the window of 221B and flattened itself on the wall. Mrs Hudson has picked it up from the carpet, and says that she has been shot at, and expects a rise."],
     ],
   ),
   end(
@@ -433,7 +434,7 @@ export const returnEndings = [
     "The Doctor Hurt",
     "narrative",
     "A DOCTOR WOUNDED IN BAKER STREET: THE COLONEL TAKEN",
-    "Colonel Moran is taken on the stair of Camden House, by Lestrade's men, with a broken wrist and a cut head. The hold on your throat has been broken by a friend who put himself between you and the end of a long gun. Watson has a cracked collar-bone and a good deal of pain, and says that he has had worse in Afghanistan, which is not the point. You carry him down to the cab. He talks all the way home about the incompetence of surgeons. It is a thing that you will not forget, and that you will not be allowed to forget.",
+    "Colonel Moran is taken on the stair of Camden House, by Lestrade's men, with a broken wrist and a cut head. The hold on your throat has been broken by a friend who put himself between you and the end of a long gun. Watson has a cracked collar-bone and a good deal of pain, and says that he has had worse in Afghanistan, which is not the point. You carry him down to the cab. He talks all the way home about the incompetence of surgeons. You are not allowed to forget it.",
   ),
   end(
     "ENDING_THE_TIGER_LOOSE",
@@ -447,7 +448,7 @@ export const returnEndings = [
     "A Quiet Arrangement",
     "narrative",
     "COLONEL MORAN LEAVES FOR THE EAST",
-    "Colonel Moran leaves Southampton on the Tuesday, with a valet, a trunk and an official escort who is careful not to call himself one. He will live in a comfortable house on an island in the Indian Ocean, with a good library and no rifle, for as long as it suits the Government to forget him. Nobody is tried. The Adair family is told that the case is closed. Lestrade shakes your hand on the stair, and does not look at you. It is a clean, grey, official ending, and it is not justice. You tell yourself that it is better than a scandal. You are not sure.",
+    "Colonel Moran leaves Southampton on the Tuesday, with a valet, a trunk and an official escort who is careful not to call himself one. He will live in a comfortable house on an island in the Indian Ocean, with a good library and no rifle, for as long as it suits the Government to forget him. Nobody is tried. The Adair family is told that the case is closed. Lestrade shakes your hand on the stair, and does not look at you. You tell yourself that it is better than a scandal. You are not sure.",
   ),
   end(
     "ENDING_NOT_PROVEN",
