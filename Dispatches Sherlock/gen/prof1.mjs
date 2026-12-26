@@ -87,21 +87,21 @@ export const profAct1 = [
     "P3",
     "PROFESSOR",
     "The Clerk in the River",
-    "Monday 10 January 1887, the early morning. A man is lying on the stairs of Blackfriars Pier with the water running out of his coat, and a constable standing over him with a lantern. He is a thin, grey, tidy man of fifty, in a clerk's black, and he has been in the river for two nights. In his pocket is a season ticket, a pawn-ticket and a letter to his wife that has not been posted. He was a senior clerk at the bank of Cowley and Vane, in Lombard Street, and nobody has said a word against him. The Yard has called it a suicide. Inspector Lestrade has called it a puzzle, and sent for you.",
+    "Monday 10 January 1887, the early morning. A man is lying on the stairs of Blackfriars Pier with the water running out of his coat, and a constable standing over him with a lantern. He is a thin, tidy man of fifty, in a clerk's black, and he has been in the river for two nights. In his pocket is a season ticket, a pawn-ticket and a letter to his wife that has not been posted. He was a senior clerk at the bank of Cowley and Vane, in Lombard Street, and nobody has said a word against him. The Yard has called it a suicide. Inspector Lestrade has called it a puzzle, and sent for you.",
     [
       opt({
         label: "Read the Unposted Letter to His Wife.",
-        detail: "Someone who is going to kill himself writes a letter that says so. A person who is going to be killed writes a letter that says nothing at all, and is the more interesting.",
+        detail: "If he meant to kill himself, the letter will say so. A person who is going to be killed writes a letter that says nothing at all, and is the more interesting.",
         stamps: { evidence: 1 },
         flags: ["pfLetter"],
         who: "Inspector Lestrade",
         says: "It says that he'll be late, Mr Holmes, and not to wait up. That's the whole of it. A man doesn't write that to his wife and then drown himself. I'd put my pension on it.",
-        outcome: "You read it twice. It is a plain, kind, flustered little note, and it is not the letter of a person who means to die. It is the letter of someone who has been told to go to a meeting, and who has gone, and who will be late.",
+        outcome: "You read it twice. It is a kind, flustered little note, and it is not the letter of a person who means to die. It is the letter of someone who has been told to go to a meeting, and who has gone, and who will be late.",
         next: "P4",
       }),
       opt({
         label: "Look at the Pawn-Ticket and Ask What He Pledged.",
-        detail: "A clerk of fifty who pawns a thing is a clerk who is short of money, and anyone who is short of money may be bought. It is the oldest of motives.",
+        detail: "A clerk of fifty who pawns things is short of money, and a man short of money can be bought. It is the oldest of motives.",
         stamps: { evidence: 1, hours: -1 },
         flags: ["pfPawn"],
         who: "Your own notebook",
@@ -111,7 +111,7 @@ export const profAct1 = [
       }),
       opt({
         label: "Ask Lestrade to Hold the Body and the Case Open.",
-        detail: "A verdict of suicide closes a file, and a file that is closed is a file that nobody will reopen. It is a small, civil, bureaucratic thing to ask, and it is the most important.",
+        detail: "A verdict of suicide closes a file, and a file that is closed is a file that nobody will reopen. It is a small, civil thing to ask, and it is the most important.",
         stamps: { standing: 1 },
         axis: { trustLestrade: 1 },
         flags: ["pfHeld"],
@@ -126,7 +126,7 @@ export const profAct1 = [
     "P4",
     "PROFESSOR",
     "The Altered Ledger",
-    "Tuesday 11 January 1887, the forenoon. The bank of Cowley and Vane is a narrow, dark, polite house in Lombard Street, with a row of high desks and a smell of ink and gas. The manager is a plump, anxious gentleman called Mr Vane, who has been told by the Yard that his dead clerk is a puzzle, and has decided that it is a scandal. He takes you into his room, and closes the door. There is a ledger on his table. It is open at the page that was Mr Alcott's, and a sum on it has been altered by a very good hand.",
+    "Tuesday 11 January 1887, the forenoon. The bank of Cowley and Vane is a narrow, polite house in Lombard Street, with a row of high desks and a smell of ink and gas. The manager is a plump, anxious gentleman called Mr Vane, who has been told by the Yard that his dead clerk is a puzzle, and has decided that it is a scandal. He takes you into his room, and closes the door. There is a ledger on his table. It is open at the page that was Mr Alcott's, and a sum on it has been altered by a very good hand.",
     [
       opt({
         label: "Look at the Altered Figure and the Hand That Made It.",
@@ -150,7 +150,7 @@ export const profAct1 = [
       }),
       opt({
         label: "Say That the Bank Must Keep Its Own Counsel and Tell No One.",
-        detail: "A manager who is told that the matter is serious will be silent. A manager who is silent will not tell the newspapers, and a newspaper may warn the man who did it.",
+        detail: "Tell the manager it is serious, and he will be silent. A manager who is silent will not tell the newspapers, and a newspaper may warn the man who did it.",
         stamps: { nerve: 1, hours: 1 },
         flags: ["pfQuiet"],
         who: "Mr Vane",
@@ -168,12 +168,12 @@ export const profAct1 = [
     [
       opt({
         label: "Ask Whether He Has Lately Written Anything That Another Man Would Want.",
-        detail: "Anyone who burgles a study and takes nothing has been looking for something that he did not find, or something that he could copy. A man of science has no valuables but his ideas.",
+        detail: "The burglar took nothing, so he either did not find what he wanted or copied it. A man of science has no valuables but his ideas.",
         stamps: { evidence: 1 },
         flags: ["pfPaper"],
         who: "Dr Pell",
         says: "A paper on the perturbations of the planetoids, Mr Holmes, which I read before the Society in November. A very dull paper. A man at the back asked the only intelligent question that I have ever been asked. He gave his name as a Professor from the provinces.",
-        outcome: "He smiles in a pleased, vague way, and takes down a copy. It is a dry, close, mathematical work. You read the first page with some difficulty, and see why the questioner would have stood out. You write down the date, and the hall.",
+        outcome: "He smiles in a pleased, vague way, and takes down a copy. It is a close, mathematical work. You read the first page with some difficulty, and see why the questioner would have stood out. You write down the date, and the hall.",
         next: "P6",
       }),
       opt({
@@ -206,12 +206,12 @@ export const profAct1 = [
     [
       opt({
         label: "Read the List for Any Name That You Have Seen Before.",
-        detail: "A list of a hundred and forty names has one that is out of place, if you know what a place is. It is the work of a quarter of an hour, with a pencil, and the other thing is patience.",
+        detail: "A list of a hundred and forty names has one that is out of place, if you know what a place is. It is a quarter of an hour's work with a pencil.",
         stamps: { evidence: 2 },
         flags: ["pfName3"],
         who: "Your own notebook",
         says: "Moriarty, Prof. J., Late Chair of Mathematics, subscribing four guineas. This is the only name in the list that has no address. It is the same name, in a printer's type. I have now seen it in three cities and on three kinds of paper, and nobody has spoken it aloud.",
-        outcome: "You go down the list with your pencil, and stop at the M's. Mr Garrod, who has been talking, stops too. It is an ordinary, harmless, learned subscription, and the name has been given to a printer in a entirely regular way. It is, you think, the most careful signature in London.",
+        outcome: "You go down the list with your pencil, and stop at the M's. Mr Garrod, who has been talking, stops too. It is an ordinary, learned subscription, and the name has been given to a printer in the usual way. It is, you think, the most careful signature in London.",
         next: "P7",
       }),
       opt({
@@ -226,7 +226,7 @@ export const profAct1 = [
       }),
       opt({
         label: "Thank Him and Say That the Matter Is of No Importance.",
-        detail: "A person who has been asked a great many questions and sees that nothing has come of them is relieved. Relief is quiet, and a quiet secretary is a good one.",
+        detail: "He has been asked a great many questions, and he will be relieved that nothing came of them. Relief is quiet, and a quiet secretary is a good one.",
         stamps: { hours: 1, nerve: 1 },
         flags: ["pfThanked"],
         who: "Mr Garrod",
@@ -244,7 +244,7 @@ export const profAct1 = [
     [
       opt({
         label: "Ask Where He Was Last Seen and by Whom.",
-        detail: "Anyone who disappears has gone somewhere. Somebody has seen him go, and it is a matter of finding the one who has not been asked.",
+        detail: "Hobbs has gone somewhere. Somebody has seen him go, and it is a matter of finding the one who has not been asked.",
         stamps: { evidence: 1 },
         flags: ["pfLastSeen"],
         who: "Mrs Hobbs",
@@ -264,7 +264,7 @@ export const profAct1 = [
       }),
       opt({
         label: "Tell Mrs Hobbs That You Will Look for Him and Take Her Address.",
-        detail: "A woman who has been told that something will be done is a woman who can be left. It is a small, kind, necessary thing, and it will make no difference to the case.",
+        detail: "Once Mrs Hobbs is told that something will be done, she can be left. It is a small, necessary thing, and it will make no difference to the case.",
         stamps: { nerve: 1, standing: 1 },
         flags: ["pfHobbs"],
         who: "Mrs Hobbs",
@@ -278,7 +278,7 @@ export const profAct1 = [
     "P8",
     "PROFESSOR",
     "The Reference",
-    "Tuesday 25 January 1887, noon. The forger who walked out of the Old Bailey is a mild, grey, cheerful person called Gilbert Crane, who lives in a villa in Clapham with a canary. He has been acquitted, and has no objection to being asked how. He sits in his arm-chair and looks at you over his spectacles, with the gentleness of anyone who has been told by experts that he is innocent. His solicitor's papers are on the table. His defence rested on a character reference, and it was that, you learn, which was thought to have moved the jury.",
+    "Tuesday 25 January 1887, noon. The forger who walked out of the Old Bailey is a mild, cheerful person called Gilbert Crane, who lives in a villa in Clapham with a canary. He has been acquitted, and has no objection to being asked how. He sits in his arm-chair and looks at you over his spectacles, with the gentleness of anyone who has been told by experts that he is innocent. His solicitor's papers are on the table. His defence rested on a character reference, and it was that, you learn, which was thought to have moved the jury.",
     [
       opt({
         label: "Ask to See the Reference That Was Read to the Jury.",
@@ -292,7 +292,7 @@ export const profAct1 = [
       }),
       opt({
         label: "Ask How the Witness Came to Be Absent.",
-        detail: "A person who is acquitted for want of a witness has been fortunate, or has had a friend. He may have been told, or he may have guessed. It is a question of manner, and he has none.",
+        detail: "Crane was acquitted for want of a witness, which is luck or a friend. He may have been told, or he may have guessed. It is a question of manner, and he has none.",
         stamps: { evidence: 1, hours: -1 },
         flags: ["pfWitness"],
         who: "Gilbert Crane",
@@ -302,7 +302,7 @@ export const profAct1 = [
       }),
       opt({
         label: "Tell Him That He Has Been Very Lucky and Leave It There.",
-        detail: "Anyone who is told that he is lucky will say so to his friends. Someone who has a friend will tell him, and the friend will want to know who has been asking.",
+        detail: "Tell him he was lucky and he will say so to his friends. Someone who has a friend will tell him, and the friend will want to know who has been asking.",
         stamps: { nerve: -1, standing: -1 },
         flags: ["pfWarned"],
         who: "Gilbert Crane",

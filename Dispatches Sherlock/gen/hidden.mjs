@@ -62,7 +62,7 @@ export const hiddenOptions = [
     needs: [all(flag("leagueFull"), flag("leagueKnees")), "Needs Mr Wilson's whole story and the assistant's trousers seen"],
     who: "Jabez Wilson",
     says: "Me, Mr Holmes? In my own cellar? With my own umbrella? I do not at all know what I am to say. But I should be very proud to be asked.",
-    outcome: "He is a stout, flushed, brave little man, and he takes up his post at the top of his own cellar steps with the family umbrella across his knees and an expression of immense and trembling dignity. At ten past ten a flagstone rises, and a head of red hair comes up through the floor, and Mr Jabez Wilson, who has never struck anyone in his life, brings down the umbrella, with both hands, upon the exact middle of it.",
+    outcome: "He is a stout, brave little man, and he takes up his post at the top of his own cellar steps with the family umbrella across his knees and an expression of immense and trembling dignity. At ten past ten a flagstone rises, and a head of red hair comes up through the floor, and Mr Jabez Wilson, who has never struck anyone in his life, brings down the umbrella, with both hands, upon the exact middle of it.",
     next: "ENDING_THE_UMBRELLA",
   })],
 ];
@@ -73,7 +73,7 @@ export const hiddenEndings = [
     "The Adder at the Inquest",
     "narrative",
     "SURREY DOCTOR COMMITTED FOR TRIAL: THE EVIDENCE IN A SACK",
-    "It is produced on the second day of the inquest into Julia Stoner's death, in a closed wicker basket, with the coroner standing a good way back, and nothing in the course of the proceedings has so much effect. Dr Grimesby Roylott is committed for trial at the Assizes and does not at any point speak; he looks at the basket the whole of the time. He is condemned in July. Helen Stoner goes to her aunt at Harrow and is married in the autumn, and in the year after sends you, by post, a small, plain, extremely unexpected present: a pair of very good, very thick gloves.",
+    "It is produced on the second day of the inquest into Julia Stoner's death, in a closed wicker basket, with the coroner standing a good way back, and nothing in the course of the proceedings has so much effect. Dr Grimesby Roylott is committed for trial at the Assizes and does not at any point speak; he looks at the basket the whole of the time. He is condemned in July. Helen Stoner goes to her aunt at Harrow and is married in the autumn, and in the year after sends you, by post, a small, unexpected present: a pair of very good, very thick gloves.",
     [
       [flag("bandWatson"), "THE ADDER AT THE INQUEST: A WITNESS AT THE WINDOW", "It is produced on the second day of the inquest in a wicker basket, and the coroner stands a good way back. Dr Watson is called, gives his evidence in the clear, flat voice of an army surgeon, and is asked whether he was frightened. He says that he was extremely frightened, and that he would do it again. Dr Grimesby Roylott is committed for trial and condemned in July."],
     ],

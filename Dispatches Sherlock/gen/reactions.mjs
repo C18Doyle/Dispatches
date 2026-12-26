@@ -24,7 +24,7 @@ export const reactionInterludes = [
     "DEADLINE_RAIDS_EARLY",
     "A Page of the Diary",
     "A DAY IN HAND",
-    "For once you are ahead of the hour. The warrants are signed, the men are fed, and Lestrade, who has been up since four, has been told that he may sleep until two. It is a small, rare, rather astonishing thing, to find that the day has been waiting for you, and not the other way round.",
+    "For once you are ahead of the hour. The warrants are signed, the men are fed, and Lestrade, who has been up since four, has been told that he may sleep until two. It is a rare, astonishing thing, to find that the day has been waiting for you, and not the other way round.",
   ),
   it(
     "DEADLINE_TIDE_LATE",
@@ -126,7 +126,7 @@ export const reactionEchoes = [
   ["S8B", "tideMissed", "The barge is already against the wall, and the tide is already running. You have spent your quarter hour on something else, and the river has not waited."],
   ["S8B", "dayInHand", "The tide is exactly as the lighterman's book said. You are at the stairs a quarter of an hour before it, and the boys are in their places."],
   ["C9", "professorEarly", "He was early. You are not at all sure how long he has been standing on the path, with his hat in his hand, looking at the water."],
-  ["C9", "dayInHand", "You are on the path before the sun is on the Falls, and it is quiet, and you have, for the first time since London, a minute in which to think."],
+  ["C9", "dayInHand", "You are on the path before the sun is on the Falls, and it is quiet, and you have a minute in which to think."],
   ["M8", "cabinetStarted", "The Prime Minister has begun without you. You can tell from the way that the secretary looks at his watch, and then at you, and then away."],
   ["M8", "dayInHand", "The room is yours for the hour before the Cabinet sits. Mycroft has had the chairs put straight, and the papers laid out, and he is sitting in the corner with his hands folded, looking pleased."],
   ["Y9B", "answeredCabs", "The cab at the corner has its lamps out, and the horse is the wrong colour. You know a decoy when you are looking at one. It does not make the evening shorter."],

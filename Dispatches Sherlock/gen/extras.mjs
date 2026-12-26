@@ -18,7 +18,7 @@ export const extras = [
         flags: ["dsPriest"],
         who: "Your own reflection",
         says: "A very old man, extremely holy, and slightly confused. You do it better than you have any right to.",
-        outcome: "You take the black cloth from the trunk and put it on with the neatness of long practice. In the glass an old Italian gentleman looks back at you with a faint, benevolent anxiety. He has never in his life been accused of anything. It is the most restful thing you have seen in a month.",
+        outcome: "You take the black cloth from the trunk and put it on with the neatness of long practice. In the glass an old Italian gentleman looks back at you with a faint, benevolent anxiety. He has never been accused of anything. It is the most restful thing you have seen in a month.",
         next: "11",
       }),
       opt({
@@ -38,7 +38,7 @@ export const extras = [
         flags: ["dsClerk"],
         who: "Your own reflection",
         says: "Nine pounds a week, a wife in Clapham and a very small ambition. Not a soul has ever looked at you twice.",
-        outcome: "The coat is a little too tight across the shoulder, as a clerk's always is. You rub chalk into the cuffs, and flatten your hair with water, and in the glass a thin, pale, dispirited man in a bowler regards you with the faint reproach of one who has not been given his holiday.",
+        outcome: "The coat is a little too tight across the shoulder, as a clerk's always is. You rub chalk into the cuffs, and flatten your hair with water, and in the glass a thin, pale man in a bowler regards you with the faint reproach of one who has not been given his holiday.",
         next: "11",
       }),
       opt({
@@ -47,7 +47,7 @@ export const extras = [
         stamps: { standing: 1, nerve: 1 },
         who: "Dr Watson",
         says: "I think, Holmes, that you look best in your own face. I have always thought so. It is the only one that you cannot do badly.",
-        outcome: "You close the lid of the trunk on the priest, the sailor and the clerk, and lock it. It is not the most cunning decision of your career. It is, perhaps, the most honest, and the Professor, who has never in his life been honest, would be astonished.",
+        outcome: "You close the lid of the trunk on the priest, the sailor and the clerk, and lock it. It is not the most cunning decision of your career. It is, perhaps, the most honest, and the Professor, who is never honest, would be astonished.",
         next: "11",
       }),
     ],
@@ -62,7 +62,7 @@ export const extras = [
     [
       opt({
         label: "Call at Briony Lodge in Your Own Person.",
-        detail: "She will see through any other. You have never in your life been so sure of anything.",
+        detail: "She will see through any other. You are sure of it.",
         stamps: { nerve: -1 },
         who: "Mrs Norton",
         says: "You have come as yourself, Mr Holmes. How very civil. I had expected a clergyman with a bad leg.",
@@ -99,7 +99,7 @@ export const extras = [
       }),
       opt({
         label: "Ask Her to Sell Them, and Let You Follow the Money.",
-        detail: "She would be bait. It is a very good plan. It is a very poor thing to ask of her.",
+        detail: "She would be bait. It is a very good plan.",
         stamps: { evidence: 2 },
         flags: ["adlerMet", "adlerBait"],
         axis: { trustAdler: -1, heart: -1 },
@@ -167,7 +167,7 @@ export const extras = [
     [
       opt({
         label: "Take the Opening Five Groups as a Title, and Look for a Book.",
-        detail: "A man who begins every letter with the same five numbers is naming something, and in a book cipher what a man names is the book.",
+        detail: "Every letter begins with the same five numbers, and in a book cipher the first thing named is usually the book.",
         stamps: { evidence: 1 },
         flags: ["clueTitle"],
         who: "Mr Fenn",
@@ -181,12 +181,12 @@ export const extras = [
         stamps: {},
         who: "Mr Fenn",
         says: "They are not the same at all, sir. They are never the same at the end. I think he is only filling the line, to the length.",
-        outcome: "The ends are a jumble: nonsense, filler, a padding of numbers that run to the bottom of the form and stop. You spend a long half-hour on them and learn that the Professor is a tidy man who does not like a short line. It is not a thing you needed to be told.",
+        outcome: "The ends are a jumble: nonsense, filler, a padding of numbers that run to the bottom of the form and stop. You spend a long half-hour on them and learn that the Professor is a tidy man who does not like a short line.",
         next: "MX3",
       }),
       opt({
         label: "Compare the Cables With the Weather Reports.",
-        detail: "A man who writes every day to nineteen addresses may be writing about something that happens every day.",
+        detail: "Nineteen cables a day may be about something that happens every day.",
         stamps: {},
         who: "Mr Fenn",
         says: "I have a very full set of weather reports, sir. I took the liberty. Nothing whatever. The weather in Brussels is what the weather is, and the Professor's figures have nothing to do with it.",
@@ -209,7 +209,7 @@ export const extras = [
         needs: [all(flag("clueBook"), flag("clueTitle")), "Needs both traces: the size of the groups and the opening words"],
         who: "Mr Fenn",
         says: "Page, line, word. Good Lord, sir. It is as simple as that. A year, and it is as simple as that. I shall want to sit down.",
-        outcome: "You have the first sentence in four minutes, with a copy of the treatise borrowed from the British Museum by a messenger who was very much astonished to be sent for it at ten at night. It is a cold, short, courteous message, the first of four hundred and nine, and it concerns the date and the hour of a bank transfer. By midnight you can read the whole of the Professor's correspondence for a year. Mr Fenn has not yet sat down.",
+        outcome: "You have the first sentence in four minutes, with a copy of the treatise borrowed from the British Museum by a messenger who was very much astonished to be sent for it at ten at night. It is a short, courteous message, the first of four hundred and nine, and it concerns the date and the hour of a bank transfer. By midnight you can read the whole of the Professor's correspondence for a year. Mr Fenn has not yet sat down.",
         next: "M5",
       }),
       opt({
@@ -241,7 +241,7 @@ export const extras = [
     [
       opt({
         label: "Receive Him in Silence and Let Him Speak.",
-        detail: "A man who has come to a club to be heard is a man who wishes to be listened to. Let him talk himself out.",
+        detail: "He has come to the club to talk. Let him talk himself out.",
         stamps: { nerve: -1 },
         flags: ["knowsDeparture"],
         axis: { trustMycroft: 1 },
@@ -263,7 +263,7 @@ export const extras = [
             stamps: { evidence: 2, standing: 1 },
           },
           bad: {
-            text: "He corrects you gently on three points, in a voice of great courtesy, and the third of them is correct. You find that you have named an arm of the web that does not exist, and he thanks you for the information. It is a long, silent, exceedingly uncomfortable ride home, in a cab that Mycroft has insisted on paying for.",
+            text: "He corrects you gently on three points, in a voice of great courtesy, and the third of them is correct. You find that you have named an arm of the web that does not exist, and he thanks you for the information. It is a long and very uncomfortable ride home, in a cab that Mycroft has insisted on paying for.",
             stamps: { evidence: -1, nerve: -1 },
           },
         },

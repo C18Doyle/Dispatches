@@ -363,7 +363,7 @@
     "HARD": {
       "showPreview": false,
       "enforceMoney": true,
-      "startingMoney": 30,
+      "startingMoney": 10,
       "adviceEnabled": true
     }
   },

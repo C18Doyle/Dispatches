@@ -42,7 +42,7 @@ export const interludes = [
     "CRISIS_EVIDENCE",
     "A Private Note, Torn Across",
     "THERE IS NOTHING IN THE FILE",
-    "You read through your own notes for the third time tonight, and the same thing happens that happened the first and the second. Every link in the chain is sound, and not one is proved. A witness has been frightened off. A ledger has been shown to be a copy. A date has been found to be wrong by a day. If this is to come before a court of law, you will have to find something that cannot be explained away, and soon. The case is hanging by a thread, and he knows exactly where the thread is.",
+    "You read through your own notes for the third time tonight, and the same thing happens that happened the first and the second. Every link in the chain is sound, and not one is proved. A witness has been frightened off. A ledger has been shown to be a copy. A date has been found to be wrong by a day. If this is to come before a court of law, you will have to find something that cannot be explained away, and soon.",
     "crisis",
   ),
   it(

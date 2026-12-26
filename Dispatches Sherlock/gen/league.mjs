@@ -16,7 +16,7 @@ export const leagueNodes = [
     [
       opt({
         label: "Take the Case and Ask for the Whole of It.",
-        detail: "A man who has been paid four pounds a week to copy the Encyclopaedia has been paid to be out of his shop. It is the shop that is interesting.",
+        detail: "Four pounds a week to copy the Encyclopaedia is four pounds a week to be out of the shop. It is the shop that is interesting.",
         stamps: { evidence: 1 },
         flags: ["leagueFull"],
         who: "Jabez Wilson",
@@ -26,7 +26,7 @@ export const leagueNodes = [
       }),
       opt({
         label: "Ask About the Assistant Who Works for Half Wages.",
-        detail: "A man who works for half pay is either a saint or has something to do in the shop that the pay would not allow.",
+        detail: "An assistant on half wages is either a saint or has his own reasons for being in the shop.",
         stamps: { evidence: 2 },
         flags: ["leagueAssistant"],
         who: "Jabez Wilson",
@@ -98,7 +98,7 @@ export const leagueNodes = [
         flags: ["leagueVault"],
         who: "Mr Merryweather",
         says: "I do not at all like the idea of a stranger in the vaults at night, Mr Holmes, with the French gold. But I have been a director for twenty years, and I have never been told anything by a man who looked so extremely sure of it.",
-        outcome: "He hands it over like a man giving up a relative. It is a long, heavy, ugly key, on a ring, and you slip it into your pocket and tell him that he will have it back by morning. He goes pale. Mr Jones says, in a low and carefully official voice, that he hopes that this is not a practical joke. You tell him that it is, in a sense, the last thing in the world that you would call it.",
+        outcome: "He hands it over like a man giving up a relative. It is a long, heavy key, on a ring, and you slip it into your pocket and tell him that he will have it back by morning. He goes pale. Mr Jones says, in a low and carefully official voice, that he hopes that this is not a practical joke. You tell him that it is, in a sense, the last thing in the world that you would call it.",
         next: "L4",
       }),
       opt({
@@ -131,7 +131,7 @@ export const leagueNodes = [
     "L4",
     "LEAGUE",
     "The Cellar",
-    "Saturday night, a little after ten. The cellar of the City and Suburban Bank is a long, cold, stone place, stacked to the roof with boxes and crates, and smelling of damp and old wood. You are on your knees with a lantern and a lens, and have been for an hour; Mr Jones is crouching behind a packing-case with a pair of handcuffs, and Mr Merryweather is behind another, holding his breath. At ten past, a thin, pale line of light appears between two flagstones in the floor, and spreads, and a flagstone rises, silently, as if on hinges. A hand comes through the opening, a white hand, quite small. It feels about, for a moment. It finds the edge of the floor. Then a face follows it, with a splash of white acid upon the forehead, and a head of bright red hair, and the man, with a sigh, rolls up into the cellar and sits there with his legs over the edge.",
+    "Saturday night, a little after ten. The cellar of the City and Suburban Bank is a cold stone place, stacked to the roof with boxes and crates, and smelling of damp and old wood. You are on your knees with a lantern and a lens, and have been for an hour; Mr Jones is crouching behind a packing-case with a pair of handcuffs, and Mr Merryweather is behind another, holding his breath. At ten past, a thin, pale line of light appears between two flagstones in the floor, and spreads, and a flagstone rises, silently, as if on hinges. A hand comes through the opening, a white hand, quite small. It feels about, for a moment. It finds the edge of the floor. Then a face follows it, with a splash of white acid upon the forehead, and a head of bright red hair, and the man, with a sigh, rolls up into the cellar and sits there with his legs over the edge.",
     [
       opt({
         label: "Pounce on the First Man and Hold Him by the Wrist.",
@@ -170,7 +170,7 @@ export const leagueNodes = [
         needFlag: ["leagueVault", "Needs the vault key"],
         who: "Mr Merryweather",
         says: "I should be everlastingly grateful, Mr Holmes, if the matter could be kept out of the Times. I have been a director for twenty years, and I do not at all like to think what my fellow directors would say.",
-        outcome: "It is done in the dark, in twenty minutes, without a shot. The two men are taken out by the back door of the shop in a four-wheeler, with a handkerchief round the mouth of one of them. The bank opens on Monday as usual. A paragraph, at the foot of the fifth column of the Standard, says that a quantity of coin was moved on Saturday night, for security. It is the only thing that the City ever says of it.",
+        outcome: "It is done in the dark, in twenty minutes, without a shot. The two men are taken out by the back door of the shop in a four-wheeler, with a handkerchief round the mouth of one of them. A paragraph, at the foot of the fifth column of the Standard, says that a quantity of coin was moved on Saturday night, for security. It is the only thing that the City ever says of it.",
         next: "ENDING_THE_ENCYCLOPAEDIA",
       }),
       opt({
@@ -179,7 +179,7 @@ export const leagueNodes = [
         stamps: { standing: -2 },
         who: "Dr Watson",
         says: "Holmes, I really do not understand you. We have come all this way, and given up a Saturday, and I have been sitting on a box for an hour. Do you mean to say that we are going home?",
-        outcome: "You rise from the packing-case, brush the dust from your knees, and say that it is a splendid night for a walk. You go home. In the morning, at ten, there is a long, white, terrible face at the door of Baker Street, and it belongs to Mr Merryweather.",
+        outcome: "You rise from the packing-case, brush the dust from your knees, and say that it is a splendid night for a walk. You go home. In the morning, at ten, there is a long, white face at the door of Baker Street, and it belongs to Mr Merryweather.",
         next: "ENDING_THE_TUNNEL_OPEN",
       }),
     ],

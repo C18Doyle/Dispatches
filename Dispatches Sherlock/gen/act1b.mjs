@@ -464,7 +464,7 @@ export const act1b = [
     "7D",
     B,
     "The Divisional Book",
-    "Friday 20 March. The Marylebone divisional book is a huge ledger kept under a green baize cloth, and your name is in it, in a clerk's round hand: 'Entry by night, rear premises, coaching establishment, Marylebone Road. Persons unknown. Description of one: tall, lean, dark.' Superintendent Hallam, who has never in his life been rude to anybody, sits across from you in his office with the book open between you and does not ask whether the description is accurate. He asks, with painful politeness, whether you would like a cup of tea.",
+    "Friday 20 March. The Marylebone divisional book is a huge ledger kept under a green baize cloth, and your name is in it, in a clerk's round hand: 'Entry by night, rear premises, coaching establishment, Marylebone Road. Persons unknown. Description of one: tall, lean, dark.' Superintendent Hallam, who is never rude to anybody, sits across from you in his office with the book open between you and does not ask whether the description is accurate. He asks, with painful politeness, whether you would like a cup of tea.",
     [
       opt({
         label: "Own Up and Offer to Make Good.",
@@ -538,7 +538,7 @@ export const act1b = [
       }),
       opt({
         label: "Send for Lestrade and Reveal It to the Yard.",
-        detail: "A man who has been officially mourned owes the force an official resurrection. It will do your name good.",
+        detail: "The Yard buried you officially, and it should be the first to know that you are alive. It will do your name good.",
         stamps: { standing: 1 },
         axis: { trustLestrade: 1 },
         who: "Inspector Lestrade",

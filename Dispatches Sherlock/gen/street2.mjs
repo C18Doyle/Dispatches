@@ -9,7 +9,7 @@ export const street2 = [
     "S3B",
     B,
     "The Colonel's Club",
-    "Tuesday 28 April, morning. The Colonel belongs to a club in a quiet street off Pall Mall, a high, dim, comfortable place of leather chairs and old Army men and a smell of cold roast beef, where nobody has ever been known to ask a question. It is his one weakness: he comes at three every afternoon for a rubber of whist and a glass of port. If you can learn his hours, his habits and the way he leaves, you can be waiting for him, rather than the other way about. It is the only time in the day that the finest shot in the Indian Army is not carrying a gun.",
+    "Tuesday 28 April, morning. The Colonel belongs to a club in a quiet street off Pall Mall, a dim, comfortable place of leather chairs and old Army men and a smell of cold roast beef, where nobody has ever been known to ask a question. It is his one weakness: he comes at three every afternoon for a rubber of whist and a glass of port. If you can learn his hours, his habits and the way he leaves, you can be waiting for him, rather than the other way about. It is the only time in the day that the finest shot in the Indian Army is not carrying a gun.",
     [
       opt({
         label: "Take a Waiter's Place for One Afternoon.",
@@ -20,7 +20,7 @@ export const street2 = [
           p: 0.5,
           scale: ["nerve", 0.04, 0.25, 0.85],
           ok: {
-            text: "For five hours you carry port and cigars through the card-room, with your eyes on the carpet. The Colonel does not look at you once. You learn his table, his chair, his stick, the hour he calls for his cab and the door he leaves by, and the odd, soft, careful way he carries his walking-stick, which never touches the ground.",
+            text: "For five hours you carry port and cigars through the card-room, with your eyes on the carpet. The Colonel does not look at you once. You learn his table, his chair, his stick, the hour he calls for his cab and the door he leaves by, and the careful way he carries his walking-stick, which never touches the ground.",
             stamps: { evidence: 2 },
             flags: ["moranHabits"],
           },
@@ -39,12 +39,12 @@ export const street2 = [
         flags: ["moranHabits"],
         who: "The hall porter",
         says: "Three o'clock, sir, every day but Sunday. A rubber and a glass of port, and out by the Pall Mall door at six. He always has his stick. Funny thing, he never leans on it.",
-        outcome: "The porter is a long, dry, cautious man who has sold nothing in thirty years, and he sells you the Colonel's day for five pounds, at a price he does not discuss. You come away with an hour-by-hour account and the faint taste of something not quite clean.",
+        outcome: "The porter is a dry, cautious man who has sold nothing in thirty years, and he sells you the Colonel's day for five pounds, at a price he does not discuss. You come away with an hour-by-hour account and the faint taste of something not quite clean.",
         next: "S4",
       }),
       opt({
         label: "Ask Watson, Who Served in the Army, for Old Friends.",
-        detail: "A man who was in Afghanistan knows men who were in India. There is a whole society of them, and every one has a story about the Colonel.",
+        detail: "Watson served in Afghanistan, and he knows men who served in India. There is a whole society of them, and every one has a story about the Colonel.",
         stamps: { evidence: 2, nerve: 1 },
         flags: ["moranHabits"],
         needs: [ax("trustWatson", 2), "Needs Watson's trust"],
@@ -77,12 +77,12 @@ export const street2 = [
       }),
       opt({
         label: "Tell Him He Will Hang Unless He Gives You Everything.",
-        detail: "He is a frightened man. A frightened man will give you what he is told to. It is a cheap way to win, and an ugly one.",
+        detail: "He is a frightened man. A frightened man will give you what he is told to.",
         stamps: { evidence: 2, standing: -1 },
         axis: { heart: -1 },
         who: "Mr Quill",
         says: "You'll hang me, Mr Holmes? I did not think a gentleman would say a thing like that. I thought I'd come to a friend.",
-        outcome: "He gives you everything: the plates, the type, the proofs and the names. He gives them with his hands shaking and his eyes on the floor. When he has gone you find that you do not want to look at them. It is a victory, and a perfectly good one. It is not the kind of victory that you would choose to describe to Watson.",
+        outcome: "He gives you everything: the plates, the type, the proofs and the names. He gives them with his hands shaking and his eyes on the floor. When he has gone you find that you do not want to look at them. It is a victory, and a perfectly good one. You do not describe it to Watson.",
         next: "S6",
       }),
       opt({
@@ -207,7 +207,7 @@ export const street2 = [
     "S8B",
     B,
     "Inside the Warehouse",
-    "Tuesday night. The warehouse is a long, black, echoing barn, with a gantry running the length of the wall and a smell of tar, tallow and wet iron. At the far end a door stands open on a lamplit office, and from the gantry above it comes a very small sound: the click of a brass catch on a long, oddly-shaped stick. Colonel Moran has been on that gantry since noon, and he has the whole floor in his sights. The Professor, in the office, is waiting. Nothing will happen to him until the Colonel is dealt with, and the Colonel is not a man who deals.",
+    "Tuesday night. The warehouse is a long, black barn, with a gantry running the length of the wall and a smell of tar, tallow and wet iron. At the far end a door stands open on a lamplit office, and from the gantry above it comes a very small sound: the click of a brass catch on a long, oddly-shaped stick. Colonel Moran has been on that gantry since noon, and he has the whole floor in his sights. The Professor, in the office, is waiting. Nothing will happen to him until the Colonel is dealt with, and the Colonel is not a man who deals.",
     [
       opt({
         label: "Take the Colonel First.",

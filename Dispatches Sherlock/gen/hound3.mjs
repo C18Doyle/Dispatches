@@ -36,7 +36,7 @@ const place = (next) => [
   }),
   opt({
     label: "Wait Alone Where the Path Bends.",
-    detail: "A man alone makes the smallest sound and leaves the least scent. This is the best way to see, and the worst way to act.",
+    detail: "A man alone makes the smallest sound and leaves the least scent. You will see everything and be able to do nothing.",
     stamps: { nerve: 1 },
     flags: ["hdAlone"],
     who: "Your own notebook",
@@ -60,7 +60,7 @@ export const houndAct3 = [
         flags: ["hdHutFirst"],
         who: "Cartwright",
         says: "It's a good 'un, sir, up behind the tor. There's a hole for the smoke and a bit of a door. I've been sleeping in the next one, but it's got a hole in the roof.",
-        outcome: "He grins, and leads you by a sheep-track that has been used by nobody else. It is four miles, and you walk the whole of them with the boy ahead and the tors on either side, and you feel as you used to feel on the way to a case in the Alps: very small, very well, and as if you were being watched by something enormous.",
+        outcome: "He grins, and leads you by a sheep-track that has been used by nobody else. It is four miles, and you walk the whole of them with the boy ahead and the tors on either side, and you feel small, and well, and watched by something enormous.",
         next: "D22",
       }),
       opt({
@@ -85,7 +85,7 @@ export const houndAct3 = [
       }),
     ],
     [
-      [flag("hdOpenDown"), "You wrote to Sir Henry, and he has not replied by wire. It is the open road you chose, and you can feel the whole moor watching it."],
+      [flag("hdOpenDown"), "Sir Henry knows that you are coming, and so, by now, does the whole moor. You will show yourself at the Hall for an hour, and leave by the garden."],
       [flag("hdCartwrightGoes"), "Cartwright has been waiting here for two days, by his own account, and is in tolerable health."],
     ],
   ),
@@ -108,7 +108,7 @@ export const houndAct3 = [
       }),
       opt({
         label: "Tell Him Only What He Must Know and Send Him Back to the Hall.",
-        detail: "Anyone who knows less can say less, and a Watson who has not been told a secret cannot give it away, however well he holds his face.",
+        detail: "Watson cannot give away a secret he has not been told, and he has never held his face well.",
         stamps: { nerve: 1 },
         flags: ["hdWatsonKnows", "hdPartPlan"],
         axis: { trustWatson: 1 },
@@ -134,7 +134,7 @@ export const houndAct3 = [
     "D23",
     "HOUND",
     "The Cry on the Moor",
-    "Saturday 19 October 1889, the middle of the night. The stove has burned down, and the hut is full of a deep, round silence, the kind that comes before a shout. It comes, from the dark beyond the tor, a long, low, quavering cry, rising and falling, and then a single scream, high and short, that stops as if a hand had been laid across it. You and Watson are out of the hut and on the heather before you have spoken. There is no moon. There is a light low down in the mist, far away, and something big and swift that moves across it.",
+    "Saturday 19 October 1889, the middle of the night. The stove has burned down, and the hut is full of a deep, round silence, the kind that comes before a shout. It comes, from the dark beyond the tor, a long, low cry, rising and falling, and then a single scream, high and short, that stops as if a hand had been laid across it. You and Watson are out of the hut and on the heather before you have spoken. There is no moon. There is a light low down in the mist, far away, and something big and swift that moves across it.",
     [
       opt({
         label: "Run to the Cry as Fast as You Can Go.",
@@ -160,7 +160,7 @@ export const houndAct3 = [
       }),
       opt({
         label: "Hold Back and Watch from the Tor.",
-        detail: "Someone who runs to a trap may run into it. The light that moves on the moor is the thing that has made the cry, and you would like to see it before it sees you.",
+        detail: "If you run at the trap, you may run into it. The light that moves on the moor is the thing that has made the cry, and you would like to see it before it sees you.",
         stamps: { nerve: 1, evidence: 1 },
         only: any(flag("hdCoatGiven"), flag("hdLookAway")),
         flags: ["hdWatchedLight"],
@@ -175,21 +175,21 @@ export const houndAct3 = [
     "D24",
     "HOUND",
     "Death on the Moor",
-    "Sunday 20 October 1889, a little before dawn. The body lies on its face at the foot of a crag, with the neck at an angle that no living man could keep. It is a big, rough, bearded man, in a tweed suit that is a great deal too small for him, and a pair of boots that are very much too new. It is Selden. The coat is Sir Henry's. For a long moment you stand with your lantern raised and your whole mind on the lapel, and you say, to yourself, in a voice that you do not recognise, that this is what the hound was sent to find.",
+    "Sunday 20 October 1889, a little before dawn. The body lies on its face at the foot of a crag, with the neck at an angle that no living man could keep. It is a big, bearded man, in a tweed suit that is a great deal too small for him, and a pair of boots that are very much too new. It is Selden. The coat is Sir Henry's. For a long moment you stand with your lantern raised and your whole mind on the lapel, and you say, to yourself, in a voice that you do not recognise, that this is what the hound was sent to find.",
     [
       opt({
         label: "Watch from the Rocks for Whoever Comes to Look.",
-        detail: "A person who sets a hound at another man comes to see the result. He will walk up the path with a lantern, and he will be disappointed, and his face will tell you who he is.",
+        detail: "Whoever set the hound on will come to see the result. He will walk up the path with a lantern, and he will be disappointed, and his face will tell you who he is.",
         stamps: { evidence: 2 },
         flags: ["hdStapletonWatched"],
         who: "Your own notebook",
         says: "A light on the path, and a man with a butterfly-net and a great deal of calm. He kneels, turns the head, and I see his face. It is the face of someone who has made a mistake in a sum. He is not afraid. He is annoyed.",
-        outcome: "You lie behind the rocks with Watson and watch Stapleton examine the dead man. He is a thin, sandy man, with pale, wide eyes, and a deliberate, almost scholarly gentleness in the handling of the corpse. He looks at the coat, and he looks at the boots, and then he looks up at the sky, as one looks at anyone who has cheated.",
+        outcome: "You lie behind the rocks with Watson and watch Stapleton examine the dead man. He is a thin, sandy man, with pale, wide eyes, and an almost scholarly gentleness in the handling of the corpse. He looks at the coat, and he looks at the boots, and then he looks up at the sky.",
         next: "D25",
       }),
       opt({
         label: "Step Out and Meet Stapleton as a Stranger on the Moor.",
-        detail: "Anyone who is surprised may say a foolish thing. It is a risk, and it will tell the whole of Dartmoor that Sherlock Holmes is here. It will also, perhaps, tell you who he is.",
+        detail: "Stapleton, surprised, may say something foolish. It is a risk, and it will tell the whole of Dartmoor that Sherlock Holmes is here. It will also, perhaps, tell you who he is.",
         stamps: { nerve: -1, standing: 1 },
         flags: ["hdStapletonMet", "hdWary"],
         who: "Mr Stapleton",
@@ -199,7 +199,7 @@ export const houndAct3 = [
       }),
       opt({
         label: "Read the Dead Man's Boots and the Coat.",
-        detail: "Someone who has been killed by a hound has a story on his body, and the coat has a maker's label. It is a task for the dark, and it must be done before the light.",
+        detail: "The body has a story to tell, and the coat has a maker's label. It is a task for the dark, and it must be done before the light.",
         stamps: { evidence: 2, hours: -1 },
         flags: ["hdBodyRead"],
         who: "Dr Watson",
@@ -237,7 +237,7 @@ export const houndAct3 = [
         flags: ["hdPhosphor"],
         who: "Dr Mortimer",
         says: "Phosphorus? In a pony's hair? Good heavens, Mr Holmes, it is unmistakable. I thought the smell was the Mire. It is on the muzzle, and the throat, and it is fresh.",
-        outcome: "He bends, and sniffs, and straightens with a face that is partly a doctor's and partly a boy's. The thing is plain. It is neither ghost nor devil. It is a dog, with a coat of luminous paint, and somebody who knows his chemistry. That is the best thing that you have learned all week, and the only one that has made you smile.",
+        outcome: "He bends, and sniffs, and straightens with a face that is partly a doctor's and partly a boy's. The thing is plain. It is neither ghost nor devil. It is a dog, with a coat of luminous paint, and somebody who knows his chemistry. It is the only thing all week that has made you smile.",
         next: "D25",
       }),
       opt({
@@ -247,7 +247,7 @@ export const houndAct3 = [
         flags: ["hdShepherdQuiet"],
         who: "The shepherd",
         says: "I'll not say a word, sir. But there's been a great deal said already. The whole of Grimpen has heard the cry, and they say that old Hugo's out. There's not a man in the village will go out after dark.",
-        outcome: "He touches his hat. It is the common answer of the country, and it means nothing at all. You know that the cry has gone round the village by noon, and that Stapleton, wherever he is, has heard that a pony has been killed. It is a small, grey, hopeless sort of success.",
+        outcome: "He touches his hat. It is the common answer of the country, and it means nothing at all. You know that the cry has gone round the village by noon, and that Stapleton, wherever he is, has heard that a pony has been killed. It is a grey, hopeless sort of success.",
         next: "D25",
       }),
     ],
@@ -260,12 +260,12 @@ export const houndAct3 = [
     [
       opt({
         label: "Use Sir Henry as the Bait and Take Stapleton in the Act.",
-        detail: "A person who sets a hound at a baronet will do it again, if he is given the chance. It is a hard thing to say to a brave man, and an easy thing to arrange.",
+        detail: "Stapleton will set the hound on Sir Henry again, if he is given the chance.",
         stamps: { nerve: -1, standing: 1 },
         flags: ["hdBait"],
         who: "Sir Henry Baskerville",
         says: "Dine at Merripit on Friday, and walk home alone across the moor? I'll do it, Mr Holmes. I'll do it if you tell me that you will be there. I would sooner be shot at by a man than frightened by a rumour.",
-        outcome: "He agrees at once, and goes pale, and says that he is much obliged for the compliment. It is a brave, honest, unnecessary promise, and you do not like yourself for asking. But you have asked, and the plan is made, and it is the best that you have.",
+        outcome: "He agrees at once, and goes pale, and says that he is much obliged for the compliment. It is a brave, unnecessary promise, and you do not like yourself for asking. But you have asked, and the plan is made, and it is the best that you have.",
         next: "D26",
       }),
       opt({
@@ -299,11 +299,11 @@ export const houndAct3 = [
     "D26",
     "HOUND",
     "Coombe Tracey",
-    "Monday 21 October 1889, noon. Laura Lyons lives in a pretty, shabby little house at the end of the single street, with a typewriter on the table in the window and a bunch of Michaelmas daisies in a jam-jar. She is a dark, handsome, tired woman of thirty, with a quick, nervous way of moving her hands. She does not look pleased to see two strangers on her doorstep, and does not ask you to sit. It is her letter that Sir Charles had in his pocket, and she has not told the whole truth. She has been waiting for somebody to catch her at it for two months.",
+    "Monday 21 October 1889, noon. Laura Lyons lives in a pretty, shabby little house at the end of the single street, with a typewriter on the table in the window and a bunch of Michaelmas daisies in a jam-jar. She is a dark, tired woman of thirty, with a quick, nervous way of moving her hands. She does not look pleased to see two strangers on her doorstep, and does not ask you to sit. It is her letter that Sir Charles had in his pocket, and she has not told the whole truth. She has been waiting for somebody to catch her at it for two months.",
     [
       opt({
         label: "Tell Her Who Stapleton Is and What He Meant to Do to Her.",
-        detail: "A woman who has been used is angriest when she is told. She has been promised a divorce and a marriage, by someone who has a wife. It is a very hard thing to hear, and she will hear it from you.",
+        detail: "She has been used, and she will be angry when she hears it. She has been promised a divorce and a marriage, by someone who has a wife. She will hear it from you.",
         who: "Laura Lyons",
         says: "He told me that he would marry me, when I was free, and that Sir Charles would pay for the divorce. He dictated the note. He made me ask for the meeting at the gate, and then he told me not to go. I did not go.",
         roll: {
@@ -316,7 +316,7 @@ export const houndAct3 = [
             next: "D26B",
           },
           bad: {
-            text: "She is a proud woman, and it is the wrong thing to have said. She says that she has never in her life heard of a Mr Stapleton, and that you are impertinent, and that her father will hear of it. The door closes. You stand in the street with Watson, and the Michaelmas daisies in the window nod, and you have lost the best witness that you have.",
+            text: "She is a proud woman, and it is the wrong thing to have said. She says that she has never heard of a Mr Stapleton, and that you are impertinent, and that her father will hear of it. The door closes. You stand in the street with Watson, and the Michaelmas daisies in the window nod, and you have lost the best witness that you have.",
             stamps: { nerve: -1, standing: -1 },
             flags: ["hdLauraClosed"],
           },
@@ -336,7 +336,7 @@ export const houndAct3 = [
       }),
       opt({
         label: "Leave Her Alone and Watch Her House for the Evening.",
-        detail: "A woman who has been frightened will go to her protector. If she goes to Merripit, you will know where he is, and if she does not, you will know that he is not in the habit of it.",
+        detail: "Frightened, she will go to whoever protects her. If she goes to Merripit, you will know where he is, and if she does not, you will know that he is not in the habit of it.",
         stamps: { hours: -1, nerve: 1 },
         flags: ["hdLauraWatched"],
         who: "Your own notebook",
@@ -354,7 +354,7 @@ export const houndAct3 = [
     [
       opt({
         label: "Go In by the Front Door and Take Stapleton Yourself.",
-        detail: "Anyone who sets a hound has to be faced before he is judged. He will say that he is innocent, and the room will say otherwise. It is the proper way to end a case, and you have not done it in months.",
+        detail: "You want to look Stapleton in the face before a court does. He will say that he is innocent, and the room will say otherwise. You have not ended a case that way in months.",
         stamps: { standing: 2, nerve: -1 },
         who: "Inspector Lestrade",
         says: "Jack Stapleton, alias Vandeleur, I arrest you on a charge of conspiracy to murder Sir Henry Baskerville. It is my duty to caution you that anything you say may be taken down.",
@@ -363,11 +363,11 @@ export const houndAct3 = [
       }),
       opt({
         label: "Let Lestrade Make the Arrest and Wait on the Road.",
-        detail: "Someone who is taken by the Yard is taken properly, and the credit is the Yard's. It is a great deal less exciting than a night on the moor, and a great deal safer.",
+        detail: "If the Yard takes him, it is done properly, and the credit is the Yard's. It is a great deal less exciting than a night on the moor, and a great deal safer.",
         stamps: { standing: 1, hands: 1 },
         who: "Inspector Lestrade",
         says: "You'll want to be out of it, Mr Holmes. I'll say I had the warrant from a lady in Coombe Tracey and a tip from London, and leave the rest to the Assizes.",
-        outcome: "You stand on the road with your hands in your pockets, and watch the constables go up the drive. It is a damp, cold, uneventful afternoon. The arrest takes four minutes, and there is no hound, and no scream, and no ghost. The papers will say that the Yard has taken a dangerous man. They will be right.",
+        outcome: "You stand on the road with your hands in your pockets, and watch the constables go up the drive. It is a cold, uneventful afternoon. The arrest takes four minutes, and there is no hound, and no scream, and no ghost. The papers will say that the Yard has taken a dangerous man. They will be right.",
         next: "ENDING_THE_QUIET_WARRANT",
       }),
     ],
@@ -387,13 +387,13 @@ export const houndAct3 = [
         axis: { trustLestrade: 1 },
         who: "Inspector Lestrade",
         says: "Six of 'em, and a sergeant who's shot a mad dog. They'll be on the moor by Friday dusk, in their own clothes. I've never had such an odd job.",
-        outcome: "He shakes your hand with a gruff, awkward kindness, and the thing is settled. The Yard is a heavy, clumsy, trustworthy engine, and it has the one merit that you have never been able to supply: it does not tire.",
+        outcome: "He shakes your hand with a gruff, awkward kindness, and the thing is settled. The Yard is a heavy, trustworthy engine, and it has the one merit that you have never been able to supply: it does not tire.",
         next: "D28",
       }),
       opt({
         label: "Wire Lestrade in London and Ask Him to Come Down at Once.",
-        detail: "A man who was not told to hold his men can still be sent for. It will cost you two days that you have not got, and a good deal of the Yard's patience, and he will come, grumbling, by the night train.",
-        cost: 2,
+        detail: "Lestrade was not told to hold his men, but he can still be sent for. It will cost you two days that you have not got, and a good deal of the Yard's patience, and he will come, grumbling, by the night train.",
+        cost: 4,
         stamps: { standing: -1, hours: -2 },
         flags: ["hdLestradeNear"],
         who: "Inspector Lestrade",
@@ -444,7 +444,7 @@ export const houndAct3 = [
     "D29",
     "HOUND",
     "The Hound",
-    "Friday 25 October 1889, a little before eleven. The door of Merripit House opens, and a figure with a stick comes out into the lamplight, and says good night to somebody inside. It is Sir Henry, in his brown ulster. He sets off along the path with a firm tread, and the fog closes behind him. A hundred yards behind him, at the far edge of the pasture, a pale light springs up and begins to move. It is low, and steady, and keeps pace with the baronet, and a little way behind it comes a sound that you will not be able to describe to anybody afterwards: a long, deep, rolling bay.",
+    "Friday 25 October 1889, a little before eleven. The door of Merripit House opens, and a figure with a stick comes out into the lamplight, and says good night to somebody inside. It is Sir Henry, in his brown ulster. He sets off along the path with a firm tread, and the fog closes behind him. A hundred yards behind him, at the far edge of the pasture, a pale light springs up and begins to move. It is low, and steady, and keeps pace with the baronet, and a little way behind it comes a sound that you will not be able to describe to anybody afterwards: a long, rolling bay.",
     [
       opt({
         label: "Fire at the Beast as It Springs.",
@@ -461,7 +461,7 @@ export const houndAct3 = [
             next: "D31",
           },
           bad: {
-            text: "The fog and the glare make it a bad mark, and the first shot goes wide. The second, you think, hits. The beast does not stop. It goes over the baronet like a wave, and he is down, with the great jaws at his throat and the light running along his sleeve. For an instant the whole of the world is a screaming, flickering, deafening muddle, and you have the horrid conviction that you are too late.",
+            text: "The fog and the glare make it a bad mark, and the first shot goes wide. The second, you think, hits. The beast does not stop. It goes over the baronet like a wave, and he is down, with the great jaws at his throat and the light running along his sleeve. For an instant the whole of the world is a screaming muddle, and you have the horrid conviction that you are too late.",
             stamps: { nerve: -2 },
             next: "D30",
           },
@@ -476,7 +476,7 @@ export const houndAct3 = [
         flags: ["hdHoundDead", "hdVolley"],
         who: "Inspector Lestrade",
         says: "Now, lads! Fire! And God help us if it isn't what he says it is! That's the beast. That's the thing, and it's gone for the gentleman. Take it low!",
-        outcome: "They come up out of the heather like men out of a grave, and the volley is a flat, hard, enormous noise that rolls away across the Mire. The hound stops, and turns in the air, and comes down on its back with its legs thrashing. Sir Henry has not been touched. He is sitting in the heather with his face in his hands, and he is laughing, and he is crying.",
+        outcome: "They come up out of the heather like men out of a grave, and the volley is a flat, enormous noise that rolls away across the Mire. The hound stops, and turns in the air, and comes down on its back with its legs thrashing. Sir Henry has not been touched. He is sitting in the heather with his face in his hands, and he is laughing, and he is crying.",
         next: "D31",
       }),
       opt({
@@ -516,7 +516,7 @@ export const houndAct3 = [
     [
       opt({
         label: "Put the Muzzle to Its Ear and Fire.",
-        detail: "Anyone who must shoot at a dog on a man's chest has one place to aim at, and it is the place where a bullet cannot go on. It is the hardest shot that you have ever had to make.",
+        detail: "The dog is on Sir Henry's chest, and there is one place to fire where the bullet cannot go on into him. It is the hardest shot that you have ever had to make.",
         who: "Your own notebook",
         says: "I have fired at a good many things in my life. I have not often been so sure that I should miss.",
         roll: {
@@ -541,7 +541,7 @@ export const houndAct3 = [
         detail: "A second gun, on the other side, is a thing that a beast cannot turn on at once. Watson is a surgeon, a soldier and a good shot.",
         needFlag: ["hdWatsonBeside", "Needs Watson beside you in the hollow"],
         who: "Dr Watson",
-        says: "I have it, Holmes. I have its shoulder. I shall fire when I can see the whole of it, and not before. It is a very ugly thing to have to do to an animal. It is a worse thing to have not done.",
+        says: "I have it, Holmes. I have its shoulder. I shall fire when I can see the whole of it, and not before. It is a very ugly thing to have to do to an animal.",
         roll: {
           p: 0.8,
           scale: ["nerve", 0.02, 0.6, 0.9],
@@ -567,7 +567,7 @@ export const houndAct3 = [
         flags: ["hdHoundDead", "hdShaken"],
         who: "Inspector Lestrade",
         says: "It's on him! Fire, boys, fire! Take it low! For God's sake, don't hit the gentleman! That's it. That's the way. Hold it. Hold it. It's down.",
-        outcome: "The rifles go off, one after another, in the dark. It is a long, ragged, terrible second. When the smoke clears the hound is a heap of stinking hair on the path. Sir Henry, with his coat torn from collar to hem, is being pulled to his feet by two constables and a sergeant who has never in his life been so pleased with himself.",
+        outcome: "The rifles go off, one after another, in the dark. It is a long, terrible second. When the smoke clears the hound is a heap of stinking hair on the path. Sir Henry, with his coat torn from collar to hem, is being pulled to his feet by two constables and a sergeant who is delighted with himself.",
         next: "D31",
       }),
     ],
@@ -604,7 +604,7 @@ export const houndAct3 = [
       }),
       opt({
         label: "Let Lestrade's Men Take Him on the Pasture Side.",
-        detail: "Someone who runs for a Mire can be cut off from the road, and Lestrade's men are in the heather already. It is a plain bit of police work, and it is the only way to be sure.",
+        detail: "Stapleton is running for the Mire, and Lestrade's men are already in the heather. It is a plain bit of police work, and it is the only way to be sure.",
         stamps: { hands: 1 },
         needs: [flag("hdCordon"), "Needs Lestrade's men hidden along the path"],
         flags: ["hdTaken"],
@@ -615,12 +615,12 @@ export const houndAct3 = [
       }),
       opt({
         label: "Let the Mire Have Him and Go Back to Sir Henry.",
-        detail: "A person who runs into a bog in a fog on a dark night has chosen where he will die. It is not a hanging, and it is not an escape. It is the moor's own justice.",
+        detail: "He has run into the Mire in the fog, at night. It is not a hanging, and it is not an escape. It is the moor's own justice.",
         stamps: { nerve: 1, standing: -1 },
         flags: ["hdMire"],
         who: "Dr Watson",
         says: "He has not a chance, Holmes. Nobody could cross it in this. I do not like to say it, but I am glad. I should not have liked to see him hanged.",
-        outcome: "You stand at the edge of the pasture, with the fog on your face, and listen to a cry in the dark that is first a call and then a cry and then a long, thin, falling note that stops. It is a sound that you have heard before. You do not turn your head, and you do not follow. That is the first time in your life that you have let a criminal go.",
+        outcome: "You stand at the edge of the pasture, with the fog on your face, and listen to a cry in the dark that is first a call and then a cry and then a thin, falling note that stops. It is a sound that you have heard before. You do not turn your head, and you do not follow. That is the first time in your life that you have let a criminal go.",
         next: "D32",
       }),
     ],
@@ -633,12 +633,12 @@ export const houndAct3 = [
     [
       opt({
         label: "Cut Her Free and Ask for Her Word.",
-        detail: "A woman who has been tied to a post by her husband is a witness of a particular kind. She will say what she has seen, if she is asked kindly and not hurried, and if the man is out of the house.",
+        detail: "Her husband tied her to a post, and she has seen everything. She will say what she has seen, if she is asked kindly and not hurried, and if the man is out of the house.",
         stamps: { evidence: 2, nerve: 1 },
         flags: ["hdBerylSpoke"],
         who: "Mrs Stapleton",
         says: "He is not my brother, Mr Holmes, and he never was. I have known it since the day that we were married. I will tell you everything, and you will be shocked, and I shall not mind. I should like to be believed.",
-        outcome: "She tells it in a low, steady voice, over a cup of tea at the kitchen table, with Watson at the door. It takes two hours. It is the whole history of a clever, patient, joyless man. At the end she says that she is tired, and that she would like to go to bed, and that she has not slept for four years.",
+        outcome: "She tells it in a low, steady voice, over a cup of tea at the kitchen table, with Watson at the door. It takes two hours. It is the whole history of a clever, joyless man. At the end she says that she is tired, and that she would like to go to bed, and that she has not slept for four years.",
         next: "D33",
       }),
       opt({
@@ -653,7 +653,7 @@ export const houndAct3 = [
       }),
       opt({
         label: "Leave Her to the Doctor and Go Out to Look for Him.",
-        detail: "A woman who has been gagged and tied wants a physician and not a policeman, and the man who has done it is still out on the moor. It is a harsh, practical, unjust choice.",
+        detail: "She needs a doctor more than a policeman, and her husband is still out on the moor. It is a harsh, unjust choice.",
         stamps: { nerve: -1, hands: -1 },
         flags: ["hdBerylLeft"],
         who: "Dr Watson",
@@ -675,7 +675,7 @@ export const houndAct3 = [
     [
       opt({
         label: "Say That the Mire Keeps Its Own and Close the Case.",
-        detail: "Anyone who has been sucked into a bog has been tried, and there is no appeal. It is a clean, plain, unlawful end, and it spares a good many people.",
+        detail: "The Mire has given its verdict, and there is no appeal. It is a clean, unlawful end, and it spares a good many people.",
         stamps: {},
         needs: [flag("hdMire"), "Needs the Mire to have taken him"],
         who: "Dr Mortimer",
@@ -685,7 +685,7 @@ export const houndAct3 = [
       }),
       opt({
         label: "Take Stapleton to the Assizes and Let the Law Hear It.",
-        detail: "Someone who has been taken alive has to be tried, and a trial has to have evidence. It will be a long autumn in Exeter, and a satisfying one.",
+        detail: "Stapleton alive must be tried, and a trial needs evidence. It will be a long autumn in Exeter, and a satisfying one.",
         stamps: { standing: 2, hours: -1 },
         needs: [all(flag("hdTaken"), PROVEN), "Needs him taken, and evidence that would hold at the Assizes"],
         who: "Inspector Lestrade",
@@ -695,7 +695,7 @@ export const houndAct3 = [
       }),
       opt({
         label: "Let His Wife Speak for Herself at the Trial.",
-        detail: "A woman who has been the instrument of a murderer's plans and the victim of his temper has a right to be heard. It will cost her a great deal to say it, and it may spare her a great deal more.",
+        detail: "She was his instrument and the victim of his temper, and she has a right to be heard. It will cost her a great deal to say it, and it may spare her a great deal more.",
         stamps: { standing: 1, nerve: 1 },
         needs: [all(flag("hdTaken"), flag("hdBerylSpoke")), "Needs him taken, and his wife to have spoken"],
         who: "Mrs Stapleton",
@@ -705,7 +705,7 @@ export const houndAct3 = [
       }),
       opt({
         label: "Ask the Home Office to Remember the Convict Who Was Kept Safe.",
-        detail: "A person who was hidden in a cellar, and not sent out on the moor in a baronet's coat, has a right to a little leniency. It is a small thing to ask, and it may be a large one to grant.",
+        detail: "Selden was kept hidden in a cellar, not sent out on the moor in Sir Henry's old coat, and he has a right to a little mercy.",
         stamps: { standing: 1 },
         needFlag: ["hdSeldenHeld", "Needs Selden kept in the cellar at the Hall"],
         who: "Mycroft Holmes",
@@ -715,7 +715,7 @@ export const houndAct3 = [
       }),
       opt({
         label: "Leave the Rest to the County Police and Go Home to London.",
-        detail: "A hound is dead, and a baronet is alive, and the case that was set you has been done. The rest is for the magistrates, and you have never in your life enjoyed the aftermath.",
+        detail: "A hound is dead, and a baronet is alive, and the case that was set you has been done. The rest is for the magistrates, and you have never enjoyed the aftermath.",
         stamps: { hours: 1, standing: -2 },
         who: "Dr Watson",
         says: "You are going home, Holmes, and the man is still not found, and the whole of Dartmoor will say that you left it half done. I shall not say it. But I shall think it.",
@@ -742,7 +742,7 @@ export const houndEndings = [
     "The Great Mire",
     "narrative",
     "A NATURALIST LOST ON THE MOOR: THE BASKERVILLE DEATHS",
-    "The Mire keeps what it takes. Nobody sees a body, and nobody looks for one, and in the second week of November a boy finds a butterfly-net floating in a pool at the edge of the bog. Sir Henry recovers in the spring, and goes to sea with Dr Mortimer, and is away for two years. The Hall is let. The legend is added to, in the village, by a verse. It is an ending that was not tried, and you are not sure that you have the right to call it just. You only know that it is quiet, and that the moor, which has been loud for three hundred years, is quiet too.",
+    "The Mire keeps what it takes. Nobody sees a body, and nobody looks for one, and in the second week of November a boy finds a butterfly-net floating in a pool at the edge of the bog. Sir Henry recovers in the spring, and goes to sea with Dr Mortimer, and is away for two years. The Hall is let. The legend is added to, in the village, by a verse. Nobody has been tried, and you are not sure that you have the right to call it justice. You only know that it is quiet, and that the moor, which has been loud for three hundred years, is quiet too.",
     [
       [flag("hdBerylSpoke"), "A NATURALIST LOST ON THE MOOR: THE WIFE'S ACCOUNT", "The Mire keeps what it takes. The widow, who is not a widow in law, gives a long, steady statement to the coroner at Grimpen, and is believed. She asks only that her story be told as it was. The Hall is let; Sir Henry sails with Dr Mortimer. The legend is added to in the village by a verse, and the verse is kind to her."],
     ],
@@ -773,7 +773,7 @@ export const houndEndings = [
     "The Nerve Broken",
     "narrative",
     "SIR HENRY BASKERVILLE: A NERVOUS BREAKDOWN AFTER A NIGHT ON THE MOOR",
-    "The hound is dead, and Sir Henry is alive, and he does not know it. He lies in a bed at the Hall for three weeks, with Dr Mortimer beside him, and says nothing that makes sense. At last he is taken to London, and then to the sea, on a long voyage. He is a changed man when he comes back, a stooping, kind, silent man who does not walk on the moor after dark. The Hall has a new master in spirit, and a very old one in fact, and the legend is, in its way, true. Watson writes it up and calls it a triumph. You do not.",
+    "The hound is dead, and Sir Henry is alive, and he does not know it. He lies in a bed at the Hall for three weeks, with Dr Mortimer beside him, and says nothing that makes sense. At last he is taken to London, and then to the sea, on a long voyage. He is a changed man when he comes back, a stooping, silent man who does not walk on the moor after dark. The Hall has a new master in spirit, and a very old one in fact, and the legend is, in its way, true. Watson writes it up and calls it a triumph. You do not.",
   ),
   end(
     "ENDING_A_NAME_ON_THE_MOOR",
@@ -787,7 +787,7 @@ export const houndEndings = [
     "The Convict Saved",
     "narrative",
     "A CONVICT SPARED: A BUTLER'S WIFE AND THE HOME OFFICE",
-    "A convict who did not die on the moor is not much of an ending, and it is the one that you remember. He goes back to Princetown in a quiet van, and is not hanged. His sister writes to him, and he writes back, in a large, careful hand, that the porridge is better than it was. The Barrymores leave the Hall in the spring, and take a public house in Exeter. Sir Henry gives them a wedding present that they did not need. It is the cleanest piece of mercy in the whole business.",
+    "Selden serves out his sentence on the moor. His sister writes to him, and he writes back, in a large, careful hand, that the porridge is better than it was. The Barrymores leave the Hall in the spring, and take a public house in Exeter. Sir Henry sends them a present that they did not need.",
   ),
   end(
     "ENDING_THE_HOUND_LOOSE",

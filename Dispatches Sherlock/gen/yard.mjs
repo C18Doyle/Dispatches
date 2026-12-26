@@ -26,7 +26,7 @@ export const yard = [
         stamps: { standing: 1, nerve: 1 },
         who: "The Assistant Commissioner",
         says: "Three houses I can give you, Mr Holmes, and gladly. For the other eight, I should want rather more than an opinion.",
-        outcome: "He signs the order for three houses without a murmur, and says kind things about your caution. You take the paper. It is the safest thing that could have happened, and it is also the smallest.",
+        outcome: "He signs the order for three houses without a murmur, and says kind things about your caution. You take the paper.",
         next: "Y2",
       }),
       opt({
@@ -224,7 +224,7 @@ export const yard = [
         flags: ["docksTaken"],
         who: "A Thames Division sergeant",
         says: "We've three boats on the river and a cordon on the quay, sir. Nothing gets off that wharf but by swimming, and I'd say it was a cold morning for it.",
-        outcome: "The warehouse is a long, dark, smelling place, and the crates are stencilled with the names of honest firms. In a back room you find the engraver's plates and four tons of paper. Nine men are arrested, and not one of them is higher than a foreman. But the money has been stopped.",
+        outcome: "The warehouse is a long, dark place, and the crates are stencilled with the names of honest firms. In a back room you find the engraver's plates and four tons of paper. Nine men are arrested, and not one of them is higher than a foreman. But the money has been stopped.",
         next: "Y6",
       }),
       opt({
@@ -349,7 +349,7 @@ export const yard = [
     [
       opt({
         label: "Refuse. The Law Is the Law.",
-        detail: "A man who sells justice by the pound is no better than the man he catches. You will not oblige him.",
+        detail: "You do not sell justice by the pound. You will not oblige him.",
         stamps: { standing: 2 },
         flags: ["lawFirst"],
         axis: { heart: 1 },
