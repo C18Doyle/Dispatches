@@ -5,7 +5,13 @@ Add an entry in the same commit as the change. Engine changes live in packages/e
 Format: version or date, then Fixed / Changed / Added. A change that moves the UI baseline must also be
 listed in tests/baseline/known-diffs.json (see docs/WORKFLOW.md).
 
-## Unreleased
+## 1.2.0 (2026-12-26)
+### Changed (second review)
+- **The Alchemical track was twice as deadly as the others.** A random player collapsed in 58% of Alchemical runs against 17% Galvanic and 9% Prometheus, nearly all of it Secrecy, while Biomass, the track's own resource, almost never ran short. The hounds, the destroyed female frame, the construct's failed errand, the vented vapor, the arc cannon and the watch's search of the moat now cost less Secrecy and, where it fits, more Biomass; flushing the vats with oil of vitriol now also gains 1 Secrecy (it kills the smell the street had noticed). The two Act I tissue trays give 1 Biomass less. The Alchemical track now collapses in 38% of random runs, all runs in 30% (it was 37%), and Biomass ends a few of them.
+- **Careful players all took the Galvanic track.** Biological Synthesis now costs 1 Voltage (it was 2), level with the galvanic core. A cautious or bold player now reaches all three tracks and fifteen of the sixteen endings (the balance check's players break ties at random; they always took the first climax option, which made one ending look dominant).
+- **Writing that sounded generated.** About ninety lines that summed a scene up in an aphorism, reached for "there is no version of tonight", "not X but Y", "you stop X and start Y", "less like X, more like Y" or "a question with a body's shape" now say the plain thing that happens (the left hand closes; the death goes into the ward book as a seizure; the tradesmen want coin before they deliver). Scene descriptions, outcomes, six endings, the prologue, the gossip and the epilogue readings were all touched. No option, flag or ending changed.
+- **Things that did not add up.** Professor Krempe, who forbade the work, was standing in the laboratory judging the harness and the door (it is Heinrich); Heinrich was never introduced (the prologue now does); the night of the Galvanic Method was "the storm you have been courting for weeks" an hour after the first storm (it is a second storm); the university's notice became the constable's; "a decade of work" is three years, as the prologue says; How to Play said "node" for a scene.
+
 ### Fixed (release review)
 - **Elizabeth's letter was skipped** on the path through "The Footprints in the Dust" (its trigger did not list the new scene).
 - **Skip to the Laboratory shut out a whole track.** It landed on the Galvanic Method, past the scene where the Prometheus track is chosen. It is now "Skip the Opening" and lands on the University Inquiry, where all three tracks are open; the button text and How to Play say so.

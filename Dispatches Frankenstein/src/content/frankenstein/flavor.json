@@ -1,9 +1,9 @@
 {
   "prologue": [
     "Ingolstadt, 1817.",
-    "Your mother died of a scarlet fever she caught nursing Elizabeth through it, in the weeks before you were to leave Geneva for the university. You remember the uselessness of every book in your father’s library that week. None of them had an answer, only grief dressed up as medicine. You have spent the years since deciding that death is a mechanical failure waiting to be corrected, and the university’s lecture halls, for all their Latin and their caution, have taught you nothing that changes your mind.",
+    "Your mother died of a scarlet fever she caught nursing Elizabeth through it, in the weeks before you were to leave Geneva for the university. You remember the uselessness of every book in your father’s library that week. The physicians bled her twice and then sent for the priest. You have spent the years since deciding that death is a mechanical failure waiting to be corrected, and the university’s lecture halls, for all their Latin and their caution, have taught you nothing that changes your mind.",
     "You have told your family you are pursuing your studies. This much, at least, is true. What you have not told them is what those studies have become: three years of anatomy the faculty considers indecent, galvanic theory Professor Krempe forbade you to continue in his own lecture theater, and the disused west tower of Wolfsberg Castle, granted to you for “independent study” by a Rector who has never once climbed the stairs to check on it.",
-    "Fritz waits for you there most nights already. He is a scholarship student two years below you, the son of a gravedigger’s assistant from a village outside Munich, and he owes his place at the university (tuition, board, the coat on his back) entirely to a debt you settled on his behalf in his first term. He has never asked why you did it. He has also never once, in eighteen months, refused you anything, which is either the most loyal thing you have ever been given or the most dangerous, and you have not yet decided which.",
+    "Fritz waits for you there most nights already. He is a scholarship student two years below you, the son of a gravedigger’s assistant from a village outside Munich, and he owes his place at the university (tuition, board, the coat on his back) entirely to a debt you settled on his behalf in his first term. He has never asked why you did it. He has also never once, in eighteen months, refused you anything. Heinrich, an instrument-maker’s apprentice who keeps your batteries in order for a few coins a week, comes up the hill when Fritz sends for him.",
     "Tonight, the storm finally comes."
   ],
   "chapterCard": {
@@ -21,7 +21,7 @@
     },
     {
       "heading": "Fritz",
-      "body": "Fritz can help in two ways. On Medium or Hard, you may ask his advice up to three times per run. Each use reveals that node’s resource preview on demand, the same one Easy shows automatically. Separately, once per run on any difficulty, you may call in Fritz’s Favor: a resource of your choice improved at the behest of a patron Fritz won’t name, always at some cost elsewhere. Voltage or biomass cost secrecy, and secrecy itself costs a little of the other two instead. Both are optional, and neither can be undone."
+      "body": "Fritz can help in two ways. On Medium or Hard, you may ask his advice up to three times per run. Each use reveals that scene’s resource preview on demand, the same one Easy shows automatically. Separately, once per run on any difficulty, you may call in Fritz’s Favor: a resource of your choice improved at the behest of a patron Fritz won’t name, always at some cost elsewhere. Voltage or biomass cost secrecy, and secrecy itself costs a little of the other two instead. Both are optional, and neither can be undone."
     },
     {
       "heading": "Difficulty",
@@ -45,7 +45,7 @@
     },
     {
       "heading": "Sending for Fritz",
-      "body": "Fritz waits outside each node rather than hovering over your shoulder. “Send for Fritz” calls him in. Once he’s there, Advice and Favor work as described above, and Gossip is purely for color: a line of what he’s heard or noticed, shaped by how the run has gone so far. It costs nothing and changes nothing."
+      "body": "Fritz waits outside each scene rather than hovering over your shoulder. “Send for Fritz” calls him in. Once he’s there, Advice and Favor work as described above, and Gossip is purely for color: a line of what he’s heard or noticed, shaped by how the run has gone so far. It costs nothing and changes nothing."
     },
     {
       "heading": "How It’s Remembered",
@@ -148,7 +148,7 @@
         "value": 5
       },
       "lines": [
-        "It’s been quiet, sir. Almost too quiet. I keep checking the road out of habit.",
+        "It’s been quiet, sir. I keep checking the road out of habit.",
         "Not a whisper about us in town this week. Waldman must be earning his keep."
       ]
     },
@@ -246,12 +246,12 @@
         "favorUsed": true
       },
       "lines": [
-        "I still don’t know who your patron is, sir. I’ve stopped asking. Some debts are better left unnamed."
+        "I still don’t know who your patron is, sir. I’ve stopped asking."
       ]
     },
     {
       "lines": [
-        "The porter’s log says nothing unusual, sir, which these days feels like the most unusual thing of all.",
+        "The porter’s log says nothing unusual, sir. First time this month.",
         "Nothing new to report, Frankenstein. For once.",
         "The town clock’s been running slow all week. I blame the cold. Probably it’s just old.",
         "I find myself glancing at the west tower out of habit now, even on nights like this one, when there’s nothing to see."
@@ -261,19 +261,19 @@
   "epilogueReadings": {
     "pos_pos": {
       "label": "Eloquent & Longing",
-      "epilogue": "In the tellings that outlast the newspapers, the thing Victor built is rarely called a monster twice. Those who claim to have met it (a shepherd, a customs clerk, a widow who swears she is not lying) describe something that listens before it acts, that seems to grieve what little it ever broke, that is, more than anything, still looking for someone to talk to. If it is a monster, it is the kind stories eventually forgive."
+      "epilogue": "In the tellings that outlast the newspapers, the thing Victor built is rarely called a monster twice. Those who claim to have met it (a shepherd, a customs clerk, a widow who swears she is not lying) describe something that listens before it acts, that seems to grieve what little it ever broke, that is, more than anything, still looking for someone to talk to."
     },
     "pos_neutral": {
       "label": "Eloquent, Guarded",
-      "epilogue": "The legend that survives is a careful, complicated one. Those who claim to have spoken with it describe something neither quite a monster nor quite a man: measured, watchful, and difficult to read. It seems to want something from the world it was given. No one who tells the story is entirely sure what."
+      "epilogue": "The legend that survives is a careful, complicated one. Those who claim to have spoken with it describe something watchful and difficult to read. It seems to want something from the world it was given. No one who tells the story is entirely sure what."
     },
     "pos_neg": {
       "label": "Eloquent & Vengeful",
-      "epilogue": "What travelers describe, when they describe it at all, is unsettling precisely because it is so reasonable: a low, patient voice explaining, in perfect detail, exactly what was done to it and exactly what it intends to do about that. It is not raving. That, more than anything else about it, is what keeps people awake afterward."
+      "epilogue": "What travelers describe, when they describe it at all, is unsettling precisely because it is so reasonable: a low, patient voice explaining, in perfect detail, exactly what was done to it and exactly what it intends to do about that. It never once shouts."
     },
     "neutral_pos": {
       "label": "Watchful & Longing",
-      "epilogue": "The stories that travel furthest agree on very little except this: whatever Victor built wanted, above all, not to be alone. Witnesses describe it lingering near lit windows on cold nights, never entering, never quite leaving either. It sounds like something homesick for a home it was never given."
+      "epilogue": "The stories that travel furthest agree on very little except this: whatever Victor built wanted, above all, not to be alone. Witnesses describe it lingering near lit windows on cold nights, never entering, never quite leaving either."
     },
     "neutral_neutral": {
       "label": "Ambiguous",
@@ -285,7 +285,7 @@
     },
     "neg_pos": {
       "label": "Ferocious & Longing",
-      "epilogue": "Every surviving account agrees the thing is dangerous. Fewer agree on why. A hunter who claims to have tracked it for a season insists it never attacked anyone who did not corner it first, and that twice, from a safe distance, he watched it simply sit and watch a village’s lit windows until dawn. Like something starving for a kind of company it had no way of asking for."
+      "epilogue": "Every surviving account agrees the thing is dangerous. Fewer agree on why. A hunter who claims to have tracked it for a season insists it never attacked anyone who did not corner it first, and that twice, from a safe distance, he watched it simply sit and watch a village’s lit windows until dawn."
     },
     "neg_neutral": {
       "label": "Ferocious, Unmoved",
@@ -293,7 +293,7 @@
     },
     "neg_neg": {
       "label": "Ferocious & Vengeful",
-      "epilogue": "There is no gentler version of this story left to tell. What survives in the record is a thing that took every lesson Victor taught it about cruelty and returned each one, exactly, without interest in mercy or any memory of ever having asked for a different one."
+      "epilogue": "What survives in the record is a thing that took every lesson Victor taught it about cruelty and returned each one, exactly, without interest in mercy or any memory of ever having asked for a different one."
     }
   },
   "creatureReportLines": {
@@ -318,12 +318,12 @@
       "Hard to read it yet. Some nights it seems almost gentle. Others, I’m not so sure."
     ],
     "neutral_neg": [
-      "It’s quieter than I’d like, sir. Quiet things have a way of deciding things on their own.",
+      "It’s quieter than I’d like, sir. I can’t tell what it’s making up its mind about.",
       "I’ve stopped trying to guess what it’s thinking. I don’t much like where my guesses land."
     ],
     "neg_pos": [
       "It’s dangerous, no question, but I’ve seen it stop short of a killing blow more than once. Like it’s holding something back.",
-      "Quick to violence, sir, but slower to it than it could be. I think it’s still deciding what it wants to become."
+      "Quick to violence, sir, but slower to it than it could be. I think it’s still making up its mind about us."
     ],
     "neg_neutral": [
       "It moves fast and doesn’t explain itself, sir. I’ve stopped asking why.",

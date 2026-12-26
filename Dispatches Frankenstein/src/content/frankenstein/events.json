@@ -86,7 +86,7 @@
       "id": "2",
       "branch": "UNIVERSAL",
       "title": "The Approaching Alpine Storm",
-      "description": "The barometric glass falls faster than you have ever seen it fall. Fritz watches the horizon with the particular dread of a man who has seen what happens when lightning finds this building unprepared, and you cannot decide whether the storm is an omen or an invitation.",
+      "description": "The barometric glass falls faster than you have ever seen it fall. Fritz watches the horizon with the particular dread of a man who has seen what happens when lightning finds this building unprepared. He counts the seconds between flash and thunder under his breath, and the count is getting shorter.",
       "options": [
         {
           "label": "Raise the copper roof spires to their full height.",
@@ -182,7 +182,7 @@
             "speaker": "Town Constable",
             "text": "We hear iron wheels grinding up there at three in the morning! We bring crowbars at dusk!"
           },
-          "outcome": "You bar the tower stair and answer no knock. The constable’s notice goes unanswered, and somewhere in the town hall, a file with your name on it grows one page thicker.",
+          "outcome": "You bar the tower stair and answer no knock. The university’s notice goes unanswered, and somewhere in the town hall, a file with your name on it grows one page thicker.",
           "nextNodeId": "6-TOWER"
         }
       ],
@@ -211,14 +211,14 @@
       "id": "5",
       "branch": "UNIVERSAL",
       "title": "The Galvanic Method",
-      "description": "The body is whole. Every choice until now has been preparation; this one is the threshold itself. Outside, the storm you have been courting for weeks finally breaks directly over the tower roof, as if it too has been waiting for this moment.",
+      "description": "The body is whole. Outside, a second storm has come up the valley and breaks directly over the tower roof, and the Leyden jars along the wall begin to crackle as they fill.",
       "options": [
         {
           "label": "Adopt biological synthesis.",
           "detail": "Commit to flesh over current: the creature will need to sustain and repair itself the way living tissue does.",
           "stamps": {
             "biomass": 3,
-            "voltage": -2
+            "voltage": -1
           },
           "quote": {
             "speaker": "Victor",
@@ -311,7 +311,7 @@
       "id": "6",
       "branch": "UNIVERSAL",
       "title": "The Secrecy Network",
-      "description": "Every hammer-blow and every scream carries further than you’d like through walls this old. The town below the castle walls already talks in the low, careful way people talk about something they’ve decided not to see. For now, at least.",
+      "description": "Every hammer-blow and every scream carries further than you’d like through walls this old. The town below the castle walls already talks in the low, careful way people talk about something they’ve decided not to see.",
       "options": [
         {
           "label": "Bribe the night watch with stolen apparatus.",
@@ -339,7 +339,7 @@
             "speaker": "Townsman",
             "text": "A giant shadow leapt across the battlements! Its eyes glowed in the dark!"
           },
-          "outcome": "The shape that crosses the battlements sends half the town to their knees in prayer and the other half running for the magistrate’s door. You have bought silence with a different kind of noise.",
+          "outcome": "The shape that crosses the battlements sends half the town to their knees in prayer and the other half running for the magistrate’s door.",
           "nextNodeId": "7-BATTLEMENTS",
           "setFlags": [
             "constructSighted"
@@ -364,7 +364,7 @@
             "speaker": "Clerk Waldman",
             "text": "We have the permits and silenced witnesses. Your work is completely protected."
           },
-          "outcome": "Waldman’s shadow committee moves with a bureaucrat’s quiet efficiency. Permits forged, witnesses paid, inconvenient questions redirected before they’re even asked. You stop feeling like a fugitive and start feeling like an institution.",
+          "outcome": "Waldman’s shadow committee moves with a bureaucrat’s quiet efficiency. Permits forged, witnesses paid, inconvenient questions redirected before they’re even asked.",
           "nextNodeId": "8C"
         }
       ],
@@ -387,13 +387,13 @@
       "id": "7",
       "branch": "UNIVERSAL",
       "title": "Three Trays",
-      "description": "The frame is ready. What remains is the question that will define everything that follows: what, precisely, will you fill it with? Fritz has laid three trays on the table, and none of the choices are comfortable ones.",
+      "description": "The frame is ready, and it is empty. Fritz has laid three trays on the table, and none of the choices are comfortable ones.",
       "options": [
         {
           "label": "Rely strictly on preserved human anatomy.",
           "detail": "Build the creature’s core systems from unmixed human tissue alone, refusing any animal substitution.",
           "stamps": {
-            "biomass": 2,
+            "biomass": 1,
             "secrecy": 1
           },
           "quote": {
@@ -407,7 +407,7 @@
           "label": "Graft wolf and horse organs.",
           "detail": "Supplement scarce human organs with wolf and draft-horse tissue to complete the systems faster. Quicker to assemble, but no one can say yet what a body built from three species will actually be.",
           "stamps": {
-            "biomass": 3,
+            "biomass": 2,
             "voltage": -1
           },
           "quote": {
@@ -434,7 +434,7 @@
               "max": 0.92
             },
             "success": {
-              "outcome": "You stop asking what is proper and start asking only what is possible. What rises from the table afterward is, by any measure, more than you intended to build.",
+              "outcome": "You stop asking what is proper. What rises from the table afterward is, by any measure, more than you intended to build.",
               "stamps": {
                 "biomass": 5,
                 "voltage": -2
@@ -508,7 +508,7 @@
       "id": "6-TOWER",
       "branch": "UNIVERSAL",
       "title": "The Barred Stair",
-      "description": "You have not opened the west tower door in four days, and the castle itself seems to have taken your side: the old stone stair groans under anyone who tries it, and the wind through the arrow-slits carries every approaching footstep long before it arrives. It buys you warning, not safety. The town below has not forgotten what it asked for and did not get.",
+      "description": "You have not opened the west tower door in four days, and the castle itself seems to have taken your side: the old stone stair groans under anyone who tries it, and the wind through the arrow-slits carries every approaching footstep long before it arrives. The town below has not forgotten what it asked for and did not get.",
       "options": [
         {
           "label": "Bribe the night watch with stolen apparatus.",
@@ -536,7 +536,7 @@
             "speaker": "Townsman",
             "text": "Something walked the tower battlements at midnight, and it was no watchman!"
           },
-          "outcome": "The shape on the battlements does more to explain the barred door than any excuse you could have offered. You have bought silence with a different kind of noise, and given the west tower a reputation of its own.",
+          "outcome": "The shape on the battlements does more to explain the barred door than any excuse you could have offered. The west tower has a reputation of its own now.",
           "nextNodeId": "7-BATTLEMENTS",
           "setFlags": [
             "constructSighted"
@@ -586,7 +586,7 @@
           "label": "Rely strictly on preserved human anatomy.",
           "detail": "Build the creature’s core systems from unmixed human tissue alone, refusing any animal substitution.",
           "stamps": {
-            "biomass": 2,
+            "biomass": 1,
             "secrecy": 1
           },
           "quote": {
@@ -600,7 +600,7 @@
           "label": "Graft wolf and horse organs.",
           "detail": "Supplement scarce human organs with wolf and draft-horse tissue to complete the systems faster. Quicker to assemble, but no one can say yet what a body built from three species will actually be.",
           "stamps": {
-            "biomass": 3,
+            "biomass": 2,
             "voltage": -1
           },
           "quote": {
@@ -627,7 +627,7 @@
               "max": 0.92
             },
             "success": {
-              "outcome": "You stop asking what is proper and start asking only what the battlements story already promised. What rises from the table afterward is, by any measure, more than you intended to build.",
+              "outcome": "You build what the battlements story already promised. What rises from the table afterward is, by any measure, more than you intended to build.",
               "stamps": {
                 "biomass": 5,
                 "voltage": -2
@@ -658,14 +658,14 @@
       "id": "5-HYBRID",
       "branch": "UNIVERSAL",
       "title": "The Hybridized Method",
-      "description": "The body on the table is no longer simply whole. It is more than whole, hybridized past anything you set out to build, and it does not need convincing to accept what comes next so much as a place to put the current. Outside, the storm you have been courting for weeks finally breaks directly over the tower roof, as if it too has been waiting for this moment.",
+      "description": "The body on the table is no longer simply whole. It is more than whole, hybridized past anything you set out to build, and it twitches on the table before any current has reached it. Outside, a second storm has come up the valley and breaks directly over the tower roof, and the Leyden jars along the wall begin to crackle as they fill.",
       "options": [
         {
           "label": "Adopt biological synthesis.",
           "detail": "Commit to flesh over current: the hybrid tissue already wants to sustain and repair itself the way living things do; you are choosing to let it.",
           "stamps": {
             "biomass": 3,
-            "voltage": -2
+            "voltage": -1
           },
           "quote": {
             "speaker": "Victor",
@@ -736,11 +736,11 @@
       "id": "8A",
       "branch": "ALCHEMICAL",
       "title": "The Living Harvest",
-      "description": "The first surge has stabilized, but stabilized is not the same as sustained. Whatever you built at the threshold needs tissue faster than the pauper’s field alone can supply, and the vats will not wait for your conscience to catch up with your ambition.",
+      "description": "The first surge has held. Whatever you built at the threshold needs tissue faster than the pauper’s field alone can supply, and the vats go sour within a day if they are not fed.",
       "options": [
         {
           "label": "Rob the grave of a fallen scholar.",
-          "detail": "A quiet exhumation of a recently buried academic. Risky only if the family visits the grave soon, and a man who spent his life studying the dead deserves, perhaps, a stranger sort of afterlife.",
+          "detail": "A quiet exhumation of a recently buried academic. Risky only if the family visits the grave while the soil is still soft.",
           "stamps": {
             "biomass": 2,
             "secrecy": -2
@@ -751,7 +751,7 @@
             "kind": "novel",
             "source": "Vol. I, ch. 3"
           },
-          "outcome": "The scholar’s grave gives up easily. Too easily, you think, for a man who spent his whole life guarding knowledge jealously. Perhaps this is simply his final lesson.",
+          "outcome": "The scholar’s grave gives up easily. The soil has not settled, and the coffin lid was never properly nailed.",
           "nextNodeId": "9A"
         },
         {
@@ -777,10 +777,10 @@
               "max": 0.92
             },
             "success": {
-              "outcome": "The hospital ward is quiet, the nurse conveniently elsewhere, the patient conveniently unable to describe what happened to him afterward. You tell yourself it will be recorded as a seizure. You almost believe it.",
+              "outcome": "The hospital ward is quiet, the nurse conveniently elsewhere, the patient conveniently unable to describe what happened to him afterward. The death goes into the ward book as a seizure.",
               "stamps": {
                 "biomass": 4,
-                "secrecy": -4
+                "secrecy": -3
               }
             },
             "failure": {
@@ -820,7 +820,7 @@
             "speaker": "Fritz",
             "text": "She just wants somewhere to put flowers, sir. We gave her a grave with nothing in it."
           },
-          "outcome": "She takes the coin without meeting your eyes, and Fritz builds her a grave that holds nothing but dirt and a borrowed coffin lid. It is the closest thing to a kindness either of you has managed in weeks.",
+          "outcome": "She takes the coin without meeting your eyes, and Fritz builds her a grave that holds nothing but dirt and a borrowed coffin lid.",
           "nextNodeId": "9A-PAID",
           "requiresFlag": "executedOrigin",
           "requiresFlagHint": "Only if you took the executed man from the scaffold at the Anatomical Source.",
@@ -839,9 +839,10 @@
       "options": [
         {
           "label": "Flush the vats with oil of vitriol.",
-          "detail": "Buy oil of vitriol to purge the rot building in the vats before it spreads further: an expense that buys you time, not a cure.",
+          "detail": "Buy oil of vitriol to purge the rot building in the vats before it spreads further. It costs money, and it kills the smell the street has begun to notice.",
           "stamps": {
-            "biomass": 3,
+            "biomass": 2,
+            "secrecy": 1,
             "voltage": -2
           },
           "moneyCost": 10,
@@ -849,7 +850,7 @@
             "speaker": "Victor",
             "text": "Purge the rot before it purges us."
           },
-          "outcome": "The acid burns away the worst of the rot, and the vats settle into an uneasy quiet. Bought, like everything else in this tower, at a cost you’ll reckon with later.",
+          "outcome": "The acid burns away the worst of the rot, and the smell with it. By morning the stairwell smells of nothing worse than wet stone.",
           "nextNodeId": "10A"
         },
         {
@@ -857,7 +858,7 @@
           "detail": "Vent the vats’ pressure straight into the old dry moat rather than treating it. Faster, and far more noticeable.",
           "stamps": {
             "voltage": 2,
-            "secrecy": -3
+            "secrecy": -2
           },
           "quote": {
             "speaker": "Fritz",
@@ -896,7 +897,7 @@
           "when": {
             "flag": "wardWitness"
           },
-          "text": "A nurse at the hospital has begun describing a man in a good coat to anyone who will listen. The vats do not care. You do."
+          "text": "A nurse at the hospital has begun describing a man in a good coat to anyone who will listen."
         },
         {
           "when": {
@@ -921,9 +922,10 @@
       "options": [
         {
           "label": "Flush the vats with oil of vitriol.",
-          "detail": "Buy oil of vitriol to purge the rot building in the vats before it spreads further: an expense that buys you time, not a cure.",
+          "detail": "Buy oil of vitriol to purge the rot building in the vats before it spreads further. It costs money, and it kills the smell the street has begun to notice.",
           "stamps": {
-            "biomass": 3,
+            "biomass": 2,
+            "secrecy": 1,
             "voltage": -2
           },
           "moneyCost": 10,
@@ -931,7 +933,7 @@
             "speaker": "Victor",
             "text": "Purge the rot before it purges us."
           },
-          "outcome": "The acid burns away the worst of the rot, and the vats settle into an uneasy quiet. Bought, like everything else in this tower, at a cost you’ll reckon with later.",
+          "outcome": "The acid burns away the worst of the rot, and the smell with it. By morning the stairwell smells of nothing worse than wet stone.",
           "nextNodeId": "10A"
         },
         {
@@ -939,7 +941,7 @@
           "detail": "Vent the vats’ pressure straight into the old dry moat rather than treating it. Faster, and far more noticeable.",
           "stamps": {
             "voltage": 2,
-            "secrecy": -3
+            "secrecy": -2
           },
           "quote": {
             "speaker": "Fritz",
@@ -986,7 +988,7 @@
       "id": "10A",
       "branch": "ALCHEMICAL",
       "title": "The Awakening Night",
-      "description": "Lightning walks the roofline in long, deliberate strides, and the table beneath your hands is as ready as it will ever be. Fritz has stopped asking questions and started simply holding his breath.",
+      "description": "Lightning walks the roofline in long, deliberate strides, and the table beneath your hands is as ready as it will ever be. Fritz has stopped asking questions.",
       "options": [
         {
           "label": "Apply a second high-voltage shock.",
@@ -1001,7 +1003,7 @@
               "max": 0.9
             },
             "success": {
-              "outcome": "The second shock arcs through the frame with a violence that rattles the windowpanes. For a long moment nothing happens, and then, unmistakably, something does.",
+              "outcome": "The second shock arcs through the frame with a violence that rattles the windowpanes. For a long moment nothing happens. Then the left hand closes.",
               "stamps": {
                 "voltage": -3,
                 "biomass": 2
@@ -1025,7 +1027,7 @@
         },
         {
           "label": "Let the current settle naturally.",
-          "detail": "Hold back and let the first charge finish its work at its own pace, resisting the urge to force it. Patience, when everything in you wants to reach for the switch again.",
+          "detail": "Hold back and let the first charge finish its work at its own pace, resisting the urge to force it.",
           "stamps": {
             "voltage": 1,
             "biomass": -1
@@ -1034,7 +1036,7 @@
             "speaker": "Krempe",
             "text": "Patience, Victor. Forced life rarely holds."
           },
-          "outcome": "You hold Fritz back from the switch and let the first charge finish its work unhurried. The stillness that follows is almost worse than the noise would have been.",
+          "outcome": "You hold Fritz back from the switch and let the first charge finish its work unhurried. Toward dawn the chest begins to rise and fall.",
           "nextNodeId": "11A"
         }
       ]
@@ -1064,7 +1066,7 @@
           "detail": "Meet the creature at the glass with the arc cannon rather than risk what it might do next: a warning shot that could just as easily be the first wound you deal it.",
           "stamps": {
             "voltage": -3,
-            "secrecy": -2
+            "secrecy": -1
           },
           "quote": {
             "speaker": "Fritz",
@@ -1092,7 +1094,7 @@
             "speaker": "Victor",
             "text": "It’s already reading the street. Perhaps it can read a page."
           },
-          "outcome": "By morning the books are gone from the sill, and in their place, scratched into the frost, is something that is unmistakably a word. Not almost, this time, but plainly.",
+          "outcome": "By morning the books are gone from the sill, and in their place, scratched into the frost, is something that is unmistakably a word.",
           "nextNodeId": "12A-READER"
         },
         {
@@ -1100,7 +1102,7 @@
           "detail": "Meet the creature at the glass with the arc cannon rather than risk what it might do next: the second shock made it stronger, and you no longer trust your first instinct that it’s harmless.",
           "stamps": {
             "voltage": -3,
-            "secrecy": -2
+            "secrecy": -1
           },
           "quote": {
             "speaker": "Fritz",
@@ -1115,7 +1117,7 @@
       "id": "12A",
       "branch": "ALCHEMICAL",
       "title": "The Missing Gravedigger",
-      "description": "The man who has supplied your yield for a fortnight has not been seen at his usual post, and the pauper’s field is short one keeper. It is the sort of absence that invites exactly the wrong kind of attention.",
+      "description": "The man who has supplied your yield for a fortnight has not been seen at his usual post, and the pauper’s field is short one keeper. His spade is still leaning against the sexton’s shed.",
       "options": [
         {
           "label": "Send the construct to dispose of the body.",
@@ -1136,7 +1138,7 @@
               "max": 0.92
             },
             "success": {
-              "outcome": "It carries the gravedigger away with an eerie, wordless efficiency, and by dawn there is nothing left in the old moat to find. You are no longer certain which of you is doing the other’s dirty work.",
+              "outcome": "It carries the gravedigger away with an eerie, wordless efficiency, and by dawn there is nothing left in the old moat to find.",
               "stamps": {
                 "secrecy": 2,
                 "biomass": -2
@@ -1145,8 +1147,8 @@
             "failure": {
               "outcome": "It carries the gravedigger away as it was told to, and is seen doing it: a carter on the moat road will swear to what he saw, and will go on swearing to it in every tavern in the district.",
               "stamps": {
-                "secrecy": -3,
-                "biomass": -2
+                "secrecy": -2,
+                "biomass": -3
               },
               "setFlags": [
                 "moatWitness"
@@ -1156,9 +1158,9 @@
         },
         {
           "label": "Let the city watch investigate the moat.",
-          "detail": "Do nothing and let the city watch find what they find. Inaction, and the risk that comes with it, gambling that a missing gravedigger draws less suspicion than a cover-up would.",
+          "detail": "Do nothing and let the city watch find what they find, gambling that a missing gravedigger draws less suspicion than a cover-up would.",
           "stamps": {
-            "secrecy": -3
+            "secrecy": -2
           },
           "quote": {
             "speaker": "Town Constable",
@@ -1173,7 +1175,7 @@
       "id": "13A",
       "branch": "ALCHEMICAL",
       "title": "The Magistrate’s Raid",
-      "description": "Boots hammer the stairwell in a rhythm that leaves no doubt about their purpose. Torchlight flickers under the door. Whatever happens in the next sixty seconds will decide a great deal.",
+      "description": "Boots hammer the stairwell in a rhythm that leaves no doubt about their purpose. Torchlight flickers under the door. Fritz has the lamp in one hand and the sewer key in the other.",
       "options": [
         {
           "label": "Unleash the mutated hounds into the stairwell.",
@@ -1184,15 +1186,15 @@
             "success": {
               "outcome": "The mutated hounds meet the raid at the landing, and the stairwell fills with a sound you will not describe to anyone, ever, for the rest of your life.",
               "stamps": {
-                "biomass": -2,
-                "secrecy": -3
+                "biomass": -3,
+                "secrecy": -2
               }
             },
             "failure": {
               "outcome": "The hounds meet the raid at the landing and do not stop there. They turn on the stairwell itself, on the walls, on anything that moves, magistrate’s men and your own equipment alike. What’s left of both by morning is considerably less than you needed to keep.",
               "stamps": {
-                "biomass": -5,
-                "secrecy": -6
+                "biomass": -6,
+                "secrecy": -3
               }
             },
             "about": "biomass"
@@ -1248,7 +1250,7 @@
       "id": "14A",
       "branch": "ALCHEMICAL",
       "title": "The Creature’s Ultimatum",
-      "description": "It speaks, and the voice is too even to be the growl you expected. Low and unpracticed, and certain of what it is asking for. Behind it, a second table waits, unfinished, a question with a body’s shape.",
+      "description": "It speaks, and the voice is too even to be the growl you expected. Low and unpracticed, and certain of what it is asking for. Behind it, on the second table, lies the frame you started and did not finish.",
       "options": [
         {
           "label": "Agree to stitch a female companion.",
@@ -1263,7 +1265,7 @@
             "kind": "novel",
             "source": "Vol. II, ch. 8"
           },
-          "outcome": "You take up the needle again, telling yourself this is the last time. The creature watches every stitch with an attention that feels less like gratitude and more like a promise you’re not sure you can keep.",
+          "outcome": "You take up the needle again, telling yourself this is the last time. The creature watches every stitch, and you suspect it is counting them.",
           "nextNodeId": "15A",
           "axisDelta": {
             "bond": 2
@@ -1273,8 +1275,8 @@
           "label": "Destroy the female frame on the table.",
           "detail": "Dismantle the half-built female frame before it can ever be finished, refusing the bargain outright.",
           "stamps": {
-            "biomass": 2,
-            "secrecy": -5
+            "biomass": 1,
+            "secrecy": -3
           },
           "quote": {
             "speaker": "Victor",
@@ -1282,7 +1284,7 @@
             "kind": "novel",
             "source": "Vol. III, ch. 3"
           },
-          "outcome": "You take the frame apart before it can ever draw breath. What crosses the creature’s face afterward is not quite grief, and not quite what you expected either.",
+          "outcome": "You take the frame apart before it can ever draw breath. The creature watches you do it from the doorway, and says nothing at all.",
           "nextNodeId": "15A",
           "axisDelta": {
             "bond": -2
@@ -1310,11 +1312,11 @@
       "id": "15A",
       "branch": "ALCHEMICAL",
       "title": "The Alchemical Climax",
-      "description": "The tower has become something the town below will speak of for generations, whether you survive the night or not. There is no version of tomorrow in which this room continues to exist as it is. Choose how it ends.",
+      "description": "The magistrate’s men will be back at first light with more of them, and the town behind them. Whatever is in this room tonight will not be here tomorrow, one way or another.",
       "options": [
         {
           "label": "Dissolve the laboratory in acid fire.",
-          "detail": "Open every carboy in the laboratory at once and let the fire consume everything you built here. Total, and irreversible. It is the only ending that erases the evidence along with you.",
+          "detail": "Open every carboy in the laboratory at once and let the fire consume everything you built here. Nothing will be left for the magistrate to find, including you.",
           "stamps": {},
           "quote": {
             "speaker": "Victor",
@@ -1322,7 +1324,7 @@
             "kind": "novel",
             "source": "Vol. I, ch. 4"
           },
-          "outcome": "You open every carboy at once and let the fire finish what the storm started. The tower does not simply burn. It erases, thoroughly, everything that was ever built inside it.",
+          "outcome": "You open every carboy at once and let the fire finish what the storm started. By dawn the tower is a shell, and nothing inside it can be named.",
           "nextNodeId": "ENDING_1A",
           "axisDelta": {
             "voice": -1,
@@ -1523,7 +1525,7 @@
             "speaker": "Fritz",
             "text": "It’s already humming, sir. Do we even need the torch tonight?"
           },
-          "outcome": "You braze the line anyway, over Fritz’s quiet doubt, and the new copper joins a conduit that was arguably finished the moment the array discharged. Redundant, perhaps. You’d rather redundant than wrong.",
+          "outcome": "You braze the line anyway, over Fritz’s quiet doubt, and the new copper joins a conduit that was arguably finished the moment the array discharged.",
           "nextNodeId": "9B"
         }
       ]
@@ -1532,7 +1534,7 @@
       "id": "9B",
       "branch": "GALVANIC",
       "title": "The Voltaic Overcharge",
-      "description": "The dynamo’s needle climbs past every mark you painted on the gauge yourself. Somewhere in this building, all that charge has to go: the only question left is where.",
+      "description": "The dynamo’s needle climbs past every mark you painted on the gauge yourself. All that charge has to go somewhere in this building before it finds its own way out.",
       "options": [
         {
           "label": "Discharge the surge into the basement ground-wire.",
@@ -1554,7 +1556,7 @@
           "roll": {
             "chance": 0.7,
             "success": {
-              "outcome": "The vats absorb the charge in a fit of violent bubbling, and the tissue inside cooks visibly at the edges. Whatever you save in time, you spend in stock.",
+              "outcome": "The vats absorb the charge in a fit of violent bubbling, and the tissue inside cooks visibly at the edges.",
               "stamps": {
                 "voltage": 4,
                 "biomass": -2
@@ -1635,7 +1637,7 @@
             "speaker": "Victor",
             "text": "A wasted night. But a quiet one."
           },
-          "outcome": "You cut the main line and let the charge ground out uselessly into the earth. It is, by any measure, a wasted night, but a quiet one, and quiet has its own value now.",
+          "outcome": "You cut the main line and let the charge ground out uselessly into the earth. It is, by any measure, a wasted night, but a quiet one.",
           "nextNodeId": "11B"
         }
       ],
@@ -1697,7 +1699,7 @@
             "speaker": "Victor",
             "text": "We’ve lost enough tonight. Let this much, at least, be quiet."
           },
-          "outcome": "You cut the main line and let the charge ground out uselessly into the earth. It is, by any measure, a wasted night on top of an expensive one, but a quiet one, and quiet has its own value now.",
+          "outcome": "You cut the main line and let the charge ground out uselessly into the earth. It is, by any measure, a wasted night on top of an expensive one, but a quiet one.",
           "nextNodeId": "11B"
         }
       ],
@@ -1718,7 +1720,7 @@
       "options": [
         {
           "label": "Rivet brass restraints directly to the spine.",
-          "detail": "Rivet the control restraints directly into the automaton’s spine for instant, permanent obedience. Total control, bought at a cost you’d rather not examine too closely.",
+          "detail": "Rivet the control restraints directly into the automaton’s spine for instant, permanent obedience. Total control, and no way to undo it.",
           "stamps": {},
           "quote": {
             "speaker": "Victor",
@@ -1767,7 +1769,7 @@
             "speaker": "Krempe",
             "text": "Gentler. It may even thank you for it, in its way."
           },
-          "outcome": "The pack straps on gently, external, removable. Krempe calls it the more humane choice. You are no longer certain the automaton is capable of noticing the difference.",
+          "outcome": "The pack straps on gently, external, removable. Heinrich calls it the more humane choice. The automaton gives no sign that it has noticed.",
           "nextNodeId": "12B",
           "axisDelta": {
             "bond": 1,
@@ -1784,7 +1786,7 @@
       "options": [
         {
           "label": "Work by dim red cloth lanterns.",
-          "detail": "Switch to dim red cloth lanterns so the work can continue without the window-glow giving you away. Cheap and effective, and a permanent reminder of what color this work has become.",
+          "detail": "Switch to dim red cloth lanterns so the work can continue without the window-glow giving you away. Cheap and effective, and hard on the eyes.",
           "stamps": {
             "secrecy": 2,
             "biomass": -1
@@ -1821,7 +1823,7 @@
             "speaker": "Fritz",
             "text": "They’re already telling each other stories about the shadow on the walls, sir. Let them keep telling it."
           },
-          "outcome": "You say nothing, and the town does your explaining for you. Every dark window becomes one more chapter in a story about a beast they half-believe already, and half-hope isn’t real.",
+          "outcome": "You say nothing, and the town does your explaining for you. Every dark window becomes one more sign of the beast they already believe in.",
           "nextNodeId": "13B-COVER",
           "requiresFlag": "constructSighted",
           "requiresFlagHint": "Only if you released the primitive construct at the Secrecy Network.",
@@ -1936,7 +1938,7 @@
       "id": "13B-COVER",
       "branch": "GALVANIC",
       "title": "The Rumor the Town Believes",
-      "description": "The town’s own rumor is doing more to protect the tower than any lock has managed. Half of Ingolstadt is now more afraid of the shadow on the battlements than curious about the noise beneath it. It is not a defense you can rely on to hold if the door is actually tested tonight, only one that has bought you time to build a better one.",
+      "description": "The town’s own rumor is doing more to protect the tower than any lock has managed. Half of Ingolstadt is now more afraid of the shadow on the battlements than curious about the noise beneath it. A rumor will not hold the door if the door is tested tonight, but it has given you time to build something that will.",
       "options": [
         {
           "label": "Wire the banister to a live dynamo.",
@@ -1980,7 +1982,7 @@
       "id": "14B",
       "branch": "GALVANIC",
       "title": "The Last Surge",
-      "description": "One final surge will finish the automaton, or finish the tower around it, and there is no longer a version of tonight that avoids finding out which.",
+      "description": "One final surge will finish the automaton, or finish the tower around it, and tonight you will find out which.",
       "options": [
         {
           "label": "Route raw steam through the Leyden array.",
@@ -2030,7 +2032,7 @@
             "speaker": "Krempe",
             "text": "Caution, for once, Victor."
           },
-          "outcome": "You choose caution over spectacle and reinforce the door instead of the core. Krempe, for once, looks relieved rather than alarmed.",
+          "outcome": "You reinforce the door instead of the core. Heinrich, for once, looks relieved rather than alarmed.",
           "nextNodeId": "15B"
         }
       ],
@@ -2057,7 +2059,7 @@
             "speaker": "Victor",
             "text": "Let Geneva see what mechanical life can do."
           },
-          "outcome": "You give the order to discharge everything at once, and the entire room disappears into a single, blinding argument between electricity and matter.",
+          "outcome": "You give the order to discharge everything at once, and the room vanishes in white light.",
           "nextNodeId": "ENDING_2A",
           "axisDelta": {
             "voice": -1
@@ -2071,7 +2073,7 @@
             "speaker": "Victor",
             "text": "Walk. You belong to me now."
           },
-          "outcome": "You choose control over spectacle. The harness locks with a sound like a verdict, and the automaton falls into step behind you without a flicker of resistance.",
+          "outcome": "The harness locks with a dull click, and the automaton falls into step behind you without a flicker of resistance.",
           "nextNodeId": "ENDING_2B",
           "axisDelta": {
             "bond": -3,
@@ -2086,7 +2088,7 @@
             "speaker": "Victor",
             "text": "Go. Before I decide I need you after all."
           },
-          "outcome": "Your hands move faster than your resolve can second-guess them, and the coupling comes free with a click no louder than a snapped pencil. The automaton straightens, waits for a command that will never come, and then, for the first time since the switch was thrown, simply walks toward the door on its own.",
+          "outcome": "You work quickly, before you can think better of it, and the coupling comes free with a click no louder than a snapped pencil. The automaton straightens, waits for a command that will never come, and then, for the first time since the switch was thrown, simply walks toward the door on its own.",
           "nextNodeId": "ENDING_2C",
           "axisDelta": {
             "bond": 2,
@@ -2164,7 +2166,7 @@
       "id": "8C",
       "branch": "PROMETHEUS",
       "title": "The Shadow Registry",
-      "description": "Total secrecy, you are learning, is a network of arrangements. Permits, silences, and small mercies purchased one ledger entry at a time. The shadow committee has given you cover; now it must be maintained.",
+      "description": "The shadow committee has given you cover, and cover has to be paid for every week. Waldman has sent round a list of the people who will want something this month.",
       "options": [
         {
           "label": "Forge university dissection permits.",
@@ -2177,7 +2179,7 @@
             "speaker": "Clerk Waldman",
             "text": "The Rector’s own seal. He’ll never notice it’s copied."
           },
-          "outcome": "The forged permits pass inspection without a second glance. Waldman’s seal, it turns out, opens more doors than your own name ever could.",
+          "outcome": "The forged permits pass inspection without a second glance. No one thinks to hold the wax up against the Rector’s own.",
           "nextNodeId": "9C"
         },
         {
@@ -2228,7 +2230,7 @@
               }
             ]
           },
-          "text": "Your purse is nearly empty, and the world does not extend credit to a man it has begun to suspect."
+          "text": "Your purse is nearly empty, and the tradesmen in the lower town have started asking for coin before they deliver."
         }
       ]
     },
@@ -2236,7 +2238,7 @@
       "id": "9C",
       "branch": "PROMETHEUS",
       "title": "The Stolen Patents",
-      "description": "A rival natural philosopher has begun circulating claims to your galvanic methods, dressed up as his own discovery. Left unanswered, his version of events becomes the only version anyone remembers.",
+      "description": "A rival natural philosopher has begun circulating claims to your galvanic methods, dressed up as his own discovery. His paper is already being read aloud in the lecture halls.",
       "options": [
         {
           "label": "Publish a retraction claiming mere frog-leg galvanism.",
@@ -2311,7 +2313,7 @@
       "id": "10C",
       "branch": "PROMETHEUS",
       "title": "The Quiet Burial",
-      "description": "The vats produce waste as surely as they produce progress, and Ingolstadt’s parish records are not so easily fooled as its magistrates. Every remnant needs somewhere quiet to go.",
+      "description": "The vats leave remains, more of them every week, and Ingolstadt’s parish clerks count graves more carefully than its magistrates count anything.",
       "options": [
         {
           "label": "Pay the local priest for a silent graveyard entry.",
@@ -2330,7 +2332,7 @@
         },
         {
           "label": "Dump the organic waste into the Danube river chute.",
-          "detail": "Dispose of the waste in the river instead. Free, and entirely out of your hands once it’s gone, though rivers have a way of returning what’s thrown into them.",
+          "detail": "Dispose of the waste in the river instead. Free, and entirely out of your hands once it’s gone, though what goes into the river at Ingolstadt comes ashore somewhere downstream.",
           "stamps": {
             "secrecy": -2,
             "voltage": 1
@@ -2348,7 +2350,7 @@
       "id": "11C",
       "branch": "PROMETHEUS",
       "title": "The Blackmailed Magistrate",
-      "description": "The town magistrate has assembled, piece by careful piece, more of the truth than any single man should be able to hold. He has not yet decided what to do with it, which means, for now, there is still room to negotiate.",
+      "description": "The town magistrate has been taking statements: the porter, the steward, two women from the lower town. He has not yet taken them to the Rector, which means there is still room to negotiate.",
       "options": [
         {
           "label": "Frame the magistrate using forged papers.",
@@ -2417,7 +2419,7 @@
             "speaker": "Magistrate Hoff",
             "text": "A wise arrangement, Herr Frankenstein. For both of us."
           },
-          "outcome": "The magistrate accepts your offer with the practiced ease of a man who has taken bribes before. You have not eliminated the risk. You have simply made it a partner.",
+          "outcome": "The magistrate accepts your offer with the practiced ease of a man who has taken bribes before. He will want paying again.",
           "nextNodeId": "12C",
           "axisDelta": {
             "voice": 2
@@ -2478,7 +2480,7 @@
             "speaker": "Clerk Waldman",
             "text": "A transfer request, properly worded, raises fewer questions than a cover-up. I’ve learned that much, at least."
           },
-          "outcome": "Waldman drafts the transfer order himself, and the inspector is upriver auditing a parish well before he thinks to finish testing yours. You are starting to understand exactly how much a debt like his is worth.",
+          "outcome": "Waldman drafts the transfer order himself, and the inspector is upriver auditing a parish well before he thinks to finish testing yours.",
           "nextNodeId": "13C-CLEARED",
           "requiresFlag": "waldmanDebt",
           "requiresFlagHint": "Only if you bribed Clerk Waldman at the University Inquiry."
@@ -2497,7 +2499,7 @@
       "id": "12C-X",
       "branch": "PROMETHEUS",
       "title": "The Magistrate’s Own Scandal",
-      "description": "The magistrate’s own scandal has bought you a wide berth from the town’s suspicion, which makes it almost insulting that something as mundane as bad plumbing might undo what forged papers could not. Runoff from the laboratory has found its way into the district’s water supply, and the first sick households are already asking loud questions in the market square. Questions that, for once, aren’t about you specifically.",
+      "description": "The magistrate’s own scandal has bought you a wide berth from the town’s suspicion, and now bad water may undo what forged papers achieved. Runoff from the laboratory has found its way into the district’s water supply, and the first sick households are already asking loud questions in the market square. So far, none of them name you.",
       "options": [
         {
           "label": "Neutralize the well with chemical salts.",
@@ -2538,7 +2540,7 @@
             "speaker": "Clerk Waldman",
             "text": "A transfer request, properly worded, raises fewer questions than a cover-up. I’ve learned that much, at least."
           },
-          "outcome": "Waldman drafts the transfer order himself, and the inspector is upriver auditing a parish well before he thinks to finish testing yours. You are starting to understand exactly how much a debt like his is worth.",
+          "outcome": "Waldman drafts the transfer order himself, and the inspector is upriver auditing a parish well before he thinks to finish testing yours.",
           "nextNodeId": "13C-CLEARED",
           "requiresFlag": "waldmanDebt",
           "requiresFlagHint": "Only if you bribed Clerk Waldman at the University Inquiry."
@@ -2579,7 +2581,7 @@
               "max": 0.92
             },
             "success": {
-              "outcome": "The mountain lease is remote and expensive, and blessedly free of neighbors. Moving the equipment costs you weeks, and buys you a silence no bribe in the city ever could.",
+              "outcome": "The mountain lease is remote and expensive, and blessedly free of neighbors. Moving the equipment costs you weeks, and the nearest neighbor is an hour’s walk down the valley.",
               "stamps": {
                 "secrecy": 3,
                 "voltage": -3
@@ -2667,7 +2669,7 @@
       "id": "13C-CLEARED",
       "branch": "PROMETHEUS",
       "title": "The Inspector, Reassigned",
-      "description": "Waldman’s inspector is gone, upriver and none the wiser, and for once Ingolstadt is not, this week, actively closing in on you. It buys you a rare thing: the chance to decide your next move deliberately, rather than because the town forced your hand.",
+      "description": "Waldman’s inspector is gone, upriver and none the wiser, and for once Ingolstadt is not, this week, actively closing in on you. For once there is time to plan the next move.",
       "options": [
         {
           "label": "Move laboratory equipment to a mountain lease.",
@@ -2689,7 +2691,7 @@
               "max": 0.92
             },
             "success": {
-              "outcome": "The mountain lease is remote and expensive, and blessedly free of neighbors. Moving the equipment costs you weeks, but you make the choice this time rather than having it made for you.",
+              "outcome": "The mountain lease is remote and expensive, and blessedly free of neighbors. Moving the equipment costs you weeks, and this time no one is chasing you out.",
               "stamps": {
                 "secrecy": 3,
                 "voltage": -3
@@ -2727,7 +2729,7 @@
       "id": "14C",
       "branch": "PROMETHEUS",
       "title": "The Pact Signed",
-      "description": "The creature has found you, at last, on its own terms rather than yours, and it comes with an offer instead of a threat. Total secrecy, in exchange for a mercy only you can grant.",
+      "description": "The creature has found you, and it has come with an offer instead of a threat. It will keep your secret, if you build what it asks for.",
       "options": [
         {
           "label": "Agree to build a female in total seclusion.",
@@ -2753,7 +2755,7 @@
               "max": 0.92
             },
             "success": {
-              "outcome": "You agree, and for the first time since the reanimation, the creature’s posture eases into something almost like peace. You are no longer entirely certain who negotiated this bargain to their advantage.",
+              "outcome": "You agree. The creature’s shoulders come down, and it sits on the floor by the stove like a man come in from the cold.",
               "stamps": {
                 "secrecy": 3,
                 "biomass": -3
@@ -2776,7 +2778,7 @@
         },
         {
           "label": "Betray the creature’s location to the garrison.",
-          "detail": "Hand the creature’s location to the garrison and let the military end what you no longer can. Someone else’s hands, someone else’s conscience, and no way to take it back.",
+          "detail": "Hand the creature’s location to the garrison and let the military end what you no longer can. Once the soldiers march, there is no calling them back.",
           "stamps": {
             "secrecy": -4,
             "biomass": 2
@@ -2809,7 +2811,7 @@
       "id": "15C",
       "branch": "PROMETHEUS",
       "title": "The Prometheus Climax",
-      "description": "Every ledger is balanced now, every witness paid or silenced or satisfied. Only one entry remains unwritten, and it is the one that decides what kind of man history will eventually record you as.",
+      "description": "Every ledger is balanced now, every witness paid or silenced. What is left is the stack of notebooks on the desk, and what to do with them.",
       "options": [
         {
           "label": "Burn the notes and retire.",
@@ -2821,7 +2823,7 @@
             "kind": "novel",
             "source": "Vol. III, ch. 7"
           },
-          "outcome": "You feed the notebooks into the stove one page at a time and watch a decade of work turn to smoke and ash. It is, you tell yourself, the only honest ending available to you.",
+          "outcome": "You feed the notebooks into the stove one page at a time and watch three years of work turn to smoke and ash.",
           "nextNodeId": "ENDING_3A",
           "axisDelta": {
             "voice": 1,
@@ -2836,7 +2838,7 @@
             "speaker": "Victor",
             "text": "History will record only what I let it."
           },
-          "outcome": "The offer of a chair arrives within the week, gracious and unearned. You accept it with a steady hand and a signature that does not shake, whatever it costs you to keep it that way.",
+          "outcome": "The offer of a chair arrives within the week, gracious and unearned. You sign the acceptance with a steady hand.",
           "nextNodeId": "ENDING_3B",
           "axisDelta": {
             "bond": -3,
@@ -3044,7 +3046,7 @@
             "speaker": "Heinrich",
             "text": "Heavy bone, heavy current, sir. The coils won’t thank you for either."
           },
-          "outcome": "The blacksmith’s bones go together with a grim heaviness. Heinrich looks from the frame to the green coil ends and says nothing, which is his way of saying a great deal.",
+          "outcome": "The blacksmith’s bones go together with a grim heaviness. Heinrich looks from the frame to the green coil ends and says nothing.",
           "nextNodeId": "4"
         },
         {
@@ -3148,7 +3150,7 @@
               "max": 0.92
             },
             "success": {
-              "outcome": "It carries the gravedigger away with an eerie, wordless efficiency, and by dawn there is nothing left in the old moat to find. You are no longer certain which of you is doing the other’s dirty work.",
+              "outcome": "It carries the gravedigger away with an eerie, wordless efficiency, and by dawn there is nothing left in the old moat to find.",
               "stamps": {
                 "secrecy": 2,
                 "biomass": -2
@@ -3157,8 +3159,8 @@
             "failure": {
               "outcome": "It carries the gravedigger away as it was told to, and is seen doing it: a carter on the moat road will swear to what he saw, and will go on swearing to it in every tavern in the district.",
               "stamps": {
-                "secrecy": -3,
-                "biomass": -2
+                "secrecy": -2,
+                "biomass": -3
               },
               "setFlags": [
                 "moatWitness"
@@ -3168,9 +3170,9 @@
         },
         {
           "label": "Let the city watch investigate the moat.",
-          "detail": "Do nothing and let the city watch find what they find. Inaction, and the risk that comes with it, gambling that a missing gravedigger draws less suspicion than a cover-up would.",
+          "detail": "Do nothing and let the city watch find what they find, gambling that a missing gravedigger draws less suspicion than a cover-up would.",
           "stamps": {
-            "secrecy": -3
+            "secrecy": -2
           },
           "quote": {
             "speaker": "Town Constable",
@@ -3205,7 +3207,7 @@
       "id": "14B-BANISTER",
       "branch": "GALVANIC",
       "title": "The Live Rail",
-      "description": "The banister hums whenever the dynamo turns, and this morning the stairwell smells of scorched hair: something small tried the rail in the night, and the sound it made carried to the street. One final surge will finish the automaton, or finish the tower around it, and there is no longer a version of tonight that avoids finding out which.",
+      "description": "The banister hums whenever the dynamo turns, and this morning the stairwell smells of scorched hair: something small tried the rail in the night, and the sound it made carried to the street. One final surge will finish the automaton, or finish the tower around it, and tonight you will find out which.",
       "options": [
         {
           "label": "Route raw steam through the Leyden array.",
@@ -3255,7 +3257,7 @@
             "speaker": "Krempe",
             "text": "Caution, for once, Victor."
           },
-          "outcome": "You choose caution over spectacle and reinforce the door instead of the core. Krempe, for once, looks relieved rather than alarmed.",
+          "outcome": "You reinforce the door instead of the core. Heinrich, for once, looks relieved rather than alarmed.",
           "nextNodeId": "15B"
         },
         {
@@ -3289,7 +3291,7 @@
       "id": "14C-FACADE",
       "branch": "PROMETHEUS",
       "title": "The False Wall",
-      "description": "The false wall has gone up in the tower room, and from the stair it is a very good wall. The creature has found you, at last, on its own terms rather than yours, and it comes with an offer instead of a threat. It stood a long time in front of the new stone before it spoke. Total secrecy, in exchange for a mercy only you can grant.",
+      "description": "The false wall has gone up in the tower room, and from the stair it is a very good wall. The creature has found you, and it has come with an offer instead of a threat. It stood a long time in front of the new stone before it spoke. It will keep your secret, if you build what it asks for.",
       "options": [
         {
           "label": "Agree to build a female in total seclusion.",
@@ -3315,7 +3317,7 @@
               "max": 0.92
             },
             "success": {
-              "outcome": "You agree, and for the first time since the reanimation, the creature’s posture eases into something almost like peace. You are no longer entirely certain who negotiated this bargain to their advantage.",
+              "outcome": "You agree. The creature’s shoulders come down, and it sits on the floor by the stove like a man come in from the cold.",
               "stamps": {
                 "secrecy": 3,
                 "biomass": -3
@@ -3338,7 +3340,7 @@
         },
         {
           "label": "Betray the creature’s location to the garrison.",
-          "detail": "Hand the creature’s location to the garrison and let the military end what you no longer can. Someone else’s hands, someone else’s conscience, and no way to take it back.",
+          "detail": "Hand the creature’s location to the garrison and let the military end what you no longer can. Once the soldiers march, there is no calling them back.",
           "stamps": {
             "secrecy": -4,
             "biomass": 2
@@ -3421,7 +3423,7 @@
       "id": "CRISIS_SECRECY",
       "source": "Ingolstadt Tagblatt",
       "headline": "MAGISTRATE ANNOUNCES FORMAL INQUIRY",
-      "bodyText": "INGOLSTADT: Following a mounting file of complaints from residents beneath the castle walls, the town magistrate has announced a formal inquiry into “irregular activities” at an address he declined to name. For now.\n\nFROM THE CASTLE: The Rector’s office issues a brief statement reminding students that the west tower is closed to all traffic “until further notice,” a notice several among the east wing’s residents point out has now stood, unchanged, for the better part of a year.",
+      "bodyText": "INGOLSTADT: Following a mounting file of complaints from residents beneath the castle walls, the town magistrate has announced a formal inquiry into “irregular activities” at an address he declined to name.\n\nFROM THE CASTLE: The Rector’s office issues a brief statement reminding students that the west tower is closed to all traffic “until further notice,” a notice several among the east wing’s residents point out has now stood, unchanged, for the better part of a year.",
       "kind": "crisis"
     },
     "JUSTINE_CONDEMNED": {
@@ -3466,7 +3468,7 @@
       "title": "Pyrrhic Dissolution",
       "kind": "narrative",
       "headline": "LABORATORY FIRE CLAIMS INGOLSTADT SCHOLAR",
-      "text": "The tower burns for three days before the acid fires exhaust themselves. When the ash settles, there is no body to recover. Only notebooks, fused to slag, and a silence the town below will not soon forget. Victor Frankenstein, his creation, and his life’s work are erased together. The town rebuilds.",
+      "text": "The tower burns for three days before the acid fires exhaust themselves. When the ash settles, there is no body to recover. Only notebooks fused to slag. Victor Frankenstein, his creation, and his life’s work are erased together. The town rebuilds.",
       "variants": [
         {
           "flag": "superConstruct",
@@ -3506,7 +3508,7 @@
         {
           "flag": "galvanicOvercharge",
           "headline": "BLAST RADIUS DOUBLES PRIOR RECORD; CRATER STILL WARM AT WEEK’S END",
-          "text": "The building-wide generator array discharges everything at once, and the blast is visible from a dozen villages, not three. The east wing of the university does not simply crater. It vanishes, along with the two wings adjoining it. The official report blames the powder store, though no powder store in Bavaria has ever left a crater that stays warm to the touch a full week later."
+          "text": "The building-wide generator array discharges everything at once, and the blast is visible from a dozen villages, not three. The east wing of the university is gone, and the two wings beside it with it. The official report blames the powder store, though no powder store in Bavaria has ever left a crater that stays warm to the touch a full week later."
         }
       ]
     },
@@ -3529,7 +3531,7 @@
       "title": "The Broken Key",
       "kind": "narrative",
       "headline": "AUTOMATON SIGHTED OUTSIDE INGOLSTADT, UNACCOMPANIED",
-      "text": "It walks out of the tower and keeps walking, past the curtain wall, past the town, into country no one thinks to search because no one imagines an automaton would simply leave. It is seen twice more that winter, always alone, always moving with a strange, unhurried purpose no observer can name. Victor tells the university the harness failed. He does not correct anyone who calls it a malfunction, and he does not sleep well for a long time afterward, though not, he finds, from guilt."
+      "text": "It walks out of the tower and keeps walking, past the curtain wall, past the town, into country no one thinks to search because no one imagines an automaton would simply leave. It is seen twice more that winter, always alone, always moving with a strange, unhurried purpose no observer can name. Victor tells the university the harness failed. He does not correct anyone who calls it a malfunction. He does not sleep well for a long time afterward."
     },
     "ENDING_3A": {
       "id": "ENDING_3A",
@@ -3550,12 +3552,12 @@
       "title": "The Reckoning",
       "kind": "narrative",
       "headline": "FRANKENSTEIN CONFESSES; UNIVERSITY IN UPROAR",
-      "text": "The full ledger reaches the Rector’s desk on a Tuesday, in Victor’s own hand, and by Thursday half of Ingolstadt has an opinion about it. There is a trial, of a bureaucratic and mostly bloodless kind (an inquest, a censure, a formal stripping of his university standing), and there is, after a year, nothing left to hide. He is not thanked for it. He is not forgiven for it either. But when he finally sleeps, he sleeps as a man with one ledger instead of two.",
+      "text": "The full ledger reaches the Rector’s desk on a Tuesday, in Victor’s own hand, and by Thursday half of Ingolstadt has an opinion about it. There is a trial, of a bureaucratic and mostly bloodless kind (an inquest, a censure, a formal stripping of his university standing), and there is, after a year, nothing left to hide. No one thanks him for it, and no one forgives him. He takes lodgings in the lower town and teaches chemistry to the sons of brewers.",
       "variants": [
         {
           "flag": "fritzPatron",
           "headline": "CONFESSION NAMES SECOND PARTY; PATRON’S IDENTITY STILL UNKNOWN",
-          "text": "The full ledger reaches the Rector’s desk on a Tuesday, in Victor’s own hand, and this time it names names, including a benefactor Victor himself met only once, through Fritz, and never saw again. The inquest that follows spends as much time chasing that unnamed patron as it does Victor, and never quite catches either. He is not thanked for the confession. He is not forgiven for it. But for the first time in a year, the debt is not his alone to carry, and Fritz, when they finally speak of it, will say only that he did what the money asked and hoped it would be enough."
+          "text": "The full ledger reaches the Rector’s desk on a Tuesday, in Victor’s own hand, and this time it names names, including a benefactor Victor himself met only once, through Fritz, and never saw again. The inquest that follows spends as much time chasing that unnamed patron as it does Victor, and never quite catches either. No one thanks him for the confession. Fritz, when they finally speak of it, says only that he did what the money asked and hoped it would be enough."
         }
       ]
     },
@@ -3619,14 +3621,14 @@
       "title": "The Witness",
       "kind": "narrative",
       "headline": "UNIVERSITY HEARING ENDS IN UPROAR; RECTOR ADJOURNS WITHOUT A VERDICT",
-      "text": "The hearing is adjourned without a verdict, which in a university is the nearest thing to a confession. The creature has said what it has to say in the Rector’s hall, in front of the ledgers and the magistrate and a clerk whose pen stopped halfway down the page. Nobody knows what to do with it. Nobody knows what to do with Victor either, who sits through the whole of it with his hands flat on the table, no longer hiding anything because there is no longer anything left to hide. The papers print the account three ways in as many days. None of the three is quite the one that was heard.",
+      "text": "The hearing is adjourned without a verdict, which in a university is the nearest thing to a confession. The creature has said what it has to say in the Rector’s hall, in front of the ledgers and the magistrate and a clerk whose pen stopped halfway down the page. Nobody knows what to do with it. Nobody knows what to do with Victor either, who sits through the whole of it with his hands flat on the table and does not interrupt once. The papers print the account three ways in as many days. None of the three is quite the one that was heard.",
       "variants": [
         {
           "when": {
             "flag": "patentFeud"
           },
           "headline": "RIVAL SCHOLAR WITHDRAWS CLAIM; HEARING ADJOURNED IN UPROAR",
-          "text": "The rival who spent a year putting his name to your method is the first to leave the hall, white in the face, with a lecture he will never give folded in his coat. The hearing is adjourned without a verdict. The creature has said what it has to say, in front of the ledgers and the magistrate and a clerk whose pen stopped halfway down the page. Victor sits through all of it with his hands flat on the table. For once he has nothing to defend, and he finds that this is the first time in the whole year that he has felt able to breathe."
+          "text": "The rival who spent a year putting his name to your method is the first to leave the hall, white in the face, with a lecture he will never give folded in his coat. The hearing is adjourned without a verdict. The creature has said what it has to say, in front of the ledgers and the magistrate and a clerk whose pen stopped halfway down the page. Victor sits through all of it with his hands flat on the table. He does not try to defend himself."
         }
       ]
     },
