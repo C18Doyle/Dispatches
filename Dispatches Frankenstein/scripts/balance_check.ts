@@ -38,16 +38,19 @@ function play(policy: Policy, seed: number, difficulty: "EASY" | "MEDIUM" | "HAR
       let pick = open[Math.floor(rng() * open.length)];
       // the careful and the bold player each err one time in four, so that they do not walk one road every time
       if (policy !== "random" && rng() >= 0.25) {
+        // ties (every climax option costs nothing) are broken at random, so the tally shows the road and not the list order
         let best = -Infinity;
+        let ties: number[] = [];
         for (const k of open) {
           const st = expectedStamps(node.options[k], s);
           const after = resources.map((r) => (s.resources[r] ?? 0) + (st[r] ?? 0));
           const score = policy === "cautious" ? Math.min(...after) * 10 + after.reduce((a, b) => a + b, 0) : after.reduce((a, b) => a + b, 0);
           if (score > best) {
             best = score;
-            pick = k;
-          }
+            ties = [k];
+          } else if (score === best) ties.push(k);
         }
+        pick = ties[Math.floor(rng() * ties.length)];
       }
       go({ type: "SELECT_OPTION", optionIndex: pick });
     } else if (s.phase === "ROLL") go({ type: "CONDUCT_EXPERIMENT", roll: rng() });

@@ -50,7 +50,7 @@ export default {
     if (!options.length) return by(/^Continue/) || by(/^Enter/) || null;
 
     // an option that was armed by the last tap is confirmed
-    const armed = options.find((b) => /Tap again to confirm/.test(b.textContent));
+    const armed = options.find((b) => /(Tap|Select) again to confirm/.test(b.textContent));
     if (armed) return armed;
 
     // Fritz: at most two calls on him per scene, so a run cannot loop in his panel
